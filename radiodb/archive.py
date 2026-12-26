@@ -11,7 +11,7 @@ from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
 PART_BYTES=100_000_000
-KINDS=("manual","providers")
+KINDS=("manual","providers","blacklist")
 
 def password():
     value=os.environ.get("RADIODB_DB_PASSWORD","")
@@ -93,11 +93,15 @@ def main():
     src,dst=Path(src),Path(dst)
     password()
     dst.mkdir(parents=True,exist_ok=True)
+    legacy=action=="restore" and src.exists() and not (src/"schema.json").exists() and not any(src.glob("blacklist.tar.gz.enc*"))
+    if action=="restore" and (src/"schema.json").exists():
+        if json.loads((src/"schema.json").read_text())!={"version":2,"kinds":list(KINDS)}: raise ValueError("Unexpected internal snapshot schema")
     for kind in KINDS:
         if action=="seal": seal(json.loads((src/(kind+".json")).read_text()),dst,kind)
         elif action=="restore":
-            if src.exists(): data=unseal(src,kind)
-            else: data=[] if kind=="manual" else {"radio_browser":[],"tunein":[],"crawl":{}}
+            if src.exists() and not (legacy and kind=="blacklist"): data=unseal(src,kind)
+            else: data=[] if kind in ("manual","blacklist") else {"radio_browser":[],"tunein":[],"crawl":{}}
             path=dst/(kind+".json"); path.write_text(json.dumps(data,ensure_ascii=False)); path.chmod(0o600)
         else: raise SystemExit("Use seal or restore.")
+    if action=="seal": (dst/"schema.json").write_text(json.dumps({"version":2,"kinds":list(KINDS)})+"\n")
 if __name__=="__main__": main()

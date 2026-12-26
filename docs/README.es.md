@@ -19,3 +19,9 @@ Solicita una emisora ausente de ambas fuentes mediante [el formulario de issues]
 Crea el secreto `RADIODB_DB_PASSWORD` en Settings → Secrets and variables → Actions (contraseña aleatoria de 20+ caracteres). Las bases internas de radios manuales y de fuentes se guardan en archivos TAR.GZ cifrados con AES-256-GCM + scrypt, divididos en partes de hasta 100 MB con SHA-256. Los archivos cifrados son públicos, pero no la contraseña. No cambies la contraseña sin migrar los archivos.
 
 Activa Actions y ejecuta [RadioDB update](https://github.com/joaquinito2071-cloud/RadioDB/actions/workflows/update.yml). El bot actualiza cada dos horas a los 17 minutos (UTC), sujeto a retrasos de GitHub. Solo la rama data se reemplaza; el código permanece en main. Consulta el [README inglés](../README.md) para todas las opciones, límites y recuperación de bases.
+
+## Redirecciones, moderación y retiradas
+
+Se siguen las redirecciones HTTP 301, 302, 303, 307 y 308 (hasta cinco saltos); solo se admite el destino final válido de audio. Los destinos privados, los bucles y los errores se rechazan.
+
+Los issues ajenos a solicitudes de alta de emisoras manuales o de retirada se cierran automáticamente. Para retirar una entrada por copyright/DMCA, solicitud del titular u otro motivo legítimo, utiliza el [formulario de retirada](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=removal.yml). Es una retirada administrativa del catálogo, no una resolución jurídica. El bot bloquea la URL exacta y sus redirecciones conocidas; solo amplía la retirada a toda la emisora si coinciden URL, nombre y país. Después de una retirada válida se solicita una actualización específica, que puede esperar a que finalice otra ejecución. La blacklist se conserva cifrada como `internal/blacklist.tar.gz.enc`, en partes de hasta 100 MB, con el mismo secreto privado. La base anterior se migra automáticamente.

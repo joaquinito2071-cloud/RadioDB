@@ -1,0 +1,64 @@
+name: Request removal / copyright concern
+description: Request exclusion of your radio stream or an eligible catalogue entry.
+title: "[Removal] "
+body:
+  - type: markdown
+    attributes:
+      value: "RadioDB removes entries from its own catalogue, not from broadcaster servers. This public form is not a formal DMCA notice to GitHub. Do not disclose private information. For a formal notice use https://docs.github.com/en/site-policy/content-removal-policies/guide-to-submitting-a-dmca-takedown-notice."
+  - type: input
+    id: name
+    attributes:
+      label: Station name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Stream URL
+      description: Exact public stream URL listed by RadioDB (one per issue, no wildcards).
+      placeholder: https://example.com/live
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      description: ISO 3166-1 alpha-2 code or English country name.
+      placeholder: ES
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Removal scope
+      description: Entire station requires a matching known name, country and URL; otherwise only the URL is blocked.
+      options:
+        - Specific stream URL
+        - Entire station
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Removal reason
+      options:
+        - Copyright / DMCA
+        - Broadcaster or rights holder request
+        - Privacy or safety
+        - Other legitimate reason
+    validations:
+      required: true
+  - type: input
+    id: explanation
+    attributes:
+      label: Public explanation
+      description: Brief reason or public evidence. Do not include your private details, passwords or sensitive information.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I am the rights holder, authorized representative, or have a legitimate reason to request this removal.
+          required: true

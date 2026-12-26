@@ -19,3 +19,7 @@ Fehlende Sender lassen sich per [Issue](https://github.com/joaquinito2071-cloud/
 Actions-Secret `RADIODB_DB_PASSWORD` mit mindestens 20 zufälligen Zeichen erstellen. Die Datenbanken werden als GnuPG-AES-256-verschlüsselte TAR.GZ-Archive mit Teilen bis 100 MB und SHA-256-Prüfsummen gespeichert. Verschlüsselte Dateien sind öffentlich, das Passwort nicht. Secret nicht ohne Migration der Archive ändern.
 
 Actions aktivieren und [RadioDB update](https://github.com/joaquinito2071-cloud/RadioDB/actions/workflows/update.yml) starten. Geplante Aktualisierung alle zwei Stunden zur Minute 17 UTC; Verzögerungen sind möglich. Details und Wiederherstellung im [englischen README](../README.md).
+
+## Weiterleitungen und Entfernung
+
+HTTP-Weiterleitungen 301, 302, 303, 307 und 308 werden bis zu fünf Schritte verfolgt, sofern der endgültige Stream gültig ist. Andere Issues als Sender- oder Entfernungsanfragen werden geschlossen. Das [Entfernungsformular](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=removal.yml) dient administrativer Entfernung (Urheberrecht, Senderanfrage oder anderer legitimer Grund), nicht einer rechtlichen Entscheidung. URL und bekannte Aliase werden gesperrt; ein ganzer Sender nur bei passender URL, Name und Land. Die verschlüsselte Blacklist `internal/blacklist.tar.gz.enc` nutzt dasselbe Secret und Teile bis 100 MB.

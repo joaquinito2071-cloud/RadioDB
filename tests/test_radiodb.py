@@ -10,9 +10,11 @@ import xml.etree.ElementTree as ET
 from radiodb.model import record,merge,categories,country_code,same_station
 from radiodb.net import safe_url, public_ip,looks_audio,playlist_links,ProbeError
 from radiodb.sources import tune_url,xml_document,TuneIn
-from radiodb.archive import seal,unseal
+from radiodb.archive import seal,unseal,main as archive_main
 from radiodb.export import exports
-from radiodb.run import issue_fields,request_station,valid_publish_url,validate_many
+from radiodb.run import request_station,valid_publish_url,validate_many,run
+from radiodb.net import request
+from radiodb.moderation import Blacklist,classify,request_removal,STATION_CONFIRM,REMOVAL_CONFIRM
 
 class Tests(unittest.TestCase):
     def test_security(self):
@@ -38,7 +40,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(merged),1)
         self.assertEqual(len(merged[0]["sources"]),2)
     def test_issue_form(self):
-        issue={"number":22,"body":"### Station name\n\nExample\n\n### Stream URL\n\nhttps://example.com/live\n\n### Country\n\nES\n\n### Category / tags\n\nKids"}
+        issue={"number":22,"body":"### Station name\n\nExample\n\n### Stream URL\n\nhttps://example.com/live\n\n### Country\n\nES\n\n### Category / tags\n\nKids\n\n### Confirmation\n\n- [x] "+STATION_CONFIRM}
         self.assertEqual(request_station(issue)["country"],"Spain")
         with self.assertRaises(ProbeError): request_station({"number":1,"body":"anything"})
     def test_directory(self):
@@ -54,7 +56,7 @@ class Tests(unittest.TestCase):
     def test_invalid_not_published(self):
         a=record("Good","https://example.com/live","ES","pop","Radio Browser")
         b=record("Bad","https://example.org/live","ES","pop","Radio Browser")
-        async def mock(_,url): return (url,None) if "example.com" in url else (None,"HTTP 403")
+        async def mock(_,url,blocked=None,trace=None): return (url,None) if "example.com" in url else (None,"HTTP 403")
         with patch("radiodb.run.validate",side_effect=mock):
             result=asyncio.run(validate_many(None,[a,b]))
         self.assertEqual([x["name"] for x in result],["Good"])
@@ -72,12 +74,80 @@ class Tests(unittest.TestCase):
     def test_encrypted_split_and_integrity(self):
         with tempfile.TemporaryDirectory() as d,patch.dict(os.environ,{"RADIODB_DB_PASSWORD":"offline-test-password-not-real"}):
             root=Path(d); sample=[{"name":"Sample","url":"https://example.com"}]
-            seal(sample,root,"manual",part_bytes=30)
-            self.assertEqual(unseal(root,"manual"),sample)
-            manifest=json.loads((root/"manual.tar.gz.enc.manifest.json").read_text())
+            seal(sample,root,"blacklist",part_bytes=30)
+            self.assertEqual(unseal(root,"blacklist"),sample)
+            manifest=json.loads((root/"blacklist.tar.gz.enc.manifest.json").read_text())
             self.assertGreater(len(manifest["parts"]),1)
             self.assertTrue(all(x["bytes"]<=30 for x in manifest["parts"]))
             p=root/manifest["parts"][0]["file"]; p.write_bytes(b"bad")
-            with self.assertRaises(ValueError): unseal(root,"manual")
+            with self.assertRaises(ValueError): unseal(root,"blacklist")
+
+    def removal(self,number=7,scope="Specific stream URL"):
+        return {"number":number,"title":"[Removal] Example","updatedAt":"2026-12-26T14:00:00Z",
+            "body":"### Station name\n\nExample\n\n### Stream URL\n\nhttps://example.com/live\n\n### Country\n\nES\n\n### Removal scope\n\n"+scope+"\n\n### Removal reason\n\nCopyright / DMCA\n\n### Public explanation\n\nRights holder requests delisting.\n\n### Confirmation\n\n- [x] "+REMOVAL_CONFIRM}
+    def test_archive_migration(self):
+        with tempfile.TemporaryDirectory() as d,patch.dict(os.environ,{"RADIODB_DB_PASSWORD":"offline-test-password-not-real"}):
+            root=Path(d); prev=root/"legacy"; state=root/"state"; updated=root/"updated"
+            seal([],prev,"manual")
+            seal({"radio_browser":[],"tunein":[],"crawl":{}},prev,"providers")
+            with patch("sys.argv",["archive","restore",str(prev),str(state)]): archive_main()
+            self.assertEqual(json.loads((state/"blacklist.json").read_text()),[])
+            with patch("sys.argv",["archive","seal",str(state),str(updated)]): archive_main()
+            self.assertEqual(unseal(updated,"blacklist"),[])
+            (updated/"blacklist.tar.gz.enc.manifest.json").unlink()
+            with patch("sys.argv",["archive","restore",str(updated),str(state)]),self.assertRaises(ValueError): archive_main()
+    def test_issue_classification(self):
+        for title in ["Bug report","Random message","[Station] Incomplete","[DMCA] Incomplete"]:
+            self.assertTrue(classify({"title":title,"number":3,"body":"hello"})[2])
+        self.assertEqual(classify(self.removal())[0],"removal")
+        self.assertIsNone(classify(self.removal())[2])
+        self.assertTrue(classify(dict(self.removal(),body=self.removal()["body"].replace("- [x]","- [ ]")))[2])
+    def test_redirects_and_blacklist(self):
+        from types import SimpleNamespace
+        def resp(status,location=None):
+            return SimpleNamespace(status=status,headers={"Location":location} if location else {},close=lambda:None)
+        s=SimpleNamespace(get=AsyncMock(side_effect=[resp(301,"/b"),resp(302,"/c"),resp(303,"/d"),resp(307,"/e"),resp(308,"/f"),resp(200)]))
+        trace=[]
+        self.assertEqual(asyncio.run(request(s,"https://example.com/a",trace=trace)).status,200)
+        self.assertEqual(trace[-1],"https://example.com/f")
+        self.assertEqual(len(trace),6)
+        for dest,status in [("/b",403),("/b",500),("http://127.0.0.1/x",200),("/a",200)]:
+            s=SimpleNamespace(get=AsyncMock(side_effect=[resp(302,dest),resp(status)]))
+            with self.assertRaises(ProbeError): asyncio.run(request(s,"https://example.com/a"))
+        s=SimpleNamespace(get=AsyncMock(side_effect=[resp(301,"/live"),resp(200)]))
+        b=Blacklist([request_removal(self.removal())])
+        with self.assertRaisesRegex(ProbeError,"Blacklisted"): asyncio.run(request(s,"https://example.com/a",blocked=b.has_url))
+        self.assertEqual(s.get.await_count,1)
+    def test_entire_station_and_alias(self):
+        a=record("Example","https://example.com/live","ES","pop","Radio Browser",source_id="rb-1")
+        a["aliases"]=["http://example.com/listen"]
+        b=record("Example","https://example.net/live","ES","pop","TuneIn",source_id="s1")
+        other=record("Example","https://example.org/live","FR","pop","TuneIn",source_id="s2")
+        blacklist=Blacklist([])
+        blacklist.apply(request_removal(self.removal(scope="Entire station")),[a,b,other])
+        self.assertTrue(blacklist.matches(a))
+        self.assertTrue(blacklist.matches(b))
+        self.assertFalse(blacklist.matches(other))
+        self.assertTrue(blacklist.has_url("http://example.com/listen"))
+        self.assertEqual(len(blacklist.filter([a,b,other])),1)
+        self.assertNotIn("aliases",merge([other])[0])
+    def test_removal_only_snapshot(self):
+        with tempfile.TemporaryDirectory() as d,patch.dict(os.environ,{"RADIODB_REMOVE_ONLY":"true"}):
+            root=Path(d); state=root/"state"; state.mkdir(); out=root/"out"
+            a=record("Example","https://example.com/live","ES","kids","Radio Browser")
+            a["aliases"]=["https://example.com/alias"]
+            b=record("Other","https://example.org/live","FR","pop","Manual")
+            (state/"providers.json").write_text(json.dumps({"radio_browser":[a],"tunein":[],"crawl":{}}))
+            (state/"manual.json").write_text(json.dumps([b]))
+            (state/"blacklist.json").write_text("[]")
+            issues=root/"issues.json"; issues.write_text(json.dumps([self.removal(),{"number":8,"title":"Bug","body":""}]))
+            results=root/"results.json"
+            asyncio.run(run(state,out,issues,results))
+            self.assertEqual([x["name"] for x in json.loads((out/"all.json").read_text())],["Other"])
+            self.assertNotIn("example.com", (out/"all.m3u").read_text())
+            self.assertFalse((out/"countries/es.m3u").exists())
+            self.assertTrue(Blacklist(json.loads((state/"blacklist.json").read_text())).has_url("https://example.com/alias"))
+            self.assertEqual(len(json.loads(results.read_text())),2)
+            self.assertEqual(json.loads((state/"providers.json").read_text())["radio_browser"],[])
 
 if __name__=="__main__": unittest.main()

@@ -19,3 +19,7 @@ Para sugerir uma rádio ausente das duas fontes, [abra um issue](https://github.
 Crie o segredo de Actions `RADIODB_DB_PASSWORD` com uma palavra-passe aleatória de pelo menos 20 caracteres. As bases manual e de fornecedores são TAR.GZ cifradas com AES-256-GCM + scrypt, divididas em partes de até 100 MB com SHA-256. Os ficheiros cifrados são públicos, mas a palavra-passe é privada. Não altere o segredo sem migrar os arquivos.
 
 Ative Actions e execute [RadioDB update](https://github.com/joaquinito2071-cloud/RadioDB/actions/workflows/update.yml). A execução está prevista de duas em duas horas, ao minuto 17 UTC, sujeita a atrasos do GitHub. Consulte o [README inglês](../README.md) para opções e recuperação.
+
+## Redirecionamentos e remoções
+
+Os redirecionamentos HTTP 301, 302, 303, 307 e 308 são seguidos até cinco saltos, desde que o áudio final seja válido. Issues que não sejam pedidos de inclusão ou remoção são encerrados. Use o [formulário de remoção](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=removal.yml) para remoção administrativa (direitos de autor, emissora ou outro motivo legítimo), não uma decisão jurídica. O URL e os aliases conhecidos são bloqueados; remover toda a rádio exige correspondência de URL, nome e país. A lista negra cifrada `internal/blacklist.tar.gz.enc` usa o mesmo segredo e partes de até 100 MB.

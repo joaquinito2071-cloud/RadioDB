@@ -8,7 +8,7 @@ from urllib.parse import urljoin,urlsplit,urlunsplit,urlencode
 import xml.etree.ElementTree as ET
 import aiohttp
 from .model import record,country_code,normalized
-from .net import request,read_bounded,ProbeError,safe_url,playlist_links
+from .net import request,read_bounded,ProbeError,safe_url,playlist_links,valid_publish_url
 
 RB_URL="https://all.api.radio-browser.info/json/stations?limit=999999999"
 TUNE_ROOT="https://opml.radiotime.com/Browse.ashx?id=r0"
@@ -33,9 +33,15 @@ async def radio_browser(s):
         try: safe_url(url)
         except ProbeError: continue
         if not a.get("name"): continue
-        rows.append(record(a["name"], url, a.get("countrycode") or a.get("country"),a.get("tags"),"Radio Browser",
+        row=record(a["name"], url, a.get("countrycode") or a.get("country"),a.get("tags"),"Radio Browser",
                            language=a.get("language"),homepage=a.get("homepage"),logo=a.get("favicon"),
-                           bitrate=a.get("bitrate"),codec=a.get("codec"),source_id=a.get("stationuuid")))
+                           bitrate=a.get("bitrate"),codec=a.get("codec"),source_id=a.get("stationuuid"))
+        original=a.get("url")
+        try:
+            safe_url(original)
+            if valid_publish_url(original): row["aliases"]=[original]
+        except ProbeError: pass
+        rows.append(row)
     if not rows:
         raise ProbeError("No usable Radio Browser metadata")
     return rows

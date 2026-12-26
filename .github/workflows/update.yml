@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: '17 */2 * * *'
   workflow_dispatch:
+  issues:
+    types: [opened, edited, reopened]
   push:
     branches: [main]
     paths:
@@ -10,14 +12,15 @@ on:
       - 'radiodb/**'
       - 'tests/**'
       - 'requirements.txt'
-concurrency:
-  group: radiodb-data
-  cancel-in-progress: false
 permissions:
   contents: write
   issues: write
 jobs:
   generate:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, '[Removal]') || startsWith(github.event.issue.title, '[DMCA]') || startsWith(github.event.issue.title, '[Takedown]')
+    concurrency:
+      group: radiodb-data
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 115
     steps:
@@ -52,17 +55,24 @@ jobs:
       - name: Retrieve station requests
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue list --state open --limit 100 --json number,title,body,updatedAt > .work/issues.json
+        run: gh issue list --state open --limit 1000 --json number,title,body,updatedAt > .work/issues.json
       - name: Generate verified catalogues
         env:
+          RADIODB_REMOVE_ONLY: ${{ github.event_name == 'issues' }}
           RADIODB_TUNEIN: ${{ vars.RADIODB_TUNEIN || 'true' }}
           RADIODB_TUNEIN_BUDGET: ${{ vars.RADIODB_TUNEIN_BUDGET || '600' }}
         run: python -m radiodb.run .work/state .work/out .work/issues.json .work/results.json
+      - name: Check whether publication is needed
+        id: generated
+        run: |
+          if test -f .work/out/index.json; then echo "publish=true" >> "$GITHUB_OUTPUT"; else echo "publish=false" >> "$GITHUB_OUTPUT"; fi
       - name: Encrypt and split database snapshots
+        if: steps.generated.outputs.publish == 'true'
         env:
           RADIODB_DB_PASSWORD: ${{ secrets.RADIODB_DB_PASSWORD }}
         run: python -m radiodb.archive seal .work/state .work/out/internal
       - name: Publish latest data branch (bot only)
+        if: steps.generated.outputs.publish == 'true'
         shell: bash
         run: |
           set -euo pipefail

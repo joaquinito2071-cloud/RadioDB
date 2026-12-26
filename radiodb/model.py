@@ -44,7 +44,7 @@ def categories(tags):
 def urlkey(url):
     try:
         u=urlsplit(url)
-        host=(u.hostname or "").lower()
+        host=(u.hostname or "").lower().rstrip(".")
         if ":" in host: host=f"[{host}]"
         port=u.port
         return urlunsplit((u.scheme.lower(),host+(f":{port}" if port and port!={"http":80,"https":443}.get(u.scheme) else ""),u.path or "/",u.query,""))
@@ -71,7 +71,7 @@ def merge(stations):
     for st in sorted(stations,key=lambda x:rank.get(x["source"],9)):
         key=urlkey(st["url"])
         if key not in result:
-            result[key]=dict(st,sources=[st["source"]])
+            result[key]=dict({k:v for k,v in st.items() if k!="aliases"},sources=[st["source"]])
         else:
             old=result[key]
             old["sources"]=sorted(set(old["sources"]+[st["source"]]))
