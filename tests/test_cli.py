@@ -1,9 +1,11 @@
 import contextlib
 import io
 import json
+import os
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from radiodb import __version__
 from radiodb.cli import main
@@ -18,8 +20,17 @@ class ConsoleTests(unittest.TestCase):
         self.assertEqual(output.getvalue().strip(), __version__)
 
     def test_self_test(self):
-        with contextlib.redirect_stdout(io.StringIO()):
-            self.assertEqual(main(["self-test"]), 0)
+        with patch.dict(os.environ, {"RADIODB_DB_PASSWORD": "original-value-preserved"}):
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(main(["self-test"]), 0)
+            self.assertEqual(os.environ["RADIODB_DB_PASSWORD"], "original-value-preserved")
+
+    def test_self_test_detects_encryption_failure(self):
+        with patch.dict(os.environ), patch("radiodb.cli.archive.unseal", return_value=[]):
+            os.environ.pop("RADIODB_DB_PASSWORD", None)
+            with self.assertRaisesRegex(RuntimeError, "Encrypted archive round-trip failed"):
+                main(["self-test"])
+            self.assertNotIn("RADIODB_DB_PASSWORD", os.environ)
 
     def test_parts_and_dmca(self):
         with tempfile.TemporaryDirectory() as td:

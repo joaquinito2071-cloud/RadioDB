@@ -29,7 +29,10 @@ changes do not trigger a Python release.
 | macOS | `.pkg`, portable `.tar.gz` | Intel x64, Apple Silicon ARM64 |
 
 The Windows, glibc Linux and macOS executables bundle Python and its dependencies
-with PyInstaller and run on their own target platform. Alpine's APK is a real
+with PyInstaller and run on their own target platform. On Intel macOS, cryptography is
+built with statically linked OpenSSL; the workflow inspects its Mach-O dependencies
+and checks that the installed executable can perform a real encrypted archive
+round-trip (AES-GCM and scrypt), as well as export and TLS initialization. Alpine's APK is a real
 Alpine Linux console package, not an Android application. It contains the
 Python modules and country data, and installs the native Alpine Python
 dependencies using the system package manager. Native binaries support Linux

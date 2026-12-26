@@ -1,7 +1,10 @@
 """Portable command-line interface for the RadioDB generator and tools."""
 import argparse
 import asyncio
+import os
 from pathlib import Path
+import secrets
+import ssl
 import sys
 import tempfile
 
@@ -25,6 +28,25 @@ def self_test():
         assert (root / "all.m3u").is_file()
         assert "RadioDB Example" in (root / "all.m3u").read_text(encoding="utf-8")
         parts.check_tree(root)
+        # Exercise Python's TLS implementation and the cryptography backend
+        # inside the same process, just as a frozen catalogue tool does.
+        ssl.create_default_context()
+        # A fresh, throwaway password and a synthetic record are used only
+        # locally. Do not read, expose or overwrite the user's database key.
+        key_name = "RADIODB_DB_PASSWORD"
+        previous_password = os.environ.get(key_name)
+        try:
+            os.environ[key_name] = secrets.token_urlsafe(32)
+            sample = [{"name": "RadioDB encryption self-test"}]
+            encrypted = root / "encrypted"
+            archive.seal(sample, encrypted, "manual")
+            if archive.unseal(encrypted, "manual") != sample:
+                raise RuntimeError("Encrypted archive round-trip failed")
+        finally:
+            if previous_password is None:
+                os.environ.pop(key_name, None)
+            else:
+                os.environ[key_name] = previous_password
     print(f"RadioDB {__version__}: offline self-test passed.")
 
 

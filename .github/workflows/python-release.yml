@@ -129,7 +129,36 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/release_version.py "$VERSION"
-          python -m pip install -r requirements.txt "pyinstaller>=6.12,<7"
+          if [[ "$PLATFORM" == macos && "$ARCH" == x64 ]]; then
+            # cryptography 50 stopped distributing macOS Intel wheels. A
+            # dynamic source build can link Homebrew's OpenSSL while the
+            # frozen Python runtime bundles an older libssl.3.dylib.
+            # Build the extension statically, as official wheels do.
+            if ! brew list --versions openssl@3 >/dev/null 2>&1; then
+              brew install openssl@3
+            fi
+            export OPENSSL_DIR="$(brew --prefix openssl@3)"
+            export OPENSSL_STATIC=1
+            test -s "$OPENSSL_DIR/lib/libssl.a"
+            test -s "$OPENSSL_DIR/lib/libcrypto.a"
+            python -m pip install --no-cache-dir --force-reinstall --no-binary=cryptography \
+              -r requirements.txt "pyinstaller>=6.12,<7"
+          else
+            # Do not silently use a dynamically linked source build on the
+            # platforms for which cryptography publishes binary wheels.
+            python -m pip install --only-binary=cryptography -r requirements.txt "pyinstaller>=6.12,<7"
+          fi
+          if [[ "$PLATFORM" == macos ]]; then
+            rust_module="$(python -c 'from cryptography.hazmat.bindings import _rust; print(_rust.__file__)')"
+            # Inspect the actual installed Mach-O before bundling. Reject a
+            # shared OpenSSL dependency rather than merely hiding its import.
+            otool -L "$rust_module" > "$RUNNER_TEMP/radiodb-crypto-libraries.txt"
+            cat "$RUNNER_TEMP/radiodb-crypto-libraries.txt"
+            if grep -Eq 'lib(ssl|crypto)(\.[^[:space:]/]+)?\.dylib' "$RUNNER_TEMP/radiodb-crypto-libraries.txt"; then
+              echo "::error::cryptography is dynamically linked to OpenSSL on macOS"
+              exit 1
+            fi
+          fi
           python -m PyInstaller --noconfirm --clean --onefile --console \
             --name radiodb --distpath native-bin --paths . \
             --collect-data radiodb --collect-submodules radiodb radiodb/__main__.py
