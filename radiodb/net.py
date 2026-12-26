@@ -98,9 +98,13 @@ def looks_audio(data, mime):
     sample=data.lstrip()[:100].lower()
     if sample.startswith((b"<",b"{",b"[",b"error",b"access denied",b"forbidden",b"not found",b"unauthorized",b"#extm3u")):
         return False
-    return (mime.startswith("audio/") or mime in AUDIO_TYPES or
-            data.startswith((b"ID3",b"OggS",b"fLaC",b"RIFF",b"ADIF")) or
-            len(data)>1 and data[0]==255 and data[1]&224==224)
+    recognizable=(data.startswith((b"ID3",b"OggS",b"fLaC",b"RIFF",b"ADIF",b"#!AMR")) or
+                  len(data)>1 and data[0]==255 and data[1]&224==224 or
+                  b"ftyp" in data[:16])
+    # A server can incorrectly mark an error page as audio. Reject plain ASCII
+    # text unless it has an actual container or audio sync header.
+    binary=any(b<9 or 13<b<32 or b>126 for b in data)
+    return bool(recognizable or binary and (mime.startswith("audio/") or mime in AUDIO_TYPES))
 
 def playlist_links(data, base):
     text=data.decode("utf-8-sig",errors="replace")
@@ -134,6 +138,8 @@ async def probe(s, url, depth=0, seen=None):
                   mime in {"audio/x-mpegurl","audio/mpegurl","application/x-mpegurl","application/vnd.apple.mpegurl","audio/x-scpls","application/pls+xml"})
         if not playlist:
             if looks_audio(first,mime):
+                if r.headers.get("Content-Length") and not r.headers.get("icy-name") and not r.headers.get("icy-br"):
+                    raise ProbeError("Finite media file, not a continuous radio stream")
                 return url
             raise ProbeError("Response is not recognizable audio")
         rest=await read_bounded(r,MAX_PLAYLIST-len(first))

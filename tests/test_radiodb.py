@@ -24,6 +24,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(safe_url("https://example.com:8000/live"),"https://example.com:8000/live")
     def test_audio_and_playlists(self):
         self.assertFalse(looks_audio(b"<html>Forbidden</html>","audio/mpeg"))
+        self.assertFalse(looks_audio(b"Please subscribe to continue","audio/mpeg"))
         self.assertTrue(looks_audio(b"ID3"+b"\x00"*20,"application/octet-stream"))
         self.assertEqual(playlist_links(b"[playlist]\nFile1=https://example.com/a\n","https://example.org"),["https://example.com/a"])
         self.assertEqual(playlist_links(b"#EXTM3U\nchunk.aac\n","https://example.org/live/index.m3u8"),["https://example.org/live/chunk.aac"])
