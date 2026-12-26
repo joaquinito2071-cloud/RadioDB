@@ -4,7 +4,7 @@ title: "[Removal] "
 body:
   - type: markdown
     attributes:
-      value: "RadioDB removes entries from its own catalogue, not from broadcaster servers. This public form is not a formal DMCA notice to GitHub. Do not disclose private information. For a formal notice use https://docs.github.com/en/site-policy/content-removal-policies/guide-to-submitting-a-dmca-takedown-notice."
+      value: "RadioDB removes entries from its own catalogue, not from broadcaster servers. This public form is not a formal DMCA notice to GitHub. For accepted Copyright / DMCA requests, the bot publishes a public administrative report under dmca/ on main, without repeating the stream URL or free-text explanation. Do not disclose private information. For a formal notice use https://docs.github.com/en/site-policy/content-removal-policies/guide-to-submitting-a-dmca-takedown-notice."
   - type: input
     id: name
     attributes:

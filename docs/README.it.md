@@ -31,3 +31,5 @@ Le pull request e gli issue rifiutati vengono chiusi e bloccati (motivo risolto)
 Il workflow di moderazione controlla le PR aperte ogni cinque minuti (o manualmente), senza `pull_request_target`, codice dei contributori o segreti. GitHub può ritardare l'esecuzione.
 
 **File grandi:** tutti i formati normali e GZIP vengono suddivisi indipendentemente oltre 100 MB (100.000.000 byte), in parti numerate con un manifesto `.manifest.json` SHA-256. I file più piccoli mantengono il nome. Scaricare tutte le parti e il manifesto ed eseguire `python -m radiodb.parts join all.json.manifest.json`. Le parti non sono documenti autonomi. Consultare `split_files` nell'indice.
+
+**Rapporti DMCA:** per ogni richiesta Copyright / DMCA accettata, Python genera un rapporto Markdown in inglese in [dmca/](../dmca/) sul branch main, con un collegamento all’issue originale. Viene pubblicato dopo la rimozione e prima della chiusura dell’issue, senza ChatGPT o chiavi API. Non riproduce gli URL bloccati né i dati privati. Non è una decisione legale.

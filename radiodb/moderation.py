@@ -1,5 +1,6 @@
 """Issue classification and encrypted catalogue exclusion policy."""
 import re
+from datetime import datetime, timezone
 from .model import clean, normalized, country_code, record, urlkey
 from .net import ProbeError, safe_url, valid_publish_url
 
@@ -64,7 +65,8 @@ def request_removal(issue):
         raise ProbeError("An entire-station removal requires a known country.")
     # Do not retain free-text explanations, claimants' details, or evidence.
     return {"issue_number":int(issue["number"]),"station_name":name,"country_code":cc,
-            "url":urlkey(url),"reason":reason,"scope":scope}
+            "url":urlkey(url),"reason":reason,"scope":scope,
+            "issue_created_at":issue.get("createdAt") or issue.get("created_at")}
 
 def classify(issue):
     kind=issue_kind(issue)
@@ -129,7 +131,7 @@ class Blacklist:
     def apply(self,request,rows):
         if request["issue_number"] in self.issues:
             return "Accepted: this removal request was already recorded in the encrypted blacklist."
-        e=dict(request)
+        e=dict(request, recorded_at=datetime.now(timezone.utc).isoformat())
         anchors=[s for s in rows if e["url"] in station_urls(s)]
         matching=[s for s in anchors if identity(s)==(normalized(e["station_name"]),e["country_code"])]
         targets=anchors
@@ -144,6 +146,7 @@ class Blacklist:
         else:
             note="The exact URL and known redirects/aliases are excluded."
         e["aliases"]=sorted(set().union(*(station_urls(s) for s in targets))-{e["url"]})
+        e["matched_candidates"]=len(targets)
         self.entries.append(e); self.refresh()
         return "Accepted: the catalogue removal has been recorded. "+note+" This is an administrative delisting, not a legal determination."
 

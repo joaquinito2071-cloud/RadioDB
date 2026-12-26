@@ -55,7 +55,7 @@ jobs:
       - name: Retrieve station requests
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue list --state open --limit 1000 --json number,title,body,updatedAt > .work/issues.json
+        run: gh issue list --state open --limit 1000 --json number,title,body,createdAt,updatedAt > .work/issues.json
       - name: Generate verified catalogues
         env:
           RADIODB_REMOVE_ONLY: ${{ github.event_name == 'issues' }}
@@ -92,6 +92,21 @@ jobs:
           tree="$(git write-tree)"
           commit="$(echo 'RadioDB: verified radio catalogue' | git commit-tree "$tree")"
           git push --force-with-lease="refs/heads/data:$expected" origin "$commit:refs/heads/data"
+      - name: Generate and publish copyright case reports on main
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Work on the latest main, not the possibly stale checkout used for crawling.
+          # A concurrent main update is never overwritten; retry on the next run.
+          git fetch --depth=1 origin refs/heads/main
+          git worktree add --detach .work/report-main FETCH_HEAD
+          trap 'git worktree remove --force .work/report-main' EXIT
+          python -m radiodb.dmca .work/state/blacklist.json .work/report-main/dmca "$GITHUB_REPOSITORY"
+          git -C .work/report-main add -- dmca
+          if ! git -C .work/report-main diff --cached --quiet; then
+            git -C .work/report-main -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'RadioDB: publish copyright removal reports'
+            git -C .work/report-main push origin HEAD:refs/heads/main
+          fi
       - name: Reply, close issues and lock rejected requests
         env:
           GH_TOKEN: ${{ github.token }}

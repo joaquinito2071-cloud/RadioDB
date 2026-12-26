@@ -67,8 +67,14 @@ A complete request is automatically treated as an **administrative catalogue del
 - One exact public URL per issue, no wildcard matching. The bot excludes the URL and its known successful redirects/playlist aliases from every export and source, removes matching internal station records, and prevents re-submission. A URL may be blocked even if it is absent or currently offline.
 - **Entire station** also excludes matching normalized name/country and known source IDs when the submitted exact URL, name and country match an existing record; otherwise only the exact URL and known aliases are excluded. This conservative identity match may not identify every renamed/unknown alternate stream.
 - A removal-specific GitHub Actions run is requested when a removal issue is opened, edited or reopened. It regenerates the catalogue using the last verified snapshot minus excluded entries, without re-probing unrelated streams. It shares the full update's concurrency group, so an active generation can delay a removal. The next scheduled full run also checks all pending forms.
-- The blacklist is durable, encrypted and restored before each update. Only the issue number, reason category, station identity and stream URLs/aliases are retained; the free-text claim and personal details are not copied. Reopening or editing an already processed removal issue will not change its recorded target.
+- The blacklist is durable, encrypted and restored before each update. Only structured issue and processing metadata, reason category, station identity and stream URLs/aliases are retained; the free-text claim and personal details are not copied. Reopening or editing an already processed removal issue will not change its recorded target.
 - Removal updates only the current RadioDB catalogue; it does not delete broadcaster-hosted streams, third-party copies, caches, downloaded copies or historical Git objects. For erroneous removals contact the maintainer; do not open a station request to bypass the blacklist.
+
+### Automatic copyright / DMCA reports
+
+For each accepted request selecting **Copyright / DMCA**, the bot creates an English Markdown case report in [`dmca/`](dmca/) on the `main` branch (for example `dmca/issue-000123.md` for issue #123). The report is generated entirely in Python from the durable blacklist record, without ChatGPT, an external API, a model or API keys. It documents the original issue, station, country, dates, reason, requested/effective scope, processing outcome and limits of the administrative action. The original issue is linked; its free-text claim, personal details and excluded stream URLs are not copied.
+
+Reports are committed after the updated catalogue and encrypted blacklist have been published and before the bot acknowledges the issues. If publishing reports fails, the workflow retries on a later update. Existing reports are preserved, and previous accepted copyright removals are backfilled when available; missing historical dates are marked as not recorded. Other removal categories and rejected issues do not produce a DMCA report.
 
 ## Private internal databases
 
@@ -79,7 +85,7 @@ The encrypted bytes and public output are publicly downloadable. This is not a p
 ## Setup and schedule (maintainer only)
 
 1. In Repository Settings → Secrets and variables → Actions, create repository secret `RADIODB_DB_PASSWORD` with a unique random password of at least 20 characters. Do not send it in an issue or add it to Git.
-2. Enable Actions, allow the workflow to write contents/issues where repository policy requires it, and enable Issues. The workflow explicitly requests only these permissions. For effective bot-only operation, do not grant other users write access; enable appropriate rulesets on the code branch if desired (allow the bot to write the generated branch).
+2. Enable Actions, allow the workflow to write contents/issues where repository policy requires it, and enable Issues. The workflow explicitly requests only these permissions. For effective bot-only operation, do not grant other users write access; enable appropriate rulesets on the code branch if desired (allow the bot to write the generated branch and add DMCA reports to main).
 3. Open [Actions → RadioDB update](https://github.com/joaquinito2071-cloud/RadioDB/actions/workflows/update.yml) and click **Run workflow** if the initial push-triggered job has not started.
 4. The cron schedule is `17 */2 * * *` (every two hours at minute 17, UTC). GitHub may delay runs and may disable dormant schedules. Concurrent updates are serialized; a run is bounded to 115 minutes. The generated data branch is replaced as a latest-only snapshot with a force-with-lease, never overwriting the code branch. No PR is accepted.
 
