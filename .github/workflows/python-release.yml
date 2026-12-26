@@ -1,0 +1,177 @@
+name: RadioDB Python release
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'radiodb/*.py'
+      - 'radiodb/**/*.py'
+
+# No schedule, issues, tags, pull requests, or data branch pushes.
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Confirm the push actually changes RadioDB Python files
+        id: changed
+        env:
+          BEFORE: ${{ github.event.before }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$BEFORE" =~ ^0+$ ]]; then
+            BEFORE="$(git hash-object -w -t tree /dev/null)"
+          fi
+          # Path filtering can be bypassed by GitHub for very large pushes.
+          # Compare the real trees as a second guard; fail closed on git errors.
+          if git diff --quiet --no-renames "$BEFORE" "$GITHUB_SHA" -- ':(glob)radiodb/**/*.py'; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            rc=$?
+            test "$rc" = 1
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.changed.outputs.changed == 'true'
+        with:
+          python-version: '3.12'
+      - name: Assign immutable release version for this workflow run
+        if: steps.changed.outputs.changed == 'true'
+        id: version
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_RUN_NUMBER" =~ ^[1-9][0-9]*$ ]]
+          version="0.1.$GITHUB_RUN_NUMBER"
+          python - "$version" <<'PY'
+          import sys
+          from pathlib import Path
+          path = Path("radiodb/__init__.py")
+          source = path.read_text(encoding="utf-8")
+          old = '__version__ = "0.1.0"'
+          if source.count(old) != 1:
+              raise SystemExit("Expected development version in radiodb/__init__.py")
+          path.write_text(source.replace(old, f'__version__ = "{sys.argv[1]}"'), encoding="utf-8")
+          PY
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Install build tools and test the code
+        if: steps.changed.outputs.changed == 'true'
+        run: |
+          python -m pip install -r requirements.txt build twine
+          python -m unittest discover -s tests -v
+      - name: Build and verify wheel and source distribution
+        if: steps.changed.outputs.changed == 'true'
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          export SOURCE_DATE_EPOCH="$(git show -s --format=%ct "$GITHUB_SHA")"
+          python -m build
+          python -m twine check --strict dist/*
+          python -m radiodb.parts check dist
+          python -m pip install --no-deps --force-reinstall "dist/radiodb-${VERSION}-py3-none-any.whl"
+          # Run outside the repository so imports resolve to the installed wheel.
+          cd "$RUNNER_TEMP"
+          python - "$VERSION" <<'PY'
+          import importlib
+          import importlib.metadata
+          import pkgutil
+          import sys
+          from pathlib import Path
+          import radiodb
+          from radiodb.model import country_code
+          assert radiodb.__version__ == sys.argv[1]
+          assert importlib.metadata.version("radiodb") == sys.argv[1]
+          assert country_code("Spain") == "ES"
+          assert Path(radiodb.__file__).with_name("countries.json").is_file()
+          for module in pkgutil.walk_packages(radiodb.__path__, "radiodb."):
+              importlib.import_module(module.name)
+          print("Installed wheel imports and bundled country data verified.")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: steps.changed.outputs.changed == 'true'
+        with:
+          name: python-distributions
+          path: |
+            dist/*.whl
+            dist/*.tar.gz
+          if-no-files-found: error
+
+  github-release:
+    needs: build
+    if: needs.build.outputs.version != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: python-distributions
+          path: dist
+      - name: Create GitHub Release for this Python version
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.build.outputs.version }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag="v$VERSION"
+          files=("dist/radiodb-$VERSION-py3-none-any.whl" "dist/radiodb-$VERSION.tar.gz")
+          for file in "${files[@]}"; do test -f "$file"; done
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            # Reruns must not change the original tag or overwrite existing assets.
+            target="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" --jq '.object.sha')"
+            test "$target" = "$GITHUB_SHA"
+            assets="$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')"
+            for file in "${files[@]}"; do
+              if ! grep -Fxq "$(basename "$file")" <<< "$assets"; then
+                gh release upload "$tag" "$file" --repo "$GITHUB_REPOSITORY"
+              fi
+            done
+          else
+            gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" \
+              --target "$GITHUB_SHA" --title "RadioDB $VERSION" \
+              --notes "Automated Python distribution for commit $GITHUB_SHA. Includes the wheel and source distribution. No radio database snapshots or credentials are included."
+          fi
+          # A retried creation may have left a draft. Publish only our matching tag.
+          if [[ "$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json isDraft --jq '.isDraft')" == true ]]; then
+            gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false
+          fi
+
+  publish-pypi:
+    needs: [build, github-release]
+    if: vars.RADIODB_PYPI_PUBLISH == 'true' && needs.build.outputs.version != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Download the exact distributions from GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.build.outputs.version }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir dist
+          gh release download "v$VERSION" --repo "$GITHUB_REPOSITORY" --dir dist \
+            --pattern "radiodb-$VERSION-py3-none-any.whl" \
+            --pattern "radiodb-$VERSION.tar.gz"
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist/
+          # A partial upload can be retried without overwriting existing PyPI files.
+          skip-existing: true

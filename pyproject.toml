@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radiodb"
+dynamic = ["version"]
+description = "RadioDB bot-only internet radio directory generator and maintenance tools"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "aiohttp>=3.12,<4",
+  "cryptography>=44,<51",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/joaquinito2071-cloud/RadioDB"
+Repository = "https://github.com/joaquinito2071-cloud/RadioDB"
+Releases = "https://github.com/joaquinito2071-cloud/RadioDB/releases"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+include = ["radiodb", "radiodb.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+radiodb = ["countries.json"]
+
+[tool.setuptools.dynamic]
+version = {attr = "radiodb.__version__"}

@@ -4,6 +4,53 @@
 
 An automated, bot-only directory of public internet radio stations. RadioDB publishes **station metadata and links only**, not audio recordings. It checks every published HTTP(S) stream from the runner before including it.
 
+## Python package and automatic releases
+
+The [Python release workflow](.github/workflows/python-release.yml) runs only
+when files under `radiodb/` ending in `.py` change in a push to `main`.
+It runs the offline tests, builds and validates a universal Python wheel
+(`.whl`) and source distribution (`.tar.gz`), verifies the installed wheel,
+and publishes them to [GitHub Releases](https://github.com/joaquinito2071-cloud/RadioDB/releases).
+Each build receives a unique PEP 440 version `0.1.<workflow run number>` and a
+matching `v0.1.<workflow run number>` Git tag. A retry of the same run uses the
+same version and preserves previously published assets. Updates to the data
+branch, generated M3U/JSON/XML/GZIP files, DMCA reports, README files and
+workflow-only changes do not trigger a Python release.
+
+Install a release wheel downloaded from GitHub with `python -m pip install
+/path/to/radiodb-0.1.1-py3-none-any.whl` (replace the example filename with the
+actual release asset). When published to PyPI, install with
+`python -m pip install radiodb`. All Python modules, dependencies and the
+bundled country data are included; databases, generated catalogues, encrypted
+blacklists and passwords are not. Existing `python -m radiodb.run`,
+`python -m radiodb.archive`, `python -m radiodb.parts` and
+`python -m radiodb.dmca` commands remain available.
+
+### Enable publication to PyPI (maintainer only)
+
+GitHub Releases work automatically, without a PyPI account. Publishing the same
+two distributions to [PyPI](https://pypi.org/) additionally requires ownership
+of the distribution name `radiodb` or availability of that name for a new
+project. Set up [Trusted Publishing](https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc/)
+in your PyPI account:
+
+| Publisher setting | Value |
+| --- | --- |
+| PyPI project name | `radiodb` |
+| GitHub owner | `joaquinito2071-cloud` |
+| Repository | `RadioDB` |
+| Workflow filename | `python-release.yml` |
+| Environment | `pypi` |
+
+Create the `pypi` environment in GitHub Settings → Environments; restrict
+deployments to the main branch. In Settings → Secrets and variables → Actions
+→ Variables, create `RADIODB_PYPI_PUBLISH` with value `true` after the trusted
+publisher is configured. The workflow then publishes the same wheel and sdist
+from GitHub Releases to PyPI on future Python changes, using OIDC rather than
+a long-lived API token. If the name is already owned by another party, select
+an available project name and update the package metadata and expected filenames
+before enabling publication.
+
 ## Downloads
 
 The bot publishes the latest snapshot to the [data branch](https://github.com/joaquinito2071-cloud/RadioDB/tree/data). Files appear after the first successful run:
