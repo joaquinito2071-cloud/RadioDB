@@ -25,3 +25,5 @@ Activez Actions et lancez [RadioDB update](https://github.com/joaquinito2071-clo
 Les redirections HTTP 301, 302, 303, 307 et 308 sont suivies (cinq sauts maximum), uniquement si le flux final est valide. Les issues en dehors des demandes d'ajout ou de retrait sont fermées. Utilisez le [formulaire de retrait](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=removal.yml) pour un retrait administratif (copyright, diffuseur ou autre motif légitime), sans décision juridique. L'URL et ses alias connus sont bloqués. Le retrait de toute la station exige une correspondance URL/nom/pays. La liste noire chiffrée `internal/blacklist.tar.gz.enc` utilise le même secret et des parties de 100 Mo maximum.
 
 Toutes les requêtes OPML TuneIn (navigation, résolution et recherche) incluent `format=all`.
+
+Les pull requests et les issues rejetés sont fermés et verrouillés (motif résolu). Les demandes acceptées sont fermées sans verrouillage. Les modérateurs autorisés peuvent déverrouiller les conversations.

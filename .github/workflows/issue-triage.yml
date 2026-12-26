@@ -1,4 +1,4 @@
-name: Reject unsupported issues
+name: Reject and lock unsupported issues
 on:
   issues:
     types: [opened, edited, reopened]
@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
-      - name: Validate issue form
+      - name: Validate issue form and lock rejections
         env:
           GH_TOKEN: ${{ github.token }}
         run: python -m radiodb.triage

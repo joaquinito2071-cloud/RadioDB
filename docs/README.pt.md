@@ -25,3 +25,5 @@ Ative Actions e execute [RadioDB update](https://github.com/joaquinito2071-cloud
 Os redirecionamentos HTTP 301, 302, 303, 307 e 308 são seguidos até cinco saltos, desde que o áudio final seja válido. Issues que não sejam pedidos de inclusão ou remoção são encerrados. Use o [formulário de remoção](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=removal.yml) para remoção administrativa (direitos de autor, emissora ou outro motivo legítimo), não uma decisão jurídica. O URL e os aliases conhecidos são bloqueados; remover toda a rádio exige correspondência de URL, nome e país. A lista negra cifrada `internal/blacklist.tar.gz.enc` usa o mesmo segredo e partes de até 100 MB.
 
 Todas as consultas OPML do TuneIn (navegação, resolução e pesquisa) incluem `format=all`.
+
+Os pull requests e issues rejeitados são encerrados e bloqueados (motivo resolvido). Os pedidos aceites são encerrados sem bloqueio; moderadores autorizados podem desbloquear conversas.

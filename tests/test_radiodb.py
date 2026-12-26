@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import subprocess
 import unittest
 from unittest.mock import patch,AsyncMock
 import xml.etree.ElementTree as ET
@@ -14,6 +15,7 @@ from radiodb.archive import seal,unseal,main as archive_main
 from radiodb.export import exports
 from radiodb.run import request_station,valid_publish_url,validate_many,run
 from radiodb.net import request
+from radiodb.close_issue import finish_issue,lock_issue
 from radiodb.moderation import Blacklist,classify,request_removal,STATION_CONFIRM,REMOVAL_CONFIRM
 
 class Tests(unittest.TestCase):
@@ -118,6 +120,23 @@ class Tests(unittest.TestCase):
             self.assertEqual(unseal(updated,"blacklist"),[])
             (updated/"blacklist.tar.gz.enc.manifest.json").unlink()
             with patch("sys.argv",["archive","restore",str(updated),str(state)]),self.assertRaises(ValueError): archive_main()
+    def test_rejected_issue_closed_and_locked(self):
+        with patch("radiodb.close_issue.subprocess.check_output",return_value='{"state":"OPEN","updatedAt":"now"}'),patch("radiodb.close_issue.subprocess.run") as call:
+            self.assertTrue(finish_issue(42,"Rejected: invalid stream","now"))
+            self.assertEqual(call.call_args_list[0].args[0],["gh","issue","close","42","--reason","not planned","--comment","Rejected: invalid stream"])
+            self.assertEqual(call.call_args_list[1].args[0],["gh","issue","lock","42","--reason","resolved"])
+    def test_accepted_and_stale_issue_not_locked(self):
+        with patch("radiodb.close_issue.subprocess.check_output",return_value='{"state":"OPEN","updatedAt":"now"}'),patch("radiodb.close_issue.subprocess.run") as call:
+            self.assertTrue(finish_issue(43,"Accepted: included","now"))
+            self.assertEqual(call.call_count,1)
+            self.assertIn("completed",call.call_args.args[0])
+            self.assertFalse(finish_issue(43,"Rejected: stale","earlier"))
+            self.assertEqual(call.call_count,1)
+    def test_lock_retries(self):
+        error=subprocess.CalledProcessError(1,["gh","issue","lock"])
+        with patch("radiodb.close_issue.subprocess.run",side_effect=[error,error,None]) as call,patch("radiodb.close_issue.time.sleep"):
+            lock_issue(9)
+            self.assertEqual(call.call_count,3)
     def test_issue_classification(self):
         for title in ["Bug report","Random message","[Station] Incomplete","[DMCA] Incomplete"]:
             self.assertTrue(classify({"title":title,"number":3,"body":"hello"})[2])

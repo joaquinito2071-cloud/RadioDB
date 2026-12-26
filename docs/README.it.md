@@ -25,3 +25,5 @@ Attivare Actions ed eseguire [RadioDB update](https://github.com/joaquinito2071-
 I reindirizzamenti HTTP 301, 302, 303, 307 e 308 vengono seguiti fino a cinque passaggi, solo se il flusso finale è valido. Gli issue diversi dalle richieste di aggiunta o rimozione sono chiusi. Utilizzare il [modulo di rimozione](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=removal.yml) per la rimozione amministrativa (copyright, emittente o altro motivo legittimo), non una decisione legale. L'URL e gli alias noti sono bloccati; l'intera emittente richiede corrispondenza URL/nome/paese. La blacklist cifrata `internal/blacklist.tar.gz.enc` usa lo stesso segreto e parti fino a 100 MB.
 
 Tutte le richieste OPML TuneIn (navigazione, risoluzione e ricerca) includono `format=all`.
+
+Le pull request e gli issue rifiutati vengono chiusi e bloccati (motivo risolto). Le richieste accettate vengono chiuse senza blocco; i moderatori autorizzati possono sbloccare le conversazioni.

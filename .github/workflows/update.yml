@@ -89,7 +89,7 @@ jobs:
           tree="$(git write-tree)"
           commit="$(echo 'RadioDB: verified radio catalogue' | git commit-tree "$tree")"
           git push --force-with-lease="refs/heads/data:$expected" origin "$commit:refs/heads/data"
-      - name: Reply to and close processed station issues
+      - name: Reply, close issues and lock rejected requests
         env:
           GH_TOKEN: ${{ github.token }}
         run: python -m radiodb.ack .work/results.json
