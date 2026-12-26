@@ -151,18 +151,29 @@ class Tests(unittest.TestCase):
             fake.write_text("#!"+sys.executable+"\n"+"""import os,sys,json
 args=sys.argv[1:]
 with open(os.environ["CALL_LOG"],"a") as f: print(json.dumps(args), file=f)
-if args[:2]==["pr","list"]: print("101","102",sep=chr(10))
-elif args[:2]==["pr","view"]: print("OPEN" if args[2]=="101" else "MERGED")
+if args[:2]==["pr","list"]: print("101","102","103","104",sep=chr(10))
+elif args[:2]==["pr","view"]: print("MERGED" if args[2]=="102" else "OPEN")
+elif args[:2]==["api","--paginate"]:
+    if "/104/" in args[2]: print("712")
+elif args[0]=="api" and len(args)>2 and args[2]=="--jq":
+    print("false" if args[1].endswith("/101") else "true")
 """)
             fake.chmod(0o755)
             subprocess.run(["bash","-c",script],env=dict(os.environ,PATH=str(root)+os.pathsep+os.environ["PATH"],CALL_LOG=str(log),REPO="example/RadioDB"),check=True)
             calls=[json.loads(line) for line in log.read_text().splitlines()]
-            lock=next(i for i,call in enumerate(calls) if call[:3]==["api","--method","PUT"])
-            close=next(i for i,call in enumerate(calls) if call[:2]==["pr","close"])
-            self.assertLess(lock,close)
-            self.assertIn("repos/example/RadioDB/issues/101/lock",calls[lock])
-            self.assertEqual(calls[close][2],"101")
-            self.assertEqual(len([c for c in calls if c[:2]==["pr","close"]]),1)
+            def find(predicate): return next(i for i,call in enumerate(calls) if predicate(call))
+            for n in ("101","103"):
+                comment=find(lambda c:c[:3]==["pr","comment",n])
+                lock=find(lambda c:c[:3]==["api","--method","PUT"] and c[3].endswith("/"+n+"/lock"))
+                close=find(lambda c:c[:3]==["pr","close",n])
+                self.assertLess(comment,lock)
+                self.assertLess(lock,close)
+                self.assertNotIn("--comment",calls[close])
+            unlock=find(lambda c:c[:3]==["api","--method","DELETE"] and c[3].endswith("/103/lock"))
+            self.assertLess(unlock,find(lambda c:c[:3]==["pr","comment","103"]))
+            self.assertFalse(any(c[:3]==["pr","comment","104"] for c in calls))
+            self.assertTrue(any(c[:3]==["pr","close","104"] for c in calls))
+            self.assertFalse(any(c[:3]==["pr","close","102"] for c in calls))
     def test_issue_classification(self):
         for title in ["Bug report","Random message","[Station] Incomplete","[DMCA] Incomplete"]:
             self.assertTrue(classify({"title":title,"number":3,"body":"hello"})[2])
