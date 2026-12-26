@@ -1,0 +1,21 @@
+# RadioDB — Português
+
+[English](../README.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
+
+Diretório automatizado de rádios públicas na Internet. Publica metadados e ligações, não gravações. Pull requests são encerrados automaticamente: apenas o bot gera os dados.
+
+## Downloads
+
+A [branch data](https://github.com/joaquinito2071-cloud/RadioDB/tree/data) disponibiliza M3U, M3U8, JSON, XML, CSV, PLS e XSPF e versões GZIP, organizadas por país, categoria e fonte em inglês. Consulte `index.json`. Exemplo: `countries/pt.m3u`, `categories/news.json.gz`.
+
+## Fontes e sugestões
+
+Radio Browser e TuneIn OPML (exploração incremental e limitada). Utilize TuneIn apenas com autorização de acesso e redistribuição. Erros HTTP, páginas HTML, endereços privados e URLs expirados são excluídos. A disponibilidade depende do momento e do país; a cobertura do TuneIn não é garantida.
+
+Para sugerir uma rádio ausente das duas fontes, [abra um issue](https://github.com/joaquinito2071-cloud/RadioDB/issues/new/choose) com nome, endereço público autorizado e país. O bot verifica duplicados e a disponibilidade. Se uma fonte estiver indisponível, a sugestão espera. Não partilhe palavras-passe.
+
+## Administração
+
+Crie o segredo de Actions `RADIODB_DB_PASSWORD` com uma palavra-passe aleatória de pelo menos 20 caracteres. As bases manual e de fornecedores são TAR.GZ cifradas com AES-256-GCM + scrypt, divididas em partes de até 100 MB com SHA-256. Os ficheiros cifrados são públicos, mas a palavra-passe é privada. Não altere o segredo sem migrar os arquivos.
+
+Ative Actions e execute [RadioDB update](https://github.com/joaquinito2071-cloud/RadioDB/actions/workflows/update.yml). A execução está prevista de duas em duas horas, ao minuto 17 UTC, sujeita a atrasos do GitHub. Consulte o [README inglês](../README.md) para opções e recuperação.

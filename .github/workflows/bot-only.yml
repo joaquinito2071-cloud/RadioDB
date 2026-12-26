@@ -1,0 +1,17 @@
+name: Reject pull requests
+on:
+  pull_request_target:
+    types: [opened, reopened, ready_for_review, synchronize]
+permissions:
+  pull-requests: write
+jobs:
+  reject:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Close external PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh pr close "$PR" --repo "$REPO" --comment 'RadioDB is a bot-only repository. Pull requests are not accepted. Please open a station request issue instead.'

@@ -1,0 +1,51 @@
+name: Request a radio station
+description: Suggest a public radio stream missing from both Radio Browser and TuneIn.
+title: "[Station] "
+body:
+  - type: markdown
+    attributes:
+      value: "Only public, non-expiring HTTP(S) radio streams. Do not submit keys, credentials or subscription-only streams. The bot checks both sources before accepting."
+  - type: input
+    id: name
+    attributes:
+      label: Station name
+      placeholder: Example FM
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Stream URL
+      placeholder: https://example.com/live.mp3
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      description: English country name or ISO 3166-1 alpha-2 code.
+      placeholder: ES
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Category / tags
+      placeholder: News, Pop, Children
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Spanish
+  - type: input
+    id: homepage
+    attributes:
+      label: Official website
+      placeholder: https://example.com
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is a publicly accessible, authorized radio stream without credentials.
+          required: true

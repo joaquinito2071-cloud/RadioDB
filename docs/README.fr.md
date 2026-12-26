@@ -1,0 +1,21 @@
+# RadioDB — Français
+
+[English](../README.md) · [Español](README.es.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
+
+Annuaire automatisé des radios Internet publiques. RadioDB publie des métadonnées et des liens, jamais des enregistrements audio. Les pull requests sont automatiquement fermées : seul le bot génère les données.
+
+## Téléchargements
+
+La [branche data](https://github.com/joaquinito2071-cloud/RadioDB/tree/data) contient M3U, M3U8, JSON, XML, CSV, PLS et XSPF, ainsi que leurs versions GZIP. Les fichiers sont regroupés par pays, catégorie et source, en anglais. Consultez `index.json` ; exemples : `countries/fr.m3u`, `categories/news.json.gz`.
+
+## Sources et suggestions
+
+Radio Browser et TuneIn OPML (exploration progressive, limitée). Utilisez TuneIn uniquement si l'accès et la redistribution sont autorisés. Les erreurs HTTP, les flux privés ou expirants et les pages HTML sont exclus. La disponibilité peut varier selon le pays et l'instant de vérification ; l'exhaustivité TuneIn n'est pas garantie.
+
+Pour proposer une radio absente des deux annuaires, [ouvrez une demande](https://github.com/joaquinito2071-cloud/RadioDB/issues/new/choose) avec son nom, son URL publique autorisée et son pays. Les demandes sont vérifiées puis fermées, ou reportées si une source est indisponible. N'envoyez aucun mot de passe.
+
+## Administration
+
+Créez le secret Actions `RADIODB_DB_PASSWORD` (mot de passe aléatoire de 20 caractères minimum). Les bases manuelle et fournisseurs sont des archives TAR.GZ chiffrées par AES-256-GCM + scrypt, découpées en parties de 100 Mo maximum avec empreintes SHA-256. Les fichiers chiffrés sont publics, pas le mot de passe. Ne changez pas le secret sans migrer les archives.
+
+Activez Actions et lancez [RadioDB update](https://github.com/joaquinito2071-cloud/RadioDB/actions/workflows/update.yml). La mise à jour est prévue toutes les deux heures à la minute 17 UTC ; GitHub peut la retarder. Consultez le [README anglais](../README.md) pour les détails techniques et la restauration.

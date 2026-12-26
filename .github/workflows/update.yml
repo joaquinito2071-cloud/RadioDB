@@ -1,0 +1,85 @@
+name: RadioDB update
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update.yml'
+concurrency:
+  group: radiodb-data
+  cancel-in-progress: false
+permissions:
+  contents: write
+  issues: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies and run offline tests
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests -v
+      - name: Load encrypted previous snapshot
+        env:
+          RADIODB_DB_PASSWORD: ${{ secrets.RADIODB_DB_PASSWORD }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p .work/{previous,state,out}
+          if git ls-remote --exit-code origin refs/heads/data > .work/remote; then
+            git fetch --depth=1 origin refs/heads/data
+            git archive FETCH_HEAD internal | tar -xf - -C .work/previous
+            cut -f1 .work/remote > .work/expected
+          else
+            rc=$?
+            test "$rc" = 2
+            : > .work/expected
+          fi
+          python -m radiodb.archive restore .work/previous/internal .work/state
+      - name: Retrieve station requests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue list --state open --limit 100 --json number,title,body,updatedAt > .work/issues.json
+      - name: Generate verified catalogues
+        env:
+          RADIODB_TUNEIN: ${{ vars.RADIODB_TUNEIN || 'true' }}
+          RADIODB_TUNEIN_BUDGET: ${{ vars.RADIODB_TUNEIN_BUDGET || '600' }}
+        run: python -m radiodb.run .work/state .work/out .work/issues.json .work/results.json
+      - name: Encrypt and split database snapshots
+        env:
+          RADIODB_DB_PASSWORD: ${{ secrets.RADIODB_DB_PASSWORD }}
+        run: python -m radiodb.archive seal .work/state .work/out/internal
+      - name: Publish latest data branch (bot only)
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_INDEX_FILE="$PWD/.work/index"
+          export GIT_AUTHOR_NAME='github-actions[bot]'
+          export GIT_AUTHOR_EMAIL='41898282+github-actions[bot]@users.noreply.github.com'
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME"
+          export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          expected="$(cat .work/expected)"
+          export GIT_DIR="$(git rev-parse --absolute-git-dir)"
+          export GIT_WORK_TREE="$PWD/.work/out"
+          cd "$GIT_WORK_TREE"
+          git add --force --all .
+          tree="$(git write-tree)"
+          commit="$(echo 'RadioDB: verified radio catalogue' | git commit-tree "$tree")"
+          git push --force-with-lease="refs/heads/data:$expected" origin "$commit:refs/heads/data"
+      - name: Reply to and close processed station issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m radiodb.ack .work/results.json
+      - name: Clean local plaintext
+        if: always()
+        run: rm -rf .work

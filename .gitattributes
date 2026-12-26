@@ -1,0 +1,3 @@
+*.gz binary
+*.enc binary
+*.enc.part* binary
