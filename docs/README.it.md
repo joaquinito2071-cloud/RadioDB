@@ -27,3 +27,5 @@ I reindirizzamenti HTTP 301, 302, 303, 307 e 308 vengono seguiti fino a cinque p
 Tutte le richieste OPML TuneIn (navigazione, risoluzione e ricerca) includono `format=all`.
 
 Le pull request e gli issue rifiutati vengono chiusi e bloccati (motivo risolto). Le richieste accettate vengono chiuse senza blocco; i moderatori autorizzati possono sbloccare le conversazioni.
+
+Il workflow di moderazione controlla le PR aperte ogni cinque minuti (o manualmente), senza `pull_request_target`, codice dei contributori o segreti. GitHub può ritardare l'esecuzione.

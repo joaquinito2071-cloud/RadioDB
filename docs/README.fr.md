@@ -27,3 +27,5 @@ Les redirections HTTP 301, 302, 303, 307 et 308 sont suivies (cinq sauts maximum
 Toutes les requêtes OPML TuneIn (navigation, résolution et recherche) incluent `format=all`.
 
 Les pull requests et les issues rejetés sont fermés et verrouillés (motif résolu). Les demandes acceptées sont fermées sans verrouillage. Les modérateurs autorisés peuvent déverrouiller les conversations.
+
+Le workflow de modération contrôle les PR ouvertes toutes les cinq minutes (ou manuellement), sans `pull_request_target`, code de contributeurs ni secrets. GitHub peut retarder l’exécution.

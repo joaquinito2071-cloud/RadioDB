@@ -1,32 +1,55 @@
 name: Reject and lock pull requests
 on:
-  pull_request_target:
-    types: [opened, reopened, ready_for_review, synchronize]
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bot-only.yml'
 permissions:
   pull-requests: write
+concurrency:
+  group: radiodb-pr-moderation
+  cancel-in-progress: false
 jobs:
   reject:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Close and lock external PR
+      - name: Reject open pull requests without running their code
         env:
           GH_TOKEN: ${{ github.token }}
-          PR: ${{ github.event.pull_request.number }}
           REPO: ${{ github.repository }}
         shell: bash
         run: |
           set -euo pipefail
-          state="$(gh pr view "$PR" --repo "$REPO" --json state --jq .state)"
-          if [[ "$state" == MERGED ]]; then
-            exit 0
-          elif [[ "$state" == OPEN ]]; then
-            gh pr close "$PR" --repo "$REPO" --comment 'Rejected: RadioDB is a bot-only repository. Pull requests are not accepted. Please open a station request issue instead.'
-          fi
-          for attempt in 1 2 3; do
-            if gh pr lock "$PR" --repo "$REPO" --reason resolved; then
-              exit 0
+          # Poll the base repository only. Never check out a contributor's PR.
+          prs="$(gh pr list --repo "$REPO" --state open --limit 100 --json number --jq '.[].number')"
+          failures=0
+          while IFS= read -r pr; do
+            [[ "$pr" =~ ^[0-9]+$ ]] || continue
+            if ! state="$(gh pr view "$pr" --repo "$REPO" --json state --jq .state)"; then
+              failures=$((failures+1))
+              continue
             fi
-            sleep "$attempt"
-          done
-          echo "Unable to lock the rejected pull request" >&2
-          exit 1
+            [[ "$state" == OPEN ]] || continue
+            # Lock first so failed closes remain open and are retried next poll.
+            locked=false
+            for attempt in 1 2 3; do
+              if gh api --method PUT "repos/$REPO/issues/$pr/lock" -f lock_reason=resolved; then
+                locked=true
+                break
+              fi
+              sleep "$attempt"
+            done
+            if [[ "$locked" != true ]]; then
+              echo "Unable to lock pull request #$pr; will retry next poll" >&2
+              failures=$((failures+1))
+              continue
+            fi
+            if ! gh pr close "$pr" --repo "$REPO" --comment 'Rejected: RadioDB is a bot-only repository. Pull requests are not accepted. Please open a station request issue instead.'; then
+              failures=$((failures+1))
+            fi
+          done <<< "$prs"
+          test "$failures" -eq 0

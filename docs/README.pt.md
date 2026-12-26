@@ -27,3 +27,5 @@ Os redirecionamentos HTTP 301, 302, 303, 307 e 308 são seguidos até cinco salt
 Todas as consultas OPML do TuneIn (navegação, resolução e pesquisa) incluem `format=all`.
 
 Os pull requests e issues rejeitados são encerrados e bloqueados (motivo resolvido). Os pedidos aceites são encerrados sem bloqueio; moderadores autorizados podem desbloquear conversas.
+
+O workflow de moderação verifica PR abertas a cada cinco minutos (ou manualmente), sem `pull_request_target`, código de contribuições ou segredos. O GitHub pode atrasar a execução.

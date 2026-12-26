@@ -27,3 +27,5 @@ HTTP-Weiterleitungen 301, 302, 303, 307 und 308 werden bis zu fünf Schritte ver
 Alle TuneIn-OPML-Abfragen (Navigation, Auflösung und Suche) enthalten `format=all`.
 
 Abgelehnte Pull Requests und Issues werden geschlossen und gesperrt (Grund: gelöst). Angenommene Anfragen werden ohne Sperre geschlossen. Berechtigte Moderatoren können Gespräche entsperren.
+
+Der Moderationsworkflow prüft offene PRs alle fünf Minuten (oder manuell), ohne `pull_request_target`, Beitragscode oder Secrets. GitHub kann die Ausführung verzögern.

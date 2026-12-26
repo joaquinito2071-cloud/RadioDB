@@ -5,6 +5,8 @@ import os
 from pathlib import Path
 import tempfile
 import subprocess
+import sys
+import textwrap
 import unittest
 from unittest.mock import patch,AsyncMock
 import xml.etree.ElementTree as ET
@@ -137,6 +139,30 @@ class Tests(unittest.TestCase):
         with patch("radiodb.close_issue.subprocess.run",side_effect=[error,error,None]) as call,patch("radiodb.close_issue.time.sleep"):
             lock_issue(9)
             self.assertEqual(call.call_count,3)
+    def test_pr_poll_workflow(self):
+        workflow=Path(__file__).resolve().parents[1]/".github/workflows/bot-only.yml"
+        content=workflow.read_text()
+        self.assertNotIn("pull_request_target:",content)
+        self.assertIn("workflow_dispatch:",content)
+        self.assertIn("schedule:",content)
+        script=textwrap.dedent(content.split("run: |\n",1)[1])
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); fake=root/"gh"; log=root/"log"
+            fake.write_text("#!"+sys.executable+"\n"+"""import os,sys,json
+args=sys.argv[1:]
+with open(os.environ["CALL_LOG"],"a") as f: print(json.dumps(args), file=f)
+if args[:2]==["pr","list"]: print("101","102",sep=chr(10))
+elif args[:2]==["pr","view"]: print("OPEN" if args[2]=="101" else "MERGED")
+""")
+            fake.chmod(0o755)
+            subprocess.run(["bash","-c",script],env=dict(os.environ,PATH=str(root)+os.pathsep+os.environ["PATH"],CALL_LOG=str(log),REPO="example/RadioDB"),check=True)
+            calls=[json.loads(line) for line in log.read_text().splitlines()]
+            lock=next(i for i,call in enumerate(calls) if call[:3]==["api","--method","PUT"])
+            close=next(i for i,call in enumerate(calls) if call[:2]==["pr","close"])
+            self.assertLess(lock,close)
+            self.assertIn("repos/example/RadioDB/issues/101/lock",calls[lock])
+            self.assertEqual(calls[close][2],"101")
+            self.assertEqual(len([c for c in calls if c[:2]==["pr","close"]]),1)
     def test_issue_classification(self):
         for title in ["Bug report","Random message","[Station] Incomplete","[DMCA] Incomplete"]:
             self.assertTrue(classify({"title":title,"number":3,"body":"hello"})[2])

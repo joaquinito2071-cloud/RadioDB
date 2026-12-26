@@ -29,3 +29,5 @@ Los issues ajenos a solicitudes de alta de emisoras manuales o de retirada se ci
 Las consultas OPML de TuneIn (navegación, resolución y búsqueda) incluyen siempre `format=all`.
 
 Los PR y los issues rechazados se cierran y bloquean (motivo resuelto). Las solicitudes aceptadas se cierran normalmente, sin bloqueo. Los moderadores autorizados pueden desbloquear conversaciones.
+
+El workflow de moderación de PR revisa las solicitudes abiertas cada cinco minutos y se puede ejecutar manualmente. No necesita permitir `pull_request_target` ni acceder a código de contribuciones o secretos; GitHub puede retrasar la ejecución.
