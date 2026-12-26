@@ -6,4 +6,6 @@ prune .work
 prune out
 prune dmca
 prune internal
+prune native-bin
+prune release-files
 global-exclude *.pyc *.pyo *.enc *.enc.* .env

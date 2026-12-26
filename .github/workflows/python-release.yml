@@ -52,16 +52,7 @@ jobs:
           set -euo pipefail
           [[ "$GITHUB_RUN_NUMBER" =~ ^[1-9][0-9]*$ ]]
           version="0.1.$GITHUB_RUN_NUMBER"
-          python - "$version" <<'PY'
-          import sys
-          from pathlib import Path
-          path = Path("radiodb/__init__.py")
-          source = path.read_text(encoding="utf-8")
-          old = '__version__ = "0.1.0"'
-          if source.count(old) != 1:
-              raise SystemExit("Expected development version in radiodb/__init__.py")
-          path.write_text(source.replace(old, f'__version__ = "{sys.argv[1]}"'), encoding="utf-8")
-          PY
+          python scripts/release_version.py "$version"
           echo "version=$version" >> "$GITHUB_OUTPUT"
       - name: Install build tools and test the code
         if: steps.changed.outputs.changed == 'true'
@@ -98,27 +89,189 @@ jobs:
               importlib.import_module(module.name)
           print("Installed wheel imports and bundled country data verified.")
           PY
+          radiodb self-test
       - uses: actions/upload-artifact@v4
         if: steps.changed.outputs.changed == 'true'
         with:
-          name: python-distributions
+          name: release-python
           path: |
             dist/*.whl
             dist/*.tar.gz
           if-no-files-found: error
 
-  github-release:
+  native:
+    needs: build
+    if: needs.build.outputs.version != ''
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {runner: windows-2022, platform: windows, arch: x64}
+          - {runner: ubuntu-22.04, platform: linux, arch: x64}
+          - {runner: ubuntu-22.04-arm, platform: linux, arch: arm64}
+          - {runner: macos-15-intel, platform: macos, arch: x64}
+          - {runner: macos-15, platform: macos, arch: arm64}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 35
+    env:
+      VERSION: ${{ needs.build.outputs.version }}
+      PLATFORM: ${{ matrix.platform }}
+      ARCH: ${{ matrix.arch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies and build a native console executable
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/release_version.py "$VERSION"
+          python -m pip install -r requirements.txt "pyinstaller>=6.12,<7"
+          python -m PyInstaller --noconfirm --clean --onefile --console \
+            --name radiodb --distpath native-bin --paths . \
+            --collect-data radiodb --collect-submodules radiodb radiodb/__main__.py
+          mkdir -p release-files
+          if [[ "$PLATFORM" == windows ]]; then
+            exe="./native-bin/radiodb.exe"
+          else
+            exe="./native-bin/radiodb"
+          fi
+          test "$("$exe" --version | tr -d '\r')" = "$VERSION"
+          "$exe" self-test
+      - name: Package Windows EXE and ZIP
+        if: matrix.platform == 'windows'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp native-bin/radiodb.exe "release-files/radiodb-$VERSION-windows-$ARCH.exe"
+          python -m zipfile -c "release-files/radiodb-$VERSION-windows-$ARCH.zip" native-bin/radiodb.exe
+      - uses: actions/setup-go@v5
+        if: matrix.platform == 'linux'
+        with:
+          go-version: 'stable'
+          cache: false
+      - name: Package Debian, RPM and Arch Linux distributions
+        if: matrix.platform == 'linux'
+        shell: bash
+        run: |
+          set -euo pipefail
+          go install github.com/goreleaser/nfpm/v2/cmd/nfpm@v2.49.2
+          export PATH="$(go env GOPATH)/bin:$PATH"
+          python scripts/linux_packages.py "$VERSION" "$ARCH" release-files
+          tar -czf "release-files/radiodb-$VERSION-linux-$ARCH.tar.gz" -C native-bin radiodb
+          # Extract and execute the Debian payload on the native architecture.
+          dpkg-deb --info "release-files/radiodb-$VERSION-linux-$ARCH.deb"
+          dpkg-deb --extract "release-files/radiodb-$VERSION-linux-$ARCH.deb" build/deb-check
+          build/deb-check/usr/bin/radiodb self-test
+          # Inspect and extract the RPM and Arch payloads; verify the binaries.
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends rpm2cpio cpio zstd
+          mkdir -p build/rpm-check build/arch-check
+          rpm_file="$PWD/release-files/radiodb-$VERSION-linux-$ARCH.rpm"
+          (cd build/rpm-check && rpm2cpio "$rpm_file" | cpio -id --quiet)
+          build/rpm-check/usr/bin/radiodb self-test
+          tar --zstd -xf "release-files/radiodb-$VERSION-linux-$ARCH.pkg.tar.zst" -C build/arch-check
+          build/arch-check/usr/bin/radiodb self-test
+      - name: Package macOS PKG installer and portable TAR.GZ
+        if: matrix.platform == 'macos'
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/macos-root/usr/local/bin
+          cp native-bin/radiodb build/macos-root/usr/local/bin/radiodb
+          chmod 755 build/macos-root/usr/local/bin/radiodb
+          pkg="release-files/radiodb-$VERSION-macos-$ARCH.pkg"
+          pkgbuild --root build/macos-root --identifier io.github.joaquinito2071cloud.radiodb \
+            --version "$VERSION" --install-location / "$pkg"
+          pkgutil --expand "$pkg" build/pkg-check
+          sudo installer -pkg "$pkg" -target /
+          /usr/local/bin/radiodb self-test
+          tar -czf "release-files/radiodb-$VERSION-macos-$ARCH.tar.gz" -C native-bin radiodb
+      - name: Check release file sizes
+        run: python -m radiodb.parts check release-files
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-${{ matrix.platform }}-${{ matrix.arch }}
+          path: release-files/*
+          if-no-files-found: error
+
+  alpine:
     needs: build
     if: needs.build.outputs.version != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
+    env:
+      VERSION: ${{ needs.build.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@v5
+        with:
+          go-version: 'stable'
+          cache: false
+      - name: Build Alpine APK with native Python dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/release_version.py "$VERSION"
+          go install github.com/goreleaser/nfpm/v2/cmd/nfpm@v2.49.2
+          export PATH="$(go env GOPATH)/bin:$PATH"
+          python scripts/linux_packages.py "$VERSION" alpine release-files
+          # A real apk installation in Alpine 3.23 verifies the package,
+          # native musl-compatible dependencies, CLI, and bundled country data.
+          docker run --rm -v "$PWD/release-files:/packages:ro" alpine:3.23 \
+            sh -ec 'apk add --no-cache --allow-untrusted /packages/*.apk; radiodb self-test'
+          python -m radiodb.parts check release-files
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-alpine-noarch
+          path: release-files/*.apk
+          if-no-files-found: error
+
+  github-release:
+    needs: [build, native, alpine]
+    if: needs.build.outputs.version != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: python-distributions
+          pattern: release-*
+          merge-multiple: true
           path: dist
+      - name: Verify the full release and generate SHA-256 checksums
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f "dist/radiodb-$VERSION-py3-none-any.whl"
+          test -f "dist/radiodb-$VERSION.tar.gz"
+          for ext in exe zip; do
+            test -f "dist/radiodb-$VERSION-windows-x64.$ext"
+          done
+          for arch in x64 arm64; do
+            for ext in deb rpm pkg.tar.zst tar.gz; do
+              test -f "dist/radiodb-$VERSION-linux-$arch.$ext"
+            done
+            for ext in pkg tar.gz; do
+              test -f "dist/radiodb-$VERSION-macos-$arch.$ext"
+            done
+          done
+          test -f "dist/radiodb-$VERSION-alpine-noarch.apk"
+          # Include exactly the 17 expected distributions; do not accidentally
+          # upload intermediate build files, credentials, or database snapshots.
+          test "$(find dist -maxdepth 1 -type f | wc -l)" = 17
+          (cd dist && sha256sum * > SHA256SUMS)
       - name: Create GitHub Release for this Python version
         env:
           GH_TOKEN: ${{ github.token }}
@@ -127,51 +280,50 @@ jobs:
         run: |
           set -euo pipefail
           tag="v$VERSION"
-          files=("dist/radiodb-$VERSION-py3-none-any.whl" "dist/radiodb-$VERSION.tar.gz")
-          for file in "${files[@]}"; do test -f "$file"; done
+          files=(dist/*)
+          # Create the lightweight tag explicitly, so a failed draft upload
+          # always has an immutable commit to verify when retried.
+          if target="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" --jq '.object.sha' 2>/dev/null)"; then
+            test "$target" = "$GITHUB_SHA"
+          else
+            gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" \
+              -f ref="refs/tags/$tag" -f sha="$GITHUB_SHA" >/dev/null
+          fi
           if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            # Reruns must not change the original tag or overwrite existing assets.
             target="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" --jq '.object.sha')"
             test "$target" = "$GITHUB_SHA"
             assets="$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')"
+            # Preserve a previously completed release. If a previous attempt
+            # only uploaded some files, rebuild checksums over the exact assets
+            # that will be published, without overwriting existing binaries.
+            if grep -Fxq SHA256SUMS <<< "$assets"; then
+              for file in "${files[@]}"; do grep -Fxq "$(basename "$file")" <<< "$assets"; done
+            else
+              for file in "${files[@]}"; do
+                name="$(basename "$file")"
+                if [[ "$name" == SHA256SUMS ]]; then continue; fi
+                if grep -Fxq "$name" <<< "$assets"; then
+                  gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$name" --dir dist --clobber
+                else
+                  gh release upload "$tag" "$file" --repo "$GITHUB_REPOSITORY"
+                fi
+              done
+              rm -f dist/SHA256SUMS
+              (cd dist && sha256sum * > SHA256SUMS)
+              gh release upload "$tag" dist/SHA256SUMS --repo "$GITHUB_REPOSITORY"
+            fi
+          else
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --draft --verify-tag \
+              --title "RadioDB $VERSION" \
+              --notes "Automated Python and native distributions for commit $GITHUB_SHA. Command-line tools for Windows, Linux (including Alpine) and macOS. Packages are unsigned; verify SHA256SUMS. No radio database snapshots or credentials are included."
+            # Upload checksums last, so a partially uploaded draft can be retried.
             for file in "${files[@]}"; do
-              if ! grep -Fxq "$(basename "$file")" <<< "$assets"; then
+              if [[ "$(basename "$file")" != SHA256SUMS ]]; then
                 gh release upload "$tag" "$file" --repo "$GITHUB_REPOSITORY"
               fi
             done
-          else
-            gh release create "$tag" "${files[@]}" --repo "$GITHUB_REPOSITORY" \
-              --target "$GITHUB_SHA" --title "RadioDB $VERSION" \
-              --notes "Automated Python distribution for commit $GITHUB_SHA. Includes the wheel and source distribution. No radio database snapshots or credentials are included."
+            gh release upload "$tag" dist/SHA256SUMS --repo "$GITHUB_REPOSITORY"
           fi
-          # A retried creation may have left a draft. Publish only our matching tag.
           if [[ "$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json isDraft --jq '.isDraft')" == true ]]; then
             gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false
           fi
-
-  publish-pypi:
-    needs: [build, github-release]
-    if: vars.RADIODB_PYPI_PUBLISH == 'true' && needs.build.outputs.version != ''
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    environment: pypi
-    permissions:
-      contents: read
-      id-token: write
-    steps:
-      - name: Download the exact distributions from GitHub Releases
-        env:
-          GH_TOKEN: ${{ github.token }}
-          VERSION: ${{ needs.build.outputs.version }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir dist
-          gh release download "v$VERSION" --repo "$GITHUB_REPOSITORY" --dir dist \
-            --pattern "radiodb-$VERSION-py3-none-any.whl" \
-            --pattern "radiodb-$VERSION.tar.gz"
-      - uses: pypa/gh-action-pypi-publish@release/v1
-        with:
-          packages-dir: dist/
-          # A partial upload can be retried without overwriting existing PyPI files.
-          skip-existing: true

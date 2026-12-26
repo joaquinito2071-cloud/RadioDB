@@ -9,3 +9,6 @@ out/
 build/
 dist/
 *.egg-info/
+native-bin/
+release-files/
+*.spec

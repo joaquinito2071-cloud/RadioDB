@@ -18,6 +18,9 @@ classifiers = [
   "Operating System :: OS Independent",
 ]
 
+[project.scripts]
+radiodb = "radiodb.cli:main"
+
 [project.urls]
 Homepage = "https://github.com/joaquinito2071-cloud/RadioDB"
 Repository = "https://github.com/joaquinito2071-cloud/RadioDB"

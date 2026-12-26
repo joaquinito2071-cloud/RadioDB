@@ -4,52 +4,73 @@
 
 An automated, bot-only directory of public internet radio stations. RadioDB publishes **station metadata and links only**, not audio recordings. It checks every published HTTP(S) stream from the runner before including it.
 
-## Python package and automatic releases
+## Native packages and automatic releases
 
 The [Python release workflow](.github/workflows/python-release.yml) runs only
 when files under `radiodb/` ending in `.py` change in a push to `main`.
-It runs the offline tests, builds and validates a universal Python wheel
-(`.whl`) and source distribution (`.tar.gz`), verifies the installed wheel,
-and publishes them to [GitHub Releases](https://github.com/joaquinito2071-cloud/RadioDB/releases).
-Each build receives a unique PEP 440 version `0.1.<workflow run number>` and a
-matching `v0.1.<workflow run number>` Git tag. A retry of the same run uses the
-same version and preserves previously published assets. Updates to the data
-branch, generated M3U/JSON/XML/GZIP files, DMCA reports, README files and
-workflow-only changes do not trigger a Python release.
+It runs the offline tests, builds Python packages and native console programs
+for each supported operating system, tests the resulting packages, then
+publishes the full set to [GitHub Releases](https://github.com/joaquinito2071-cloud/RadioDB/releases).
+No packages are published to PyPI. Each build receives a unique PEP 440 version
+`0.1.<workflow run number>` and a matching Git tag. A retry of the same run
+preserves the version and previously published assets. Updates to the data
+branch, playlists, databases, DMCA reports, README files and workflow-only
+changes do not trigger a Python release.
 
-Install a release wheel downloaded from GitHub with `python -m pip install
-/path/to/radiodb-0.1.1-py3-none-any.whl` (replace the example filename with the
-actual release asset). When published to PyPI, install with
-`python -m pip install radiodb`. All Python modules, dependencies and the
-bundled country data are included; databases, generated catalogues, encrypted
-blacklists and passwords are not. Existing `python -m radiodb.run`,
-`python -m radiodb.archive`, `python -m radiodb.parts` and
-`python -m radiodb.dmca` commands remain available.
+| Platform | Release assets | Architecture |
+| --- | --- | --- |
+| Python | `.whl`, source `.tar.gz` | Python 3.12+ |
+| Windows | `.exe`, portable `.zip` | x64 |
+| Debian / Ubuntu | `.deb` | x64, ARM64 |
+| Fedora / RPM-compatible | `.rpm` | x64, ARM64 |
+| Arch Linux | `.pkg.tar.zst` | x64, ARM64 |
+| Linux portable (glibc 2.35+) | `.tar.gz` | x64, ARM64 |
+| Alpine Linux 3.23 | `.apk` | noarch |
+| macOS | `.pkg`, portable `.tar.gz` | Intel x64, Apple Silicon ARM64 |
 
-### Enable publication to PyPI (maintainer only)
+The Windows, glibc Linux and macOS executables bundle Python and its dependencies
+with PyInstaller and run on their own target platform. Alpine's APK is a real
+Alpine Linux console package, not an Android application. It contains the
+Python modules and country data, and installs the native Alpine Python
+dependencies using the system package manager. Native binaries support Linux
+systems with glibc 2.35 or newer (for example Debian 12, Ubuntu 22.04 and Fedora
+versions with a suitable glibc); Alpine uses musl. The packages are unsigned
+(no code signing or Apple notarization credentials are configured). Verify the
+`SHA256SUMS` file from the release before installation; platform security
+policies can block unsigned packages. All packages are checked to be at most
+100 MB. GitHub Releases contain source code and tools only, never generated
+catalogues, encrypted blacklist snapshots or passwords.
 
-GitHub Releases work automatically, without a PyPI account. Publishing the same
-two distributions to [PyPI](https://pypi.org/) additionally requires ownership
-of the distribution name `radiodb` or availability of that name for a new
-project. Set up [Trusted Publishing](https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc/)
-in your PyPI account:
+### Using the command-line tools
 
-| Publisher setting | Value |
-| --- | --- |
-| PyPI project name | `radiodb` |
-| GitHub owner | `joaquinito2071-cloud` |
-| Repository | `RadioDB` |
-| Workflow filename | `python-release.yml` |
-| Environment | `pypi` |
+Download the correct file for your operating system and architecture (or
+install the downloaded wheel using `python -m pip install /path/to/file.whl`).
+For Windows, run the downloaded executable in PowerShell, e.g.
+`./radiodb-0.1.1-windows-x64.exe --help` (replace the version with the
+actual filename). Native system installers install a `radiodb` command.
+For Linux: install the DEB with `sudo apt install ./file.deb`, the RPM
+with your distribution's package manager, or the Arch package with
+`sudo pacman -U ./file.pkg.tar.zst`. On Alpine 3.23, a verified unsigned
+local APK can be installed with `apk add --allow-untrusted ./file.apk`
+as root (this exception does not disable verification globally). On macOS,
+use the appropriate PKG or extract the portable archive. For a manually
+extracted portable executable, use its full path or add it to PATH.
 
-Create the `pypi` environment in GitHub Settings → Environments; restrict
-deployments to the main branch. In Settings → Secrets and variables → Actions
-→ Variables, create `RADIODB_PYPI_PUBLISH` with value `true` after the trusted
-publisher is configured. The workflow then publishes the same wheel and sdist
-from GitHub Releases to PyPI on future Python changes, using OIDC rather than
-a long-lived API token. If the name is already owned by another party, select
-an available project name and update the package metadata and expected filenames
-before enabling publication.
+```bash
+radiodb --version
+radiodb --help
+radiodb self-test
+radiodb run ./state ./out ./issues.json ./results.json
+radiodb parts join ./all.json.manifest.json
+radiodb dmca ./state/blacklist.json ./dmca owner/repository
+```
+
+The same commands are available as `python -m radiodb` from the wheel or
+source checkout. The older module-specific commands remain available.
+The `ack` and `triage` commands additionally need GitHub CLI and an
+authorized GitHub token; encrypted snapshot operations need the existing
+`RADIODB_DB_PASSWORD`. Installing RadioDB does not create GitHub automation
+or fetch or publish radios until the relevant command is explicitly run.
 
 ## Downloads
 
