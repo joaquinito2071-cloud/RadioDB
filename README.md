@@ -22,7 +22,28 @@ The bot publishes the latest snapshot to the [data branch](https://github.com/jo
 - [Index of countries, categories and sources](https://raw.githubusercontent.com/joaquinito2071-cloud/RadioDB/data/index.json)
 - [Generation status](https://raw.githubusercontent.com/joaquinito2071-cloud/RadioDB/data/status.json)
 - Countries: `countries/es.m3u`, `countries/fr.json.gz`, etc.; categories: `categories/children-family.m3u`, `categories/news.xml.gz`, etc.; sources: `sources/radio-browser.m3u`, `sources/tunein.m3u`, `sources/manual.m3u`. Missing groups are not created.
-- Worldwide M3U groups by English country name; the category variant uses the primary English category. Station names retain their original spelling. An original file over 100 MB is published only as GZIP (within GitHub's file limit).
+- Worldwide M3U groups by English country name; the category variant uses the primary English category. Station names retain their original spelling. Every original and every GZIP file is published independently: files at or below 100 MB keep their ordinary filenames, and larger files are published as numbered parts.
+
+### Large file downloads (100 MB maximum per part)
+
+The limit is exactly **100,000,000 bytes** (decimal MB) for **each** exported file, for both normal and compressed formats (M3U/M3U8, JSON, XML, CSV, PLS, XSPF, GZIP and the catalogue index). It applies to worldwide, category, country and source lists. If one file is larger than the limit, download its corresponding parts instead of the usual single-file link. For example, a 225 MB JSON file appears as:
+
+- `all.json.part0001` — 100 MB
+- `all.json.part0002` — 100 MB
+- `all.json.part0003` — 25 MB
+- `all.json.manifest.json` — ordered filenames, lengths and SHA-256 checksums
+
+If the independently generated `all.json.gz` also exceeds the limit, it is split into `all.json.gz.part0001`, etc., with its own `all.json.gz.manifest.json`. If it fits, it remains a normal `.gz` file. The same convention applies to all formats. The catalogue `index.json` lists the split filenames under `split_files`; if the index itself is large, start with `index.json.manifest.json` or the GZIP version.
+
+Parts are consecutive byte ranges, **not standalone playlists, JSON documents or GZIP files**. Download the matching manifest and all its parts into one folder, then from the repository's main branch run:
+
+```bash
+python -m radiodb.parts join /path/to/all.json.manifest.json
+python -m radiodb.parts join /path/to/all.json.gz.manifest.json
+```
+
+The Python reassembly command validates both the individual parts and the reconstructed file using SHA-256. It does not overwrite existing output. Extract GZIP only after reassembling all its parts. The publication workflow checks every final file against the 100 MB limit before pushing the generated branch.
+
 
 ## Sources and validation
 

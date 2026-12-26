@@ -65,12 +65,15 @@ jobs:
       - name: Check whether publication is needed
         id: generated
         run: |
-          if test -f .work/out/index.json; then echo "publish=true" >> "$GITHUB_OUTPUT"; else echo "publish=false" >> "$GITHUB_OUTPUT"; fi
+          if test -f .work/out/index.json || test -f .work/out/index.json.manifest.json; then echo "publish=true" >> "$GITHUB_OUTPUT"; else echo "publish=false" >> "$GITHUB_OUTPUT"; fi
       - name: Encrypt and split database snapshots
         if: steps.generated.outputs.publish == 'true'
         env:
           RADIODB_DB_PASSWORD: ${{ secrets.RADIODB_DB_PASSWORD }}
         run: python -m radiodb.archive seal .work/state .work/out/internal
+      - name: Verify the 100 MB limit of every published file
+        if: steps.generated.outputs.publish == 'true'
+        run: python -m radiodb.parts check .work/out
       - name: Publish latest data branch (bot only)
         if: steps.generated.outputs.publish == 'true'
         shell: bash

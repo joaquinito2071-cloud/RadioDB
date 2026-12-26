@@ -29,3 +29,5 @@ Toutes les requêtes OPML TuneIn (navigation, résolution et recherche) incluent
 Les pull requests et les issues rejetés sont fermés et verrouillés (motif résolu). Les demandes acceptées sont fermées sans verrouillage. Les modérateurs autorisés peuvent déverrouiller les conversations.
 
 Le workflow de modération contrôle les PR ouvertes toutes les cinq minutes (ou manuellement), sans `pull_request_target`, code de contributeurs ni secrets. GitHub peut retarder l’exécution.
+
+**Fichiers volumineux :** tous les formats ordinaires et GZIP sont scindés séparément au-delà de 100 Mo (100 000 000 octets), avec des parties numérotées et un manifeste `.manifest.json` SHA-256. Les fichiers plus petits gardent leur nom. Téléchargez toutes les parties et le manifeste, puis utilisez `python -m radiodb.parts join all.json.manifest.json`. Les parties ne sont pas des documents autonomes. Voir `split_files` dans l'index.

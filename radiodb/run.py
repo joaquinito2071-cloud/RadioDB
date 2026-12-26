@@ -9,6 +9,7 @@ from .sources import radio_browser,TuneIn,DIRECTORY_ERRORS
 from .model import urlkey,normalized,same_station,merge
 from .moderation import Blacklist, classify, process_removals, response, request_station
 from .export import exports
+from .parts import split_file, manifest_path
 
 def read(path,default):
     return json.loads(path.read_text()) if path.exists() else default
@@ -58,12 +59,14 @@ def snapshot(state,out,live_manual,live_providers,crawl,blacklist,status,results
     stations=merge(live_providers+live_manual)
     exports(out,stations)
     (out/"status.json").write_text(json.dumps(dict(status,station_count=len(stations)),indent=2)+"\n")
-    (out/"README.md").write_text("# RadioDB generated data\n\nGenerated automatically. Do not edit this branch. See the [main branch](../main) for documentation.\n\nDownload all.m3u, all-by-category.m3u, or country/category/source files. Formats have .gz copies. Internal snapshots are encrypted.\n")
+    split_file(out/"status.json")
+    (out/"README.md").write_text("# RadioDB generated data\n\nGenerated automatically. Do not edit this branch. See the [main branch](../main) for documentation.\n\nDownload all.m3u, all-by-category.m3u, or country/category/source files. Formats have .gz copies. Files over 100 MB are split into numbered parts; see the matching .manifest.json to reconstruct them. Internal snapshots are encrypted.\n")
     (state/"manual.json").write_text(json.dumps(live_manual,ensure_ascii=False))
     (state/"providers.json").write_text(json.dumps({"radio_browser":[x for x in live_providers if x["source"]=="Radio Browser"],"tunein":[x for x in live_providers if x["source"]=="TuneIn"],"crawl":crawl},ensure_ascii=False))
     (state/"blacklist.json").write_text(json.dumps(blacklist.entries,ensure_ascii=False))
     results_path.write_text(json.dumps(results))
-    (out/"index.json").stat() # Publication marker: all exports completed.
+    if not (out/"index.json").is_file() and not manifest_path(out/"index.json").is_file():
+        raise RuntimeError("Missing catalogue index or split manifest")
     print(f"Snapshot contains {len(stations)} unique stream URLs.",flush=True)
 
 async def run(state,out,issues_path,results_path):

@@ -29,3 +29,5 @@ Tutte le richieste OPML TuneIn (navigazione, risoluzione e ricerca) includono `f
 Le pull request e gli issue rifiutati vengono chiusi e bloccati (motivo risolto). Le richieste accettate vengono chiuse senza blocco; i moderatori autorizzati possono sbloccare le conversazioni.
 
 Il workflow di moderazione controlla le PR aperte ogni cinque minuti (o manualmente), senza `pull_request_target`, codice dei contributori o segreti. GitHub può ritardare l'esecuzione.
+
+**File grandi:** tutti i formati normali e GZIP vengono suddivisi indipendentemente oltre 100 MB (100.000.000 byte), in parti numerate con un manifesto `.manifest.json` SHA-256. I file più piccoli mantengono il nome. Scaricare tutte le parti e il manifesto ed eseguire `python -m radiodb.parts join all.json.manifest.json`. Le parti non sono documenti autonomi. Consultare `split_files` nell'indice.

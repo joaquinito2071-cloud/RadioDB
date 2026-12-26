@@ -29,3 +29,5 @@ Alle TuneIn-OPML-Abfragen (Navigation, Auflösung und Suche) enthalten `format=a
 Abgelehnte Pull Requests und Issues werden geschlossen und gesperrt (Grund: gelöst). Angenommene Anfragen werden ohne Sperre geschlossen. Berechtigte Moderatoren können Gespräche entsperren.
 
 Der Moderationsworkflow prüft offene PRs alle fünf Minuten (oder manuell), ohne `pull_request_target`, Beitragscode oder Secrets. GitHub kann die Ausführung verzögern.
+
+**Große Dateien:** Alle normalen und GZIP-Formate werden unabhängig oberhalb von 100 MB (100.000.000 Bytes) in nummerierte Teile mit SHA-256-Manifest `.manifest.json` aufgeteilt. Kleinere Dateien behalten ihren Namen. Alle Teile und das Manifest herunterladen und `python -m radiodb.parts join all.json.manifest.json` ausführen. Die Teile sind keine eigenständigen Dokumente. Siehe `split_files` im Index.

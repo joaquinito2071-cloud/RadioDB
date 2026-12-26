@@ -15,6 +15,7 @@ from radiodb.net import safe_url, public_ip,looks_audio,playlist_links,ProbeErro
 from radiodb.sources import tune_url,xml_document,TuneIn,TUNE_ROOT
 from radiodb.archive import seal,unseal,main as archive_main
 from radiodb.export import exports
+from radiodb.parts import PART_BYTES, split_file, join_parts, manifest_path, check_tree
 from radiodb.run import request_station,valid_publish_url,validate_many,run
 from radiodb.net import request
 from radiodb.close_issue import finish_issue,lock_issue
@@ -97,6 +98,75 @@ class Tests(unittest.TestCase):
             ET.parse(root/"all.xml"); ET.parse(root/"all.xspf")
             self.assertTrue((root/"categories/children-family.m3u").exists())
             self.assertTrue((root/"countries/es.m3u").exists())
+    def test_file_split_threshold_and_corruption(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); path=root/"data.json"
+            path.write_bytes(b"x"*10)
+            self.assertIsNone(split_file(path,10))
+            self.assertTrue(path.exists())
+            payload=bytes(range(25)); path.write_bytes(payload)
+            manifest=split_file(path,10)
+            meta=json.loads(manifest.read_text())
+            self.assertEqual([x["bytes"] for x in meta["parts"]],[10,10,5])
+            self.assertFalse(path.exists())
+            target=root/"restored.json"
+            broken=root/meta["parts"][1]["file"]
+            correct=broken.read_bytes(); broken.write_bytes(b"z"*10)
+            with self.assertRaises(ValueError): join_parts(manifest,target)
+            self.assertFalse(target.exists())
+            broken.write_bytes(correct)
+            self.assertEqual(join_parts(manifest,target).read_bytes(),payload)
+            with self.assertRaises(FileExistsError): join_parts(manifest,target)
+            path.write_bytes(b"small")
+            self.assertIsNone(split_file(path,10))
+            self.assertFalse(manifest.exists())
+            self.assertFalse(list(root.glob("data.json.part*")))
+    def test_split_exports_all_formats_and_gzip(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); normal=root/"normal"; split=root/"split"; restored=root/"restored"
+            rows=merge([record("Radio "+str(i)+" é",f"https://example.com/live/{i:02d}?q={i*i+17}","ES","pop","Manual") for i in range(12)])
+            limit=250
+            exports(normal,rows)
+            exports(split,rows,part_bytes=limit)
+            expected_split=set()
+            compressed_parts=0
+            for src in normal.rglob("*"):
+                if not src.is_file() or src.name in ("index.json","index.json.gz"):
+                    continue
+                rel=src.relative_to(normal); dest=split/rel
+                if src.stat().st_size>limit:
+                    expected_split.add(rel.as_posix())
+                    manifest=manifest_path(dest)
+                    self.assertTrue(manifest.is_file(),str(rel))
+                    self.assertFalse(dest.exists())
+                    meta=json.loads(manifest.read_text())
+                    self.assertTrue(all(0<x["bytes"]<=limit for x in meta["parts"]))
+                    self.assertEqual(sum(x["bytes"] for x in meta["parts"]),src.stat().st_size)
+                    rebuilt=join_parts(manifest,restored/rel)
+                    self.assertEqual(rebuilt.read_bytes(),src.read_bytes(),str(rel))
+                    if src.suffix==".gz": compressed_parts+=1
+                else:
+                    self.assertEqual(dest.read_bytes(),src.read_bytes(),str(rel))
+                    self.assertFalse(manifest_path(dest).exists())
+            self.assertGreater(compressed_parts,0)
+            for ext in ("m3u","m3u8","json","xml","csv","pls","xspf"):
+                self.assertIn("all."+ext,expected_split)
+            index=join_parts(manifest_path(split/"index.json"),restored/"index.json")
+            data=json.loads(index.read_text())
+            self.assertEqual(set(data["split_files"]),expected_split)
+            self.assertEqual(data["part_bytes"],limit)
+            gz=split/"index.json.gz"
+            if not gz.exists(): gz=join_parts(manifest_path(gz),restored/"index.json.gz")
+            self.assertEqual(gzip.decompress(gz.read_bytes()),index.read_bytes())
+    def test_publication_limit_guard(self):
+        self.assertEqual(PART_BYTES,100_000_000)
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); path=root/"test"
+            with path.open("wb") as file: file.truncate(PART_BYTES)
+            self.assertIsNone(split_file(path))
+            check_tree(root)
+            with path.open("ab") as file: file.write(b"x")
+            with self.assertRaises(ValueError): check_tree(root)
     def test_encrypted_split_and_integrity(self):
         with tempfile.TemporaryDirectory() as d,patch.dict(os.environ,{"RADIODB_DB_PASSWORD":"offline-test-password-not-real"}):
             root=Path(d); sample=[{"name":"Sample","url":"https://example.com"}]

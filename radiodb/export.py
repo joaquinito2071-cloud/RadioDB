@@ -7,6 +7,7 @@ import xml.etree.ElementTree as ET
 from collections import defaultdict
 from pathlib import Path
 from .model import clean
+from .parts import PART_BYTES, split_file
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+","-",s.lower()).strip("-")
@@ -19,12 +20,15 @@ def spreadsheet(s):
     return "'"+s if s.startswith(("=","+","-","@","\t","\r")) else s
 
 def compress(path):
-    with path.open("rb") as src, path.with_suffix(path.suffix+".gz").open("wb") as target:
+    gz=path.with_suffix(path.suffix+".gz")
+    with path.open("rb") as src, gz.open("wb") as target:
         with gzip.GzipFile(filename="",fileobj=target,mode="wb",mtime=0,compresslevel=6) as out:
             shutil.copyfileobj(src,out)
+    return gz
 
-def export_group(root,name,stations,group_mode="country",formats=("m3u","json","xml","csv","pls","xspf","m3u8")):
+def export_group(root,name,stations,group_mode="country",formats=("m3u","json","xml","csv","pls","xspf","m3u8"),part_bytes=PART_BYTES):
     root.mkdir(parents=True,exist_ok=True)
+    split_files={}
     for fmt in formats:
         path=root/(name+"."+fmt)
         if fmt in ("m3u","m3u8"):
@@ -65,30 +69,34 @@ def export_group(root,name,stations,group_mode="country",formats=("m3u","json","
                 for k,v in (("location",st["url"]),("title",st["name"]),("image",st["logo"])):
                     if v: ET.SubElement(t,k).text=v
             ET.ElementTree(rootnode).write(path,encoding="utf-8",xml_declaration=True)
-        if path.stat().st_size>100_000_000:
-            # GitHub rejects huge git blobs. A compressed canonical copy survives.
-            compress(path); path.unlink()
-        else:
-            compress(path)
+        # Compress the full original first; split each representation independently.
+        gz=compress(path)
+        for output in (path,gz):
+            manifest=split_file(output,part_bytes)
+            if manifest: split_files[output]=manifest
+    return split_files
 
-def exports(root,stations):
-    export_group(root,"all",stations)
+def exports(root,stations,part_bytes=PART_BYTES):
+    split_files=export_group(root,"all",stations,part_bytes=part_bytes)
     # A separate M3U grouped by primary category, plus explicit lists for every category.
-    export_group(root,"all-by-category",stations,"category",("m3u","m3u8"))
+    split_files.update(export_group(root,"all-by-category",stations,"category",("m3u","m3u8"),part_bytes))
     by_country=defaultdict(list); by_cat=defaultdict(list); by_source=defaultdict(list)
     for st in stations:
         by_country[st["country_code"]].append(st)
         for cat in st["categories"]: by_cat[cat].append(st)
         for source in st["sources"]: by_source[source].append(st)
-    index={"total":len(stations),"countries":{},"categories":{},"sources":{}}
+    index={"total":len(stations),"part_bytes":part_bytes,"countries":{},"categories":{},"sources":{}}
     for key,rows in sorted(by_country.items()):
-        export_group(root/"countries",key.lower(),rows)
+        split_files.update(export_group(root/"countries",key.lower(),rows,part_bytes=part_bytes))
         index["countries"][key]={"name":rows[0]["country"],"count":len(rows),"path":"countries/"+key.lower()}
     for key,rows in sorted(by_cat.items()):
-        name=slug(key); export_group(root/"categories",name,rows)
+        name=slug(key); split_files.update(export_group(root/"categories",name,rows,part_bytes=part_bytes))
         index["categories"][key]={"count":len(rows),"path":"categories/"+name}
     for key,rows in sorted(by_source.items()):
-        name=slug(key); export_group(root/"sources",name,rows)
+        name=slug(key); split_files.update(export_group(root/"sources",name,rows,part_bytes=part_bytes))
         index["sources"][key]={"count":len(rows),"path":"sources/"+name}
+    index["split_files"]={p.relative_to(root).as_posix(): m.relative_to(root).as_posix()
+                          for p,m in sorted(split_files.items())}
     path=root/"index.json"; path.write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\n")
-    compress(path)
+    gz=compress(path)
+    for output in (path,gz): split_file(output,part_bytes)

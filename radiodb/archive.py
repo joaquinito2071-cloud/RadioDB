@@ -10,7 +10,7 @@ import tempfile
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 from cryptography.hazmat.primitives.kdf.scrypt import Scrypt
 
-PART_BYTES=100_000_000
+from .parts import PART_BYTES
 KINDS=("manual","providers","blacklist")
 
 def password():
