@@ -4,14 +4,15 @@ from collections import deque
 import json
 import re
 import time
-from urllib.parse import urljoin,urlsplit,urlunsplit,urlencode
+from urllib.parse import urljoin,urlsplit,urlunsplit,urlencode,parse_qsl
 import xml.etree.ElementTree as ET
 import aiohttp
 from .model import record,country_code,normalized
 from .net import request,read_bounded,ProbeError,safe_url,playlist_links,valid_publish_url
 
 RB_URL="https://all.api.radio-browser.info/json/stations?limit=999999999"
-TUNE_ROOT="https://opml.radiotime.com/Browse.ashx?id=r0"
+TUNE_ROOT="https://opml.radiotime.com/Browse.ashx?id=r0&format=all"
+TUNE_CRAWL_SCHEMA=2
 TUNE_HOSTS={"opml.radiotime.com"}
 DIRECTORY_ERRORS=(ProbeError,aiohttp.ClientError,asyncio.TimeoutError,OSError,ValueError,ET.ParseError)
 def xml_document(data):
@@ -52,7 +53,10 @@ def tune_url(url):
         p=urlsplit(urljoin(TUNE_ROOT,url))
         if p.hostname not in TUNE_HOSTS or p.username or p.password or p.port not in (None,80,443):
             return None
-        return urlunsplit(("https",p.hostname,p.path,p.query,""))
+        # Keep all other OPML parameters, including the plural formats parameter.
+        query=[(key,value) for key,value in parse_qsl(p.query,keep_blank_values=True) if key.casefold()!="format"]
+        query.append(("format","all"))
+        return urlunsplit(("https",p.hostname,p.path,urlencode(query),""))
     except ValueError:
         return None
 
@@ -68,7 +72,7 @@ class TuneIn:
         await asyncio.sleep(max(0,self.interval-(time.monotonic()-self.last)))
         self.last=time.monotonic(); self.count+=1
         try:
-            r=await request(self.s,url,allowed=TUNE_HOSTS)
+            r=await request(self.s,url,allowed=TUNE_HOSTS,normalize_url=tune_url)
             async with r: return await read_bounded(r,4_000_000)
         except ProbeError as e:
             if str(e) in ("HTTP 401","HTTP 403","HTTP 429"):
@@ -128,6 +132,9 @@ class TuneIn:
     async def crawl(self,state):
         """Resume bounded discovery; old valid entries are re-probed by caller."""
         initial={"kind":"browse","url":TUNE_ROOT,"cc":"ZZ","tags":""}
+        # A previous crawl without format=all must restart discovery; validated
+        # stations from the previous snapshot remain available to the caller.
+        if state.get("schema")!=TUNE_CRAWL_SCHEMA: state={}
         queue=deque(state.get("queue") or [initial])
         seen=set(state.get("seen",[])); hits=set(state.get("hits",[]))
         candidates=[]
@@ -151,7 +158,7 @@ class TuneIn:
                 queue.append(job)
                 break
         complete=not queue
-        next_state={} if complete else {"queue":list(queue),"seen":sorted(seen),"hits":sorted(hits)}
+        next_state={} if complete else {"schema":TUNE_CRAWL_SCHEMA,"queue":list(queue),"seen":sorted(seen),"hits":sorted(hits)}
         return candidates,next_state,hits,complete
 
     async def search(self,name):

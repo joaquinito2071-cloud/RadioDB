@@ -61,11 +61,15 @@ class PublicResolver(AbstractResolver):
 def session(limit=100):
     return aiohttp.ClientSession(connector=aiohttp.TCPConnector(resolver=PublicResolver(), limit=limit, limit_per_host=4, ttl_dns_cache=120), timeout=aiohttp.ClientTimeout(total=12, connect=5, sock_read=5), headers={"User-Agent":UA,"Icy-MetaData":"0","Accept":"*/*"}, trust_env=False, cookie_jar=aiohttp.DummyCookieJar())
 
-async def request(s, url, *, allowed=None, timeout=None, blocked=None, trace=None):
+async def request(s, url, *, allowed=None, timeout=None, blocked=None, trace=None, normalize_url=None):
     """Return a live response after checking each redirect's destination."""
     chain=[]
     for _ in range(6):
         safe_url(url)
+        if normalize_url:
+            url=normalize_url(url)
+            if not url: raise ProbeError("Unexpected directory URL")
+            safe_url(url)
         if blocked and blocked(url): raise ProbeError("Blacklisted URL")
         if url in chain: raise ProbeError("Redirect loop")
         chain.append(url)

@@ -9,7 +9,7 @@ from unittest.mock import patch,AsyncMock
 import xml.etree.ElementTree as ET
 from radiodb.model import record,merge,categories,country_code,same_station
 from radiodb.net import safe_url, public_ip,looks_audio,playlist_links,ProbeError
-from radiodb.sources import tune_url,xml_document,TuneIn
+from radiodb.sources import tune_url,xml_document,TuneIn,TUNE_ROOT
 from radiodb.archive import seal,unseal,main as archive_main
 from radiodb.export import exports
 from radiodb.run import request_station,valid_publish_url,validate_many,run
@@ -44,8 +44,11 @@ class Tests(unittest.TestCase):
         self.assertEqual(request_station(issue)["country"],"Spain")
         with self.assertRaises(ProbeError): request_station({"number":1,"body":"anything"})
     def test_directory(self):
-        self.assertEqual(tune_url("http://opml.radiotime.com/Browse.ashx?id=r0"),"https://opml.radiotime.com/Browse.ashx?id=r0")
+        self.assertEqual(tune_url("http://opml.radiotime.com/Browse.ashx?id=r0"),"https://opml.radiotime.com/Browse.ashx?id=r0&format=all")
         self.assertIsNone(tune_url("https://example.com"))
+        self.assertEqual(tune_url("https://opml.radiotime.com/Tune.ashx?id=s123&format=mp3&FORMAT=aac&formats=mp3%2Caac&empty="),"https://opml.radiotime.com/Tune.ashx?id=s123&formats=mp3%2Caac&empty=&format=all")
+        self.assertEqual(tune_url("https://opml.radiotime.com/Search.ashx?query=Radio+Example"),"https://opml.radiotime.com/Search.ashx?query=Radio+Example&format=all")
+        self.assertEqual(tune_url(TUNE_ROOT),TUNE_ROOT)
         with self.assertRaises(ProbeError): xml_document(b'<!DOCTYPE x [<!ENTITY x "a">]><x/>')
         sample=b'<opml><head><status>200</status></head><body><outline type="link" text="Spain" URL="http://opml.radiotime.com/Browse.ashx?id=r1"/><outline type="audio" text="Example" guide_id="s1" URL="http://opml.radiotime.com/Tune.ashx?id=s1"/></body></opml>'
         t=TuneIn(None)
@@ -53,6 +56,25 @@ class Tests(unittest.TestCase):
         jobs=asyncio.run(t.browse({"url":"https://opml.radiotime.com/Browse.ashx?id=r0","cc":"ZZ"}))
         self.assertEqual(jobs[0]["cc"],"ES")
         self.assertEqual(jobs[1]["kind"],"station")
+        self.assertTrue(all(x["url"].endswith("&format=all") for x in jobs))
+    def test_tunein_format_all_redirect_and_checkpoint(self):
+        from types import SimpleNamespace
+        first=SimpleNamespace(status=302,headers={"Location":"/Browse.ashx?id=r9&format=mp3"},close=lambda:None)
+        final=SimpleNamespace(status=200,headers={},close=lambda:None)
+        session=SimpleNamespace(get=AsyncMock(side_effect=[first,final]))
+        result=asyncio.run(request(session,TUNE_ROOT,allowed={"opml.radiotime.com"},normalize_url=tune_url))
+        self.assertEqual(result.status,200)
+        self.assertEqual(session.get.await_args_list[1].args[0],"https://opml.radiotime.com/Browse.ashx?id=r9&format=all")
+        t=TuneIn(None,limit=31)
+        async def browse(job):
+            self.assertEqual(job["url"],TUNE_ROOT)
+            t.count+=1
+            return [{"kind":"browse","url":tune_url("/Browse.ashx?id=r9"),"cc":"ZZ","tags":""}]
+        t.browse=browse
+        _,checkpoint,_,complete=asyncio.run(t.crawl({"queue":[{"kind":"browse","url":"https://opml.radiotime.com/Browse.ashx?id=old","cc":"ZZ"}]}))
+        self.assertFalse(complete)
+        self.assertEqual(checkpoint["schema"],2)
+        self.assertTrue(checkpoint["queue"][0]["url"].endswith("format=all"))
     def test_invalid_not_published(self):
         a=record("Good","https://example.com/live","ES","pop","Radio Browser")
         b=record("Bad","https://example.org/live","ES","pop","Radio Browser")
