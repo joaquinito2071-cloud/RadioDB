@@ -3,8 +3,11 @@ on:
   schedule:
     - cron: '17 */2 * * *'
   workflow_dispatch:
-  issues:
-    types: [opened, edited, reopened]
+    inputs:
+      removal_only:
+        description: Apply verified removals without re-probing unrelated streams
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -17,7 +20,6 @@ permissions:
   issues: write
 jobs:
   generate:
-    if: github.event_name != 'issues' || startsWith(github.event.issue.title, '[Removal]') || startsWith(github.event.issue.title, '[DMCA]') || startsWith(github.event.issue.title, '[Takedown]')
     concurrency:
       group: radiodb-data
       cancel-in-progress: false
@@ -52,13 +54,28 @@ jobs:
             : > .work/expected
           fi
           python -m radiodb.archive restore .work/previous/internal .work/state
-      - name: Retrieve station requests
+      - name: Retrieve only CAPTCHA-verified requests
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue list --state open --limit 1000 --json number,title,body,createdAt,updatedAt > .work/issues.json
+          RADIODB_DB_PASSWORD: ${{ secrets.RADIODB_DB_PASSWORD }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          if git ls-remote --exit-code origin refs/heads/moderation > .work/mod-remote; then
+            git fetch --depth=1 origin refs/heads/moderation
+            mkdir -p .work/mod-previous
+            git archive FETCH_HEAD | tar -xf - -C .work/mod-previous
+          else
+            rc=$?
+            test "$rc" = 2
+          fi
+          python -m radiodb.gate restore .work/mod-previous .work/mod-state
+          python -m radiodb.gate filter .work/mod-state .work/issues.json
+          rm -rf .work/mod-previous .work/mod-state
       - name: Generate verified catalogues
         env:
-          RADIODB_REMOVE_ONLY: ${{ github.event_name == 'issues' }}
+          RADIODB_REMOVE_ONLY: ${{ inputs.removal_only || false }}
           RADIODB_TUNEIN: ${{ vars.RADIODB_TUNEIN || 'true' }}
           RADIODB_TUNEIN_BUDGET: ${{ vars.RADIODB_TUNEIN_BUDGET || '600' }}
         run: python -m radiodb.run .work/state .work/out .work/issues.json .work/results.json

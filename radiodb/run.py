@@ -9,6 +9,7 @@ from .sources import radio_browser,TuneIn,DIRECTORY_ERRORS
 from .model import urlkey,normalized,same_station,merge
 from .moderation import Blacklist, classify, process_removals, response, request_station
 from .export import exports
+from .recovery import process_recoveries
 from .parts import split_file, manifest_path
 
 def read(path,default):
@@ -115,6 +116,9 @@ async def run(state,out,issues_path,results_path):
         results=process_removals(issues,blacklist,all_candidates)
         blacklist.learn_blocked_aliases(all_candidates)
         source_catalogue=rb+tune_candidates
+        recovery_results, recovered = await process_recoveries(
+            s, issues, blacklist, manual_old, source_catalogue, tuning, rb_ok and tune_ok)
+        results.extend(recovery_results)
         rb=blacklist.filter(rb); tune_candidates=blacklist.filter(tune_candidates)
         print(f"Candidates after blacklist: Radio Browser={len(rb)}, TuneIn={len(tune_candidates)}, manual={len(manual_old)}.",flush=True)
         cache={}
@@ -156,7 +160,7 @@ async def run(state,out,issues_path,results_path):
                         status="Rejected: the supplied URL did not pass public audio validation ("+(error or "non-public or expiring stream")+"). Submit a new issue with a working public URL."
             if status: results.append(response(issue,status))
         live_manual=[x for x in live_manual if not duplicate(x,live_providers)]
-        if not live_providers and not live_manual and len(blacklist.entries)==old_count:
+        if not live_providers and not live_manual and len(blacklist.entries)==old_count and not recovered:
             raise RuntimeError("No verified station; previous published snapshot left untouched.")
         snapshot(state,out,live_manual,live_providers,crawl,blacklist,
                  {"update_type":"full","streams_revalidated":True,"radio_browser_available":rb_ok,"tunein_enabled":tune_enabled,

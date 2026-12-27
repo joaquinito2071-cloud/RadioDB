@@ -17,3 +17,9 @@ claims. Each links to its original issue. They document catalogue delisting,
 not a verified legal determination or a formal DMCA notice.
 
 [Open a removal request](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=removal.yml)
+
+Approved copyright-case recoveries are documented separately as
+`recovery-000123.md` (where 123 is the recovery issue number). The original
+removal report is preserved. Recovery requires the issue owner's CAPTCHA,
+explicit repository-owner approval, a working public stream, and no
+conflicting active exclusion.

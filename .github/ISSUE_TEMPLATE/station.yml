@@ -4,7 +4,7 @@ title: "[Station] "
 body:
   - type: markdown
     attributes:
-      value: "Only public, non-expiring HTTP(S) radio streams. Do not submit keys, credentials or subscription-only streams. The bot checks both sources before accepting."
+      value: "Only public, non-expiring HTTP(S) radio streams. Do not submit keys, credentials or subscription-only streams. The bot checks both sources before accepting. Only the issue author may answer the bot's text CAPTCHA in a new comment; three incorrect attempts close and lock the issue."
   - type: input
     id: name
     attributes:

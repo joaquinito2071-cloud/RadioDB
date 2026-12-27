@@ -1,23 +1,100 @@
-name: Reject and lock unsupported issues
+name: RadioDB CAPTCHA and user moderation
 on:
   issues:
     types: [opened, edited, reopened]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: '4-59/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/issue-triage.yml'
+      - '.github/ISSUE_TEMPLATE/**'
+      - 'radiodb/gate.py'
+      - 'radiodb/moderation.py'
 permissions:
-  contents: read
+  contents: write
   issues: write
+  actions: write
 jobs:
   triage:
+    if: github.event_name != 'issue_comment' || github.event.issue.pull_request == null
+    concurrency:
+      group: radiodb-gate
+      cancel-in-progress: false
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
-      - name: Validate issue form and lock rejections
+      - name: Restore encrypted moderation state
+        env:
+          RADIODB_DB_PASSWORD: ${{ secrets.RADIODB_DB_PASSWORD }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p .gate/state
+          if git ls-remote --exit-code origin refs/heads/moderation > .gate/remote; then
+            git fetch --depth=1 origin refs/heads/moderation
+            mkdir -p .gate/previous
+            git archive FETCH_HEAD | tar -xf - -C .gate/previous
+            cut -f1 .gate/remote > .gate/expected
+          else
+            rc=$?
+            test "$rc" = 2
+            : > .gate/expected
+          fi
+          python -m radiodb.gate restore .gate/previous .gate/state
+      - name: Check issue forms, author IDs and CAPTCHA comments
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python -m radiodb.triage
+        run: python -m radiodb.gate scan .gate/state .gate/actions.json
+      - name: Check whether encrypted state changed
+        id: changed
+        shell: bash
+        run: |
+          if ! test -s .gate/expected || jq -e '.changed' .gate/actions.json >/dev/null; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Encrypt moderation and user-block databases
+        if: steps.changed.outputs.publish == 'true'
+        env:
+          RADIODB_DB_PASSWORD: ${{ secrets.RADIODB_DB_PASSWORD }}
+        run: |
+          python -m radiodb.gate seal .gate/state .gate/out
+          python -m radiodb.parts check .gate/out
+      - name: Publish latest encrypted moderation branch
+        if: steps.changed.outputs.publish == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_INDEX_FILE="$PWD/.gate/index"
+          export GIT_AUTHOR_NAME='github-actions[bot]'
+          export GIT_AUTHOR_EMAIL='41898282+github-actions[bot]@users.noreply.github.com'
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME"
+          export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          expected="$(cat .gate/expected)"
+          export GIT_DIR="$(git rev-parse --absolute-git-dir)"
+          export GIT_WORK_TREE="$PWD/.gate/out"
+          cd "$GIT_WORK_TREE"
+          git add --force --all .
+          tree="$(git write-tree)"
+          commit="$(echo 'RadioDB: encrypted CAPTCHA and user restrictions' | git commit-tree "$tree")"
+          git push --force-with-lease="refs/heads/moderation:$expected" origin "$commit:refs/heads/moderation"
+      - name: Post challenges, acknowledge attempts and close rejected issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m radiodb.gate notify .gate/actions.json
+      - name: Remove local plaintext
+        if: always()
+        run: rm -rf .gate

@@ -135,12 +135,29 @@ def generate(blacklist_path, output_dir, repository):
         path = output_dir / f"issue-{issue_number(entry):06d}.md"
         # Immutable case history: edits/reopens and later alias discovery must
         # not silently rewrite an already published report.
-        if path.exists() or path.is_symlink():
-            continue
-        report = render_report(entry, repository)
-        with path.open("x", encoding="utf-8", newline="\n") as f:
-            f.write(report)
-        created += 1
+        if not path.exists() and not path.is_symlink():
+            report = render_report(entry, repository)
+            with path.open("x", encoding="utf-8", newline="\n") as f:
+                f.write(report)
+            created += 1
+        recovery = entry.get("recovery_issue_number")
+        if entry.get("restored_at") and type(recovery) is int and recovery > 0:
+            restored = output_dir / f"recovery-{recovery:06d}.md"
+            if not restored.exists() and not restored.is_symlink():
+                number = issue_number(entry)
+                report = (
+                    f"# Copyright / DMCA catalogue recovery — Issue #{recovery}\n\n"
+                    f"- Original removal: [#{number}](https://github.com/{repository}/issues/{number})\n"
+                    f"- Recovery request: [#{recovery}](https://github.com/{repository}/issues/{recovery})\n"
+                    f"- Restored: {utc_date(entry['restored_at'])}\n\n"
+                    "The verified recovery request received repository-owner approval and passed public stream validation. "
+                    "The specified exclusion is no longer active; other exclusions remain in force. "
+                    "The original administrative removal report is retained as historical evidence. "
+                    "This is not a legal determination or an instruction to bypass access controls.\n"
+                )
+                with restored.open("x", encoding="utf-8", newline="\n") as f:
+                    f.write(report)
+                created += 1
     print(f"Generated {created} new copyright removal report(s).")
     return created
 

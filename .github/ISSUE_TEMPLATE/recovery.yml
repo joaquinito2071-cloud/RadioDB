@@ -1,0 +1,48 @@
+name: Request recovery of a blacklisted radio
+description: Request restoration of an exact previously removed station.
+title: "[Recovery] "
+body:
+  - type: markdown
+    attributes:
+      value: "Only the issue author may answer the bot's text CAPTCHA in a new comment. Protected copyright/privacy removals, legacy cases and requests from other users require repository-owner approval. The stream must pass validation. Do not disclose private information or credentials."
+  - type: input
+    id: original
+    attributes:
+      label: Original removal issue
+      description: GitHub issue number of the removal case (e.g. 123).
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Station name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Stream URL
+      description: Exact public stream URL that was removed.
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      description: ISO country code or English country name.
+    validations:
+      required: true
+  - type: input
+    id: explanation
+    attributes:
+      label: Public explanation
+      description: Explain why this removal should be reversed.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I request restoration of this exact previously removed station and understand that protected removals need owner approval.
+          required: true

@@ -125,19 +125,94 @@ The Python reassembly command validates both the individual parts and the recons
 
 ## Station requests / bot-only
 
-Open [a station request](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=station.yml) if the radio is missing from both directories. Enter the official station name, an authorized public direct stream URL and country; add English categories, language and homepage if known. Do not post passwords or keys: issues are public. The next successful bot cycle replies and closes accepted or rejected requests. Rejected issues are closed as not planned and their conversations are automatically locked using GitHub’s resolved reason; accepted issues are closed normally without locking. Requests blocked by an unavailable source remain open. Invalid links are never added. Issues other than correctly formed station requests and removal requests are automatically rejected, closed and locked by the issue-triage workflow (including incomplete forms). Pull requests are automatically rejected, locked and closed by a separate trusted scheduled workflow every five minutes (UTC minute 2, 7, 12, etc.), with a manual Run workflow option and an initial push trigger. The workflow never checks out or executes contribution code, and does not request `pull_request_target` or repository secrets. It uses only the GitHub token's pull-request write permission and handles up to 100 open PRs per pass; failed operations are retried on later passes. GitHub may delay scheduled runs, so rejection is not necessarily immediate. Locks stop further comments from users without moderation permissions; maintainers can still unlock them. The bot posts its rejection comment before locking, then closes the PR without commenting again. A previously locked but open PR is temporarily unlocked only to publish a missing rejection comment and is relocked; the bot checks for its previous rejection comment to avoid duplicates on retries. The lock operation retries transient failures and marks the workflow failed if it cannot complete. No Actions policy exception for `pull_request_target` is needed. Only the maintainer configures the bot; do not manually edit the generated branch.
+Open [a station request](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=station.yml) if the radio is missing from both directories. Enter the official station name, an authorized public direct stream URL and country; add English categories, language and homepage if known. Do not post passwords or keys: issues are public. The next successful bot cycle replies and closes accepted or rejected requests. Rejected issues are closed as not planned and their conversations are automatically locked using GitHub’s resolved reason; accepted issues are closed normally without locking. Requests blocked by an unavailable source remain open. Invalid links are never added. Issues other than correctly formed station, removal and recovery requests are automatically rejected, closed and locked by the issue-triage workflow (including incomplete forms). Pull requests are automatically rejected, locked and closed by a separate trusted scheduled workflow every five minutes (UTC minute 2, 7, 12, etc.), with a manual Run workflow option and an initial push trigger. The workflow never checks out or executes contribution code, and does not request `pull_request_target` or repository secrets. It uses only the GitHub token's pull-request write permission and handles up to 100 open PRs per pass; failed operations are retried on later passes. GitHub may delay scheduled runs, so rejection is not necessarily immediate. Locks stop further comments from users without moderation permissions; maintainers can still unlock them. The bot posts its rejection comment before locking, then closes the PR without commenting again. A previously locked but open PR is temporarily unlocked only to publish a missing rejection comment and is relocked; the bot checks for its previous rejection comment to avoid duplicates on retries. The lock operation retries transient failures and marks the workflow failed if it cannot complete. No Actions policy exception for `pull_request_target` is needed. Only the maintainer configures the bot; do not manually edit the generated branch.
+
+## Issue-owner CAPTCHA and user restrictions
+
+All valid manual station, removal (including DMCA) and recovery requests
+must pass a text CAPTCHA before the data workflow can process them. The bot
+posts a randomized text challenge. Reply with a **new comment** in the exact
+format shown by the bot (`CAPTCHA <challenge-id> <answer>`). Only the immutable
+GitHub account ID of the issue author is accepted; a change to the issue title
+or body invalidates the previous verification and generates a new challenge.
+Three incorrect answers by the author close and lock that issue. Editing a
+comment does not earn another attempt. The text puzzle is a lightweight
+challenge, not a strong automated-bot detector or proof of legal entitlement.
+
+Other accounts must not submit CAPTCHA answers on someone else's issue.
+Every three explicit third-party CAPTCHA attempts (even correct answers)
+trigger a RadioDB bot restriction, including attempts across multiple issues.
+Replayed comments are not counted again. Subsequent sets of three attempts
+after an existing restriction expires escalate as follows:
+
+| Violation | Restriction |
+| --- | --- |
+| First | 24 hours |
+| Second | 7 days |
+| Third | 1 calendar month |
+| Fourth | 6 calendar months |
+| Fifth | 1 calendar year |
+| Sixth and later | Permanent |
+
+While restricted, the user's own requests are rejected and locked and their
+answers are ignored. Attempts during an existing restriction do not extend
+it. This is a **RadioDB bot ban**, not a GitHub-wide or personal-account
+block: the repository Actions token cannot block users from the owner's
+personal account. The bot never requests a personal access token. The
+restriction applies to the bot even if the GitHub username changes.
+Regular discussion comments without an explicit CAPTCHA command do not
+count as attempts.
+
+The [moderation workflow](.github/workflows/issue-triage.yml) handles opened,
+edited and reopened issues and new issue comments; a five-minute scheduled
+scan reconciles open issues and comments in case queued events are missed.
+The bot processes comments still visible when it scans them. It persists
+state before posting responses or closing issues. The data workflow accepts
+only an exact verified issue revision from that encrypted state and never
+executes contribution code. If verification state is unavailable, no issue
+request is accepted. Verified manual and recovery requests wait for the next
+full catalogue update.
+
+The bot-only `moderation` branch contains `captcha.tar.gz.enc` and
+`user-blocks.tar.gz.enc`, each encrypted using AES-256-GCM and scrypt with
+the existing `RADIODB_DB_PASSWORD` secret. These archives use the same
+100 MB numbered-part and SHA-256 manifest format as the internal databases.
+Only minimal issue/challenge state, immutable account IDs, counters and
+restriction durations are retained; no plaintext is committed. Do not edit
+or delete the moderation branch or change its encryption password without
+migration.
+
+### Recover a blacklisted radio
+
+Open the [recovery form](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=recovery.yml)
+using the original removal issue number, exact blocked URL, station, country
+and public reason. Complete your CAPTCHA and wait for the next full update.
+The bot verifies the stream and checks all other active exclusions. A
+non-copyright/non-safety removal can be recovered automatically by its original
+verified requester; copyright, privacy/safety, legacy or third-party cases
+require an explicit approval by the repository owner after verification:
+`APPROVE RECOVERY <challenge-id>` (the bot displays the exact command).
+CAPTCHA verification does not itself justify reversing a copyright claim.
+
+A successful recovery deactivates only that identified removal case; the
+encrypted audit record is retained and other active blacklist entries still
+apply. Previously removed manual stations are rechecked, and any newly
+created manual candidate must satisfy directory and stream checks. A failed
+or inaccessible stream is not restored. Copyright recovery reports appear in
+`dmca/recovery-000123.md` where 123 is the recovery issue number; the
+original removal report remains unchanged.
 
 ## Removal requests and blacklist
 
 Use the [removal / copyright concern form](https://github.com/joaquinito2071-cloud/RadioDB/issues/new?template=removal.yml) with the exact public stream URL, station name, country, scope, reason, brief public explanation and declaration. The accepted title prefixes are `[Removal]`, `[DMCA]` and `[Takedown]`; ordinary text-only issues are not accepted. The form supports copyright/DMCA concerns, broadcaster requests, privacy/safety and other legitimate reasons.
 
-A complete request is automatically treated as an **administrative catalogue delisting**, not a finding of infringement. The bot does not verify the claimant's legal entitlement. For a formal GitHub DMCA notice, use [GitHub's official process](https://docs.github.com/en/site-policy/content-removal-policies/guide-to-submitting-a-dmca-takedown-notice). Never publish private contact details or confidential evidence in a public issue; use an appropriate private channel instead.
+A CAPTCHA-verified complete request is treated as an **administrative catalogue delisting**, not a finding of infringement. The bot does not verify the claimant's legal entitlement. For a formal GitHub DMCA notice, use [GitHub's official process](https://docs.github.com/en/site-policy/content-removal-policies/guide-to-submitting-a-dmca-takedown-notice). Never publish private contact details or confidential evidence in a public issue; use an appropriate private channel instead.
 
 - One exact public URL per issue, no wildcard matching. The bot excludes the URL and its known successful redirects/playlist aliases from every export and source, removes matching internal station records, and prevents re-submission. A URL may be blocked even if it is absent or currently offline.
 - **Entire station** also excludes matching normalized name/country and known source IDs when the submitted exact URL, name and country match an existing record; otherwise only the exact URL and known aliases are excluded. This conservative identity match may not identify every renamed/unknown alternate stream.
-- A removal-specific GitHub Actions run is requested when a removal issue is opened, edited or reopened. It regenerates the catalogue using the last verified snapshot minus excluded entries, without re-probing unrelated streams. It shares the full update's concurrency group, so an active generation can delay a removal. The next scheduled full run also checks all pending forms.
-- The blacklist is durable, encrypted and restored before each update. Only structured issue and processing metadata, reason category, station identity and stream URLs/aliases are retained; the free-text claim and personal details are not copied. Reopening or editing an already processed removal issue will not change its recorded target.
-- Removal updates only the current RadioDB catalogue; it does not delete broadcaster-hosted streams, third-party copies, caches, downloaded copies or historical Git objects. For erroneous removals contact the maintainer; do not open a station request to bypass the blacklist.
+- A removal-specific GitHub Actions run is requested after the issue author's CAPTCHA has been verified. It regenerates the catalogue using the last verified snapshot minus excluded entries, without re-probing unrelated streams. It shares the full update's concurrency group, so an active generation can delay a removal. The next scheduled full run also checks CAPTCHA-verified pending forms.
+- The blacklist is durable, encrypted and restored before each update. Only structured issue and processing metadata, requester account ID, reason category, station identity, stream URLs/aliases and prior manual station metadata are retained; the free-text claim and personal details are not copied. Reopening or editing an already processed removal issue will not change its recorded target.
+- Removal updates only the current RadioDB catalogue; it does not delete broadcaster-hosted streams, third-party copies, caches, downloaded copies or historical Git objects. For erroneous removals use the recovery form below; do not open a station request to bypass the blacklist.
 
 ### Automatic copyright / DMCA reports
 
@@ -154,7 +229,7 @@ The encrypted bytes and public output are publicly downloadable. This is not a p
 ## Setup and schedule (maintainer only)
 
 1. In Repository Settings → Secrets and variables → Actions, create repository secret `RADIODB_DB_PASSWORD` with a unique random password of at least 20 characters. Do not send it in an issue or add it to Git.
-2. Enable Actions, allow the workflow to write contents/issues where repository policy requires it, and enable Issues. The workflow explicitly requests only these permissions. For effective bot-only operation, do not grant other users write access; enable appropriate rulesets on the code branch if desired (allow the bot to write the generated branch and add DMCA reports to main).
+2. Enable Actions, allow the workflow to write contents/issues where repository policy requires it, and enable Issues. The moderation workflow also requests Actions write access to dispatch verified removals; catalogue and release jobs keep their existing scoped permissions. For effective bot-only operation, do not grant other users write access; enable appropriate rulesets on the code branch if desired (allow the bot to write the data and moderation branches and add DMCA reports to main).
 3. Open [Actions → RadioDB update](https://github.com/joaquinito2071-cloud/RadioDB/actions/workflows/update.yml) and click **Run workflow** if the initial push-triggered job has not started.
 4. The cron schedule is `17 */2 * * *` (every two hours at minute 17, UTC). GitHub may delay runs and may disable dormant schedules. Concurrent updates are serialized; a run is bounded to 115 minutes. The generated data branch is replaced as a latest-only snapshot with a force-with-lease, never overwriting the code branch. No PR is accepted.
 

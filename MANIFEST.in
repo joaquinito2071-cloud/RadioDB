@@ -3,6 +3,7 @@ include requirements.txt
 recursive-include radiodb *.py countries.json
 prune .github
 prune .work
+prune .gate
 prune out
 prune dmca
 prune internal

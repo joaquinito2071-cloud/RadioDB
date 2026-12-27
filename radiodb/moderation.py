@@ -5,6 +5,8 @@ from .model import clean, normalized, country_code, record, urlkey
 from .net import ProbeError, safe_url, valid_publish_url
 
 STATION_PREFIX="[station]"
+RECOVERY_PREFIX="[recovery]"
+RECOVERY_CONFIRM="I request restoration of this exact previously removed station and understand that protected removals need owner approval."
 REMOVAL_PREFIXES=("[removal]","[dmca]","[takedown]")
 STATION_CONFIRM="This is a publicly accessible, authorized radio stream without credentials."
 REMOVAL_CONFIRM="I am the rights holder, authorized representative, or have a legitimate reason to request this removal."
@@ -28,6 +30,7 @@ def checked(values,phrase):
 def issue_kind(issue):
     title=issue.get("title","").casefold()
     if title.startswith(STATION_PREFIX): return "station"
+    if title.startswith(RECOVERY_PREFIX): return "recovery"
     if title.startswith(REMOVAL_PREFIXES): return "removal"
     return "unsupported"
 
@@ -66,14 +69,27 @@ def request_removal(issue):
     # Do not retain free-text explanations, claimants' details, or evidence.
     return {"issue_number":int(issue["number"]),"station_name":name,"country_code":cc,
             "url":urlkey(url),"reason":reason,"scope":scope,
-            "issue_created_at":issue.get("createdAt") or issue.get("created_at")}
+            "issue_created_at":issue.get("createdAt") or issue.get("created_at"),
+            "requester_id":issue.get("requester_id")}
+
+def request_recovery(issue):
+    f=sections(issue.get("body"))
+    name,url,cc=common(f)
+    original=single(f,"Original removal issue").lstrip("#")
+    if (not re.fullmatch(r"[1-9][0-9]{0,12}", original)
+            or not single(f,"Public explanation") or not checked(f,RECOVERY_CONFIRM)):
+        raise ProbeError("Complete the recovery form with the original removal issue number and declaration.")
+    return {"issue_number":int(issue["number"]), "original_issue":int(original),
+            "station_name":name, "country_code":cc, "url":urlkey(url),
+            "requester_id":issue.get("requester_id"), "approved":issue.get("recovery_approved") is True}
 
 def classify(issue):
     kind=issue_kind(issue)
     try:
         if kind=="station": return kind,request_station(issue),None
         if kind=="removal": return kind,request_removal(issue),None
-        return kind,None,"Rejected: RadioDB accepts only manual station requests and catalogue removal requests. Use the issue forms."
+        if kind=="recovery": return kind,request_recovery(issue),None
+        return kind,None,"Rejected: RadioDB accepts only manual station, catalogue removal and recovery requests. Use the issue forms."
     except (ProbeError,ValueError) as e:
         return kind,None,"Rejected: "+str(e)
 
@@ -98,10 +114,11 @@ class Blacklist:
     def refresh(self):
         self.urls=set(); self.identities=set(); self.ids=set(); self.issues=set()
         for e in self.entries:
+            self.issues.add(e["issue_number"])
+            if e.get("restored_at"): continue
             self.urls.update([e["url"],*e.get("aliases",[])])
             if e.get("station_identity"): self.identities.add(tuple(e["station_identity"]))
             self.ids.update(tuple(x) for x in e.get("source_ids",[]))
-            self.issues.add(e["issue_number"])
 
     def has_url(self,url):
         return urlkey(url) in self.urls
@@ -117,6 +134,7 @@ class Blacklist:
         # only that station's alternate endpoint spellings, not unrelated URLs.
         index={}
         for i,e in enumerate(self.entries):
+            if e.get("restored_at"): continue
             for url in {e["url"],*e.get("aliases",[])}:
                 index.setdefault(url,set()).add(i)
         for st in rows:
@@ -147,6 +165,7 @@ class Blacklist:
             note="The exact URL and known redirects/aliases are excluded."
         e["aliases"]=sorted(set().union(*(station_urls(s) for s in targets))-{e["url"]})
         e["matched_candidates"]=len(targets)
+        e["restorable_manual"]=[dict(st) for st in targets if st.get("source")=="Manual"]
         self.entries.append(e); self.refresh()
         return "Accepted: the catalogue removal has been recorded. "+note+" This is an administrative delisting, not a legal determination."
 
