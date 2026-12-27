@@ -1,0 +1,10 @@
+{
+  "format": "tar.gz+RadioDB v1 AES-256-GCM/scrypt",
+  "parts": [
+    {
+      "file": "captcha.tar.gz.enc",
+      "bytes": 482,
+      "sha256": "6646cb93d633fdec2350eccfae736e78d1133e4e122b9d5c37d02c71108bc8c0"
+    }
+  ]
+}
