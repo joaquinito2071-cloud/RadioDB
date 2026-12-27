@@ -9,7 +9,7 @@ An automated, bot-only directory of public internet radio stations. RadioDB publ
 The [Python release workflow](.github/workflows/python-release.yml) runs only
 when files under `radiodb/` ending in `.py` change in a push to `main`.
 It runs the offline tests, builds Python packages and native console programs
-for each supported operating system, tests the resulting packages, then
+for Windows and Linux only, tests the resulting packages, then
 publishes the full set to [GitHub Releases](https://github.com/joaquinito2071-cloud/RadioDB/releases).
 No packages are published to PyPI. Each build receives a unique PEP 440 version
 `0.1.<workflow run number>` and a matching Git tag. A retry of the same run
@@ -26,22 +26,21 @@ changes do not trigger a Python release.
 | Arch Linux | `.pkg.tar.zst` | x64, ARM64 |
 | Linux portable (glibc 2.35+) | `.tar.gz` | x64, ARM64 |
 | Alpine Linux 3.23 | `.apk` | noarch |
-| macOS | `.pkg`, portable `.tar.gz` | Intel x64, Apple Silicon ARM64 |
 
-The Windows, glibc Linux and macOS executables bundle Python and its dependencies
-with PyInstaller and run on their own target platform. On Intel macOS, cryptography is
-built with statically linked OpenSSL; the workflow inspects its Mach-O dependencies
-and checks that the installed executable can perform a real encrypted archive
-round-trip (AES-GCM and scrypt), as well as export and TLS initialization. Alpine's APK is a real
+The Windows and glibc Linux executables bundle Python and its dependencies
+with PyInstaller and run on their own target platform. The installed executables
+must pass a real encrypted archive round-trip (AES-GCM and scrypt), export and
+TLS initialization before release. Alpine's APK is a real
 Alpine Linux console package, not an Android application. It contains the
 Python modules and country data, and installs the native Alpine Python
 dependencies using the system package manager. Native binaries support Linux
 systems with glibc 2.35 or newer (for example Debian 12, Ubuntu 22.04 and Fedora
 versions with a suitable glibc); Alpine uses musl. The packages are unsigned
-(no code signing or Apple notarization credentials are configured). Verify the
+(no code signing credentials are configured). Verify the
 `SHA256SUMS` file from the release before installation; platform security
-policies can block unsigned packages. All packages are checked to be at most
-100 MB. GitHub Releases contain source code and tools only, never generated
+policies can block unsigned packages. The release manifest requires exactly 13 distribution files (Windows, Linux
+and Python) plus SHA256SUMS and rejects any unexpected asset. All packages are
+checked to be at most 100 MB. GitHub Releases contain source code and tools only, never generated
 catalogues, encrypted blacklist snapshots or passwords.
 
 ### Using the command-line tools
@@ -55,8 +54,7 @@ For Linux: install the DEB with `sudo apt install ./file.deb`, the RPM
 with your distribution's package manager, or the Arch package with
 `sudo pacman -U ./file.pkg.tar.zst`. On Alpine 3.23, a verified unsigned
 local APK can be installed with `apk add --allow-untrusted ./file.apk`
-as root (this exception does not disable verification globally). On macOS,
-use the appropriate PKG or extract the portable archive. For a manually
+as root (this exception does not disable verification globally). For a manually
 extracted portable executable, use its full path or add it to PATH.
 
 ```bash

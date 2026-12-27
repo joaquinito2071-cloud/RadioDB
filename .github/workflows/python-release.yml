@@ -109,8 +109,6 @@ jobs:
           - {runner: windows-2022, platform: windows, arch: x64}
           - {runner: ubuntu-22.04, platform: linux, arch: x64}
           - {runner: ubuntu-22.04-arm, platform: linux, arch: arm64}
-          - {runner: macos-15-intel, platform: macos, arch: x64}
-          - {runner: macos-15, platform: macos, arch: arm64}
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 35
     env:
@@ -129,36 +127,8 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/release_version.py "$VERSION"
-          if [[ "$PLATFORM" == macos && "$ARCH" == x64 ]]; then
-            # cryptography 50 stopped distributing macOS Intel wheels. A
-            # dynamic source build can link Homebrew's OpenSSL while the
-            # frozen Python runtime bundles an older libssl.3.dylib.
-            # Build the extension statically, as official wheels do.
-            if ! brew list --versions openssl@3 >/dev/null 2>&1; then
-              brew install openssl@3
-            fi
-            export OPENSSL_DIR="$(brew --prefix openssl@3)"
-            export OPENSSL_STATIC=1
-            test -s "$OPENSSL_DIR/lib/libssl.a"
-            test -s "$OPENSSL_DIR/lib/libcrypto.a"
-            python -m pip install --no-cache-dir --force-reinstall --no-binary=cryptography \
-              -r requirements.txt "pyinstaller>=6.12,<7"
-          else
-            # Do not silently use a dynamically linked source build on the
-            # platforms for which cryptography publishes binary wheels.
-            python -m pip install --only-binary=cryptography -r requirements.txt "pyinstaller>=6.12,<7"
-          fi
-          if [[ "$PLATFORM" == macos ]]; then
-            rust_module="$(python -c 'from cryptography.hazmat.bindings import _rust; print(_rust.__file__)')"
-            # Inspect the actual installed Mach-O before bundling. Reject a
-            # shared OpenSSL dependency rather than merely hiding its import.
-            otool -L "$rust_module" > "$RUNNER_TEMP/radiodb-crypto-libraries.txt"
-            cat "$RUNNER_TEMP/radiodb-crypto-libraries.txt"
-            if grep -Eq 'lib(ssl|crypto)(\.[^[:space:]/]+)?\.dylib' "$RUNNER_TEMP/radiodb-crypto-libraries.txt"; then
-              echo "::error::cryptography is dynamically linked to OpenSSL on macOS"
-              exit 1
-            fi
-          fi
+          # Windows and glibc Linux have official cryptography binary wheels.
+          python -m pip install --only-binary=cryptography -r requirements.txt "pyinstaller>=6.12,<7"
           python -m PyInstaller --noconfirm --clean --onefile --console \
             --name radiodb --distpath native-bin --paths . \
             --collect-data radiodb --collect-submodules radiodb radiodb/__main__.py
@@ -204,21 +174,6 @@ jobs:
           build/rpm-check/usr/bin/radiodb self-test
           tar --zstd -xf "release-files/radiodb-$VERSION-linux-$ARCH.pkg.tar.zst" -C build/arch-check
           build/arch-check/usr/bin/radiodb self-test
-      - name: Package macOS PKG installer and portable TAR.GZ
-        if: matrix.platform == 'macos'
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p build/macos-root/usr/local/bin
-          cp native-bin/radiodb build/macos-root/usr/local/bin/radiodb
-          chmod 755 build/macos-root/usr/local/bin/radiodb
-          pkg="release-files/radiodb-$VERSION-macos-$ARCH.pkg"
-          pkgbuild --root build/macos-root --identifier io.github.joaquinito2071cloud.radiodb \
-            --version "$VERSION" --install-location / "$pkg"
-          pkgutil --expand "$pkg" build/pkg-check
-          sudo installer -pkg "$pkg" -target /
-          /usr/local/bin/radiodb self-test
-          tar -czf "release-files/radiodb-$VERSION-macos-$ARCH.tar.gz" -C native-bin radiodb
       - name: Check release file sizes
         run: python -m radiodb.parts check release-files
       - uses: actions/upload-artifact@v4
@@ -272,6 +227,12 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
           pattern: release-*
@@ -283,24 +244,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test -f "dist/radiodb-$VERSION-py3-none-any.whl"
-          test -f "dist/radiodb-$VERSION.tar.gz"
-          for ext in exe zip; do
-            test -f "dist/radiodb-$VERSION-windows-x64.$ext"
-          done
-          for arch in x64 arm64; do
-            for ext in deb rpm pkg.tar.zst tar.gz; do
-              test -f "dist/radiodb-$VERSION-linux-$arch.$ext"
-            done
-            for ext in pkg tar.gz; do
-              test -f "dist/radiodb-$VERSION-macos-$arch.$ext"
-            done
-          done
-          test -f "dist/radiodb-$VERSION-alpine-noarch.apk"
-          # Include exactly the 17 expected distributions; do not accidentally
-          # upload intermediate build files, credentials, or database snapshots.
-          test "$(find dist -maxdepth 1 -type f | wc -l)" = 17
-          (cd dist && sha256sum * > SHA256SUMS)
+          python -m radiodb.release_assets dist "$VERSION"
       - name: Create GitHub Release for this Python version
         env:
           GH_TOKEN: ${{ github.token }}
@@ -337,14 +281,13 @@ jobs:
                   gh release upload "$tag" "$file" --repo "$GITHUB_REPOSITORY"
                 fi
               done
-              rm -f dist/SHA256SUMS
-              (cd dist && sha256sum * > SHA256SUMS)
+              python -m radiodb.release_assets dist "$VERSION"
               gh release upload "$tag" dist/SHA256SUMS --repo "$GITHUB_REPOSITORY"
             fi
           else
             gh release create "$tag" --repo "$GITHUB_REPOSITORY" --draft --verify-tag \
               --title "RadioDB $VERSION" \
-              --notes "Automated Python and native distributions for commit $GITHUB_SHA. Command-line tools for Windows, Linux (including Alpine) and macOS. Packages are unsigned; verify SHA256SUMS. No radio database snapshots or credentials are included."
+              --notes "Automated Python and native distributions for commit $GITHUB_SHA. Command-line tools for Windows and Linux (including Alpine). Packages are unsigned; verify SHA256SUMS. No radio database snapshots or credentials are included."
             # Upload checksums last, so a partially uploaded draft can be retried.
             for file in "${files[@]}"; do
               if [[ "$(basename "$file")" != SHA256SUMS ]]; then
