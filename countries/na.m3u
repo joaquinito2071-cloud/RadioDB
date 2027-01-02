@@ -1,0 +1,61 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="afrika-boom" tvg-logo="http://cdn-profiles.tunein.com/s296367/images/logoq.png?t=152484" group-title="Namibia" tvg-country="NA",afrika-boom
+http://stream.radio.co/se53fee01d/listen
+#EXTINF:-1 tvg-name="Afrika-Boom" tvg-logo="" group-title="Namibia" tvg-country="NA",Afrika-Boom
+https://stream.radio.co/se53fee01d/listen
+#EXTINF:-1 tvg-name="Desert FM" tvg-logo="" group-title="Namibia" tvg-country="NA",Desert FM
+http://s2.stationplaylist.com:7154/listen.aac
+#EXTINF:-1 tvg-name="Desert FM 95.3" tvg-logo="http://cdn-profiles.tunein.com/s339550/images/logoq.jpg?t=1" group-title="Namibia" tvg-country="NA",Desert FM 95.3
+https://cast6.asurahosting.com/proxy/thenamib/stream
+#EXTINF:-1 tvg-name="Desert Radio" tvg-logo="" group-title="Namibia" tvg-country="NA",Desert Radio
+https://cast6.asurahosting.com/proxy/thenamib/fm.acc
+#EXTINF:-1 tvg-name="EFM Radio" tvg-logo="" group-title="Namibia" tvg-country="NA",EFM Radio
+http://s2.stationplaylist.com:7026/listen.aac
+#EXTINF:-1 tvg-name="Energy100 FM" tvg-logo="https://energy100fm.com/wp-content/uploads/2022/09/Energy100fm_logo-removebg-preview-768x225.png" group-title="Namibia" tvg-country="NA",Energy100 FM
+https://s2.stationplaylist.com:7094/listen.aac
+#EXTINF:-1 tvg-name="Fresh FM" tvg-logo="" group-title="Namibia" tvg-country="NA",Fresh FM
+https://edge.iono.fm/xice/192_medium.aac
+#EXTINF:-1 tvg-name="Hitradio Namibia" tvg-logo="https://hitradio.com.na/favicon.ico" group-title="Namibia" tvg-country="NA",Hitradio Namibia
+https://s37.derstream.net/hitradio-namibia.mp3
+#EXTINF:-1 tvg-name="Kanaal 7" tvg-logo="https://k7.com.na/favicon.ico" group-title="Namibia" tvg-country="NA",Kanaal 7
+https://zas3.ndx.co.za:8040/stream
+#EXTINF:-1 tvg-name="Kanaal 7" tvg-logo="https://www.k7.com.na/wp-content/uploads/2023/06/K7-Logo.webp" group-title="Namibia" tvg-country="NA",Kanaal 7
+https://zas3.ndx.co.za:8040/stream?1702480638726
+#EXTINF:-1 tvg-name="Kosmos 94.1" tvg-logo="https://kosmos.com.na/favicon.ico" group-title="Namibia" tvg-country="NA",Kosmos 94.1
+https://edge.iono.fm/xice/88_high.mp3
+#EXTINF:-1 tvg-name="Mypinkbumper" tvg-logo="https://assets.laut.fm/d6e6574cf1d044e5b12645e511405f29?t=_120x120" group-title="Namibia" tvg-country="NA",Mypinkbumper
+https://mypinkbumper.stream.laut.fm/mypinkbumper
+#EXTINF:-1 tvg-name="NAM RADIO" tvg-logo="http://cdn-radiotime-logos.tunein.com/s275116q.png" group-title="Namibia" tvg-country="NA",NAM RADIO
+https://music-station.live/radio/8000/radio.mp3?1598196363
+#EXTINF:-1 tvg-name="NAM RADIO" tvg-logo="http://cdn-radiotime-logos.tunein.com/s275116q.png" group-title="Namibia" tvg-country="NA",NAM RADIO
+https://music-station.live/radio/8010/radio.mp3?1598196739
+#EXTINF:-1 tvg-name="Nam Radio Local" tvg-logo="https://music-station.live/static/uploads/browser_icon/120.1628258158.png" group-title="Namibia" tvg-country="NA",Nam Radio Local
+https://music-station.live/radio/8010/radio.mp3
+#EXTINF:-1 tvg-name="Nam-Radio" tvg-logo="https://ui-avatars.com/api/?name=Nam-Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Namibia" tvg-country="NA",Nam-Radio
+https://music-station.live/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Nova 103.5" tvg-logo="https://nova.com.na/wp-content/uploads/2020/06/Nova-favicon.png" group-title="Namibia" tvg-country="NA",Nova 103.5
+https://edge.iono.fm/xice/185_medium.aac
+#EXTINF:-1 tvg-name="Omulunga Radio" tvg-logo="https://omulunga.com.na/wp-content/uploads/2022/09/Omulunga-header-logo-green.png" group-title="Namibia" tvg-country="NA",Omulunga Radio
+https://edge.iono.fm/xice/193_high.aac
+#EXTINF:-1 tvg-name="Padlangs Huistoe XM" tvg-logo="https://ui-avatars.com/api/?name=Padlangs+Huistoe+XM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Namibia" tvg-country="NA",Padlangs Huistoe XM
+https://s22.myradiostream.com/16060/listen.mp3
+#EXTINF:-1 tvg-name="Radio Eendrag" tvg-logo="https://ui-avatars.com/api/?name=Radio+Eendrag&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Namibia" tvg-country="NA",Radio Eendrag
+https://fm.radioeendrag.com/8016/stream.mp3
+#EXTINF:-1 tvg-name="Radiowave FM" tvg-logo="" group-title="Namibia" tvg-country="NA",Radiowave FM
+https://edge.iono.fm/xice/194_medium.aac
+#EXTINF:-1 tvg-name="RadioWaveFM" tvg-logo="https://www.radiowave.com.na/favicon.ico" group-title="Namibia" tvg-country="NA",RadioWaveFM
+https://edge.iono.fm/xhls/194_high.m3u8
+#EXTINF:-1 tvg-name="Rhythm Radio" tvg-logo="https://ui-avatars.com/api/?name=Rhythm+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Namibia" tvg-country="NA",Rhythm Radio
+https://stream.zeno.fm/8vmmwpq8ny8uv
+#EXTINF:-1 tvg-name="Urban Cafe Radio 106.6" tvg-logo="" group-title="Namibia" tvg-country="NA",Urban Cafe Radio 106.6
+https://eu1.fastcast4u.com/proxy/urbancaferadio?mp=/1
+#EXTINF:-1 tvg-name="West Coast FM" tvg-logo="http://cdn-profiles.tunein.com/s256486/images/logoq.png?t=155906" group-title="Namibia" tvg-country="NA",West Coast FM
+http://s4.myradiostream.com:7648/
+#EXTINF:-1 tvg-name="West Coast FM" tvg-logo="http://cdn-profiles.tunein.com/s256486/images/logoq.png?t=155906" group-title="Namibia" tvg-country="NA",West Coast FM
+https://s4.myradiostream.com:7648/
+#EXTINF:-1 tvg-name="West Coast Gold" tvg-logo="https://ui-avatars.com/api/?name=West+Coast+Gold&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Namibia" tvg-country="NA",West Coast Gold
+https://stream.zeno.fm/naa184nyk18uv
+#EXTINF:-1 tvg-name="WHFF 2 Low Tempo Streaming" tvg-logo="http://cdn-profiles.tunein.com/s360228/images/logoq.png?t=1" group-title="Namibia" tvg-country="NA",WHFF 2 Low Tempo Streaming
+https://streamtunein.whff.radio/8088/stream
+#EXTINF:-1 tvg-name="Xion" tvg-logo="https://assets.laut.fm/695b87da1866f823c9a0c771cf7c9dd6?t=_120x120" group-title="Namibia" tvg-country="NA",Xion
+https://xion.stream.laut.fm/xion

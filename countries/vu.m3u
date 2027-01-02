@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BUZZ FM 96.3" tvg-logo="" group-title="Vanuatu" tvg-country="VU",BUZZ FM 96.3
+https://streamer.dailypost.vu/live
+#EXTINF:-1 tvg-name="Femme Pawa FM" tvg-logo="https://vbtc.vu/wp-content/uploads/2025/01/femme-fm-FINAL-Logo_Trans.png" group-title="Vanuatu" tvg-country="VU",Femme Pawa FM
+https://radio.vbtc.vu/femmefm
+#EXTINF:-1 tvg-name="Paradise 98FM" tvg-logo="https://vbtc.vu/wp-content/uploads/2025/01/Paradise-FM-Logo.png" group-title="Vanuatu" tvg-country="VU",Paradise 98FM
+https://radio.vbtc.vu/paradisefm

@@ -1,0 +1,965 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="103.9 rock" tvg-logo="" group-title="Hungary" tvg-country="HU",103.9 rock
+https://icast.connectmedia.hu/5301/live.mp3
+#EXTINF:-1 tvg-name="95.8 Sláger FM 103.9 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s25966/images/logoq.jpg?t=157132" group-title="Hungary" tvg-country="HU",95.8 Sláger FM 103.9 (Adult Hits)
+http://92.61.114.159:7812/slagerfm128.mp3
+#EXTINF:-1 tvg-name="95.8 Sláger FM 103.9 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s25966/images/logoq.jpg?t=157132" group-title="Hungary" tvg-country="HU",95.8 Sláger FM 103.9 (Adult Hits)
+http://92.61.114.159:7812/slagerfm64.mp3
+#EXTINF:-1 tvg-name="99,4 SunshineFM" tvg-logo="" group-title="Hungary" tvg-country="HU",99,4 SunshineFM
+http://195.56.193.129:8100/sunshine
+#EXTINF:-1 tvg-name="AdventNet rádió" tvg-logo="https://radio.adventnet.hu/wp-content/uploads/2013/05/copy-adnradio_logo_s.png" group-title="Hungary" tvg-country="HU",AdventNet rádió
+https://radio.adventnet.hu:8443/stream
+#EXTINF:-1 tvg-name="Aktív Rádió" tvg-logo="http://cdn-radiotime-logos.tunein.com/s15872q.png" group-title="Hungary" tvg-country="HU",Aktív Rádió
+http://aktivradio.hu:8000/aktiv.mp3
+#EXTINF:-1 tvg-name="Alfa Radio.CH1 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s337395/images/logoq.png?t=8" group-title="Hungary" tvg-country="HU",Alfa Radio.CH1 (Music)
+https://a10.asurahosting.com:7430/radio.mp3
+#EXTINF:-1 tvg-name="All-Star Radio 70's" tvg-logo="" group-title="Hungary" tvg-country="HU",All-Star Radio 70's
+https://a2.asurahosting.com:7620/radio.mp3
+#EXTINF:-1 tvg-name="Alpha Rádió" tvg-logo="http://cdn-profiles.tunein.com/s257441/images/logoq.png?t=153787" group-title="Hungary" tvg-country="HU",Alpha Rádió
+https://radioe.net:8443/alpha_high
+#EXTINF:-1 tvg-name="AnikoFmClub" tvg-logo="" group-title="Hungary" tvg-country="HU",AnikoFmClub
+https://radio.bekescomputer.hu/anikoradioja
+#EXTINF:-1 tvg-name="Argentine Tango Radio" tvg-logo="https://www.radio.net/300/argentinetango.png" group-title="Hungary" tvg-country="HU",Argentine Tango Radio
+https://ais-edge94-nyc04.cdnstream.com/2202_128.mp3
+#EXTINF:-1 tvg-name="Argentine Tango Radio (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s258413q.png" group-title="Hungary" tvg-country="HU",Argentine Tango Radio (World Music)
+https://ais-sa2.cdnstream1.com/2202_128.mp3
+#EXTINF:-1 tvg-name="Bajai" tvg-logo="" group-title="Hungary" tvg-country="HU",Bajai
+https://s03.diazol.hu:7002/live.mp3
+#EXTINF:-1 tvg-name="Balatonfüred Rádió" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/balatonfured-radio.png" group-title="Hungary" tvg-country="HU",Balatonfüred Rádió
+https://stream.balatonfuredradio.hu:8040/stream
+#EXTINF:-1 tvg-name="Balatonica" tvg-logo="https://www.balatonica.hu/img/logo_color.png" group-title="Hungary" tvg-country="HU",Balatonica
+http://balatonica.hu:8000/stream_low
+#EXTINF:-1 tvg-name="BALATONICA RADIO" tvg-logo="http://www.balatonica.hu/favicon.ico" group-title="Hungary" tvg-country="HU",BALATONICA RADIO
+http://balatonica.hu:8000/stream_high
+#EXTINF:-1 tvg-name="Balatonline Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Balatonline Radio
+https://listen.radioking.com/radio/794736/stream/863081
+#EXTINF:-1 tvg-name="Bartók Rádió" tvg-logo="http://cdn-profiles.tunein.com/s6676/images/logoq.png?t=157234" group-title="Hungary" tvg-country="HU",Bartók Rádió
+http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3
+#EXTINF:-1 tvg-name="Base FM" tvg-logo="https://basefm.hu/wp-content/themes/basefm/assets/dist/img/favicon/apple-icon-120x120.png" group-title="Hungary" tvg-country="HU",Base FM
+https://icast.connectmedia.hu/5401/live.mp3
+#EXTINF:-1 tvg-name="Bati Rádió (80's)" tvg-logo="http://cdn-profiles.tunein.com/s359979/images/logoq.png?t=2" group-title="Hungary" tvg-country="HU",Bati Rádió (80's)
+https://batiradiopop.asuscomm.com:9443
+#EXTINF:-1 tvg-name="BDPST ROCK" tvg-logo="" group-title="Hungary" tvg-country="HU",BDPST ROCK
+https://bdpstrock.hu/live_HiFi.mp3
+#EXTINF:-1 tvg-name="BDPST ROCK (Classic Rock)" tvg-logo="http://cdn-profiles.tunein.com/s356431/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",BDPST ROCK (Classic Rock)
+https://s2.audiostream.hu/bdpstrock_192k
+#EXTINF:-1 tvg-name="BDPST ROCK (Classic Rock)" tvg-logo="http://cdn-profiles.tunein.com/s356431/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",BDPST ROCK (Classic Rock)
+https://s2.audiostream.hu/bdpstrock_320k
+#EXTINF:-1 tvg-name="BDPST ROCK (Classic Rock)" tvg-logo="http://cdn-profiles.tunein.com/s356431/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",BDPST ROCK (Classic Rock)
+https://s2.audiostream.hu/bdpstrock_96k
+#EXTINF:-1 tvg-name="BDPST ROCK - 192 kbit/s" tvg-logo="https://bdpstrock.hu/favicon.ico" group-title="Hungary" tvg-country="HU",BDPST ROCK - 192 kbit/s
+https://bdpstrock.hu/live.mp3
+#EXTINF:-1 tvg-name="BDPST ROCK - 320 kbit/s" tvg-logo="https://bdpstrock.hu/favicon.ico" group-title="Hungary" tvg-country="HU",BDPST ROCK - 320 kbit/s
+https://bdpstrock.hu/live_320.mp3
+#EXTINF:-1 tvg-name="BDPST ROCK - 96 kbit/s;" tvg-logo="https://bdpstrock.hu/favicon.ico" group-title="Hungary" tvg-country="HU",BDPST ROCK - 96 kbit/s;
+https://bdpstrock.hu/live_128.mp3
+#EXTINF:-1 tvg-name="BDPST ROCK Rádió (Hi-Fi / Lossless / FLAC)" tvg-logo="" group-title="Hungary" tvg-country="HU",BDPST ROCK Rádió (Hi-Fi / Lossless / FLAC)
+http://s2.audiostream.hu:8091/bdpstrock_FLAC
+#EXTINF:-1 tvg-name="Best FM - Budapest" tvg-logo="https://bestfmbudapest.hu/wp-content/themes/bestfm/assets/dist/img/favicon/apple-icon-120x120.png" group-title="Hungary" tvg-country="HU",Best FM - Budapest
+https://icast.connectmedia.hu/5101/live.mp3/;
+#EXTINF:-1 tvg-name="Best FM - Eger" tvg-logo="https://www.facebook.com/favicon.ico" group-title="Hungary" tvg-country="HU",Best FM - Eger
+http://icast.connectmedia.hu/5116/live.mp3/;
+#EXTINF:-1 tvg-name="Best FM - Eger" tvg-logo="http://cdn-profiles.tunein.com/s161216/images/logoq.png" group-title="Hungary" tvg-country="HU",Best FM - Eger
+https://icast.connectmedia.hu/5116/live.mp3
+#EXTINF:-1 tvg-name="Best FM - Nyíregyháza" tvg-logo="" group-title="Hungary" tvg-country="HU",Best FM - Nyíregyháza
+https://icast.connectmedia.hu/5115/live.mp3
+#EXTINF:-1 tvg-name="Best FM - Pécs" tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/pecs-fm/play_250_250.jpg" group-title="Hungary" tvg-country="HU",Best FM - Pécs
+https://icast.connectmedia.hu/5128/live.mp3
+#EXTINF:-1 tvg-name="Best FM - Szolnok" tvg-logo="https://www.facebook.com/favicon.ico" group-title="Hungary" tvg-country="HU",Best FM - Szolnok
+http://icast.connectmedia.hu/5112/live.mp3/;
+#EXTINF:-1 tvg-name="Best FM - Székesfehérvár" tvg-logo="https://www.facebook.com/favicon.ico" group-title="Hungary" tvg-country="HU",Best FM - Székesfehérvár
+http://icast.connectmedia.hu/5113/live.mp3
+#EXTINF:-1 tvg-name="Best FM - Zalaegerszeg" tvg-logo="https://www.facebook.com/favicon.ico" group-title="Hungary" tvg-country="HU",Best FM - Zalaegerszeg
+http://icast.connectmedia.hu/5111/live.mp3/;
+#EXTINF:-1 tvg-name="Best FM Budapest 89.5 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s158467/images/logoq.png?t=161759" group-title="Hungary" tvg-country="HU",Best FM Budapest 89.5 (Adult Hits)
+https://icast.connectmedia.hu/5101/live.mp3
+#EXTINF:-1 tvg-name="Best FM Budapest 89.5 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s158467/images/logoq.png?t=161759" group-title="Hungary" tvg-country="HU",Best FM Budapest 89.5 (Adult Hits)
+https://icast.connectmedia.hu/5102/live.mp3
+#EXTINF:-1 tvg-name="Best FM Debrecen-Debrecen kedvenc rádiója!" tvg-logo="http://cdn-radiotime-logos.tunein.com/s8707q.png" group-title="Hungary" tvg-country="HU",Best FM Debrecen-Debrecen kedvenc rádiója!
+http://stream.webthings.hu:8000/fm95-x-128.mp3
+#EXTINF:-1 tvg-name="Best FM Székesfehérvár" tvg-logo="" group-title="Hungary" tvg-country="HU",Best FM Székesfehérvár
+https://icast.connectmedia.hu/5113/live.mp3
+#EXTINF:-1 tvg-name="Bias Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Bias Radio
+https://admin.biasradio.com/listen/bias_radio/live
+#EXTINF:-1 tvg-name="Bithang Yoo Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Bithang Yoo Radio
+https://s03.diazol.hu:35162/mobil
+#EXTINF:-1 tvg-name="Bithang Yoo Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Bithang Yoo Rádió
+http://stream.diazol.hu:35160/live.mp3
+#EXTINF:-1 tvg-name="BORSEC 80s" tvg-logo="" group-title="Hungary" tvg-country="HU",BORSEC 80s
+https://stream.zeno.fm/rka4usqnv4zuv
+#EXTINF:-1 tvg-name="Budaors Radio 104.8 (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106793q.png" group-title="Hungary" tvg-country="HU",Budaors Radio 104.8 (World Music)
+http://stream.42netmedia.com:8000/budaorsradio
+#EXTINF:-1 tvg-name="Buddha FM" tvg-logo="https://www.buddhafm.hu/wp-content/uploads/2021/07/cropped-android-chrome-512x512-1-180x180.png" group-title="Hungary" tvg-country="HU",Buddha FM
+http://libretime.buddhafm.hu:4000/buddhafm
+#EXTINF:-1 tvg-name="Callisto" tvg-logo="http://cdn-radiotime-logos.tunein.com/s80528q.png" group-title="Hungary" tvg-country="HU",Callisto
+http://188.165.11.30:4500/live.mp3
+#EXTINF:-1 tvg-name="Callisto Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Callisto Radio
+http://adas.poptarisznya.hu:4500/live.mp3
+#EXTINF:-1 tvg-name="Campus Rádió FM90" tvg-logo="" group-title="Hungary" tvg-country="HU",Campus Rádió FM90
+https://stream.fm90.hu:8000/;
+#EXTINF:-1 tvg-name="Campus Rádió FM90" tvg-logo="https://demedia.hu//assets/img/favicon.webp" group-title="Hungary" tvg-country="HU",Campus Rádió FM90
+https://stream.fm90.hu:8000/stream/1/
+#EXTINF:-1 tvg-name="Cegléd Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Cegléd Rádió
+http://stream.cegledradio.hu:4387/mp3
+#EXTINF:-1 tvg-name="Chaos FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Chaos FM
+http://chaosfm.hu:8000/chaosfm
+#EXTINF:-1 tvg-name="Chiqui Radio" tvg-logo="https://i.ibb.co/vsgsYL0/83bff39a-7521-4c9f-b9ad-ba9104d110e4.jpg" group-title="Hungary" tvg-country="HU",Chiqui Radio
+https://stream.zeno.fm/gvz27wezgghtv
+#EXTINF:-1 tvg-name="Christmas FM Hungary" tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/christmas-fm/play_250_250.jpg" group-title="Hungary" tvg-country="HU",Christmas FM Hungary
+https://stream1.christmasfm.hu/live.mp3
+#EXTINF:-1 tvg-name="City Radio Satu Mare" tvg-logo="" group-title="Hungary" tvg-country="HU",City Radio Satu Mare
+http://live.city-radio.ro:8800/
+#EXTINF:-1 tvg-name="Civil Radio" tvg-logo="https://kronika.civilradio.hu/wp-content/uploads/2020/05/fejlec01.jpg" group-title="Hungary" tvg-country="HU",Civil Radio
+http://civilradio.hu:8000/listen.mp3
+#EXTINF:-1 tvg-name="Civil Radio 98.0 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s24859/images/logoq.jpg?t=164311" group-title="Hungary" tvg-country="HU",Civil Radio 98.0 (Rock)
+http://civilradio.hu:8000/
+#EXTINF:-1 tvg-name="Civil Radio 98.0 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s24859/images/logoq.jpg?t=164311" group-title="Hungary" tvg-country="HU",Civil Radio 98.0 (Rock)
+http://www.civilradio.hu:8000/
+#EXTINF:-1 tvg-name="Civil Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Civil Rádió
+http://civilradio.hu:8000/;stream
+#EXTINF:-1 tvg-name="club dance 2" tvg-logo="" group-title="Hungary" tvg-country="HU",club dance 2
+http://stream.zeno.fm/pssclobh1rhuv
+#EXTINF:-1 tvg-name="Club Dance Online" tvg-logo="https://clubdance.online/ss_logo.png" group-title="Hungary" tvg-country="HU",Club Dance Online
+https://clubdance.online/stream.mp3
+#EXTINF:-1 tvg-name="Club Dance Online - Retro" tvg-logo="https://clubdance.online/ss_logo.png" group-title="Hungary" tvg-country="HU",Club Dance Online - Retro
+http://stream.clubdance.online:8000/retro
+#EXTINF:-1 tvg-name="Club Dance Radio Online (Dance)" tvg-logo="http://cdn-profiles.tunein.com/s365260/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Club Dance Radio Online (Dance)
+https://stream.clubdance.online:8002/live.mp3
+#EXTINF:-1 tvg-name="Cool FM" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",Cool FM
+http://mediagw.e-tiger.net/stream/cfmhq
+#EXTINF:-1 tvg-name="COOL FM (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s2037/images/logoq.png?t=1739810917000" group-title="Hungary" tvg-country="HU",COOL FM (Top 40 & Pop Music)
+http://mediagw.viacomkft.hu:8000/stream/coolfm
+#EXTINF:-1 tvg-name="COOL FM - 90's dance (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s338957/images/logoq.png?t=1742579345000" group-title="Hungary" tvg-country="HU",COOL FM - 90's dance (Dance & Electronic)
+http://mediagw.viacomkft.hu:8000/stream/zc06
+#EXTINF:-1 tvg-name="COOL FM - Best Hits (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s338955/images/logoq.png?t=1742579468000" group-title="Hungary" tvg-country="HU",COOL FM - Best Hits (Adult Hits)
+http://mediagw.viacomkft.hu:8000/stream/zc11
+#EXTINF:-1 tvg-name="Cool FM - Goldie'S" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",Cool FM - Goldie'S
+http://mediagw.e-tiger.net:8000/stream/goldhq
+#EXTINF:-1 tvg-name="COOL FM - Hazai kedvencek (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s338954/images/logoq.png?t=1742579676000" group-title="Hungary" tvg-country="HU",COOL FM - Hazai kedvencek (Rock)
+http://mediagw.viacomkft.hu:8000/stream/zc19
+#EXTINF:-1 tvg-name="Cool FM - kultX" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",Cool FM - kultX
+http://mediagw.e-tiger.net/stream/krehq
+#EXTINF:-1 tvg-name="COOL FM - Love songs (Love Songs)" tvg-logo="http://cdn-profiles.tunein.com/s338959/images/logoq.png?t=1742579797000" group-title="Hungary" tvg-country="HU",COOL FM - Love songs (Love Songs)
+http://mediagw.viacomkft.hu:8000/stream/zc28
+#EXTINF:-1 tvg-name="COOL FM - Party Hits (Music)" tvg-logo="http://cdn-profiles.tunein.com/s338956/images/logoq.png?t=1742579045000" group-title="Hungary" tvg-country="HU",COOL FM - Party Hits (Music)
+http://mediagw.viacomkft.hu:8000/stream/zc18
+#EXTINF:-1 tvg-name="COOL FM - Rock (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s338951/images/logoq.png?t=1742579149000" group-title="Hungary" tvg-country="HU",COOL FM - Rock (Rock)
+http://mediagw.viacomkft.hu:8000/stream/zc10
+#EXTINF:-1 tvg-name="Cool FM - Xbeat" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",Cool FM - Xbeat
+http://mediagw.e-tiger.net/stream/xbeathq
+#EXTINF:-1 tvg-name="COOL FM - Xbeat (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s169655/images/logoq.png?t=1743031480000" group-title="Hungary" tvg-country="HU",COOL FM - Xbeat (Dance & Electronic)
+http://mediagw.viacomkft.hu:8000/stream/xbeathq
+#EXTINF:-1 tvg-name="Cool.FM DANCE 2000's" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-180x180.png" group-title="Hungary" tvg-country="HU",Cool.FM DANCE 2000's
+https://mediagw.e-tiger.net/stream/zc04?ver=209775
+#EXTINF:-1 tvg-name="Cool.FM GIRL POWER" tvg-logo="https://cdn.onlineradiobox.com/img/l/1/83881.v5.png" group-title="Hungary" tvg-country="HU",Cool.FM GIRL POWER
+https://mediagw.e-tiger.net/stream/zc15?ver=58649
+#EXTINF:-1 tvg-name="Cool.FM PARTY Hits" tvg-logo="https://cdn.onlineradiobox.com/img/l/1/83851.v6.png" group-title="Hungary" tvg-country="HU",Cool.FM PARTY Hits
+https://mediagw.e-tiger.net/stream/zc18?ver=975254
+#EXTINF:-1 tvg-name="Cool.FM REMIX MUSIC" tvg-logo="https://cdn.onlineradiobox.com/img/l/5/83855.v4.png" group-title="Hungary" tvg-country="HU",Cool.FM REMIX MUSIC
+https://mediagw.e-tiger.net/stream/zc23?ver=266114
+#EXTINF:-1 tvg-name="COOLFM (Classic) Rock" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",COOLFM (Classic) Rock
+https://mediagw.e-tiger.net/stream/zc10
+#EXTINF:-1 tvg-name="COOLFM 2000-es évek" tvg-logo="" group-title="Hungary" tvg-country="HU",COOLFM 2000-es évek
+https://mediagw.e-tiger.net/stream/zc03
+#EXTINF:-1 tvg-name="COOLFM 2010-es évek" tvg-logo="" group-title="Hungary" tvg-country="HU",COOLFM 2010-es évek
+https://mediagw.e-tiger.net/stream/zc02
+#EXTINF:-1 tvg-name="COOLFM 90-es évek" tvg-logo="" group-title="Hungary" tvg-country="HU",COOLFM 90-es évek
+https://mediagw.e-tiger.net/stream/zc05
+#EXTINF:-1 tvg-name="COOLFM Acoustic" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",COOLFM Acoustic
+https://mediagw.e-tiger.net/stream/zc12
+#EXTINF:-1 tvg-name="COOLFM Best Hits EVER" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2021/01/best-hits-ever.jpg" group-title="Hungary" tvg-country="HU",COOLFM Best Hits EVER
+https://mediagw.e-tiger.net/stream/zc11
+#EXTINF:-1 tvg-name="COOLFM Bside/Alternative" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-180x180.png" group-title="Hungary" tvg-country="HU",COOLFM Bside/Alternative
+https://mediagw.e-tiger.net/stream/zc16
+#EXTINF:-1 tvg-name="COOLFM Chill" tvg-logo="" group-title="Hungary" tvg-country="HU",COOLFM Chill
+https://mediagw.e-tiger.net/stream/zc24
+#EXTINF:-1 tvg-name="COOLFM Country" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",COOLFM Country
+http://mediagw.viacomkft.hu:8000/stream/zc17
+#EXTINF:-1 tvg-name="COOLFM Filmzenék" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/K%C3%89SZ_Filmzen%C3%A9k_2-%C3%9AJ-R%C3%81DI%C3%93.png" group-title="Hungary" tvg-country="HU",COOLFM Filmzenék
+https://mediagw.e-tiger.net/stream/zc01?ver=753658
+#EXTINF:-1 tvg-name="COOLFM Funky&Soul" tvg-logo="" group-title="Hungary" tvg-country="HU",COOLFM Funky&Soul
+https://mediagw.e-tiger.net/stream/zc25
+#EXTINF:-1 tvg-name="COOLFM Hazai Kedvencek" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2021/01/hazai-kedvencek.jpg" group-title="Hungary" tvg-country="HU",COOLFM Hazai Kedvencek
+https://mediagw.e-tiger.net/stream/zc19
+#EXTINF:-1 tvg-name="COOLFM Jazz" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-180x180.png" group-title="Hungary" tvg-country="HU",COOLFM Jazz
+https://mediagw.e-tiger.net/stream/zc13
+#EXTINF:-1 tvg-name="COOLFM Karácsonyi Dalok" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",COOLFM Karácsonyi Dalok
+https://mediagw.e-tiger.net/stream/zc27
+#EXTINF:-1 tvg-name="CoolFm latin" tvg-logo="" group-title="Hungary" tvg-country="HU",CoolFm latin
+https://mediagw.e-tiger.net/stream/zc07
+#EXTINF:-1 tvg-name="COOLFM Love Songs" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/09/14v2.png" group-title="Hungary" tvg-country="HU",COOLFM Love Songs
+https://mediagw.e-tiger.net/stream/zc28
+#EXTINF:-1 tvg-name="COOLFM Nyári Slágerek" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-180x180.png" group-title="Hungary" tvg-country="HU",COOLFM Nyári Slágerek
+https://mediagw.e-tiger.net/stream/zc09
+#EXTINF:-1 tvg-name="COOLFM Party" tvg-logo="" group-title="Hungary" tvg-country="HU",COOLFM Party
+https://mediagw.e-tiger.net/stream/zc18
+#EXTINF:-1 tvg-name="COOLFM Rap/Hip-hop" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",COOLFM Rap/Hip-hop
+https://mediagw.e-tiger.net/stream/zc08
+#EXTINF:-1 tvg-name="COOLFM Sportoláshoz" tvg-logo="" group-title="Hungary" tvg-country="HU",COOLFM Sportoláshoz
+https://mediagw.e-tiger.net/stream/zc20
+#EXTINF:-1 tvg-name="COOLFM Trance / Elektro" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",COOLFM Trance / Elektro
+https://mediagw.e-tiger.net/stream/zc14
+#EXTINF:-1 tvg-name="COOLFM World Music" tvg-logo="" group-title="Hungary" tvg-country="HU",COOLFM World Music
+https://mediagw.e-tiger.net/stream/zc26
+#EXTINF:-1 tvg-name="COOLFM YouTube HOT HITS!" tvg-logo="" group-title="Hungary" tvg-country="HU",COOLFM YouTube HOT HITS!
+https://mediagw.e-tiger.net/stream/zc22
+#EXTINF:-1 tvg-name="Csaba Rádió 88.9 (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s273289/images/logoq.png?t=164441" group-title="Hungary" tvg-country="HU",Csaba Rádió 88.9 (00's Music)
+http://csabaradio.hu/csaba128
+#EXTINF:-1 tvg-name="Csaba Rádió 88.9 (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s273289/images/logoq.png?t=164441" group-title="Hungary" tvg-country="HU",Csaba Rádió 88.9 (00's Music)
+http://csabaradio.hu/csaba96
+#EXTINF:-1 tvg-name="Csaba Rádió FM 88.9" tvg-logo="" group-title="Hungary" tvg-country="HU",Csaba Rádió FM 88.9
+https://csabaradio.hu/csabastream
+#EXTINF:-1 tvg-name="Csillagpont Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Csillagpont Rádió
+http://streamer1.borsodweb.hu:48000/csillagpont
+#EXTINF:-1 tvg-name="Csillagpont Rádió 100.0 (Health, Home & Life)" tvg-logo="http://cdn-profiles.tunein.com/s106590/images/logoq.jpg?t=157142" group-title="Hungary" tvg-country="HU",Csillagpont Rádió 100.0 (Health, Home & Life)
+http://195.56.65.180:8000/aktiv.mp3
+#EXTINF:-1 tvg-name="Csukás Meserádió" tvg-logo="https://mediaklikk.hu/wp-content/plugins/hms-mediaklikk/common/styles/images/csukas_logo_horizontal_v2.svg" group-title="Hungary" tvg-country="HU",Csukás Meserádió
+https://mr-stream.connectmedia.hu/4611/mr10.mp3
+#EXTINF:-1 tvg-name="DANCE 90'S" tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="Hungary" tvg-country="HU",DANCE 90'S
+https://mediagw.e-tiger.net/stream/zc06?ver=887687
+#EXTINF:-1 tvg-name="Dance Wave!" tvg-logo="https://dancewave.online/dw_logo.png" group-title="Hungary" tvg-country="HU",Dance Wave!
+https://dancewave.online/dance.mp3
+#EXTINF:-1 tvg-name="DANCEable Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",DANCEable Radio
+http://s9.myradiostream.com:35944/stream
+#EXTINF:-1 tvg-name="Dankó Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Dankó Rádió
+http://mr-stream.mediaconnect.hu/4747/mr7.aac
+#EXTINF:-1 tvg-name="Danubius" tvg-logo="" group-title="Hungary" tvg-country="HU",Danubius
+https://danubiusradio.hu/live.mp3
+#EXTINF:-1 tvg-name="Danubius" tvg-logo="http://cdn-profiles.tunein.com/s298107/images/logoq.png?t=2" group-title="Hungary" tvg-country="HU",Danubius
+https://stream.danubiusradio.hu/danubius_128k
+#EXTINF:-1 tvg-name="Danubius" tvg-logo="https://danubiusradio.hu/logo192.png" group-title="Hungary" tvg-country="HU",Danubius
+https://stream.danubiusradio.hu/danubius_320k
+#EXTINF:-1 tvg-name="Danubius Radio" tvg-logo="https://danubiusradio.hu/logo192.png" group-title="Hungary" tvg-country="HU",Danubius Radio
+http://stream.danubiusradio.hu:8091/danubius_HiFi
+#EXTINF:-1 tvg-name="Danubius Rádió" tvg-logo="https://www.danubiusradio.hu/logo192.png" group-title="Hungary" tvg-country="HU",Danubius Rádió
+http://stream.danubiusradio.hu/danubius_128k
+#EXTINF:-1 tvg-name="Danubius Rádió" tvg-logo="https://danubiusradio.hu/logo192.png" group-title="Hungary" tvg-country="HU",Danubius Rádió
+https://stream.danubiusradio.hu/danubius_192k
+#EXTINF:-1 tvg-name="Deja Vu Radio (Music)" tvg-logo="http://cdn-profiles.tunein.com/s347367/images/logoq.jpg?t=1" group-title="Hungary" tvg-country="HU",Deja Vu Radio (Music)
+https://adas.dejavuradio.hu:8178/dejavuradio
+#EXTINF:-1 tvg-name="Deja Vu Radio 106 (90's)" tvg-logo="http://cdn-profiles.tunein.com/s274198/images/logoq.jpg?t=153061" group-title="Hungary" tvg-country="HU",Deja Vu Radio 106 (90's)
+http://adas.dejavuradio.hu:8178/dejavuradio
+#EXTINF:-1 tvg-name="DFilms FM 100.0" tvg-logo="" group-title="Hungary" tvg-country="HU",DFilms FM 100.0
+https://stream.zeno.fm/sjnphe5oya3vv
+#EXTINF:-1 tvg-name="DFM Rádió (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s365770/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",DFM Rádió (Dance & Electronic)
+https://s03.diazol.hu:7042/mobil
+#EXTINF:-1 tvg-name="disco diamond 2" tvg-logo="" group-title="Hungary" tvg-country="HU",disco diamond 2
+http://discodiamond.radioca.st/stream
+#EXTINF:-1 tvg-name="Disco Diamond Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Disco Diamond Radio
+https://ddr2020.radioca.st/stream
+#EXTINF:-1 tvg-name="Diveky-radio-gramofon" tvg-logo="" group-title="Hungary" tvg-country="HU",Diveky-radio-gramofon
+http://radio-d.hu:8000/gramofon
+#EXTINF:-1 tvg-name="Diveky-radio-klasszikusok" tvg-logo="" group-title="Hungary" tvg-country="HU",Diveky-radio-klasszikusok
+http://radio-d.hu:8000/klasszikusok
+#EXTINF:-1 tvg-name="Diveky-radio-könnyűzene" tvg-logo="" group-title="Hungary" tvg-country="HU",Diveky-radio-könnyűzene
+http://radio-d.hu:8000/konnyuzene
+#EXTINF:-1 tvg-name="Diveky-radio-madeinhungary" tvg-logo="" group-title="Hungary" tvg-country="HU",Diveky-radio-madeinhungary
+http://radio-d.hu:8000/madeinhungary
+#EXTINF:-1 tvg-name="Diveky-radio-swing" tvg-logo="" group-title="Hungary" tvg-country="HU",Diveky-radio-swing
+http://radio-d.hu:8000/swing
+#EXTINF:-1 tvg-name="Diveky-radio-táncdalok" tvg-logo="" group-title="Hungary" tvg-country="HU",Diveky-radio-táncdalok
+http://radio-d.hu:8000/tancdalok
+#EXTINF:-1 tvg-name="DjFirstFm" tvg-logo="" group-title="Hungary" tvg-country="HU",DjFirstFm
+https://radio.djfirst.hu/listen/djfirstfm_/radio.mp3
+#EXTINF:-1 tvg-name="DomBRádiÓ-Online-Dombrád" tvg-logo="" group-title="Hungary" tvg-country="HU",DomBRádiÓ-Online-Dombrád
+http://dombradio.dyndns.tv:8000/live.mp3
+#EXTINF:-1 tvg-name="DomBRádiÓ-Online-Dombrád" tvg-logo="http://dombradio.dyndns.tv/dombradio__mini.png" group-title="Hungary" tvg-country="HU",DomBRádiÓ-Online-Dombrád
+http://dombradio.mooo.com:8000/live.mp3
+#EXTINF:-1 tvg-name="Dunakanyar Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Dunakanyar Rádió
+https://streaming4u.synology.me:8443/DunakanyarFM
+#EXTINF:-1 tvg-name="ED" tvg-logo="" group-title="Hungary" tvg-country="HU",ED
+https://a4.asurahosting.com:6680/radioed-hq.mp3
+#EXTINF:-1 tvg-name="EFM Station" tvg-logo="http://cdn-profiles.tunein.com/s150984/images/logoq.png?t=1692592253000" group-title="Hungary" tvg-country="HU",EFM Station
+https://radioe.net:8443/efm_high
+#EXTINF:-1 tvg-name="Egerszeg Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Egerszeg Rádió
+https://egerszeg.str.42net.hu/stream?type=http&nocache=40
+#EXTINF:-1 tvg-name="Enying FM Hungary" tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" group-title="Hungary" tvg-country="HU",Enying FM Hungary
+http://radioe.net:8080/efm_hd
+#EXTINF:-1 tvg-name="Euphonic Moments Radio" tvg-logo="https://euphonicmoments.com/assets/EM_logo_social.png" group-title="Hungary" tvg-country="HU",Euphonic Moments Radio
+https://radio.euphonicmoments.com/listen/euphonic-moments/Euphonicmoments_radio256kbps.mp3
+#EXTINF:-1 tvg-name="Euro Music Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Euro Music Radio
+https://a12.asurahosting.com/listen/euromusic/radio.mp3
+#EXTINF:-1 tvg-name="Európa Rádió Miskolc" tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/europa-radio/play_250_250.webp" group-title="Hungary" tvg-country="HU",Európa Rádió Miskolc
+https://europaradio.hu/miskolc
+#EXTINF:-1 tvg-name="Ez az a nap! Rádió" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/ez-az-a-nap-radio.png" group-title="Hungary" tvg-country="HU",Ez az a nap! Rádió
+https://listen.radioking.com/radio/320174/stream/370600
+#EXTINF:-1 tvg-name="Ez az a nap! rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Ez az a nap! rádió
+https://www.radioking.com/play/ez-az-a-nap-radio
+#EXTINF:-1 tvg-name="Fesztivál FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Fesztivál FM
+http://stream.fesztivalfm.hu/fesztivalfm_320k
+#EXTINF:-1 tvg-name="Fezen Radio 102.9 (Alternative Rock)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106250q.png" group-title="Hungary" tvg-country="HU",Fezen Radio 102.9 (Alternative Rock)
+http://radioe.net:8080/fezen_bk
+#EXTINF:-1 tvg-name="FluxWave Radio" tvg-logo="http://cdn-profiles.tunein.com/s354059/images/logoq.png?t=2" group-title="Hungary" tvg-country="HU",FluxWave Radio
+https://www.live.fluxwaveradio.com/main-mp3
+#EXTINF:-1 tvg-name="FM 103.9 A Rock" tvg-logo="https://rockradio.hu/wp-content/themes/rockradio/assets/dist/img/favicon/apple-icon-120x120.png" group-title="Hungary" tvg-country="HU",FM 103.9 A Rock
+https://stream.rockradio.hu/
+#EXTINF:-1 tvg-name="FM90 Campus Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",FM90 Campus Rádió
+http://stream.fm90.hu:8000/;
+#EXTINF:-1 tvg-name="FM90 Campus Rádió 90.0 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s107134/images/logoq.png?t=164503" group-title="Hungary" tvg-country="HU",FM90 Campus Rádió 90.0 (Rock)
+http://stream.fm90.hu:8000/
+#EXTINF:-1 tvg-name="FM90 Campus Rádió 90.0 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s107134/images/logoq.png?t=164503" group-title="Hungary" tvg-country="HU",FM90 Campus Rádió 90.0 (Rock)
+https://stream.fm90.hu:8000/
+#EXTINF:-1 tvg-name="Folk Radio (Folk Music)" tvg-logo="http://cdn-profiles.tunein.com/s87175/images/logoq.png?t=157312" group-title="Hungary" tvg-country="HU",Folk Radio (Folk Music)
+http://stream.folkradio.hu/folkradio.mp3
+#EXTINF:-1 tvg-name="Folkrádio" tvg-logo="https://www.folkradio.hu/favicon.ico" group-title="Hungary" tvg-country="HU",Folkrádio
+https://stream.folkradio.hu/folkradio.mp3
+#EXTINF:-1 tvg-name="Forrás radio" tvg-logo="http://cdn-profiles.tunein.com/s9742/images/logoq.jpg?t=161591" group-title="Hungary" tvg-country="HU",Forrás radio
+http://91.82.85.44:1630/forrasradio.mp3
+#EXTINF:-1 tvg-name="FRED Film Radio - Hungarian" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/fred-film-radio-hungarian.jpg" group-title="Hungary" tvg-country="HU",FRED Film Radio - Hungarian
+https://s10.webradio-hosting.com/proxy/fredradiohu/stream/;
+#EXTINF:-1 tvg-name="Frekvenci - Chill" tvg-logo="https://frekvenci.com/icons/stations/chill.png" group-title="Hungary" tvg-country="HU",Frekvenci - Chill
+https://stream.frekvenci.com/chill
+#EXTINF:-1 tvg-name="Frekvenci - Dark" tvg-logo="https://frekvenci.com/icons/stations/dark.png" group-title="Hungary" tvg-country="HU",Frekvenci - Dark
+https://stream.frekvenci.com/dark
+#EXTINF:-1 tvg-name="Frekvenci - Deep" tvg-logo="https://frekvenci.com/icons/stations/deep.png" group-title="Hungary" tvg-country="HU",Frekvenci - Deep
+https://stream.frekvenci.com/deep
+#EXTINF:-1 tvg-name="Frekvenci - Dreams" tvg-logo="https://frekvenci.com/icons/stations/dreams.png" group-title="Hungary" tvg-country="HU",Frekvenci - Dreams
+https://stream.frekvenci.com/dreams
+#EXTINF:-1 tvg-name="Frekvenci - Future" tvg-logo="https://frekvenci.com/icons/stations/future.png" group-title="Hungary" tvg-country="HU",Frekvenci - Future
+https://stream.frekvenci.com/future
+#EXTINF:-1 tvg-name="Frekvenci - Night Drive" tvg-logo="https://frekvenci.com/icons/stations/nightdrive.png" group-title="Hungary" tvg-country="HU",Frekvenci - Night Drive
+https://stream.frekvenci.com/nightdrive
+#EXTINF:-1 tvg-name="Frekvenci - Pop" tvg-logo="https://frekvenci.com/icons/stations/pop.png" group-title="Hungary" tvg-country="HU",Frekvenci - Pop
+https://stream.frekvenci.com/pop
+#EXTINF:-1 tvg-name="Frekvenci - Romance" tvg-logo="https://frekvenci.com/icons/stations/romance.png" group-title="Hungary" tvg-country="HU",Frekvenci - Romance
+https://stream.frekvenci.com/romance
+#EXTINF:-1 tvg-name="Frekvenci - Space" tvg-logo="https://frekvenci.com/icons/stations/space.png" group-title="Hungary" tvg-country="HU",Frekvenci - Space
+https://stream.frekvenci.com/space
+#EXTINF:-1 tvg-name="Friss FM 93.4" tvg-logo="http://frissfm.hu/favicon/apple-touch-icon.png" group-title="Hungary" tvg-country="HU",Friss FM 93.4
+http://stream.frissfm.hu:10050/;
+#EXTINF:-1 tvg-name="Galaxis Radio (Magazine)" tvg-logo="http://cdn-profiles.tunein.com/s347444/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Galaxis Radio (Magazine)
+https://s01.diazol.hu:9132/stream
+#EXTINF:-1 tvg-name="Groove Cafe (192kbps)" tvg-logo="https://www.radiogroove.hu/img/2551_6399_GOOVE_CAFE_11_LOGO.png" group-title="Hungary" tvg-country="HU",Groove Cafe (192kbps)
+https://www.radiogroove.hu/cafe.mp3
+#EXTINF:-1 tvg-name="Groove City" tvg-logo="https://www.radiogroove.hu/img/2551_4254_CITY_hatteres.png" group-title="Hungary" tvg-country="HU",Groove City
+https://www.radiogroove.hu/city.mp3/
+#EXTINF:-1 tvg-name="Halas" tvg-logo="" group-title="Hungary" tvg-country="HU",Halas
+https://halas.str.42net.hu/stream
+#EXTINF:-1 tvg-name="HBC News" tvg-logo="" group-title="Hungary" tvg-country="HU",HBC News
+https://stream.zeno.fm/m94d336hh5zuv
+#EXTINF:-1 tvg-name="Hitformuleradio (70's)" tvg-logo="http://cdn-profiles.tunein.com/s350950/images/logoq.jpg?t=3" group-title="Hungary" tvg-country="HU",Hitformuleradio (70's)
+http://s9.myradiostream.com:35944/stream/4/;
+#EXTINF:-1 tvg-name="Hits Rádió" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/hits-radio.jpg" group-title="Hungary" tvg-country="HU",Hits Rádió
+http://stream.hitsradio.online:8000/;
+#EXTINF:-1 tvg-name="Hobby Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Hobby Rádió
+http://www.hobbyradio.hu:8000/hobbyradio.mp3
+#EXTINF:-1 tvg-name="Hujujuj" tvg-logo="https://hujujuj.com/wp-content/uploads/2020/03/cropped-hujujuj_logo-180x180.png" group-title="Hungary" tvg-country="HU",Hujujuj
+http://radionova.hujujuj.com:8000/main
+#EXTINF:-1 tvg-name="Hír FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Hír FM
+https://n17-eu.rcs.revma.com/g39qb3n8b2uvv?rj-ttl=5&rj-tok=AAABnyvvjQIApncyNC72Klrv6w
+#EXTINF:-1 tvg-name="Hír FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Hír FM
+https://n34a-eu.rcs.revma.com/wevb267khf9uv?rj-ttl=5&rj-tok=AAABnZd5-KEAvca0veOvcEeJDw
+#EXTINF:-1 tvg-name="Hír FM - Eger / Gyöngyös" tvg-logo="https://hirfm.hu/favicon.ico" group-title="Hungary" tvg-country="HU",Hír FM - Eger / Gyöngyös
+https://n23-eu.rcs.revma.com/3zbwnap8b2uvv
+#EXTINF:-1 tvg-name="HírFM Nyíregyháza 102.6 FM" tvg-logo="" group-title="Hungary" tvg-country="HU",HírFM Nyíregyháza 102.6 FM
+https://stream-eu.rcs.revma.com/bck7den8b2uvv
+#EXTINF:-1 tvg-name="H�r FM" tvg-logo="" group-title="Hungary" tvg-country="HU",H�r FM
+https://stream.rcs.revma.com/ar1n48k8b2uvv
+#EXTINF:-1 tvg-name="I Love Pécs Rádió" tvg-logo="https://ilovepecsradio.hu/images/ilp_radio_logo.png" group-title="Hungary" tvg-country="HU",I Love Pécs Rádió
+https://stream.ilovepecsradio.hu/ilp.mp3
+#EXTINF:-1 tvg-name="iceGold Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",iceGold Rádió
+https://stream.icegold.pro/stream.mp3
+#EXTINF:-1 tvg-name="Inforádió" tvg-logo="https://infostart.hu/images/apple-icon-120x120.png" group-title="Hungary" tvg-country="HU",Inforádió
+http://stream.infostart.hu/lejatszo/index.html?sid=1
+#EXTINF:-1 tvg-name="InfoRádió 88.1 (Local News)" tvg-logo="http://cdn-profiles.tunein.com/s15874/images/logoq.jpg?t=160676" group-title="Hungary" tvg-country="HU",InfoRádió 88.1 (Local News)
+http://info01.nlg.hu:8400/stream
+#EXTINF:-1 tvg-name="InfoRádió 88.1 (Local News)" tvg-logo="http://cdn-profiles.tunein.com/s15874/images/logoq.jpg?t=160676" group-title="Hungary" tvg-country="HU",InfoRádió 88.1 (Local News)
+https://stream.infostart.hu/stream
+#EXTINF:-1 tvg-name="insane" tvg-logo="" group-title="Hungary" tvg-country="HU",insane
+http://radio.newinsane.info/
+#EXTINF:-1 tvg-name="Irénke Mulatós Rádiója" tvg-logo="" group-title="Hungary" tvg-country="HU",Irénke Mulatós Rádiója
+https://s03.diazol.hu:10092/stream
+#EXTINF:-1 tvg-name="Jazzy" tvg-logo="" group-title="Hungary" tvg-country="HU",Jazzy
+https://radio.musorok.org/listen/jazzy/jazzy.mp3
+#EXTINF:-1 tvg-name="Jazzy Cool" tvg-logo="https://jazzy-backend-prod.melkweg.hu/jazzy-borito-fallback-cool.jpg" group-title="Hungary" tvg-country="HU",Jazzy Cool
+https://radio.musorok.org/listen/jazzycool/jazzycool.mp3
+#EXTINF:-1 tvg-name="Jazzy Groove" tvg-logo="https://jazzy-backend-prod.melkweg.hu/jazzy-borito-fallback-groove.jpg" group-title="Hungary" tvg-country="HU",Jazzy Groove
+https://radio.musorok.org/listen/jazzygroove/jazzygroove.mp3
+#EXTINF:-1 tvg-name="Jazzy Soul" tvg-logo="https://jazzy-backend-prod.melkweg.hu/jazzy-borito-fallback-soul.jpg" group-title="Hungary" tvg-country="HU",Jazzy Soul
+https://radio.musorok.org/listen/jazzysoul/jazzysoul.mp3
+#EXTINF:-1 tvg-name="Juventus" tvg-logo="" group-title="Hungary" tvg-country="HU",Juventus
+http://s2.audiostream.hu:8080/juventus_192k
+#EXTINF:-1 tvg-name="Jézus Szíve Élő Rádió" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/jezus-szive-elo-radio.jpg" group-title="Hungary" tvg-country="HU",Jézus Szíve Élő Rádió
+https://stream.zeno.fm/sqdthx5v2mhvv
+#EXTINF:-1 tvg-name="Kalóz Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Kalóz Rádió
+https://stream.zeno.fm/s9gg29m2g18uv
+#EXTINF:-1 tvg-name="Klubrádió" tvg-logo="https://www.klubradio.hu/static/frontend/imgs/KR-clean-logo.png" group-title="Hungary" tvg-country="HU",Klubrádió
+https://hu-stream03.klubradio.hu:8443/bpstream
+#EXTINF:-1 tvg-name="Klubrádió - Zebrádió" tvg-logo="https://zebradio.klubradio.hu/static/frontend/icon/logo.png" group-title="Hungary" tvg-country="HU",Klubrádió - Zebrádió
+https://stream.zebradio.hu:8443/zebradio
+#EXTINF:-1 tvg-name="Klubrádió 95,3" tvg-logo="https://www.klubradio.hu/static/frontend/imgs/KR-clean-logo.png" group-title="Hungary" tvg-country="HU",Klubrádió 95,3
+https://a7.asurahosting.com:8160/radio.mp3
+#EXTINF:-1 tvg-name="KoronaFM100" tvg-logo="" group-title="Hungary" tvg-country="HU",KoronaFM100
+https://www.koronafm100.hu/live.mp3
+#EXTINF:-1 tvg-name="KORONAfm100 | (Music)" tvg-logo="http://cdn-profiles.tunein.com/s15829/images/logoq.png?t=157143" group-title="Hungary" tvg-country="HU",KORONAfm100 | (Music)
+https://stream.koronafm100.hu/listen/koronafm100/stream_lq.mp3
+#EXTINF:-1 tvg-name="KORONAfm100 | (Music)" tvg-logo="http://cdn-profiles.tunein.com/s15829/images/logoq.png?t=157143" group-title="Hungary" tvg-country="HU",KORONAfm100 | (Music)
+https://stream.koronafm100.hu/listen/koronafm100/stream_sq.mp3
+#EXTINF:-1 tvg-name="Kossuth" tvg-logo="http://cdn-profiles.tunein.com/s15880/images/logoq.png?t=157234" group-title="Hungary" tvg-country="HU",Kossuth
+http://mr-stream.mediaconnect.hu/4736/mr1.mp3
+#EXTINF:-1 tvg-name="Kossuth" tvg-logo="" group-title="Hungary" tvg-country="HU",Kossuth
+https://icast.connectmedia.hu/4736/mr1.mp3
+#EXTINF:-1 tvg-name="Kossuth Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Kossuth Radio
+http://mr-stream.mediaconnect.hu/4734/mr1.aac
+#EXTINF:-1 tvg-name="Kpop Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Kpop Radio
+https://s5.radio.co/s078df1838/listen
+#EXTINF:-1 tvg-name="KSzE Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",KSzE Rádió
+http://r.krisztusszeretete-egyhaz.hu:8000/decseretek.mp3
+#EXTINF:-1 tvg-name="kultX (Music)" tvg-logo="http://cdn-profiles.tunein.com/s233545/images/logoq.png?t=1653570813000" group-title="Hungary" tvg-country="HU",kultX (Music)
+http://mediagw.viacomkft.hu:8000/stream/krehq
+#EXTINF:-1 tvg-name="Körmend FM 99.8 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s124591/images/logoq.jpg?t=157142" group-title="Hungary" tvg-country="HU",Körmend FM 99.8 (Variety)
+http://online.kormendfm.hu/kormendlive
+#EXTINF:-1 tvg-name="Körmend FM 99.8 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s124591/images/logoq.jpg?t=157142" group-title="Hungary" tvg-country="HU",Körmend FM 99.8 (Variety)
+https://online.kormendfm.hu/kormendlive
+#EXTINF:-1 tvg-name="Lahmacun radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Lahmacun radio
+https://streaming.lahmacun.hu/listen/lahmacun_radio/radio.mp3
+#EXTINF:-1 tvg-name="Lahmacun Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Lahmacun Radio
+https://streaming.lahmacun.hu/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Lakihegy Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Lakihegy Rádió
+http://lakihegyradio.hu/player/stream.php
+#EXTINF:-1 tvg-name="Laza Radio (European Music)" tvg-logo="http://cdn-profiles.tunein.com/s80586/images/logoq.png?t=157970" group-title="Hungary" tvg-country="HU",Laza Radio (European Music)
+http://stream.lazaradio.com/live64.mp3
+#EXTINF:-1 tvg-name="Laza Radio (European Music)" tvg-logo="http://cdn-profiles.tunein.com/s80586/images/logoq.png?t=157970" group-title="Hungary" tvg-country="HU",Laza Radio (European Music)
+https://stream.lazaradio.com/live64.mp3
+#EXTINF:-1 tvg-name="Laza Rádió (OGG 320 Kbps)" tvg-logo="" group-title="Hungary" tvg-country="HU",Laza Rádió (OGG 320 Kbps)
+http://stream.lazaradio.com:8100/live.ogg
+#EXTINF:-1 tvg-name="Laza Rádió - Mulatós" tvg-logo="https://lazaradio.com/wp-content/uploads/2024/09/laza_logo-2048x818.png" group-title="Hungary" tvg-country="HU",Laza Rádió - Mulatós
+https://stream.lazaradio.com/mulatos.mp3
+#EXTINF:-1 tvg-name="Like FM" tvg-logo="https://likefm.hu/assets/icon-512.png" group-title="Hungary" tvg-country="HU",Like FM
+https://stream.likefm.hu/live
+#EXTINF:-1 tvg-name="Like FM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s367108/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Like FM (Dance & Electronic)
+https://stream.likefm.hu:8443/likefm-lq
+#EXTINF:-1 tvg-name="Luxfunk Blackmix" tvg-logo="https://www.luxfunkradio.com/logos/luxfunk_radio_blackmix_logo_black_r_400x400.jpg" group-title="Hungary" tvg-country="HU",Luxfunk Blackmix
+https://luxfunkbroadcast.com/proxy/luxfunkblackmix/stream
+#EXTINF:-1 tvg-name="Luxfunk Dance" tvg-logo="https://www.luxfunkradio.com/wp-content/uploads/2017/01/cropped-luxfunk_logo_icon-180x180.png" group-title="Hungary" tvg-country="HU",Luxfunk Dance
+https://luxfunkbroadcast.com/proxy/luxfunkdance/stream
+#EXTINF:-1 tvg-name="Luxfunk Radio" tvg-logo="https://www.luxfunkradio.com/logos/luxfunk_radio_logo_black_r_400x400.png" group-title="Hungary" tvg-country="HU",Luxfunk Radio
+https://luxfunkbroadcast.com/proxy/luxfunkradio/stream
+#EXTINF:-1 tvg-name="Luxfunk Radio" tvg-logo="https://www.luxfunkradio.com/wp-content/uploads/2023/09/luxfunk_radio_logo_135x100.png" group-title="Hungary" tvg-country="HU",Luxfunk Radio
+https://luxfunkbroadcast.com/proxy/luxfunkradio/stream?t=1779976848404
+#EXTINF:-1 tvg-name="Lépés Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Lépés Rádió
+http://stream.lepesradio.hu:4000/live.mp3
+#EXTINF:-1 tvg-name="Lépés Rádió" tvg-logo="https://scontent.fotp3-4.fna.fbcdn.net/v/t39.30808-6/277737567_377371304399291_4221378848616454439_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=efb6e6&_nc_ohc=rUfADwJ2GQAAX_v5m7F&_nc_ht=scontent.fotp3-4.fna&oh=00_AfAPMds_1VmbRIlMzE-daonobgNaFbaQOx7GdHzXrm16UQ&oe=65B52F58" group-title="Hungary" tvg-country="HU",Lépés Rádió
+https://stream.nmih.hu:4002/live.mp3
+#EXTINF:-1 tvg-name="magic disco" tvg-logo="" group-title="Hungary" tvg-country="HU",magic disco
+http://stream1.virtualisan.net:4420/live.mp3
+#EXTINF:-1 tvg-name="Magic Disco Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Magic Disco Radio
+http://188.165.11.30:4420/live.mp3
+#EXTINF:-1 tvg-name="Magyar Evangéliumi Rádió" tvg-logo="https://www.mera.hu/templates/g5_helium/images/MERA_big_padding1_1.png" group-title="Hungary" tvg-country="HU",Magyar Evangéliumi Rádió
+http://stream.radio.co/s3fd8d173f/listen
+#EXTINF:-1 tvg-name="Magyar Katolikus Radio 810 (Catholic Talk)" tvg-logo="http://cdn-profiles.tunein.com/s2244/images/logoq.png?t=157010" group-title="Hungary" tvg-country="HU",Magyar Katolikus Radio 810 (Catholic Talk)
+http://www.katolikusradio.hu:9000/live_hi.mp3
+#EXTINF:-1 tvg-name="Magyar Katolikus Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Magyar Katolikus Rádió
+http://katolikusradio.hu:9000/live_hi.mp3
+#EXTINF:-1 tvg-name="Magyar Mulatós Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Magyar Mulatós Rádió
+https://cast3.asurahosting.com/proxy/nagy1/live?1693936839475
+#EXTINF:-1 tvg-name="Magyar Vándor Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Magyar Vándor Rádió
+https://magyarvandorradio.hu/listen.php
+#EXTINF:-1 tvg-name="Manna FM 98.6" tvg-logo="http://cdn-profiles.tunein.com/s269511/images/logoq.jpg?t=164311" group-title="Hungary" tvg-country="HU",Manna FM 98.6
+http://icast.connectmedia.hu/4780/live.mp3
+#EXTINF:-1 tvg-name="Manna FM 98.6 95.8 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s269511/images/logoq.jpg?t=164311" group-title="Hungary" tvg-country="HU",Manna FM 98.6 95.8 (Variety)
+https://icast.connectmedia.hu/4780/live.mp3
+#EXTINF:-1 tvg-name="Megadance" tvg-logo="" group-title="Hungary" tvg-country="HU",Megadance
+https://gamershouse.hu:8080/livemega.mp3
+#EXTINF:-1 tvg-name="MegaDance Rádió" tvg-logo="http://cdn-radiotime-logos.tunein.com/s54011q.png" group-title="Hungary" tvg-country="HU",MegaDance Rádió
+http://megadanceradio.hopto.org:8000/livemega.mp3
+#EXTINF:-1 tvg-name="Megafon FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Megafon FM
+http://78.131.58.127:8000/stream
+#EXTINF:-1 tvg-name="MegaLive" tvg-logo="" group-title="Hungary" tvg-country="HU",MegaLive
+https://mega-live.net:2053/live.mp3
+#EXTINF:-1 tvg-name="MegaMixer" tvg-logo="" group-title="Hungary" tvg-country="HU",MegaMixer
+http://gamershouse.hu:8000/livemega.mp3
+#EXTINF:-1 tvg-name="Melody Trail" tvg-logo="https://melody-trail.online/mt-admin/logo/logo-20261002-191824-b24f853e.png" group-title="Hungary" tvg-country="HU",Melody Trail
+https://melody-trail.online/listen/melody_trail/radio.mp3
+#EXTINF:-1 tvg-name="Menő FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Menő FM
+https://stream.zeno.fm/skm3k46p7yzuv
+#EXTINF:-1 tvg-name="Mera" tvg-logo="" group-title="Hungary" tvg-country="HU",Mera
+https://stream.radio.co/s3fd8d173f/listen
+#EXTINF:-1 tvg-name="Mercy Rádió" tvg-logo="http://mercyradio.eu/wp-content/uploads/2014/02/fredy-mediapartner.png" group-title="Hungary" tvg-country="HU",Mercy Rádió
+http://stream.mercyradio.eu/mercyradio.mp3
+#EXTINF:-1 tvg-name="Mercy Rádió - Kabaré" tvg-logo="http://mercyradio.eu/favicon.ico" group-title="Hungary" tvg-country="HU",Mercy Rádió - Kabaré
+http://stream.mercyradio.eu/kabare.mp3
+#EXTINF:-1 tvg-name="Mercy Rádió - Mulatós" tvg-logo="http://mercyradio.eu/wp-content/uploads/2014/02/fredy-mediapartner.png" group-title="Hungary" tvg-country="HU",Mercy Rádió - Mulatós
+http://stream.mercyradio.eu/mulatos.mp3
+#EXTINF:-1 tvg-name="MiamiFM" tvg-logo="" group-title="Hungary" tvg-country="HU",MiamiFM
+https://stream.zeno.fm/udvtbum3238uv
+#EXTINF:-1 tvg-name="Mix FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Mix FM
+http://79.139.60.24:8000/mixfm
+#EXTINF:-1 tvg-name="Mixradio fresh" tvg-logo="" group-title="Hungary" tvg-country="HU",Mixradio fresh
+http://adas.adasszerver.hu/live
+#EXTINF:-1 tvg-name="MixRadio Retro Kedvencek" tvg-logo="" group-title="Hungary" tvg-country="HU",MixRadio Retro Kedvencek
+http://adas.adasszerver.hu/retro
+#EXTINF:-1 tvg-name="MNEWS Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",MNEWS Rádió
+https://a5.asurahosting.com:6680/radio.mp3
+#EXTINF:-1 tvg-name="Momo Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Momo Rádió
+https://s03.diazol.hu:7092/zene.mp3
+#EXTINF:-1 tvg-name="MR1 - Kossuth Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",MR1 - Kossuth Rádió
+https://mr-stream.connectmedia.hu/4736/mr1.mp3
+#EXTINF:-1 tvg-name="MR3 - Bartók Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",MR3 - Bartók Rádió
+https://mr-stream.connectmedia.hu/4741/mr3.mp3
+#EXTINF:-1 tvg-name="MR3-Bartók Rádió 105.3 (Classical)" tvg-logo="http://cdn-profiles.tunein.com/s6676/images/logoq.png?t=157234" group-title="Hungary" tvg-country="HU",MR3-Bartók Rádió 105.3 (Classical)
+http://mr-stream.mediaconnect.hu/4741/mr3.mp3
+#EXTINF:-1 tvg-name="MR4 - Nemzetiségi Adások" tvg-logo="" group-title="Hungary" tvg-country="HU",MR4 - Nemzetiségi Adások
+https://mr-stream.connectmedia.hu/4744/mr4.mp3
+#EXTINF:-1 tvg-name="MR4 Nemzetiseg 1188 (World Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25523q.png" group-title="Hungary" tvg-country="HU",MR4 Nemzetiseg 1188 (World Talk)
+http://mr-stream.mediaconnect.hu/4744/mr4.mp3
+#EXTINF:-1 tvg-name="MR5 - Parlamenti Adások" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3d/Parlamenti_logo_150.png/revision/latest?cb=20160602193644" group-title="Hungary" tvg-country="HU",MR5 - Parlamenti Adások
+https://mr-stream.connectmedia.hu/4746/mr5.mp3
+#EXTINF:-1 tvg-name="MR5 Parlament (Government)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s69397q.png" group-title="Hungary" tvg-country="HU",MR5 Parlament (Government)
+http://mr-stream.mediaconnect.hu/4746/mr5.mp3
+#EXTINF:-1 tvg-name="MR7 - Dankó Rádió" tvg-logo="http://cdn-profiles.tunein.com/s122911/images/logoq.png?t=157234" group-title="Hungary" tvg-country="HU",MR7 - Dankó Rádió
+https://mr-stream.connectmedia.hu/4748/mr7.mp3
+#EXTINF:-1 tvg-name="Mulassunk" tvg-logo="" group-title="Hungary" tvg-country="HU",Mulassunk
+https://stream.zeno.fm/btekhvvwifuuv
+#EXTINF:-1 tvg-name="Music Mind Journey" tvg-logo="https://hls.aweradio.app/stations/musicmindjourne/avatar-256.png?v=1798623286590" group-title="Hungary" tvg-country="HU",Music Mind Journey
+http://icy.aweradio.app/musicmindjourne/music
+#EXTINF:-1 tvg-name="Mustar FM 89.6 (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106495q.png" group-title="Hungary" tvg-country="HU",Mustar FM 89.6 (World Music)
+http://193.138.125.14:8500/
+#EXTINF:-1 tvg-name="Mustár Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Mustár Rádió
+http://193.138.125.14:8500/;
+#EXTINF:-1 tvg-name="Mária Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Mária Rádió
+http://honlap.mariaradio.hu:8000/mr
+#EXTINF:-1 tvg-name="Mária Rádió Budapest 88.8 (Religion & Spirituality)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Hungary" tvg-country="HU",Mária Rádió Budapest 88.8 (Religion & Spirituality)
+https://stream.mariaradio.hu:8000/mr
+#EXTINF:-1 tvg-name="Mária Rádió Mór 92.9 (Christian Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s194619q.png" group-title="Hungary" tvg-country="HU",Mária Rádió Mór 92.9 (Christian Talk)
+http://mariaradio.hu:8000/mr_mor
+#EXTINF:-1 tvg-name="Mária Rádió Pápa 90.8 (Christian Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s194618q.png" group-title="Hungary" tvg-country="HU",Mária Rádió Pápa 90.8 (Christian Talk)
+https://stream.mariaradio.hu:8000/mr_papa
+#EXTINF:-1 tvg-name="Nemzetiségi adások" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/archive/8/8e/20120820103558!Mr4-Nemzetis%C3%A9gi.png" group-title="Hungary" tvg-country="HU",Nemzetiségi adások
+http://mr-stream.mediaconnect.hu/4743/mr4.aac
+#EXTINF:-1 tvg-name="NeonFM" tvg-logo="" group-title="Hungary" tvg-country="HU",NeonFM
+https://stream.zeno.fm/q52f6x75038uv
+#EXTINF:-1 tvg-name="Niklo Radio" tvg-logo="https://assets.laut.fm/a64f2ac9f995eea5314d2de959f8c244?t=_120x120" group-title="Hungary" tvg-country="HU",Niklo Radio
+https://nikloradio.stream.laut.fm/nikloradio
+#EXTINF:-1 tvg-name="Nonstop Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Nonstop Radio
+https://stream.zeno.fm/d3yzcvuetuhvv
+#EXTINF:-1 tvg-name="Nosztalgia Real Rádió" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/nosztalgia-real-radio.jpg" group-title="Hungary" tvg-country="HU",Nosztalgia Real Rádió
+https://stream.nosztalgiarealradio.hu/nosztalgiareal_SQ
+#EXTINF:-1 tvg-name="NST Music FM" tvg-logo="" group-title="Hungary" tvg-country="HU",NST Music FM
+https://free.rcast.net/70948
+#EXTINF:-1 tvg-name="NST Music FM (House)" tvg-logo="http://cdn-profiles.tunein.com/s238049/images/logoq.png?t=1709737115000" group-title="Hungary" tvg-country="HU",NST Music FM (House)
+https://free.rcast.net/70948?type=mp3
+#EXTINF:-1 tvg-name="Nóta FM - 128k MP3" tvg-logo="http://cdn-profiles.tunein.com/s106501/images/logoq.png?t=161005" group-title="Hungary" tvg-country="HU",Nóta FM - 128k MP3
+http://live.notafm.hu:8000/notafm.mp3
+#EXTINF:-1 tvg-name="Nóta FM - 48k AAC+" tvg-logo="" group-title="Hungary" tvg-country="HU",Nóta FM - 48k AAC+
+http://live.notafm.hu:8000/notafm
+#EXTINF:-1 tvg-name="Nóta Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Nóta Rádió
+https://stream.zeno.fm/vnn3ytjntvpvv
+#EXTINF:-1 tvg-name="ONLY1 - Xtra" tvg-logo="https://play-lh.googleusercontent.com/aBdQ7Vtb5kVtzl73gzKxbydMUBL0yfwuA5zxEWSTvKvul9jcd-TCXTniR5S8rMZrKeQOXlR1XEx8nN6cGp4iUQ=w240-h480" group-title="Hungary" tvg-country="HU",ONLY1 - Xtra
+https://stream.only1.hu/xtra
+#EXTINF:-1 tvg-name="oxigen" tvg-logo="http://cdn-profiles.tunein.com/s336081/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",oxigen
+https://oxygenmusic.hu:8443/oxygenmusic
+#EXTINF:-1 tvg-name="Oxygen Black Music" tvg-logo="" group-title="Hungary" tvg-country="HU",Oxygen Black Music
+https://oxygenmusic.hu:8443/blackmusic_128
+#EXTINF:-1 tvg-name="Oxygen Classic Rock" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen Classic Rock
+https://oxygenmusic.hu:8443/oxygenclassicrock
+#EXTINF:-1 tvg-name="Oxygen Classics" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen Classics
+https://oxygenmusic.hu:8443/Classic_128
+#EXTINF:-1 tvg-name="Oxygen Fitness" tvg-logo="" group-title="Hungary" tvg-country="HU",Oxygen Fitness
+https://oxygenmusic.hu:8443/oxygenfitness
+#EXTINF:-1 tvg-name="Oxygen Happy" tvg-logo="https://mlotgijtlucd.i.optimole.com/w:500/h:500/q:75/rt:fill/g:ce/https://oxys.group/app/oxygen_happy_logo%20(1)_xficzsf8.png" group-title="Hungary" tvg-country="HU",Oxygen Happy
+https://oxygenmusic.hu:8443/oxygenhappy_128
+#EXTINF:-1 tvg-name="Oxygen Indie" tvg-logo="" group-title="Hungary" tvg-country="HU",Oxygen Indie
+https://oxygenmusic.hu:8443/oxygenindie
+#EXTINF:-1 tvg-name="Oxygen Italo Hits" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen Italo Hits
+https://oxygenmusic.hu:8443/oxygenitalohits
+#EXTINF:-1 tvg-name="Oxygen Kids" tvg-logo="" group-title="Hungary" tvg-country="HU",Oxygen Kids
+https://oxygenmusic.hu:8443/oxygenkids
+#EXTINF:-1 tvg-name="Oxygen Lounge" tvg-logo="" group-title="Hungary" tvg-country="HU",Oxygen Lounge
+https://oxygenmusic.hu:8443/oxygenlounge
+#EXTINF:-1 tvg-name="OXYGEN LOVE SONGS" tvg-logo="https://mlotgijtlucd.i.optimole.com/w:500/h:500/q:75/rt:fill/g:ce/https://oxys.group/app/oxygen_music_logo_vignetta_2eqnxqmk.png" group-title="Hungary" tvg-country="HU",OXYGEN LOVE SONGS
+https://oxygenmusic.hu:8443/oxygenlovesongs
+#EXTINF:-1 tvg-name="Oxygen Magyar Zene" tvg-logo="" group-title="Hungary" tvg-country="HU",Oxygen Magyar Zene
+https://oxygenmusic.hu:8443/oxygenmagyarzene
+#EXTINF:-1 tvg-name="Oxygen Music" tvg-logo="https://mlotgijtlucd.i.optimole.com/w:500/h:500/q:75/rt:fill/g:ce/https://oxys.group/app/oxygen_music_logo_vignetta_2eqnxqmk.png" group-title="Hungary" tvg-country="HU",Oxygen Music
+https://oxygenmusic.hu:8443/oxygenmusic_128
+#EXTINF:-1 tvg-name="Oxygen Music" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen Music
+https://oxygenmusic.hu:8443/oxygenmusic_192
+#EXTINF:-1 tvg-name="Oxygen Oldies" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen Oldies
+https://oxygenmusic.hu:8443/oxygenoldies
+#EXTINF:-1 tvg-name="Oxygen Spencer-Hill" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen Spencer-Hill
+https://oxygenmusic.hu:8443/oxygenspencerhillzenek
+#EXTINF:-1 tvg-name="Oxygen The 80s Hits" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen The 80s Hits
+https://oxygenmusic.hu:8443/oxygenthe80shits
+#EXTINF:-1 tvg-name="Oxygen The 90s Hits" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen The 90s Hits
+https://oxygenmusic.hu:8443/oxygenthe90shits
+#EXTINF:-1 tvg-name="Oxygen Xmas" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen Xmas
+http://oxygenmusic.hu:8000/xmas_320
+#EXTINF:-1 tvg-name="Oxygen Xmas (320)" tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="Hungary" tvg-country="HU",Oxygen Xmas (320)
+https://oxygenmusic.hu:8000/xmas_320
+#EXTINF:-1 tvg-name="OZONE FM" tvg-logo="https://mlotgijtlucd.i.optimole.com/w:500/h:500/q:75/rt:fill/g:ce/https://oxys.group/app/ozone_fm_logo%20(1)_3ocrlth0_3dog9run.png" group-title="Hungary" tvg-country="HU",OZONE FM
+https://oxygenmusic.hu:8000/ozonefm_128
+#EXTINF:-1 tvg-name="Ozonefm" tvg-logo="" group-title="Hungary" tvg-country="HU",Ozonefm
+https://oxygenmusic.hu:8443/ozonefm_320
+#EXTINF:-1 tvg-name="Paks fm" tvg-logo="" group-title="Hungary" tvg-country="HU",Paks fm
+http://str2.42net.hu:8000/paks_fm
+#EXTINF:-1 tvg-name="Papageno" tvg-logo="" group-title="Hungary" tvg-country="HU",Papageno
+https://onair7.xdevel.com/proxy/xautocloud_o3yj_837?mp=/stream/
+#EXTINF:-1 tvg-name="Park FM" tvg-logo="https://parkfm.hu/wp-content/themes/park-fm/apple-touch-icon.png" group-title="Hungary" tvg-country="HU",Park FM
+https://s03.diazol.hu:7142/stream.mp3
+#EXTINF:-1 tvg-name="Parlamenti adások" tvg-logo="" group-title="Hungary" tvg-country="HU",Parlamenti adások
+http://mr-stream.mediaconnect.hu/4745/mr5.aac
+#EXTINF:-1 tvg-name="Party Dj Rádió" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/party-dj-radio.png" group-title="Hungary" tvg-country="HU",Party Dj Rádió
+https://partydjradio.hu/stream
+#EXTINF:-1 tvg-name="Passion Radió Hungary" tvg-logo="http://cdn-profiles.tunein.com/s355890/images/logoq.jpg?t=1" group-title="Hungary" tvg-country="HU",Passion Radió Hungary
+https://a9.asurahosting.com/listen/passion_radio_hungary/radio.mp3
+#EXTINF:-1 tvg-name="Pesti Kabaré" tvg-logo="" group-title="Hungary" tvg-country="HU",Pesti Kabaré
+http://79.139.60.24:8000/pestikabare1
+#EXTINF:-1 tvg-name="Petőfi" tvg-logo="" group-title="Hungary" tvg-country="HU",Petőfi
+https://icast.connectmedia.hu/4738/mr2.mp3
+#EXTINF:-1 tvg-name="Petőfi Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Petőfi Rádió
+http://mr-stream.mediaconnect.hu/4737/mr2.aac
+#EXTINF:-1 tvg-name="Petőfi Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Petőfi Rádió
+https://mr-stream.connectmedia.hu/4738/mr2.mp3
+#EXTINF:-1 tvg-name="Petőfi Rádió 94.8 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s6672/images/logoq.jpg?t=2" group-title="Hungary" tvg-country="HU",Petőfi Rádió 94.8 (Top 40 & Pop Music)
+http://mr-stream.mediaconnect.hu/4738/mr2.mp3
+#EXTINF:-1 tvg-name="Poptarisznya" tvg-logo="" group-title="Hungary" tvg-country="HU",Poptarisznya
+http://adas.poptarisznya.hu:8200/live.mp3
+#EXTINF:-1 tvg-name="Poptarisznya Blues24" tvg-logo="https://cdn.onlineradiobox.com/img/logo/6/77516.v2.png" group-title="Hungary" tvg-country="HU",Poptarisznya Blues24
+http://adas.poptarisznya.hu:8200/blues.mp3
+#EXTINF:-1 tvg-name="Poptarisznya Oldies" tvg-logo="" group-title="Hungary" tvg-country="HU",Poptarisznya Oldies
+http://adas.poptarisznya.hu:8200/oldies.mp3
+#EXTINF:-1 tvg-name="Poptarisznya.hu Retro (80's)" tvg-logo="http://cdn-profiles.tunein.com/s138052/images/logoq.jpg?t=3" group-title="Hungary" tvg-country="HU",Poptarisznya.hu Retro (80's)
+https://stream1.virtualisan.net/prx/8200/live.mp3
+#EXTINF:-1 tvg-name="Poptarisznya.hu Retro (80's)" tvg-logo="http://cdn-profiles.tunein.com/s138052/images/logoq.jpg?t=3" group-title="Hungary" tvg-country="HU",Poptarisznya.hu Retro (80's)
+https://stream1.virtualisan.net/prx/8200/mobil.mp3
+#EXTINF:-1 tvg-name="Power FM - Rock FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Power FM - Rock FM
+http://s39.myradiostream.com:11590/listen/;.mp3
+#EXTINF:-1 tvg-name="President Rádió (Talk)" tvg-logo="http://cdn-profiles.tunein.com/s362835/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",President Rádió (Talk)
+https://s02.diazol.hu:8072/stream
+#EXTINF:-1 tvg-name="PrevencioFM (Music)" tvg-logo="http://cdn-profiles.tunein.com/s348894/images/logoq.png?t=3" group-title="Hungary" tvg-country="HU",PrevencioFM (Music)
+https://s2.reliastream.com/proxy/prevenci?mp=/stream
+#EXTINF:-1 tvg-name="Pécs Aktuál Rádió" tvg-logo="https://pecsaktual.hu/wp-content/uploads/2020/03/cropped-favicon-300x300.gif" group-title="Hungary" tvg-country="HU",Pécs Aktuál Rádió
+https://stream.pecsaktual.hu/paradio.mp3
+#EXTINF:-1 tvg-name="Radio 1" tvg-logo="http://cdn-profiles.tunein.com/s282638/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Radio 1
+https://icast.connectmedia.hu/5201/live.mp3
+#EXTINF:-1 tvg-name="Radio 1 Sopron" tvg-logo="" group-title="Hungary" tvg-country="HU",Radio 1 Sopron
+http://icast.connectmedia.hu/5015/live.mp3
+#EXTINF:-1 tvg-name="Radio 88 - Club 88 95.4 (Rock)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s123969q.png" group-title="Hungary" tvg-country="HU",Radio 88 - Club 88 95.4 (Rock)
+http://stream2.radio88.hu:8400/
+#EXTINF:-1 tvg-name="Radio 88 - Retro 88 95.4 (Rock)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s123968q.png" group-title="Hungary" tvg-country="HU",Radio 88 - Retro 88 95.4 (Rock)
+http://stream1.radio88.hu:8300/
+#EXTINF:-1 tvg-name="Radio 88 - Top 88 95.4 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s123970q.png" group-title="Hungary" tvg-country="HU",Radio 88 - Top 88 95.4 (Top 40 & Pop Music)
+http://stream3.radio88.hu:8500/
+#EXTINF:-1 tvg-name="Radio B" tvg-logo="" group-title="Hungary" tvg-country="HU",Radio B
+https://stream.radio-b.hu/low
+#EXTINF:-1 tvg-name="Radio Bias - Bias Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Radio Bias - Bias Rádió
+https://admin.biasradio.com/radio/8000/live
+#EXTINF:-1 tvg-name="Radio Brand (90's)" tvg-logo="http://cdn-profiles.tunein.com/s363409/images/logoq.png?t=2" group-title="Hungary" tvg-country="HU",Radio Brand (90's)
+https://radiobrand.es:8084/tunein
+#EXTINF:-1 tvg-name="Radio Dragon Flame" tvg-logo="" group-title="Hungary" tvg-country="HU",Radio Dragon Flame
+https://rdfstream.de/listen/radio_dragon_flame/radio.mp3
+#EXTINF:-1 tvg-name="Radio E" tvg-logo="" group-title="Hungary" tvg-country="HU",Radio E
+http://radioe.net:8080/efm_high
+#EXTINF:-1 tvg-name="RADIO GROOVE" tvg-logo="https://www.radiogroove.hu/art/radio-groove.png" group-title="Hungary" tvg-country="HU",RADIO GROOVE
+https://s03.diazol.hu:35112/mobil.aac
+#EXTINF:-1 tvg-name="Radio Ice 94.2 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106544q.png" group-title="Hungary" tvg-country="HU",Radio Ice 94.2 (Top 40 & Pop Music)
+http://radioice.ddns.net:8000/ice
+#EXTINF:-1 tvg-name="RADIO INSIDE" tvg-logo="" group-title="Hungary" tvg-country="HU",RADIO INSIDE
+https://radioinside.eu/live.mp3
+#EXTINF:-1 tvg-name="RADIO INSIDE 104.5 (House)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s155211q.png" group-title="Hungary" tvg-country="HU",RADIO INSIDE 104.5 (House)
+http://radioinside.eu/high.mp3
+#EXTINF:-1 tvg-name="RADIO INSIDE 104.5 (House)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s155211q.png" group-title="Hungary" tvg-country="HU",RADIO INSIDE 104.5 (House)
+https://radioinside.eu/high.mp3
+#EXTINF:-1 tvg-name="RADIO MARIA HUNGARY" tvg-logo="" group-title="Hungary" tvg-country="HU",RADIO MARIA HUNGARY
+http://dreamsiteradiocp.com:8032/stream
+#EXTINF:-1 tvg-name="Radio Now!" tvg-logo="" group-title="Hungary" tvg-country="HU",Radio Now!
+https://s01.diazol.hu:10072/now
+#EXTINF:-1 tvg-name="Radio Ozora" tvg-logo="" group-title="Hungary" tvg-country="HU",Radio Ozora
+https://trance.out.airtime.pro/trance_a
+#EXTINF:-1 tvg-name="RADIO SMILE" tvg-logo="https://www.radiosmile.hu/design/images/logo.png" group-title="Hungary" tvg-country="HU",RADIO SMILE
+https://smile.str.42net.hu/stream/;
+#EXTINF:-1 tvg-name="Radio Smile 89.9 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s348531/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Radio Smile 89.9 (Music)
+https://smile.str.42net.hu
+#EXTINF:-1 tvg-name="Radio Sunrise" tvg-logo="https://www.radiosunrise.hu/wp-content/uploads/2025/02/Sunrise_logo_full003.png" group-title="Hungary" tvg-country="HU",Radio Sunrise
+https://s03.diazol.hu:7172/stream
+#EXTINF:-1 tvg-name="Radio Trabigo" tvg-logo="https://trabigo.cloud/assets/img/trabigo-radio-icon.png" group-title="Hungary" tvg-country="HU",Radio Trabigo
+https://radio.trabigo.cloud/listen/pilot1/radio.mp3
+#EXTINF:-1 tvg-name="Radio-D - Jazz" tvg-logo="https://radio-d.hu/ikon/ikon-512.png" group-title="Hungary" tvg-country="HU",Radio-D - Jazz
+http://radio-d.hu:8000/jazz
+#EXTINF:-1 tvg-name="Radio-D - Magyar Nóta" tvg-logo="https://radio-d.hu/ikon/ikon-512.png" group-title="Hungary" tvg-country="HU",Radio-D - Magyar Nóta
+http://radio-d.hu:8000/magyarnota
+#EXTINF:-1 tvg-name="Radio-D - Musical" tvg-logo="https://radio-d.hu/ikon/ikon-512.png" group-title="Hungary" tvg-country="HU",Radio-D - Musical
+http://radio-d.hu:8000/musical
+#EXTINF:-1 tvg-name="Radio-D - Opera" tvg-logo="https://radio-d.hu/ikon/ikon-512.png" group-title="Hungary" tvg-country="HU",Radio-D - Opera
+http://radio-d.hu:8000/opera
+#EXTINF:-1 tvg-name="Radio-D - Operett" tvg-logo="https://radio-d.hu/ikon/ikon-512.png" group-title="Hungary" tvg-country="HU",Radio-D - Operett
+http://radio-d.hu:8000/operett
+#EXTINF:-1 tvg-name="Radio-D - Pop Rock" tvg-logo="https://radio-d.hu/ikon/ikon-512.png" group-title="Hungary" tvg-country="HU",Radio-D - Pop Rock
+http://radio-d.hu:8000/poprock
+#EXTINF:-1 tvg-name="Radio1" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" group-title="Hungary" tvg-country="HU",Radio1
+https://icast.connectmedia.hu/5202/live.mp3
+#EXTINF:-1 tvg-name="Radio1 - Paks" tvg-logo="" group-title="Hungary" tvg-country="HU",Radio1 - Paks
+http://icast.connectmedia.hu/5222/live.mp3
+#EXTINF:-1 tvg-name="Radiobrand" tvg-logo="" group-title="Hungary" tvg-country="HU",Radiobrand
+http://radiobrand.es:8084/
+#EXTINF:-1 tvg-name="Radiocafe 98 zene" tvg-logo="" group-title="Hungary" tvg-country="HU",Radiocafe 98 zene
+https://music.radiocafe98.hu/music_radiocafe98_192k.mp3
+#EXTINF:-1 tvg-name="radiocafé - 98" tvg-logo="https://radiocafe98.hu/wp-content/uploads/2023/10/radiocafe98.png" group-title="Hungary" tvg-country="HU",radiocafé - 98
+https://radio.radiocafe98.hu/radiocafe98_192k
+#EXTINF:-1 tvg-name="radiocafé 98.0" tvg-logo="" group-title="Hungary" tvg-country="HU",radiocafé 98.0
+https://radio.radiocafe98.hu/radiocafe98_192k.mp3
+#EXTINF:-1 tvg-name="RadiOzora" tvg-logo="" group-title="Hungary" tvg-country="HU",RadiOzora
+http://trance.out.airtime.pro:8000/trance_a
+#EXTINF:-1 tvg-name="RadiOzora Chill" tvg-logo="" group-title="Hungary" tvg-country="HU",RadiOzora Chill
+http://chill.out.airtime.pro:8000/chill_a
+#EXTINF:-1 tvg-name="RadiOzora Chill" tvg-logo="" group-title="Hungary" tvg-country="HU",RadiOzora Chill
+https://chill.out.airtime.pro/chill_a
+#EXTINF:-1 tvg-name="Retro Rádió" tvg-logo="https://retroradio.hu/wp-content/themes/retroradio/assets/dist/img/favicon/android-icon-192x192.png" group-title="Hungary" tvg-country="HU",Retro Rádió
+https://icast.connectmedia.hu/5001/live.mp3
+#EXTINF:-1 tvg-name="Retro Rádió Szeged" tvg-logo="" group-title="Hungary" tvg-country="HU",Retro Rádió Szeged
+http://s01.diazol.hu:9010/live
+#EXTINF:-1 tvg-name="Retro Rádió Szeged (80's)" tvg-logo="http://cdn-profiles.tunein.com/s365389/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Retro Rádió Szeged (80's)
+https://s1.free-shoutcast.com/stream/18466
+#EXTINF:-1 tvg-name="Retro Rádió Szeged (80's)" tvg-logo="http://cdn-profiles.tunein.com/s365390/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Retro Rádió Szeged (80's)
+https://s1.free-shoutcast.com/stream/18466/live
+#EXTINF:-1 tvg-name="ROCK FM: 103.9" tvg-logo="https://rockradio.hu/wp-content/themes/rockfm/assets/dist/img/logo_invert.png" group-title="Hungary" tvg-country="HU",ROCK FM: 103.9
+https://icast.connectmedia.hu/5301/live.mp3/
+#EXTINF:-1 tvg-name="Rock Paradicsom" tvg-logo="" group-title="Hungary" tvg-country="HU",Rock Paradicsom
+http://stream1.virtualisan.net:6590/live.mp3
+#EXTINF:-1 tvg-name="Rocker Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Rocker Rádió
+http://rockerradio.online/live.mp3
+#EXTINF:-1 tvg-name="Rocker Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Rocker Rádió
+https://rockerradio.online/live.mp3
+#EXTINF:-1 tvg-name="RockNet Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",RockNet Rádió
+https://stream.zeno.fm/0ucrqn442rhvv
+#EXTINF:-1 tvg-name="RockRadio32" tvg-logo="https://rockradio32.com/work/assets/rr32-logo-600.png" group-title="Hungary" tvg-country="HU",RockRadio32
+https://rockradio32.com/listen/rockradio32/radio.mp3
+#EXTINF:-1 tvg-name="Roxy Rádió" tvg-logo="http://cdn-profiles.tunein.com/s355358/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Roxy Rádió
+https://s2.audiostream.hu/roxy_192k
+#EXTINF:-1 tvg-name="Roxy Rádió" tvg-logo="http://cdn-profiles.tunein.com/s355358/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Roxy Rádió
+https://s2.audiostream.hu/roxy_320k
+#EXTINF:-1 tvg-name="Rábaköz Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Rábaköz Rádió
+https://radio.molnarkft.hu/rabakozradio
+#EXTINF:-1 tvg-name="Rádió 1 - Budapest" tvg-logo="http://cdn-profiles.tunein.com/s15879/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Rádió 1 - Budapest
+http://icast.connectmedia.hu/5201/live.mp3
+#EXTINF:-1 tvg-name="Rádió 1 - Békéscsaba" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" group-title="Hungary" tvg-country="HU",Rádió 1 - Békéscsaba
+https://icast.connectmedia.hu/5233/live.mp3
+#EXTINF:-1 tvg-name="Rádió 1 - Gyöngyös" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" group-title="Hungary" tvg-country="HU",Rádió 1 - Gyöngyös
+https://icast.connectmedia.hu/5039/live.mp3
+#EXTINF:-1 tvg-name="Rádió 1 Debrecen" tvg-logo="http://graph.facebook.com/radio1debrecen/picture?type=large" group-title="Hungary" tvg-country="HU",Rádió 1 Debrecen
+http://91.82.85.44:8080/debrecenradiofm95
+#EXTINF:-1 tvg-name="Rádió 1 Eger" tvg-logo="https://www.radio1eger.hu/wp-content/uploads/2025/02/logo_bg.png" group-title="Hungary" tvg-country="HU",Rádió 1 Eger
+https://www.radio1eger.hu/radio1eger.mp3
+#EXTINF:-1 tvg-name="Rádió 1 Gong" tvg-logo="" group-title="Hungary" tvg-country="HU",Rádió 1 Gong
+https://icast.connectmedia.hu/5241/live.mp3
+#EXTINF:-1 tvg-name="Rádió 1 Miskolc" tvg-logo="" group-title="Hungary" tvg-country="HU",Rádió 1 Miskolc
+https://icast.connectmedia.hu/5211/live.mp3
+#EXTINF:-1 tvg-name="Rádió 1 Szeged" tvg-logo="https://radio1.hu/template/radio1/assets/img/favicon/apple-touch-icon.png" group-title="Hungary" tvg-country="HU",Rádió 1 Szeged
+http://icast.connectmedia.hu/5232/live.mp3
+#EXTINF:-1 tvg-name="Rádió 1 Szeged 87.9 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s300721/images/logoq.jpg?t=151084" group-title="Hungary" tvg-country="HU",Rádió 1 Szeged 87.9 (Top 40 & Pop Music)
+https://icast.connectmedia.hu/5232/live.mp3
+#EXTINF:-1 tvg-name="Rádió 1 Szombathely" tvg-logo="" group-title="Hungary" tvg-country="HU",Rádió 1 Szombathely
+https://icast.connectmedia.hu/5216/live.mp3
+#EXTINF:-1 tvg-name="Rádió 24" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/radio-24-radio24-hu.png" group-title="Hungary" tvg-country="HU",Rádió 24
+https://stream.radio24.hu/hq.mp3
+#EXTINF:-1 tvg-name="Rádió 24 102.9 (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s365408/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Rádió 24 102.9 (00's Music)
+https://stream.radio24.hu/mobile.aac
+#EXTINF:-1 tvg-name="Rádió 47" tvg-logo="https://radio47.hu/downloads/r47logo.jpg" group-title="Hungary" tvg-country="HU",Rádió 47
+https://s01.diazol.hu:9102/live.mp3
+#EXTINF:-1 tvg-name="Rádió 7" tvg-logo="http://4.bp.blogspot.com/-IX-c5PaKy8A/VYnOJXxzUlI/AAAAAAAAAGQ/mzmfSQG3tAc/s420/r2.png" group-title="Hungary" tvg-country="HU",Rádió 7
+http://netradio.radio7.hu:8300/stream.mp3
+#EXTINF:-1 tvg-name="Rádió 88" tvg-logo="http://www.radio88.hu/favicon.ico" group-title="Hungary" tvg-country="HU",Rádió 88
+http://stream.radio88.hu:8000/;
+#EXTINF:-1 tvg-name="Rádió 88 Club" tvg-logo="https://www.radio88.hu/wp-content/uploads/2020/04/cropped-r88logo-180x180.png" group-title="Hungary" tvg-country="HU",Rádió 88 Club
+http://stream2.radio88.hu:8400/;stream
+#EXTINF:-1 tvg-name="Rádió 88 Retro" tvg-logo="https://www.radio88.hu/wp-content/uploads/2020/04/cropped-r88logo-180x180.png" group-title="Hungary" tvg-country="HU",Rádió 88 Retro
+http://stream1.radio88.hu:8300/;stream
+#EXTINF:-1 tvg-name="Rádió 88 Szeged" tvg-logo="https://onlinestream.live/logos/3601.png" group-title="Hungary" tvg-country="HU",Rádió 88 Szeged
+https://stream.radio88.hu/onair.mp3
+#EXTINF:-1 tvg-name="Rádió 88 Top" tvg-logo="https://www.radio88.hu/wp-content/uploads/2020/04/cropped-r88logo-180x180.png" group-title="Hungary" tvg-country="HU",Rádió 88 Top
+http://stream3.radio88.hu:8500/;stream
+#EXTINF:-1 tvg-name="Rádió Antritt" tvg-logo="https://mytuner.global.ssl.fastly.net/media/tvos_radios/befkzjuwpcsw.png" group-title="Hungary" tvg-country="HU",Rádió Antritt
+http://stream.radioantritt.hu:8000/Antritt
+#EXTINF:-1 tvg-name="Rádió Antritt 105.1 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s80603/images/logoq.png?t=157142" group-title="Hungary" tvg-country="HU",Rádió Antritt 105.1 (Adult Hits)
+http://91.146.167.79:8000/Antritt
+#EXTINF:-1 tvg-name="Rádió Bézs" tvg-logo="https://www.radiobezs.hu/wp-content/uploads/2022/03/cropped-favicon-180x180.png" group-title="Hungary" tvg-country="HU",Rádió Bézs
+http://195.210.29.82:8001/bezs
+#EXTINF:-1 tvg-name="Rádió Bézs 2" tvg-logo="https://www.radiobezs.hu/wp-content/uploads/2022/03/cropped-favicon-180x180.png" group-title="Hungary" tvg-country="HU",Rádió Bézs 2
+http://195.210.29.82:8002/bezs2
+#EXTINF:-1 tvg-name="Rádió Comedy" tvg-logo="http://cdn-profiles.tunein.com/s296658/images/logoq.png?t=159795" group-title="Hungary" tvg-country="HU",Rádió Comedy
+https://a7.asurahosting.com/listen/radio_comedy/radio.mp3
+#EXTINF:-1 tvg-name="Rádió Comedy" tvg-logo="https://radiocomedy.net/wp-content/uploads/2024/10/radiocomedy_logo_feher-1-768x348.png" group-title="Hungary" tvg-country="HU",Rádió Comedy
+https://a7.asurahosting.com:8430/radio.mp3
+#EXTINF:-1 tvg-name="Rádió Dabas" tvg-logo="" group-title="Hungary" tvg-country="HU",Rádió Dabas
+http://stream3.virtualisan.net:7040/;
+#EXTINF:-1 tvg-name="Rádió Dabas 93.4 | (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s107198/images/logoq.jpg?t=157139" group-title="Hungary" tvg-country="HU",Rádió Dabas 93.4 | (World Music)
+http://137.74.85.85:7040/;stream
+#EXTINF:-1 tvg-name="Rádió ICE" tvg-logo="https://www.radioice.hu/wp-content/uploads/2024/09/cropped-cropped-logo_circle-3-1-300x300.png" group-title="Hungary" tvg-country="HU",Rádió ICE
+https://streaming4u.synology.me:8444/ice
+#EXTINF:-1 tvg-name="Rádió Kéve" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/radio-keve.jpg" group-title="Hungary" tvg-country="HU",Rádió Kéve
+http://s02.diazol.hu:10260/stream
+#EXTINF:-1 tvg-name="Rádió M" tvg-logo="" group-title="Hungary" tvg-country="HU",Rádió M
+https://stream.42netmedia.com:8443/radiom
+#EXTINF:-1 tvg-name="Rádió Most" tvg-logo="http://cdn-radiotime-logos.tunein.com/s203888q.png" group-title="Hungary" tvg-country="HU",Rádió Most
+http://stream.radiomost.hu:8200/live.mp3
+#EXTINF:-1 tvg-name="Rádió N Caffé" tvg-logo="" group-title="Hungary" tvg-country="HU",Rádió N Caffé
+https://freestream.hu:8340/fmncaffe
+#EXTINF:-1 tvg-name="Rádió Pápa" tvg-logo="" group-title="Hungary" tvg-country="HU",Rádió Pápa
+https://s01.diazol.hu:9072/stream
+#EXTINF:-1 tvg-name="Rádió Smile" tvg-logo="" group-title="Hungary" tvg-country="HU",Rádió Smile
+https://smile.str.42net.hu/stream/4;
+#EXTINF:-1 tvg-name="Rádió Teszmi" tvg-logo="https://radioteszmi.hu/teszmi-logo.png" group-title="Hungary" tvg-country="HU",Rádió Teszmi
+https://radioteszmi.hu/radio
+#EXTINF:-1 tvg-name="Shine FM Radio" tvg-logo="https://www.shinefmradio.hu/favicon.ico" group-title="Hungary" tvg-country="HU",Shine FM Radio
+https://s01.diazol.hu:10042/stream/;
+#EXTINF:-1 tvg-name="Sirius" tvg-logo="" group-title="Hungary" tvg-country="HU",Sirius
+https://icast.connectmedia.hu/5034/live.mp3
+#EXTINF:-1 tvg-name="Sláger FM" tvg-logo="https://i.imgur.com/rku29tm.png" group-title="Hungary" tvg-country="HU",Sláger FM
+http://92.61.114.159:7812/slagerfm256.mp3
+#EXTINF:-1 tvg-name="Sláger FM - Budapest" tvg-logo="" group-title="Hungary" tvg-country="HU",Sláger FM - Budapest
+https://slagerfm.netregator.hu:7813/slagerfm128.mp3
+#EXTINF:-1 tvg-name="Sola Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Sola Rádió
+http://188.165.11.30:7000/
+#EXTINF:-1 tvg-name="Sola Rádió" tvg-logo="http://cdn-profiles.tunein.com/s15870/images/logoq.png?t=157202" group-title="Hungary" tvg-country="HU",Sola Rádió
+http://188.165.11.30:7000/live.mp3
+#EXTINF:-1 tvg-name="Sola Rádió" tvg-logo="http://www.kegyelem.net/uploads/thumbs/c7b42f10c-1.jpg" group-title="Hungary" tvg-country="HU",Sola Rádió
+https://stream1.virtualisan.net/prx/7000/live.mp3
+#EXTINF:-1 tvg-name="Spirit FM" tvg-logo="https://spiritfm.hu/assets/img/spiritfm/icons/apple-touch-icon.png" group-title="Hungary" tvg-country="HU",Spirit FM
+http://s01.diazol.hu:10050/spweb1.mp3
+#EXTINF:-1 tvg-name="Spirit FM 92.9 | (News & Politics Podcasts)" tvg-logo="http://cdn-profiles.tunein.com/s15871/images/logoq.png?t=162267" group-title="Hungary" tvg-country="HU",Spirit FM 92.9 | (News & Politics Podcasts)
+https://s01.diazol.hu:10052/spirit1.mp3
+#EXTINF:-1 tvg-name="Spirit FM 92.9 | (News & Politics Podcasts)" tvg-logo="http://cdn-profiles.tunein.com/s15871/images/logoq.png?t=162267" group-title="Hungary" tvg-country="HU",Spirit FM 92.9 | (News & Politics Podcasts)
+https://s01.diazol.hu:10052/spweb1.mp3
+#EXTINF:-1 tvg-name="Start Rádió 98.4 FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Start Rádió 98.4 FM
+https://online.startradio.hu/start.mp3
+#EXTINF:-1 tvg-name="StreamX Radio" tvg-logo="https://kephost.net/p/MjM0MjAxNw.jpg" group-title="Hungary" tvg-country="HU",StreamX Radio
+https://radio.streamxradio.live/listen/streamx_radio/radio.mp3
+#EXTINF:-1 tvg-name="Sunshine Dance" tvg-logo="" group-title="Hungary" tvg-country="HU",Sunshine Dance
+http://195.56.193.129:8120/;stream/1?icy=http
+#EXTINF:-1 tvg-name="Sunshine FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Sunshine FM
+http://195.56.193.129:8100/;stream/1
+#EXTINF:-1 tvg-name="Sunshine FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Sunshine FM
+http://195.56.193.129:8100/;stream/1?icy=http
+#EXTINF:-1 tvg-name="Sunshine FM (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s352527/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Sunshine FM (Top 40 & Pop Music)
+https://sunshine1.stream.composeit.hu/sunshine.mp3
+#EXTINF:-1 tvg-name="Sunshine FM POP" tvg-logo="" group-title="Hungary" tvg-country="HU",Sunshine FM POP
+https://sunshine2.stream.composeit.hu/sunshine
+#EXTINF:-1 tvg-name="SunshineFM DANCE" tvg-logo="https://sunshine.hu/images/channels/17002219173501.svg" group-title="Hungary" tvg-country="HU",SunshineFM DANCE
+https://sunshine3.stream.composeit.hu/sunshine
+#EXTINF:-1 tvg-name="SunshineFM Debrecen" tvg-logo="https://sunshine.hu/images/channels/17319995152263.png" group-title="Hungary" tvg-country="HU",SunshineFM Debrecen
+https://sundeb.stream.composeit.hu/SunshineDebrecen
+#EXTINF:-1 tvg-name="SunshineFM Nyíregyháza" tvg-logo="https://sunshine.hu/images/channels/17272655064863.png" group-title="Hungary" tvg-country="HU",SunshineFM Nyíregyháza
+https://sunshine1.stream.composeit.hu/sunshine
+#EXTINF:-1 tvg-name="Super DJ Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Super DJ Radio
+http://s03.diazol.hu:35150/live
+#EXTINF:-1 tvg-name="SuperDj Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",SuperDj Radio
+http://stream.diazol.hu:35150/autodj
+#EXTINF:-1 tvg-name="superdj radio" tvg-logo="" group-title="Hungary" tvg-country="HU",superdj radio
+http://stream.diazol.hu:35150/stream
+#EXTINF:-1 tvg-name="SuperDj Rádió" tvg-logo="https://v2.vrapro.hu/beta/api/radio/6egls0eefa9a5747eab2dab995b81d8d/img/avatar/1654086056.png" group-title="Hungary" tvg-country="HU",SuperDj Rádió
+https://s03.diazol.hu:35152/stream
+#EXTINF:-1 tvg-name="SuperDJ Rádió - Magyar" tvg-logo="" group-title="Hungary" tvg-country="HU",SuperDJ Rádió - Magyar
+https://s03.diazol.hu:35152/stream3
+#EXTINF:-1 tvg-name="Szabadkai Magyar Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Szabadkai Magyar Radio
+http://stream2.nmih.hu:4110/live.mp3
+#EXTINF:-1 tvg-name="Szakcsi rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Szakcsi rádió
+https://mr-stream.connectmedia.hu/4691/mr9.mp3
+#EXTINF:-1 tvg-name="Szelesdomb FM (House)" tvg-logo="http://cdn-profiles.tunein.com/s364765/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Szelesdomb FM (House)
+http://178.32.146.184:7104/streamszelesdomb-fm
+#EXTINF:-1 tvg-name="Szent István Rádió" tvg-logo="https://www.szentistvanradio.hu/favicon.ico" group-title="Hungary" tvg-country="HU",Szent István Rádió
+http://online.szentistvanradio.hu:7000/adas
+#EXTINF:-1 tvg-name="Szent Korona Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Szent Korona Rádió
+https://szkrcast.ddns.net/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Szent Korona Rádió - Forrás" tvg-logo="" group-title="Hungary" tvg-country="HU",Szent Korona Rádió - Forrás
+https://szkrcast.ddns.net/radio/8010/radio.mp3
+#EXTINF:-1 tvg-name="Szigetség Rádió" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/szigetseg-radio.png" group-title="Hungary" tvg-country="HU",Szigetség Rádió
+https://stream.szigetseg.hu/radio.mp3
+#EXTINF:-1 tvg-name="Sztráda Rádió" tvg-logo="https://sztradaradio.hu/wp-content/uploads/2022/09/sztradalogojo-980x608.png" group-title="Hungary" tvg-country="HU",Sztráda Rádió
+https://s03.diazol.hu:35082/live.mp3?_=1
+#EXTINF:-1 tvg-name="Szünet rádió" tvg-logo="http://cdn-profiles.tunein.com/s294175/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Szünet rádió
+https://stream.szunetrad.io/listen/szunetradio/stream_sq.mp3
+#EXTINF:-1 tvg-name="Szünet Rádió (Music)" tvg-logo="http://cdn-profiles.tunein.com/s294175/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Szünet Rádió (Music)
+https://stream.szunetrad.io/listen/szunetradio/stream_hq.mp3
+#EXTINF:-1 tvg-name="Sárvár Rádió" tvg-logo="http://cdn-profiles.tunein.com/s87184/images/logoq.jpg" group-title="Hungary" tvg-country="HU",Sárvár Rádió
+https://stream.42netmedia.com:8443/sarvar
+#EXTINF:-1 tvg-name="Tamási Radio" tvg-logo="http://cdn-profiles.tunein.com/s175982/images/logoq.jpg?t=1" group-title="Hungary" tvg-country="HU",Tamási Radio
+https://stream.42netmedia.com:8443/sc_tamas
+#EXTINF:-1 tvg-name="Tarján Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Tarján Rádió
+https://stream.tarjanradio.hu:8000/live
+#EXTINF:-1 tvg-name="Taska Radio 97.5 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s126901q.png" group-title="Hungary" tvg-country="HU",Taska Radio 97.5 (Top 40 & Pop Music)
+http://live.taskaradio.com:7070/live.mp3
+#EXTINF:-1 tvg-name="TelStar" tvg-logo="https://cdn.onlineradiobox.com/img/l/1/88031.v14.png" group-title="Hungary" tvg-country="HU",TelStar
+http://79.139.60.24:8000/telstar
+#EXTINF:-1 tvg-name="Tempomax Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Tempomax Rádió
+http://94.23.169.250:2060/live.mp3
+#EXTINF:-1 tvg-name="Tilos Radio" tvg-logo="https://tilos.hu/upload/episode-new/live.png" group-title="Hungary" tvg-country="HU",Tilos Radio
+https://stream.tilos.hu/tilos_128.mp3
+#EXTINF:-1 tvg-name="Tilos Rádió" tvg-logo="https://pbs.twimg.com/profile_images/1566500393047162886/kbnlJsYS_400x400.jpg" group-title="Hungary" tvg-country="HU",Tilos Rádió
+http://stream.tilos.hu/tilos
+#EXTINF:-1 tvg-name="Tilos Rádió 32 kbit/sec" tvg-logo="" group-title="Hungary" tvg-country="HU",Tilos Rádió 32 kbit/sec
+http://stream.tilos.hu/tilos_32.mp3
+#EXTINF:-1 tvg-name="Tilos Rádió 90.3 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s17755/images/logoq.jpg?t=1" group-title="Hungary" tvg-country="HU",Tilos Rádió 90.3 (Top 40 & Pop Music)
+http://stream.tilos.hu:8000/digital
+#EXTINF:-1 tvg-name="Tilos Rádió FM 90.3" tvg-logo="http://tilos.hu/favicon.ico" group-title="Hungary" tvg-country="HU",Tilos Rádió FM 90.3
+http://stream.tilos.hu/tilos_128.mp3
+#EXTINF:-1 tvg-name="Tilos Rádió FM 90.3" tvg-logo="http://tilos.hu/favicon.ico" group-title="Hungary" tvg-country="HU",Tilos Rádió FM 90.3
+http://stream.tilos.hu:8000/tilos
+#EXTINF:-1 tvg-name="Tilos Rádió Mesék" tvg-logo="" group-title="Hungary" tvg-country="HU",Tilos Rádió Mesék
+http://stream.tilos.hu/mese
+#EXTINF:-1 tvg-name="Tilos Rádió Okosodj!" tvg-logo="" group-title="Hungary" tvg-country="HU",Tilos Rádió Okosodj!
+http://stream.tilos.hu/szoveg
+#EXTINF:-1 tvg-name="TOP FM base" tvg-logo="http://topfm.hu/favicon.ico" group-title="Hungary" tvg-country="HU",TOP FM base
+http://live.topfm.hu:8000/base.mp3
+#EXTINF:-1 tvg-name="TOP FM max" tvg-logo="" group-title="Hungary" tvg-country="HU",TOP FM max
+http://live.topfm.hu:8000/max.mp3
+#EXTINF:-1 tvg-name="TOP FM rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",TOP FM rádió
+http://live.topfm.hu:8000/radio.mp3
+#EXTINF:-1 tvg-name="Topaz Disco Radio" tvg-logo="" group-title="Hungary" tvg-country="HU",Topaz Disco Radio
+https://cast4.asurahosting.com/proxy/zoltan/stream/
+#EXTINF:-1 tvg-name="Topfm Nyíregyháza" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/topfm-nyiregyhaza.jpg" group-title="Hungary" tvg-country="HU",Topfm Nyíregyháza
+https://s02.diazol.hu:10012/stream
+#EXTINF:-1 tvg-name="Tordas Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Tordas Rádió
+http://stream.tilos.hu:8000/tordas_radio_online
+#EXTINF:-1 tvg-name="Trabigo Rádió" tvg-logo="https://trabigo.cloud/assets/img/trabigo-radio-icon.png" group-title="Hungary" tvg-country="HU",Trabigo Rádió
+https://radio.trabigo.cloud/listen/pilot2/radio.mp3
+#EXTINF:-1 tvg-name="TrendFM 94,2" tvg-logo="http://cdn-profiles.tunein.com/s267550/images/logoq.jpg?t=157139" group-title="Hungary" tvg-country="HU",TrendFM 94,2
+https://radio.trendfm.hu/trendfm_192k
+#EXTINF:-1 tvg-name="Trimedio Rádió" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/trimedio-radio.png" group-title="Hungary" tvg-country="HU",Trimedio Rádió
+http://stream.streaming4u.hu:8000/TrimedioRadio
+#EXTINF:-1 tvg-name="Táska Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Táska Rádió
+http://live.taskaradio.com:7070/;stream.nsv#.mp3
+#EXTINF:-1 tvg-name="Underground FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Underground FM
+https://stream.zeno.fm/bvq2abapyhhvv
+#EXTINF:-1 tvg-name="VibeStation Rádió" tvg-logo="https://archive.org/download/radiostationlogos/Hungary/vibestation-radio.png" group-title="Hungary" tvg-country="HU",VibeStation Rádió
+https://s02.diazol.hu:8112/stream
+#EXTINF:-1 tvg-name="Vindornya FM 106.0 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s188562q.png" group-title="Hungary" tvg-country="HU",Vindornya FM 106.0 (Top 40 & Pop Music)
+http://vindornyafm.ddns.net:8000/high
+#EXTINF:-1 tvg-name="Vindornya FM 106.0 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s188562q.png" group-title="Hungary" tvg-country="HU",Vindornya FM 106.0 (Top 40 & Pop Music)
+http://vindornyafm.ddns.net:8000/live
+#EXTINF:-1 tvg-name="Webradio Balaton" tvg-logo="" group-title="Hungary" tvg-country="HU",Webradio Balaton
+https://stream.laut.fm/balaton
+#EXTINF:-1 tvg-name="X Music" tvg-logo="" group-title="Hungary" tvg-country="HU",X Music
+https://ip169.ozelip.com/7774/play.mp3
+#EXTINF:-1 tvg-name="XTReme 90.6FM (danceableradio) (90's)" tvg-logo="http://cdn-profiles.tunein.com/s363654/images/logoq.jpg?t=1" group-title="Hungary" tvg-country="HU",XTReme 90.6FM (danceableradio) (90's)
+https://s14.myradiostream.com:19580/listen.mp3?nocache=1792853287
+#EXTINF:-1 tvg-name="XTReme 90.6FM (danceableradio) (90's)" tvg-logo="http://cdn-profiles.tunein.com/s363654/images/logoq.jpg?t=1" group-title="Hungary" tvg-country="HU",XTReme 90.6FM (danceableradio) (90's)
+https://s14.myradiostream.com:19580/stream
+#EXTINF:-1 tvg-name="XTReme 90.6FM (danceableradio) (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s191878/images/logoq.jpg?t=156520" group-title="Hungary" tvg-country="HU",XTReme 90.6FM (danceableradio) (Dance & Electronic)
+http://176.31.244.83:35944/;
+#EXTINF:-1 tvg-name="Youventus Rádió" tvg-logo="https://www.youventusradio.hu/logo192.png" group-title="Hungary" tvg-country="HU",Youventus Rádió
+http://s2.audiostream.hu/juventus_192k
+#EXTINF:-1 tvg-name="YOUVENTUS RÁDIÓ" tvg-logo="http://cdn-profiles.tunein.com/s355359/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",YOUVENTUS RÁDIÓ
+https://s2.audiostream.hu/juventus_192k
+#EXTINF:-1 tvg-name="Youventus Rádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Youventus Rádió
+https://www.youventusradio.hu/stream_320k
+#EXTINF:-1 tvg-name="Youventus Rádió (96 Kbps)" tvg-logo="https://www.youventusradio.hu/APPLIKACIO/Youventus_Medium_Logo.png" group-title="Hungary" tvg-country="HU",Youventus Rádió (96 Kbps)
+https://youventusradio.hu/stream_96k
+#EXTINF:-1 tvg-name="Youventus Rádió (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s355359/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",Youventus Rádió (Adult Hits)
+https://s2.audiostream.hu/juventus_320k
+#EXTINF:-1 tvg-name="Youventus Rádió FLAC" tvg-logo="" group-title="Hungary" tvg-country="HU",Youventus Rádió FLAC
+http://s2.audiostream.hu:8090/juventus_FLAC
+#EXTINF:-1 tvg-name="Zalan Radio" tvg-logo="https://i.ibb.co/v42kKN9X/Photo-Funia-1743466896.jpg" group-title="Hungary" tvg-country="HU",Zalan Radio
+https://stream.zeno.fm/kvqrsxeeafctv
+#EXTINF:-1 tvg-name="Zebrádió" tvg-logo="" group-title="Hungary" tvg-country="HU",Zebrádió
+https://hu-stream01.zebradio.hu:8443/zebradio
+#EXTINF:-1 tvg-name="Zemplén FM" tvg-logo="" group-title="Hungary" tvg-country="HU",Zemplén FM
+https://oxygenmusic.hu:8443/zemplen
+#EXTINF:-1 tvg-name="Élő Víz Rádió - Living Water Radio" tvg-logo="https://truth-fm.s3.amazonaws.com/wp-content/uploads/2018/08/24084819/elo-viz-1024x1024-1.jpg" group-title="Hungary" tvg-country="HU",Élő Víz Rádió - Living Water Radio
+https://radio.truth.fm:8000/hungary
+#EXTINF:-1 tvg-name="ÉRD FM 101,3 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s221638/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",ÉRD FM 101,3 (Top 40 & Pop Music)
+http://s01.diazol.hu:9000/stream
+#EXTINF:-1 tvg-name="ÉRD FM 101,3 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s221638/images/logoq.png?t=1" group-title="Hungary" tvg-country="HU",ÉRD FM 101,3 (Top 40 & Pop Music)
+https://s01.diazol.hu:9002/stream
+#EXTINF:-1 tvg-name="Érd Most" tvg-logo="" group-title="Hungary" tvg-country="HU",Érd Most
+https://s01.diazol.hu:9002/live

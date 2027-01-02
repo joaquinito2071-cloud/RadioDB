@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Aura FM" tvg-logo="" group-title="Kyrgyzstan" tvg-country="KG",Aura FM
+https://cdn.radioplayer.kg:8443/new64
+#EXTINF:-1 tvg-name="Coldstar Radio (high quality)" tvg-logo="https://coldstar.online/static/assets/android-chrome-512x512.png" group-title="Kyrgyzstan" tvg-country="KG",Coldstar Radio (high quality)
+https://ice.coldstar.online/high.mp3
+#EXTINF:-1 tvg-name="Coldstar Radio (low quality)" tvg-logo="https://coldstar.online/static/assets/android-chrome-512x512.png" group-title="Kyrgyzstan" tvg-country="KG",Coldstar Radio (low quality)
+https://ice.coldstar.online/low.mp3
+#EXTINF:-1 tvg-name="Europa Plus Kyrgyzstan" tvg-logo="" group-title="Kyrgyzstan" tvg-country="KG",Europa Plus Kyrgyzstan
+https://cdn.radioplayer.kg:8443/europa64
+#EXTINF:-1 tvg-name="Hit FM" tvg-logo="https://ui-avatars.com/api/?name=Hit+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kyrgyzstan" tvg-country="KG",Hit FM
+https://cdn.radioplayer.kg:8443/hitfm64
+#EXTINF:-1 tvg-name="iRadio" tvg-logo="" group-title="Kyrgyzstan" tvg-country="KG",iRadio
+http://212.112.123.200:8000/stream.ogg
+#EXTINF:-1 tvg-name="Radio Manas 102.9" tvg-logo="" group-title="Kyrgyzstan" tvg-country="KG",Radio Manas 102.9
+http://live.mediamanas.kg:8000/online
+#EXTINF:-1 tvg-name="Retro FM Kyrgyzstan" tvg-logo="" group-title="Kyrgyzstan" tvg-country="KG",Retro FM Kyrgyzstan
+https://cdn.radioplayer.kg:8443/retro64
+#EXTINF:-1 tvg-name="Биринчи Radio" tvg-logo="http://www.ktrk.kg/favicon.ico" group-title="Kyrgyzstan" tvg-country="KG",Биринчи Radio
+https://liveradio.utrk.kg/1radio
+#EXTINF:-1 tvg-name="Кыргызстан Обондору (Kyrgyzstan Obondoru)" tvg-logo="https://obondoru.kg/wp-content/uploads/2022/08/cropped-logo_png-600-180x180.png" group-title="Kyrgyzstan" tvg-country="KG",Кыргызстан Обондору (Kyrgyzstan Obondoru)
+https://cdn.radioplayer.kg:8443/obondoru64
+#EXTINF:-1 tvg-name="Миң Кыял FM (Min Kyal FM) 103.7" tvg-logo="" group-title="Kyrgyzstan" tvg-country="KG",Миң Кыял FM (Min Kyal FM) 103.7
+https://liveradio.utrk.kg/1000kiyal
+#EXTINF:-1 tvg-name="Радио Тумар FM (Radio Tumar FM)" tvg-logo="" group-title="Kyrgyzstan" tvg-country="KG",Радио Тумар FM (Radio Tumar FM)
+https://radio.tumar.fm:8005/stream
+#EXTINF:-1 tvg-name="Ретро FM Кыргызстан 104.5" tvg-logo="https://archive.org/download/radiostationlogos/Kyrgyzstan/retro-fm-kyrgyzstan-104-5.png" group-title="Kyrgyzstan" tvg-country="KG",Ретро FM Кыргызстан 104.5
+https://cdn.radioplayer.kg:8443/retro192
+#EXTINF:-1 tvg-name="Сүйүнчү FM (Suiunchu FM)" tvg-logo="" group-title="Kyrgyzstan" tvg-country="KG",Сүйүнчү FM (Suiunchu FM)
+https://cdn.radioplayer.kg:8443/suiunchu64

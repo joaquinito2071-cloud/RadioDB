@@ -1,0 +1,1523 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="102 FM Rádio" tvg-logo="https://www.celsoazevedo.com/files/2027/102-fm-radio.png" group-title="Portugal" tvg-country="PT",102 FM Rádio
+https://media2.streambrothers.com:8132/stream
+#EXTINF:-1 tvg-name="105.4 Cascais - O Rock da Linha" tvg-logo="https://www.1054cascais.com/img/cover.jpg" group-title="Portugal" tvg-country="PT",105.4 Cascais - O Rock da Linha
+https://play.radioregional.pt:8220/stream/2/;;/stream.mp3
+#EXTINF:-1 tvg-name="2000 Comercial Online Lisboa Portugal" tvg-logo="" group-title="Portugal" tvg-country="PT",2000 Comercial Online Lisboa Portugal
+https://stream-hls.bauermedia.pt/rcbest2000.aac/playlist.m3u8
+#EXTINF:-1 tvg-name="4DJ 4Drive Jazz" tvg-logo="https://static.wixstatic.com/media/aafaca_063ee918224540c5b309bdb5d41898b5~mv2.png" group-title="Portugal" tvg-country="PT",4DJ 4Drive Jazz
+https://radio.streemlion.com:4870/stream
+#EXTINF:-1 tvg-name="4Drive Jazz" tvg-logo="https://www.wix.com/favicon.ico" group-title="Portugal" tvg-country="PT",4Drive Jazz
+http://radio.streemlion.com:1150/stream
+#EXTINF:-1 tvg-name="76,8 OCEANO PACIFICO" tvg-logo="https://cp-1.owh.radio.br/static/uploads/owh_s35225/album_art.1790617570.jpg" group-title="Portugal" tvg-country="PT",76,8 OCEANO PACIFICO
+https://cp-1.owh.radio.br/listen/owh_s35225/radio-mp3
+#EXTINF:-1 tvg-name="7kilowatte Radio Station" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio24.org&size=128" group-title="Portugal" tvg-country="PT",7kilowatte Radio Station
+https://myradio24.org/86047
+#EXTINF:-1 tvg-name="80's RFM" tvg-logo="https://radiosdeportugal.com/wp-content/uploads/2008/09/logo80RFMPlayer.png" group-title="Portugal" tvg-country="PT",80's RFM
+http://playerservices.streamtheworld.com/api/livestream-redirect/GR80SRFMAAC.aac
+#EXTINF:-1 tvg-name="80ROCK" tvg-logo="" group-title="Portugal" tvg-country="PT",80ROCK
+http://rs2.ptservidor.com:8003/stream?type=.mp3
+#EXTINF:-1 tvg-name="80ROCK.pt" tvg-logo="https://80rock.pt/wp-content/uploads/2020/02/logo.png" group-title="Portugal" tvg-country="PT",80ROCK.pt
+https://rs2.ptservidor.com:2199/proxy/febrites?mp=/stream
+#EXTINF:-1 tvg-name="91FM Rádio" tvg-logo="https://www.celsoazevedo.com/files/2026/91fm-radio.jpg" group-title="Portugal" tvg-country="PT",91FM Rádio
+https://sp0.redeaudio.com/9878/stream
+#EXTINF:-1 tvg-name="97fm Rádio Clube de Pombal" tvg-logo="" group-title="Portugal" tvg-country="PT",97fm Rádio Clube de Pombal
+https://centova.radios.com.pt/proxy/410?mp=/stream
+#EXTINF:-1 tvg-name="A Melhor Rádio do Mundo (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Portugal" tvg-country="PT",A Melhor Rádio do Mundo (Adult Hits)
+http://stream.weblayer.co.uk:9958/
+#EXTINF:-1 tvg-name="A1" tvg-logo="" group-title="Portugal" tvg-country="PT",A1
+http://radiocast.rtp.pt/antena180a.mp3
+#EXTINF:-1 tvg-name="ABC Portugal" tvg-logo="" group-title="Portugal" tvg-country="PT",ABC Portugal
+http://centova.radio.com.pt:8547/;
+#EXTINF:-1 tvg-name="AfroBeat Radio" tvg-logo="https://cdn.radoxo.com/images/portugal/afrobeat-radio.webp" group-title="Portugal" tvg-country="PT",AfroBeat Radio
+https://smartmedia.stmxp.net:8068/stream
+#EXTINF:-1 tvg-name="Alive FM 89.9" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-alive-fm.png" group-title="Portugal" tvg-country="PT",Alive FM 89.9
+https://radios2.justweb.pt/8002/stream
+#EXTINF:-1 tvg-name="Alternativa Rádio Pt" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Alternativa Rádio Pt
+https://sp0.redeaudio.com/9870/stream
+#EXTINF:-1 tvg-name="Alto Tamega FM" tvg-logo="" group-title="Portugal" tvg-country="PT",Alto Tamega FM
+http://188.93.231.97:9300/;
+#EXTINF:-1 tvg-name="Alvor FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s81734q.png" group-title="Portugal" tvg-country="PT",Alvor FM
+http://centova.radio.com.pt:8469/;
+#EXTINF:-1 tvg-name="Antena 1 (Portugal)" tvg-logo="https://www.celsoazevedo.com/files/2022/antena-1.png" group-title="Portugal" tvg-country="PT",Antena 1 (Portugal)
+http://streaming-live-app.rtp.pt/liveradio/antena180a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 1 (Portugal)" tvg-logo="https://cdn-images.rtp.pt/play/images/apple-touch-icon.png-120x120.png" group-title="Portugal" tvg-country="PT",Antena 1 (Portugal)
+http://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 1 (Portugal)" tvg-logo="https://cdn-images.rtp.pt/play/images/apple-touch-icon.png-120x120.png" group-title="Portugal" tvg-country="PT",Antena 1 (Portugal)
+https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 1 (Portugal)" tvg-logo="https://www.celsoazevedo.com/files/2022/antena-1.png" group-title="Portugal" tvg-country="PT",Antena 1 (Portugal)
+https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="Antena 1 - Main" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/5-563718101410.png?q=10&v=3&w=275" group-title="Portugal" tvg-country="PT",Antena 1 - Main
+https://radiocast.rtp.pt/antena180a.mp3
+#EXTINF:-1 tvg-name="Antena 1 Açores (Portugal)" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-1-acores.png" group-title="Portugal" tvg-country="PT",Antena 1 Açores (Portugal)
+https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 1 Fado" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/1022-000919141305.png?q=10&v=3&w=120" group-title="Portugal" tvg-country="PT",Antena 1 Fado
+http://radiocast.rtp.pt/antena1fado80a.mp3
+#EXTINF:-1 tvg-name="Antena 1 Madeira (Portugal)" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-1-madeira.png" group-title="Portugal" tvg-country="PT",Antena 1 Madeira (Portugal)
+https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 2 (AAC)" tvg-logo="https://www.rtp.pt/favicon.ico" group-title="Portugal" tvg-country="PT",Antena 2 (AAC)
+http://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 2 (AAC)" tvg-logo="https://www.rtp.pt/favicon.ico" group-title="Portugal" tvg-country="PT",Antena 2 (AAC)
+http://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="Antena 2 (Portugal)" tvg-logo="" group-title="Portugal" tvg-country="PT",Antena 2 (Portugal)
+https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="Antena 2 - Main" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/3-363718101410.png?q=10&v=3&w=275" group-title="Portugal" tvg-country="PT",Antena 2 - Main
+https://radiocast.rtp.pt/antena280a.mp3
+#EXTINF:-1 tvg-name="Antena 2 Jazzin (Portugal)" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-jazzin.png" group-title="Portugal" tvg-country="PT",Antena 2 Jazzin (Portugal)
+https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 2 Ópera" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-opera.png" group-title="Portugal" tvg-country="PT",Antena 2 Ópera
+https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 3" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/1-143718101410.png?q=10&v=3&w=275" group-title="Portugal" tvg-country="PT",Antena 3
+https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 3 (AAC)" tvg-logo="" group-title="Portugal" tvg-country="PT",Antena 3 (AAC)
+http://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena 3 (Portugal)" tvg-logo="https://i.ibb.co/1rcQ9sr/1-143718101410.webp" group-title="Portugal" tvg-country="PT",Antena 3 (Portugal)
+https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="Antena 3 Madeira (Portugal)" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-3-madeira.png" group-title="Portugal" tvg-country="PT",Antena 3 Madeira (Portugal)
+https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena Livre" tvg-logo="" group-title="Portugal" tvg-country="PT",Antena Livre
+http://centova.radio.com.pt:9456/;
+#EXTINF:-1 tvg-name="Antena Livre de Gouveia" tvg-logo="" group-title="Portugal" tvg-country="PT",Antena Livre de Gouveia
+https://centova.radio.com.pt/proxy/456?mp=/stream
+#EXTINF:-1 tvg-name="Antena Minho" tvg-logo="https://ui-avatars.com/api/?name=Antena+Minho&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Antena Minho
+https://centova.radio.com.pt/proxy/464?mp=/stream
+#EXTINF:-1 tvg-name="Antena Minho 106.0 (Sports Talk & News)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25767q.png" group-title="Portugal" tvg-country="PT",Antena Minho 106.0 (Sports Talk & News)
+http://centova.radios.pt:9464
+#EXTINF:-1 tvg-name="Antena Sul Almodôvar" tvg-logo="https://www.celsoazevedo.com/files/2027/antena-sul-almodovar.jpg" group-title="Portugal" tvg-country="PT",Antena Sul Almodôvar
+https://nl.digitalrm.pt:8014/stream
+#EXTINF:-1 tvg-name="Antenna 2 Opera" tvg-logo="https://cdn-images.rtp.pt/play/images/apple-touch-icon.png-120x120.png" group-title="Portugal" tvg-country="PT",Antenna 2 Opera
+http://radiocast.rtp.pt/antena2opera80a.mp3
+#EXTINF:-1 tvg-name="Axeldb_Radio (Trance)" tvg-logo="http://cdn-profiles.tunein.com/s354698/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",Axeldb_Radio (Trance)
+https://stream.zeno.fm/zga3isvgz7ztv
+#EXTINF:-1 tvg-name="Açúcar FM" tvg-logo="https://www.celsoazevedo.com/files/2026/acucar-fm.png" group-title="Portugal" tvg-country="PT",Açúcar FM
+https://sp0.redeaudio.com/8066/stream.mp3
+#EXTINF:-1 tvg-name="Bairrada FM 99.3" tvg-logo="https://www.celsoazevedo.com/files/2026/bairrada-fm.jpg" group-title="Portugal" tvg-country="PT",Bairrada FM 99.3
+https://sp0.redeaudio.com:8274/stream
+#EXTINF:-1 tvg-name="Barca FM 99.6" tvg-logo="https://www.celsoazevedo.com/files/2026/barca-fm.png" group-title="Portugal" tvg-country="PT",Barca FM 99.6
+https://centova.radio.com.pt/proxy/483?mp=/stream
+#EXTINF:-1 tvg-name="Batida FM" tvg-logo="https://batida.fm/favicon.ico" group-title="Portugal" tvg-country="PT",Batida FM
+http://stream-icy.bauermedia.pt/batidafm.aac
+#EXTINF:-1 tvg-name="Batida FM" tvg-logo="https://batida.fm/images/fbcover.jpg" group-title="Portugal" tvg-country="PT",Batida FM
+https://stream-icy.rayo.pt/batidafm.mp3?direct=true
+#EXTINF:-1 tvg-name="Batida FM 107.2" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Portugal" tvg-country="PT",Batida FM 107.2
+https://stream-icy.bauermedia.pt/batidafm.mp3
+#EXTINF:-1 tvg-name="BBN Portuguese" tvg-logo="" group-title="Portugal" tvg-country="PT",BBN Portuguese
+https://audio-edge-5bkfj.fra.h.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860
+#EXTINF:-1 tvg-name="Beach" tvg-logo="https://ui-avatars.com/api/?name=Beach&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Beach
+https://beach-radio.stream.laut.fm/beach-radio
+#EXTINF:-1 tvg-name="Beat FM" tvg-logo="https://static.wixstatic.com/media/933a04_980c4409a7004eb981b44a4ae1ba283a~mv2.png/v1/fill/w_620,h_260,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo_BeatRadio.png" group-title="Portugal" tvg-country="PT",Beat FM
+http://185.32.188.17:8043/stream
+#EXTINF:-1 tvg-name="Beat PT (Dance & Electronic)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s263406q.png" group-title="Portugal" tvg-country="PT",Beat PT (Dance & Electronic)
+https://rs2.ptservidor.com/proxy/incrivei?mp=/stream
+#EXTINF:-1 tvg-name="beatbox radio (2000s)" tvg-logo="http://cdn-profiles.tunein.com/s366585/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",beatbox radio (2000s)
+https://rs2.ptservidor.com/proxy/somatori?mp=/stream?type=.mp3
+#EXTINF:-1 tvg-name="Benfica FM" tvg-logo="https://i.imgur.com/THU1LOw.png" group-title="Portugal" tvg-country="PT",Benfica FM
+https://default.benficaplay.cdn.videokit.cloud/out/v1/benficaplay-default/benficaplay_benficaplay-radio_08de155dbd06_audio/benficaplay_benficaplay-radio_08de155dbd06_hls/benficaplay-radio-hls.m3u8
+#EXTINF:-1 tvg-name="BragaFM (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s365448/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",BragaFM (Adult Hits)
+https://azuracast.rhoster.pt/listen/onmais/radio.mp3
+#EXTINF:-1 tvg-name="Canal FM 100.5" tvg-logo="https://ui-avatars.com/api/?name=Canal+FM+100.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Canal FM 100.5
+http://centova.radios.pt:9466/
+#EXTINF:-1 tvg-name="Cantinho dos Emigrantes" tvg-logo="https://cantinhodosemigrantes.pt/wp-content/uploads/2023/03/logo_radio.png" group-title="Portugal" tvg-country="PT",Cantinho dos Emigrantes
+https://cast.redewt.net:9825/stream
+#EXTINF:-1 tvg-name="Capital FM Radio (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s339797/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",Capital FM Radio (Dance & Electronic)
+https://a1.asurahosting.com:9320/radio.mp3
+#EXTINF:-1 tvg-name="Caria - Rádio Natal" tvg-logo="" group-title="Portugal" tvg-country="PT",Caria - Rádio Natal
+https://stream-57.zeno.fm/zb5w8yybqxhvv?zs=UFTgWO6XTcKToIndJPUT6w
+#EXTINF:-1 tvg-name="Cascais FM - 105.4 | (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s137149/images/logoq.png?t=152033" group-title="Portugal" tvg-country="PT",Cascais FM - 105.4 | (Rock)
+https://play.radioregional.pt:8220/stream/2/
+#EXTINF:-1 tvg-name="Cascais FM 105.4" tvg-logo="https://www.1054cascais.com/img/logo_white.png" group-title="Portugal" tvg-country="PT",Cascais FM 105.4
+https://play.radioregional.pt:8220/stream/2/;/stream.mp3
+#EXTINF:-1 tvg-name="Cidade FM" tvg-logo="https://cidade.fm/favicon.ico" group-title="Portugal" tvg-country="PT",Cidade FM
+https://stream-icy.bauermedia.pt/cidade.mp3
+#EXTINF:-1 tvg-name="Cidade FM" tvg-logo="https://www.celsoazevedo.com/files/2026/cidade-fm.png" group-title="Portugal" tvg-country="PT",Cidade FM
+https://stream-icy.rayo.pt/cidade.aac
+#EXTINF:-1 tvg-name="Cidade FM Funk" tvg-logo="https://www.celsoazevedo.com/files/2026/cidade-funk.png" group-title="Portugal" tvg-country="PT",Cidade FM Funk
+https://stream-icy.rayo.pt/cidfunkbr.aac
+#EXTINF:-1 tvg-name="Cidade FM Latina" tvg-logo="https://www.celsoazevedo.com/files/2026/cidade-latina.png" group-title="Portugal" tvg-country="PT",Cidade FM Latina
+https://stream-icy.rayo.pt/cidlatina.aac
+#EXTINF:-1 tvg-name="cidade hiphop" tvg-logo="" group-title="Portugal" tvg-country="PT",cidade hiphop
+https://stream-hls.bauermedia.pt/cidhiphop.aac/playlist.m3u8
+#EXTINF:-1 tvg-name="CITY ROCKERS RADIO (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s304497/images/logoq.jpg?t=153969" group-title="Portugal" tvg-country="PT",CITY ROCKERS RADIO (Rock)
+https://sp0.redeaudio.com:7007/
+#EXTINF:-1 tvg-name="Classic Rock Portugal" tvg-logo="https://www.celsoazevedo.com/files/2026/classic-rock-portugal.png" group-title="Portugal" tvg-country="PT",Classic Rock Portugal
+https://online.classicrock.pt/stream
+#EXTINF:-1 tvg-name="Clube Alt (Madeira)" tvg-logo="https://www.celsoazevedo.com/files/2026/clube-alt.webp" group-title="Portugal" tvg-country="PT",Clube Alt (Madeira)
+https://radio.casiv.pt/8028/stream.mp3
+#EXTINF:-1 tvg-name="CMR - Correio da Manhã Rádio" tvg-logo="" group-title="Portugal" tvg-country="PT",CMR - Correio da Manhã Rádio
+https://emdireto.cmradio.pt/audio2/output-stream_1.m3u8
+#EXTINF:-1 tvg-name="Cool FM Albufeira" tvg-logo="https://coolfm.live/assets/images/faveicon/favicon-96x96.png" group-title="Portugal" tvg-country="PT",Cool FM Albufeira
+https://a1.asurahosting.com:9360/radio.mp3
+#EXTINF:-1 tvg-name="Cool FM Albufeira" tvg-logo="" group-title="Portugal" tvg-country="PT",Cool FM Albufeira
+https://cool-fm.link/listen/stream/live.mp3
+#EXTINF:-1 tvg-name="Costa Verde Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic1.transmissaodigital.com&size=128" group-title="Portugal" tvg-country="PT",Costa Verde Radio
+https://sonic1.transmissaodigital.com/8062/stream
+#EXTINF:-1 tvg-name="Deep in Radio" tvg-logo="" group-title="Portugal" tvg-country="PT",Deep in Radio
+http://s3.viastreaming.net:8525/
+#EXTINF:-1 tvg-name="Deep Mix Radio" tvg-logo="" group-title="Portugal" tvg-country="PT",Deep Mix Radio
+https://stream-new.deepmix.net/deep-mix-radio-320.mp3
+#EXTINF:-1 tvg-name="DEL PUEBLO MIO FOLKLORE RADIO (Music)" tvg-logo="http://cdn-profiles.tunein.com/s336859/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",DEL PUEBLO MIO FOLKLORE RADIO (Music)
+https://centova.heplayer.com/proxy/dpmfolklore/stream
+#EXTINF:-1 tvg-name="DEL PUEBLO MIO RADIO MIX (Country)" tvg-logo="http://cdn-profiles.tunein.com/s336857/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",DEL PUEBLO MIO RADIO MIX (Country)
+https://centova.heplayer.com/proxy/fmnativ1/stream
+#EXTINF:-1 tvg-name="DEL PUEBLO MIO RADIO ROCK (Music)" tvg-logo="http://cdn-profiles.tunein.com/s336858/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",DEL PUEBLO MIO RADIO ROCK (Music)
+https://centova.heplayer.com/proxy/dpmradiorock/stream
+#EXTINF:-1 tvg-name="Diana FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s83912q.png" group-title="Portugal" tvg-country="PT",Diana FM
+http://centova.radio.com.pt:9460/;
+#EXTINF:-1 tvg-name="DMR - Dance Mix" tvg-logo="https://ui-avatars.com/api/?name=DMR+-+Dance+Mix&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",DMR - Dance Mix
+https://stream.zeno.fm/0tc6vdd57p8uv
+#EXTINF:-1 tvg-name="DriftWave Flow — Ad-Free Focus & Ambient Radio" tvg-logo="https://driftwave.org/logo1.png" group-title="Portugal" tvg-country="PT",DriftWave Flow — Ad-Free Focus & Ambient Radio
+https://driftwave.org/stream.mp3
+#EXTINF:-1 tvg-name="Dão Digital" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-dao-digital.webp" group-title="Portugal" tvg-country="PT",Dão Digital
+https://nl.digitalrm.pt:8206/stream
+#EXTINF:-1 tvg-name="ESR - East Side Radio" tvg-logo="https://esr.li/favicon-32x32.png" group-title="Portugal" tvg-country="PT",ESR - East Side Radio
+https://ice.ether.esr.li/esr-ch1.aac
+#EXTINF:-1 tvg-name="ESRADIOPT" tvg-logo="http://cdn-profiles.tunein.com/s335831/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",ESRADIOPT
+https://stream.zeno.fm/izxt6zusclruv
+#EXTINF:-1 tvg-name="Estação Diária" tvg-logo="http://cdn-radiotime-logos.tunein.com/s81780q.png" group-title="Portugal" tvg-country="PT",Estação Diária
+http://centova.radio.com.pt:9430/;
+#EXTINF:-1 tvg-name="Estação Diária Rádio, Viseu – 96.8 FM" tvg-logo="https://www.968.fm/images/logo_mobile.png" group-title="Portugal" tvg-country="PT",Estação Diária Rádio, Viseu – 96.8 FM
+https://centova.radio.com.pt/proxy/430?mp=/stream
+#EXTINF:-1 tvg-name="EUROPA WEB RÁDIO" tvg-logo="https://ui-avatars.com/api/?name=EUROPA+WEB+R%C3%81DIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",EUROPA WEB RÁDIO
+https://rs2.ptservidor.com/proxy/jose1238?mp=%2Fstream&1731620489973=
+#EXTINF:-1 tvg-name="Everything Is New" tvg-logo="https://everythingisnew.pt/wp-content/themes/ein/assets/img/EverythingIsNew.png" group-title="Portugal" tvg-country="PT",Everything Is New
+http://proic1.redeaudio.com/ein
+#EXTINF:-1 tvg-name="Evora Flash Online" tvg-logo="https://ui-avatars.com/api/?name=Evora+Flash+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Evora Flash Online
+https://stream3.svrdedicado.org/8212/stream
+#EXTINF:-1 tvg-name="EVS Radio (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s224549q.png" group-title="Portugal" tvg-country="PT",EVS Radio (World Music)
+https://sp0.redeaudio.com/8012/stream
+#EXTINF:-1 tvg-name="EVS Radio (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s224549q.png" group-title="Portugal" tvg-country="PT",EVS Radio (World Music)
+https://sp0.redeaudio.com:10978/mp3
+#EXTINF:-1 tvg-name="Fama Rádio" tvg-logo="https://play.famaradio.pt/logo.png" group-title="Portugal" tvg-country="PT",Fama Rádio
+https://eu10.fastcast4u.com/famaradio/stream/1/
+#EXTINF:-1 tvg-name="Fama Rádio Portugal 105 (80's)" tvg-logo="http://cdn-profiles.tunein.com/s334583/images/logoq.png?t=2" group-title="Portugal" tvg-country="PT",Fama Rádio Portugal 105 (80's)
+https://eu10.fastcast4u.com/famaradio
+#EXTINF:-1 tvg-name="FANTAS HIT FM (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s221915/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",FANTAS HIT FM (Top 40 & Pop Music)
+https://cast1.redeaudio.com/proxy/fantasfm/stream
+#EXTINF:-1 tvg-name="FestEventos - Este é o Teu Momento (Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s278383q.png" group-title="Portugal" tvg-country="PT",FestEventos - Este é o Teu Momento (Music)
+http://webradio.festeventos.pt:9998/stream
+#EXTINF:-1 tvg-name="FOQO" tvg-logo="https://cdn.shopk.it/assets/logo/shopkit-abbr-black-64x64.png" group-title="Portugal" tvg-country="PT",FOQO
+http://185.32.188.17:8003/stream
+#EXTINF:-1 tvg-name="FUTURA - Rádio de Autor" tvg-logo="https://www.radiofutura.pt/favicon.ico" group-title="Portugal" tvg-country="PT",FUTURA - Rádio de Autor
+https://s4.radio.co/s7e7b6c165/listen
+#EXTINF:-1 tvg-name="Geice FM" tvg-logo="https://radiogeice.com/favicon.ico" group-title="Portugal" tvg-country="PT",Geice FM
+https://ec2.yesstreaming.net:3275/stream
+#EXTINF:-1 tvg-name="Geice FM 90.8 (80's)" tvg-logo="http://cdn-profiles.tunein.com/s84208/images/logoq.jpg?t=161850" group-title="Portugal" tvg-country="PT",Geice FM 90.8 (80's)
+https://ec2.yesstreaming.net:3265/stream
+#EXTINF:-1 tvg-name="Go Algarve Radio" tvg-logo="" group-title="Portugal" tvg-country="PT",Go Algarve Radio
+https://eu4.fastcast4u.com/proxy/goalgarveradio1/stream
+#EXTINF:-1 tvg-name="Golo FM 94.8 (Portuguese Talk)" tvg-logo="http://cdn-profiles.tunein.com/s231300/images/logoq.jpg?t=1659715641000" group-title="Portugal" tvg-country="PT",Golo FM 94.8 (Portuguese Talk)
+https://sp0.redeaudio.com:10915/stream
+#EXTINF:-1 tvg-name="GoloFM" tvg-logo="https://golo.fm/favicon.ico" group-title="Portugal" tvg-country="PT",GoloFM
+https://sp0.redeaudio.com/8154/stream
+#EXTINF:-1 tvg-name="Gongas Radio" tvg-logo="https://links.mail.timberapps.io/file/upload/session/c747d5b028d94800/d0069737570b07666d11d601c3582a94f8cfc495.jpeg" group-title="Portugal" tvg-country="PT",Gongas Radio
+https://a6.asurahosting.com:7930/radio.mp3
+#EXTINF:-1 tvg-name="HappyHardcore" tvg-logo="https://ui-avatars.com/api/?name=HappyHardcore&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",HappyHardcore
+https://audio-edge-5bkfj.fra.h.radiomast.io/0cef93cd-5974-43b1-868e-c739e81f4f2b
+#EXTINF:-1 tvg-name="Hip Hop Rádio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhiphopradio.pt&size=128" group-title="Portugal" tvg-country="PT",Hip Hop Rádio
+https://hiphopradio.pt/stream/index.php
+#EXTINF:-1 tvg-name="Hiper FM" tvg-logo="http://www.hiper.fm/apple-touch-icon.png?v=qaqbm5nz6j" group-title="Portugal" tvg-country="PT",Hiper FM
+http://195.23.85.126:9500/;
+#EXTINF:-1 tvg-name="Hiper FM 104.6 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s81781q.png" group-title="Portugal" tvg-country="PT",Hiper FM 104.6 (Top 40 & Pop Music)
+http://195.23.85.126:9500/
+#EXTINF:-1 tvg-name="Hit Radio 100% R&B (Soul)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Portugal" tvg-country="PT",Hit Radio 100% R&B (Soul)
+https://rnb.ice.infomaniak.ch/rnb-128.mp3
+#EXTINF:-1 tvg-name="I Need Music Radio (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s354226/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",I Need Music Radio (Dance & Electronic)
+https://stream.ineedmusic.pt
+#EXTINF:-1 tvg-name="Informédia Rádio" tvg-logo="https://www.celsoazevedo.com/files/2027/informedia.png" group-title="Portugal" tvg-country="PT",Informédia Rádio
+https://stream.zeno.fm/vpbuzz4fxuzuv
+#EXTINF:-1 tvg-name="Iris Fm" tvg-logo="https://ui-avatars.com/api/?name=Iris+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Iris Fm
+https://radios3.justweb.pt/8002/stream
+#EXTINF:-1 tvg-name="Iris FM 91.4 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s48677q.png" group-title="Portugal" tvg-country="PT",Iris FM 91.4 (Local Music)
+http://link.radios.pt/irisfm
+#EXTINF:-1 tvg-name="Iris FM 91.4 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s48677q.png" group-title="Portugal" tvg-country="PT",Iris FM 91.4 (Local Music)
+https://link.radios.pt/irisfm
+#EXTINF:-1 tvg-name="Jocavi Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Jocavi Radio
+https://sp0.redeaudio.com/9930/stream
+#EXTINF:-1 tvg-name="jovembsk" tvg-logo="" group-title="Portugal" tvg-country="PT",jovembsk
+https://stream-42.zeno.fm/ppgb4k7vhqztv?zs=c_kj97VBTyuKVVdB2EEdEg
+#EXTINF:-1 tvg-name="jovembsk" tvg-logo="" group-title="Portugal" tvg-country="PT",jovembsk
+https://stream-54.zeno.fm/ppgb4k7vhqztv?zs=16hfH25BROGMPgJQytuZKg
+#EXTINF:-1 tvg-name="jovembsk dance" tvg-logo="" group-title="Portugal" tvg-country="PT",jovembsk dance
+https://stream.zeno.fm/1wux17cbfkcuv
+#EXTINF:-1 tvg-name="JOVEMBSK MIX" tvg-logo="" group-title="Portugal" tvg-country="PT",JOVEMBSK MIX
+http://stream.zeno.fm/4nc1mzdp81xuv
+#EXTINF:-1 tvg-name="KINGSVANE ELITE" tvg-logo="https://kingsvane.com/icon-512.png" group-title="Portugal" tvg-country="PT",KINGSVANE ELITE
+https://kingsvane.com/d/radiobrowser.mp3
+#EXTINF:-1 tvg-name="La French Radio Portugal" tvg-logo="" group-title="Portugal" tvg-country="PT",La French Radio Portugal
+https://www.radioking.com/play/lfr-portugal
+#EXTINF:-1 tvg-name="Lisboa" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.oficialserver.com&size=128" group-title="Portugal" tvg-country="PT",Lisboa
+https://sonicpanel.oficialserver.com/8058/stream
+#EXTINF:-1 tvg-name="LUNA FM" tvg-logo="http://cdn-profiles.tunein.com/s287635/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",LUNA FM
+https://portugal.lunafm.net/listen/lunaportugal/tunein.mp3
+#EXTINF:-1 tvg-name="LUNA FM" tvg-logo="http://cdn-profiles.tunein.com/s350202/images/logoq.png?t=4" group-title="Portugal" tvg-country="PT",LUNA FM
+https://world.lunafm.net/listen/lunaworld/tunein.mp3
+#EXTINF:-1 tvg-name="LUNA FM - Latino" tvg-logo="" group-title="Portugal" tvg-country="PT",LUNA FM - Latino
+https://cast1.lunabroadcasting.net/hls/lunalatina/aac_hifi.m3u8
+#EXTINF:-1 tvg-name="Lusophonica" tvg-logo="" group-title="Portugal" tvg-country="PT",Lusophonica
+https://stream.radiojar.com/dxkmh6hv1f8uv?1651072328
+#EXTINF:-1 tvg-name="M80 rádio" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 rádio
+http://stream-icy.bauermedia.pt/m80.mp3
+#EXTINF:-1 tvg-name="M80 Rádio (AAC)" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 Rádio (AAC)
+https://stream-icy.bauermedia.pt/m80.aac
+#EXTINF:-1 tvg-name="M80 Rádio – 2000" tvg-logo="https://www.celsoazevedo.com/files/2026/m80-2000.png" group-title="Portugal" tvg-country="PT",M80 Rádio – 2000
+https://stream-icy.rayo.pt/m802000.aac
+#EXTINF:-1 tvg-name="M80 Rádio – 60s" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 Rádio – 60s
+https://stream-icy.bauermedia.pt/m8060.aac
+#EXTINF:-1 tvg-name="M80 Rádio – 70s" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 Rádio – 70s
+https://stream-icy.bauermedia.pt/m8070.aac
+#EXTINF:-1 tvg-name="M80 Rádio – 80s" tvg-logo="https://www.celsoazevedo.com/files/2026/m80-80s.png" group-title="Portugal" tvg-country="PT",M80 Rádio – 80s
+https://stream-icy.rayo.pt/m8080.aac
+#EXTINF:-1 tvg-name="M80 Rádio – 90s" tvg-logo="https://www.celsoazevedo.com/files/2026/m80-90s.png" group-title="Portugal" tvg-country="PT",M80 Rádio – 90s
+https://stream-icy.rayo.pt/m8090.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Ballads" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 Rádio – Ballads
+https://stream-icy.bauermedia.pt/m80ballads.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Brasil" tvg-logo="https://www.celsoazevedo.com/files/2026/m80-brasil.png" group-title="Portugal" tvg-country="PT",M80 Rádio – Brasil
+https://stream-icy.rayo.pt/m80brasil.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Dance" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 Rádio – Dance
+https://stream-icy.bauermedia.pt/m80dance.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Disco" tvg-logo="https://www.celsoazevedo.com/files/2026/m80-disco.png" group-title="Portugal" tvg-country="PT",M80 Rádio – Disco
+https://stream-icy.rayo.pt/m80disco.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Indie" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 Rádio – Indie
+https://stream-icy.bauermedia.pt/m80indie.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Natal" tvg-logo="https://www.celsoazevedo.com/files/2026/m80-natal.png" group-title="Portugal" tvg-country="PT",M80 Rádio – Natal
+https://stream-icy.rayo.pt/m80natal.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Pop" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 Rádio – Pop
+https://stream-icy.bauermedia.pt/m80pop.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Portugal" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 Rádio – Portugal
+https://stream-icy.bauermedia.pt/m80nacional.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Rock" tvg-logo="https://www.celsoazevedo.com/files/2026/m80-rock.png" group-title="Portugal" tvg-country="PT",M80 Rádio – Rock
+https://stream-icy.rayo.pt/m80rock.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Soul" tvg-logo="" group-title="Portugal" tvg-country="PT",M80 Rádio – Soul
+https://stream-icy.bauermedia.pt/m80soul.aac
+#EXTINF:-1 tvg-name="M80 Rádio – Top One" tvg-logo="https://www.celsoazevedo.com/files/2026/m80-top-one.png" group-title="Portugal" tvg-country="PT",M80 Rádio – Top One
+https://stream-icy.rayo.pt/m80topone.aac
+#EXTINF:-1 tvg-name="MagicalRadio3D" tvg-logo="https://www.magicalradio3d.fr/assets/logo/magicalradio-logo.png" group-title="Portugal" tvg-country="PT",MagicalRadio3D
+https://stream1.magicalradio3d.fr/hls/radio.m3u8
+#EXTINF:-1 tvg-name="MAISFM (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s356644/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",MAISFM (Rock)
+https://stream.zeno.fm/a3u1flszw8zvv
+#EXTINF:-1 tvg-name="Medizin Und Gesundheit" tvg-logo="https://assets.laut.fm/2213ac4464c077d651ff1402e2a5df9f?t=_120x120" group-title="Portugal" tvg-country="PT",Medizin Und Gesundheit
+https://medizin-und-gesundheit.stream.laut.fm/medizin-und-gesundheit
+#EXTINF:-1 tvg-name="Mega Hits" tvg-logo="http://cdn-radiotime-logos.tunein.com/s6745q.png" group-title="Portugal" tvg-country="PT",Mega Hits
+http://22533.live.streamtheworld.com/MEGA_HITS_SC
+#EXTINF:-1 tvg-name="Mega Hits - Lisboa" tvg-logo="" group-title="Portugal" tvg-country="PT",Mega Hits - Lisboa
+http://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITS_SC
+#EXTINF:-1 tvg-name="Mega Hits 92 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s6745/images/logoq.png?t=4" group-title="Portugal" tvg-country="PT",Mega Hits 92 (Top 40 & Pop Music)
+https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITS.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODgyMjM0MCwiaXNzIjoidGlzcnYifQ.u8Pw4N8VMBNsrmdZj6BqAP1xTna-W7PCu90t25KqkE4
+#EXTINF:-1 tvg-name="Mega Hits 92 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s6745/images/logoq.png?t=4" group-title="Portugal" tvg-country="PT",Mega Hits 92 (Top 40 & Pop Music)
+https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITS.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODgyMjQxOCwiaXNzIjoidGlzcnYifQ.tSaSpF4clZiU3HHDKE0V8OlIRW-UtEY7YJ_sfTUa0es
+#EXTINF:-1 tvg-name="Megaweb Portugal (80's)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s232080q.png" group-title="Portugal" tvg-country="PT",Megaweb Portugal (80's)
+http://185.32.188.17:8034/stream
+#EXTINF:-1 tvg-name="Mehefil Radio" tvg-logo="http://cdn-profiles.tunein.com/s367507/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",Mehefil Radio
+https://stream.mehefil.com/mehefil
+#EXTINF:-1 tvg-name="Mehefil Radio (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s106929/images/logoq.jpg?t=153860" group-title="Portugal" tvg-country="PT",Mehefil Radio (Indian Music)
+https://mehefil.ddns.net/mehefil
+#EXTINF:-1 tvg-name="MetalON - The Heavy" tvg-logo="" group-title="Portugal" tvg-country="PT",MetalON - The Heavy
+https://radiometalon.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="MFM" tvg-logo="" group-title="Portugal" tvg-country="PT",MFM
+https://radios.justweb.pt/8074/stream
+#EXTINF:-1 tvg-name="Monsanto" tvg-logo="" group-title="Portugal" tvg-country="PT",Monsanto
+https://s9.yesstreaming.net:9029/
+#EXTINF:-1 tvg-name="MRR Manitu Rock Radio" tvg-logo="https://www.wix.com/favicon.ico" group-title="Portugal" tvg-country="PT",MRR Manitu Rock Radio
+https://radio.streemlion.com:4515/stream
+#EXTINF:-1 tvg-name="MSFS Radio" tvg-logo="https://msfsradio.com/favicon.ico" group-title="Portugal" tvg-country="PT",MSFS Radio
+https://radio.msfsradio.com/listen/msfs/radio.mp3
+#EXTINF:-1 tvg-name="Nasci Para Cantar" tvg-logo="https://www.celsoazevedo.com/files/2027/nasci-para-cantar.jpg" group-title="Portugal" tvg-country="PT",Nasci Para Cantar
+https://nasciparacantarserver.hopto.me:8400/radio
+#EXTINF:-1 tvg-name="NicoFM (Children's Music)" tvg-logo="http://cdn-profiles.tunein.com/s360450/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",NicoFM (Children's Music)
+https://s3.citrus3.com:2000/stream/nicofm
+#EXTINF:-1 tvg-name="NiTfm" tvg-logo="" group-title="Portugal" tvg-country="PT",NiTfm
+https://sp0.redeaudio.com/8028/stream/
+#EXTINF:-1 tvg-name="NOITE FM" tvg-logo="" group-title="Portugal" tvg-country="PT",NOITE FM
+https://servidor.noite.pt:9002/stream
+#EXTINF:-1 tvg-name="Noite FM (Dance & Electronic)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s54110q.png" group-title="Portugal" tvg-country="PT",Noite FM (Dance & Electronic)
+http://live.noite.pt:8080
+#EXTINF:-1 tvg-name="novecinco3cinco" tvg-logo="https://nove3cinco.pt/sv/wp-content/uploads/2015/05/favicon.ico" group-title="Portugal" tvg-country="PT",novecinco3cinco
+https://centova.radio.com.pt/proxy/522?mp=/stream&1715267171
+#EXTINF:-1 tvg-name="NOX ASTRA RADIO" tvg-logo="" group-title="Portugal" tvg-country="PT",NOX ASTRA RADIO
+https://eu1.fastcast4u.com/proxy/noxastra/stream
+#EXTINF:-1 tvg-name="NTR - Network Radio" tvg-logo="https://ntr.fm/wp-content/uploads/2017/06/NTR-Logo-600x600-Dark_Bg-v1-1.png" group-title="Portugal" tvg-country="PT",NTR - Network Radio
+https://is.ntradio.pt/ntr
+#EXTINF:-1 tvg-name="NWC Music" tvg-logo="" group-title="Portugal" tvg-country="PT",NWC Music
+https://nwc-music.stream.laut.fm/nwc-music
+#EXTINF:-1 tvg-name="NWOBHM" tvg-logo="https://ui-avatars.com/api/?name=NWOBHM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",NWOBHM
+https://stream.zeno.fm/admqxb7de2zuv
+#EXTINF:-1 tvg-name="NWOBHM Radio" tvg-logo="https://cdn.onlineradiobox.com/img/l/5/90155.v4.png" group-title="Portugal" tvg-country="PT",NWOBHM Radio
+http://stream.zeno.fm/admqxb7de2zuv
+#EXTINF:-1 tvg-name="ON FM" tvg-logo="https://ui-avatars.com/api/?name=ON+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",ON FM
+https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="ON FM 93.8 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s349355/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",ON FM 93.8 (Music)
+https://cast1.lunabroadcasting.net/listen/onfm/stream
+#EXTINF:-1 tvg-name="Onda Livre" tvg-logo="https://ondalivrefm.net/favicon.ico" group-title="Portugal" tvg-country="PT",Onda Livre
+https://centova.radio.com.pt/proxy/572?mp=/stream
+#EXTINF:-1 tvg-name="Onda Nacional" tvg-logo="https://www.celsoazevedo.com/files/2027/onda-nacional.jpg" group-title="Portugal" tvg-country="PT",Onda Nacional
+https://stream.zeno.fm/txecb7da568uv
+#EXTINF:-1 tvg-name="ORBITAL" tvg-logo="" group-title="Portugal" tvg-country="PT",ORBITAL
+http://centova.radios.pt:8401/;listen.pls
+#EXTINF:-1 tvg-name="Orbital" tvg-logo="https://www.orbital.pt/orbitalrds.gif" group-title="Portugal" tvg-country="PT",Orbital
+https://ec2.yesstreaming.net:3025/stream
+#EXTINF:-1 tvg-name="Orbital FM 101.9 (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s15270/images/logoq.png?t=158276" group-title="Portugal" tvg-country="PT",Orbital FM 101.9 (Dance & Electronic)
+http://195.23.85.126:8401/
+#EXTINF:-1 tvg-name="Orbital Rádio" tvg-logo="https://orbital.pt/icon.png" group-title="Portugal" tvg-country="PT",Orbital Rádio
+http://centova.radios.pt:8401/;
+#EXTINF:-1 tvg-name="OXIGÉNIO 102.6 FM" tvg-logo="https://www.oxigenio.fm/wp-content/uploads/2018/11/cropped-favicon-180x180.png" group-title="Portugal" tvg-country="PT",OXIGÉNIO 102.6 FM
+http://proic1.evspt.com/oxigenio_aac
+#EXTINF:-1 tvg-name="Paivense FM 99.5" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-paivense.png" group-title="Portugal" tvg-country="PT",Paivense FM 99.5
+https://paivense.no-ip.info:8080/;stream/1
+#EXTINF:-1 tvg-name="Paivense FM 99.5 (Variety)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s172138q.png" group-title="Portugal" tvg-country="PT",Paivense FM 99.5 (Variety)
+http://paivense.no-ip.info:8080/
+#EXTINF:-1 tvg-name="Palavra Antiga Kids" tvg-logo="https://kids.palavraantiga.org/web/image/695-8db68381/logo-kids-512.png" group-title="Portugal" tvg-country="PT",Palavra Antiga Kids
+https://radio.palavraantiga.org/listen/kids/radio.mp3
+#EXTINF:-1 tvg-name="PLAY BRAZIL RADIO (Brazilian Music)" tvg-logo="http://cdn-profiles.tunein.com/s354813/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",PLAY BRAZIL RADIO (Brazilian Music)
+https://stm5.audiplushd.com.br:7946
+#EXTINF:-1 tvg-name="Portu Rádio" tvg-logo="https://www.celsoazevedo.com/files/2027/portu-radio.jpg" group-title="Portugal" tvg-country="PT",Portu Rádio
+https://s1.xpressstream.com:7002/stream.mp3
+#EXTINF:-1 tvg-name="Portugal Star" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Portugal" tvg-country="PT",Portugal Star
+http://185.118.112.12:8028/live
+#EXTINF:-1 tvg-name="Portugal.e.uma.Paixão" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Portugal" tvg-country="PT",Portugal.e.uma.Paixão
+https://listen.radioking.com/radio/158983/stream/199828
+#EXTINF:-1 tvg-name="Porão da nau radio" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/110/porao-da-nau-radio.5abfe912.jpg" group-title="Portugal" tvg-country="PT",Porão da nau radio
+https://stream.zeno.fm/rwmao7mxxt8vv
+#EXTINF:-1 tvg-name="Posto Emissor do Funchal" tvg-logo="https://i.imgur.com/cdAZeDr.png" group-title="Portugal" tvg-country="PT",Posto Emissor do Funchal
+https://centova.radio.com.pt/proxy/426?mp=/stream.mp3
+#EXTINF:-1 tvg-name="Posto Emissor do Funchal (Canal 1 - OM)" tvg-logo="http://pef.pt/favicon.ico" group-title="Portugal" tvg-country="PT",Posto Emissor do Funchal (Canal 1 - OM)
+http://centova.radio.com.pt:9422/
+#EXTINF:-1 tvg-name="Posto Emissor do Funchal (PEF) - Canal 1 OM" tvg-logo="https://www.celsoazevedo.com/files/2026/pef-am.png" group-title="Portugal" tvg-country="PT",Posto Emissor do Funchal (PEF) - Canal 1 OM
+https://centova.radio.com.pt/proxy/422?mp=/stream;
+#EXTINF:-1 tvg-name="Posto Emissor do Funchal (PEF) - Canal 2 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/pef-fm.png" group-title="Portugal" tvg-country="PT",Posto Emissor do Funchal (PEF) - Canal 2 FM
+https://centova.radio.com.pt/proxy/426?mp=/stream;
+#EXTINF:-1 tvg-name="Posto Emissor do Funchal FM" tvg-logo="" group-title="Portugal" tvg-country="PT",Posto Emissor do Funchal FM
+http://centova.radio.com.pt:9426/;
+#EXTINF:-1 tvg-name="Posto Emissor do Funchal OM" tvg-logo="" group-title="Portugal" tvg-country="PT",Posto Emissor do Funchal OM
+http://centova.radio.com.pt:9422/stream
+#EXTINF:-1 tvg-name="Pousaflores Rádio" tvg-logo="https://api.nobexradio.com/public/stations/pousafloresrdio/logo" group-title="Portugal" tvg-country="PT",Pousaflores Rádio
+https://listen.nobexradio.com/station_pousafloresrdio?ref=radiobrowser
+#EXTINF:-1 tvg-name="Pulse Records Radio (Metal)" tvg-logo="http://cdn-profiles.tunein.com/s366253/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Pulse Records Radio (Metal)
+https://radio.pulserecords.org/listen/pulse_records_radio/radio.mp3
+#EXTINF:-1 tvg-name="R100 Rádio Digital (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s337499/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",R100 Rádio Digital (Top 40 & Pop Music)
+https://emissao.r100.pt:8093/ouvir.mp3
+#EXTINF:-1 tvg-name="R80" tvg-logo="https://ui-avatars.com/api/?name=R80&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",R80
+https://cast1.lunabroadcasting.net/listen/r80/radio.mp3
+#EXTINF:-1 tvg-name="R_C_De_Guifoes (24/7 Podcast Streams)" tvg-logo="http://cdn-profiles.tunein.com/s358604/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",R_C_De_Guifoes (24/7 Podcast Streams)
+https://s1.xpressstream.com:7210
+#EXTINF:-1 tvg-name="Radar" tvg-logo="" group-title="Portugal" tvg-country="PT",Radar
+http://proic1.evspt.com/radar_mp3
+#EXTINF:-1 tvg-name="Radar" tvg-logo="https://radarlisboa.fm/wp-content/uploads/2016/02/logo_abril-1.png" group-title="Portugal" tvg-country="PT",Radar
+http://proic1.redeaudio.com/radar_aac
+#EXTINF:-1 tvg-name="RADAR – 97.8 FM" tvg-logo="" group-title="Portugal" tvg-country="PT",RADAR – 97.8 FM
+http://proic1.evspt.com/radar_aac
+#EXTINF:-1 tvg-name="Radialistas de Viseu" tvg-logo="https://cdn.radoxo.com/images/portugal/radialistas-de-viseu.webp" group-title="Portugal" tvg-country="PT",Radialistas de Viseu
+https://stream.zeno.fm/77r7ufhaz98uv
+#EXTINF:-1 tvg-name="Radio 94.8 FM | (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s83929q.png" group-title="Portugal" tvg-country="PT",Radio 94.8 FM | (Portuguese Music)
+http://centova.radios.pt:9450
+#EXTINF:-1 tvg-name="Radio Afurada" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Radio Afurada
+https://sp0.redeaudio.com/9988/stream
+#EXTINF:-1 tvg-name="Radio Afurada (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s244826/images/logoq.jpg?t=157858" group-title="Portugal" tvg-country="PT",Radio Afurada (Variety)
+https://sp0.redeaudio.com/9988/stream;
+#EXTINF:-1 tvg-name="Radio Albufeira Online" tvg-logo="https://ui-avatars.com/api/?name=Radio+Albufeira+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Albufeira Online
+https://stream.zeno.fm/en3v5u9zarruv
+#EXTINF:-1 tvg-name="Radio Alto Ave" tvg-logo="https://ui-avatars.com/api/?name=Radio+Alto+Ave&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Alto Ave
+https://centova.radio.com.pt/proxy/517?mp=/stream
+#EXTINF:-1 tvg-name="Radio Amigos do Mundo" tvg-logo="https://www.radioamigosdomundo.com/public/01100-2026-05-16.jpg" group-title="Portugal" tvg-country="PT",Radio Amigos do Mundo
+https://sonic.servsonic.com:7004/stream
+#EXTINF:-1 tvg-name="Radio Antena Livre Gouveia 89.6 (Portuguese Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s83922q.png" group-title="Portugal" tvg-country="PT",Radio Antena Livre Gouveia 89.6 (Portuguese Talk)
+http://link.radios.pt/radioantenalivregouveia
+#EXTINF:-1 tvg-name="Radio Antena Livre Gouveia 89.6 (Portuguese Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s83922q.png" group-title="Portugal" tvg-country="PT",Radio Antena Livre Gouveia 89.6 (Portuguese Talk)
+https://link.radios.pt/radioantenalivregouveia
+#EXTINF:-1 tvg-name="Radio Barca 99.6 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s48695q.png" group-title="Portugal" tvg-country="PT",Radio Barca 99.6 (Local Music)
+http://link.radios.pt/radiobarca
+#EXTINF:-1 tvg-name="Radio Barca 99.6 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s48695q.png" group-title="Portugal" tvg-country="PT",Radio Barca 99.6 (Local Music)
+https://link.radios.pt/radiobarca
+#EXTINF:-1 tvg-name="Radio Barcelos FM 91.9" tvg-logo="https://ui-avatars.com/api/?name=Radio+Barcelos+FM+91.9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Barcelos FM 91.9
+http://centova.radios.pt:8563/stream
+#EXTINF:-1 tvg-name="Radio Biblia" tvg-logo="https://public-rf-upload.minhawebradio.net/198355/favicon/e546f187222f5837de85785dde53de8f.png" group-title="Portugal" tvg-country="PT",Radio Biblia
+https://servidor30-4.brlogic.com:7398/live?source=website
+#EXTINF:-1 tvg-name="Radio Caima FM 97.1 (90's)" tvg-logo="http://cdn-profiles.tunein.com/s48711/images/logoq.jpg?t=1667349628000" group-title="Portugal" tvg-country="PT",Radio Caima FM 97.1 (90's)
+http://92.222.217.139:80/caimafm
+#EXTINF:-1 tvg-name="Radio Campanario" tvg-logo="https://ui-avatars.com/api/?name=Radio+Campanario&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Campanario
+https://rs2.ptservidor.com/proxy/campanario?mp=%2Fstream
+#EXTINF:-1 tvg-name="RADIO CAMPO MAIOR" tvg-logo="https://radiocampomaior.com/wp-content/uploads/sites/3/2024/01/Client_RCM-768x565.png" group-title="Portugal" tvg-country="PT",RADIO CAMPO MAIOR
+https://radios2.justweb.pt:8064/stream?type=http&nocache=32
+#EXTINF:-1 tvg-name="Radio cantinho da senhora da povoa" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio cantinho da senhora da povoa
+http://185.32.188.17:8065/stream
+#EXTINF:-1 tvg-name="Radio Cantinho De Guifoes (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s358844/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Radio Cantinho De Guifoes (00's Music)
+https://s1.inovacast.top:7020
+#EXTINF:-1 tvg-name="Radio Canto Da Musica Portuguesa" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver.vendaslotus.pt&size=128" group-title="Portugal" tvg-country="PT",Radio Canto Da Musica Portuguesa
+https://server.vendaslotus.pt/8024/stream
+#EXTINF:-1 tvg-name="radio cidade azul (Music)" tvg-logo="http://cdn-profiles.tunein.com/s352778/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",radio cidade azul (Music)
+https://sp0.redeaudio.com:10940/stream
+#EXTINF:-1 tvg-name="RADIO CIDADE GUIMARAES ( A Nº1 DO OUVINTE )" tvg-logo="http://cdn-profiles.tunein.com/s335563/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",RADIO CIDADE GUIMARAES ( A Nº1 DO OUVINTE )
+https://stream.zeno.fm/5fakzd57tvrvv
+#EXTINF:-1 tvg-name="Radio Cidade Hoje" tvg-logo="https://ui-avatars.com/api/?name=Radio+Cidade+Hoje&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Cidade Hoje
+http://centova.radios.pt:8119/stream
+#EXTINF:-1 tvg-name="Radio Clube" tvg-logo="https://ui-avatars.com/api/?name=Radio+Clube&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Clube
+https://audio.serv.pt/8020/stream.mp3?_=6
+#EXTINF:-1 tvg-name="Radio Clube da Meda" tvg-logo="https://ui-avatars.com/api/?name=Radio+Clube+da+Meda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Clube da Meda
+http://centova.radios.pt:8493/
+#EXTINF:-1 tvg-name="Radio Clube de Grandola - RCG" tvg-logo="https://ui-avatars.com/api/?name=Radio+Clube+de+Grandola+-+RCG&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Clube de Grandola - RCG
+https://centova.radios.com.pt/proxy/474?mp=%2Fstream
+#EXTINF:-1 tvg-name="Radio Comercial Portugal" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Comercial Portugal
+https://stream-icy.bauermedia.pt/rctuga.aac
+#EXTINF:-1 tvg-name="Radio Comercial Rock" tvg-logo="https://cdn.onlineradiobox.com/img/l/6/79496.v16.png" group-title="Portugal" tvg-country="PT",Radio Comercial Rock
+https://stream-icy.bauermedia.pt/rcrock.aac
+#EXTINF:-1 tvg-name="Radio Commercial" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Logo_Radio_Comercial.jpg" group-title="Portugal" tvg-country="PT",Radio Commercial
+https://stream-icy.bauermedia.pt/comercial.mp3
+#EXTINF:-1 tvg-name="Radio Condestavel" tvg-logo="https://ui-avatars.com/api/?name=Radio+Condestavel&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Condestavel
+https://centova.radio.com.pt/proxy/427?mp=%2Fstream
+#EXTINF:-1 tvg-name="Radio Cova Da Beira" tvg-logo="https://ui-avatars.com/api/?name=Radio+Cova+Da+Beira&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Cova Da Beira
+https://centova.radio.com.pt/proxy/467?mp=%2Fstream
+#EXTINF:-1 tvg-name="Radio Despertar" tvg-logo="https://ui-avatars.com/api/?name=Radio+Despertar&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Despertar
+https://stream.zeno.fm/fx5n4m0xkwzuv
+#EXTINF:-1 tvg-name="Radio Do Concelho De Mafra 105.6 (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s83942q.png" group-title="Portugal" tvg-country="PT",Radio Do Concelho De Mafra 105.6 (Portuguese Music)
+http://link.radios.pt/rcmafra
+#EXTINF:-1 tvg-name="Radio Do Concelho De Mafra 105.6 (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s83942q.png" group-title="Portugal" tvg-country="PT",Radio Do Concelho De Mafra 105.6 (Portuguese Music)
+https://link.radios.pt/rcmafra
+#EXTINF:-1 tvg-name="Radio dos Amigos Unidos (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s345570/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Radio dos Amigos Unidos (Top 40 & Pop Music)
+https://sp0.redeaudio.com/8248/strea
+#EXTINF:-1 tvg-name="Radio Echo Portugal" tvg-logo="https://ui-avatars.com/api/?name=Radio+Echo+Portugal&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Echo Portugal
+https://stream.zeno.fm/s9bwyczq6tzuv
+#EXTINF:-1 tvg-name="Radio EnterMedia" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio EnterMedia
+http://radio.radioentermedia.com/listen/entermedia/radio.mp3
+#EXTINF:-1 tvg-name="Radio Estrelas Do Norte" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Radio Estrelas Do Norte
+https://sp0.redeaudio.com/8122/stream
+#EXTINF:-1 tvg-name="Radio EuroPub" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-europub.jpg" group-title="Portugal" tvg-country="PT",Radio EuroPub
+https://servidor26-3.brlogic.com:7072/live
+#EXTINF:-1 tvg-name="Radio F" tvg-logo="https://ui-avatars.com/api/?name=Radio+F&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio F
+https://centova.radio.com.pt/proxy/579?mp=%2Fstream
+#EXTINF:-1 tvg-name="Radio Faial Açores" tvg-logo="https://ui-avatars.com/api/?name=Radio+Faial+A%C3%A7ores&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Faial Açores
+https://rs2.ptservidor.com/proxy/ruimanue/live
+#EXTINF:-1 tvg-name="Radio Feiticeira do Amor (60's Music)" tvg-logo="http://cdn-profiles.tunein.com/s272907/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",Radio Feiticeira do Amor (60's Music)
+https://sbox1.sonybox.top:9004/
+#EXTINF:-1 tvg-name="Radio Festival" tvg-logo="https://ui-avatars.com/api/?name=Radio+Festival&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Festival
+https://audio.serv.pt/8012/stream.mp3?_=5
+#EXTINF:-1 tvg-name="Radio Flashback Hits (80's)" tvg-logo="http://cdn-profiles.tunein.com/s354820/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Radio Flashback Hits (80's)
+https://cc4.streammaximum.com:20005/
+#EXTINF:-1 tvg-name="Radio FM" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3
+#EXTINF:-1 tvg-name="Radio Folclore Portugal" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.servsonic.com&size=128" group-title="Portugal" tvg-country="PT",Radio Folclore Portugal
+https://sonic.servsonic.com:7002/
+#EXTINF:-1 tvg-name="Radio Gilao" tvg-logo="https://ui-avatars.com/api/?name=Radio+Gilao&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Gilao
+https://centova.radio.com.pt/proxy/440?mp=/stream
+#EXTINF:-1 tvg-name="Radio Globalmix (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s359865/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Radio Globalmix (Variety)
+https://s2.stmxp.net:7220/;
+#EXTINF:-1 tvg-name="Radio Granada" tvg-logo="https://ui-avatars.com/api/?name=Radio+Granada&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Granada
+https://centova.radio.com.pt/proxy/549?mp=%2Fstream
+#EXTINF:-1 tvg-name="Radio Guadiana" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Guadiana
+http://sp0.redeaudio.com:9844/
+#EXTINF:-1 tvg-name="Radio H" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Radio H
+https://sp0.redeaudio.com/8034/stream
+#EXTINF:-1 tvg-name="Radio Horizonte Algarve" tvg-logo="https://ui-avatars.com/api/?name=Radio+Horizonte+Algarve&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Horizonte Algarve
+https://centova.radio.com.pt/proxy/458?mp=%2Fstream
+#EXTINF:-1 tvg-name="Radio Horizonte Algarve 96.9-106.8 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s1653/images/logoq.jpg?t=1663085725000" group-title="Portugal" tvg-country="PT",Radio Horizonte Algarve 96.9-106.8 (Top 40 & Pop Music)
+http://link.radios.pt/radiohorizontealgarve
+#EXTINF:-1 tvg-name="Radio Horizonte Algarve 96.9-106.8 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s1653/images/logoq.jpg?t=1663085725000" group-title="Portugal" tvg-country="PT",Radio Horizonte Algarve 96.9-106.8 (Top 40 & Pop Music)
+https://link.radios.pt/radiohorizontealgarve
+#EXTINF:-1 tvg-name="Radio Ideias" tvg-logo="https://ui-avatars.com/api/?name=Radio+Ideias&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Ideias
+https://is.ntradio.pt/ideias
+#EXTINF:-1 tvg-name="Radio Ideias (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s48700/images/logoq.png?t=636446" group-title="Portugal" tvg-country="PT",Radio Ideias (Variety)
+http://185.32.188.30/8006/stream
+#EXTINF:-1 tvg-name="Radio Ideias (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s48700/images/logoq.png?t=636446" group-title="Portugal" tvg-country="PT",Radio Ideias (Variety)
+https://rs3.ptservidor.net/8006/stream
+#EXTINF:-1 tvg-name="Radio Jornal Fm" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradios.justweb.pt&size=128" group-title="Portugal" tvg-country="PT",Radio Jornal Fm
+https://radios.justweb.pt/8032/stream
+#EXTINF:-1 tvg-name="Radio Junior (Classic Hits)" tvg-logo="http://cdn-profiles.tunein.com/s329927/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Radio Junior (Classic Hits)
+http://webradio.marcioliveiragroup.com:8002/stream
+#EXTINF:-1 tvg-name="Radio Lagoa" tvg-logo="https://ui-avatars.com/api/?name=Radio+Lagoa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Lagoa
+http://centova.radio.com.pt:9488/stream/
+#EXTINF:-1 tvg-name="Radio Lazer da Loirinha (Music)" tvg-logo="http://cdn-profiles.tunein.com/s350942/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Radio Lazer da Loirinha (Music)
+https://s1.inovacast.top:7012
+#EXTINF:-1 tvg-name="Radio Limite 89.0 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s84216/images/logoq.png" group-title="Portugal" tvg-country="PT",Radio Limite 89.0 (World Music)
+http://link.radios.pt/radiolimite
+#EXTINF:-1 tvg-name="Radio Limite 89.0 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s84216/images/logoq.png" group-title="Portugal" tvg-country="PT",Radio Limite 89.0 (World Music)
+https://link.radios.pt/radiolimite
+#EXTINF:-1 tvg-name="Radio Linear" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Linear
+http://nl.digitalrm.pt:8184/stream
+#EXTINF:-1 tvg-name="Radio Lumena" tvg-logo="https://ui-avatars.com/api/?name=Radio+Lumena&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Lumena
+https://rs2.ptservidor.com/proxy/cooperat1?mp=%2Fstream%3Ftype%3D.mp3
+#EXTINF:-1 tvg-name="Radio Lusitania Mix" tvg-logo="https://ui-avatars.com/api/?name=Radio+Lusitania+Mix&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Lusitania Mix
+https://tonyvendas.top/8004/stream
+#EXTINF:-1 tvg-name="Radio Manchete" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradios.justweb.pt&size=128" group-title="Portugal" tvg-country="PT",Radio Manchete
+https://radios.justweb.pt/8008/stream
+#EXTINF:-1 tvg-name="Radio Marcio Oliveira Group (Euro Hits)" tvg-logo="http://cdn-profiles.tunein.com/s361471/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",Radio Marcio Oliveira Group (Euro Hits)
+https://stream.marcioliveiragroup.com:8004/stream
+#EXTINF:-1 tvg-name="Radio Marcoense 93.3 (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s107264q.png" group-title="Portugal" tvg-country="PT",Radio Marcoense 93.3 (World Music)
+http://137.74.160.250:8000/
+#EXTINF:-1 tvg-name="Radio Marginal" tvg-logo="https://ui-avatars.com/api/?name=Radio+Marginal&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Marginal
+http://centova.radios.pt:8499/stream
+#EXTINF:-1 tvg-name="Radio Marginal 98.1 (Jazz)" tvg-logo="http://cdn-profiles.tunein.com/s25146/images/logoq.png?t=155740" group-title="Portugal" tvg-country="PT",Radio Marginal 98.1 (Jazz)
+http://centova.radios.pt/proxy/499
+#EXTINF:-1 tvg-name="Radio Marginal 98.1 (Jazz)" tvg-logo="http://cdn-profiles.tunein.com/s25146/images/logoq.png?t=155740" group-title="Portugal" tvg-country="PT",Radio Marginal 98.1 (Jazz)
+http://centova.radios.pt/proxy/499?mp=/stream
+#EXTINF:-1 tvg-name="Radio Marginal 98.1 (Jazz)" tvg-logo="http://cdn-profiles.tunein.com/s25146/images/logoq.png?t=155740" group-title="Portugal" tvg-country="PT",Radio Marginal 98.1 (Jazz)
+http://link.radios.pt/marginal
+#EXTINF:-1 tvg-name="Radio Maria Portugal" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Maria Portugal
+https://dreamsiteradiocp5.com/proxy/rmportugal1?mp=/stream
+#EXTINF:-1 tvg-name="Radio Marinhais" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradios.justweb.pt&size=128" group-title="Portugal" tvg-country="PT",Radio Marinhais
+https://radios.justweb.pt/8026/stream
+#EXTINF:-1 tvg-name="Radio Melodias de Amor" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.oficialserver.com&size=128" group-title="Portugal" tvg-country="PT",Radio Melodias de Amor
+https://sonicpanel.oficialserver.com/8020/stream
+#EXTINF:-1 tvg-name="Radio Metal On: 80s HNH" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Metal On: 80s HNH
+https://radiometalon.com/listen/radio_metal_on_80s_hnh/radio.mp3
+#EXTINF:-1 tvg-name="Radio Metal On: The Brutal" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Metal On: The Brutal
+https://radiometalon.com/listen/radio_metal_on_the_brutal/radio.mp3
+#EXTINF:-1 tvg-name="Radio Metal On: The Heavy" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Metal On: The Heavy
+https://radiometalon.com/listen/radio_metal_on_the_heavy/radio.mp3
+#EXTINF:-1 tvg-name="Radio Metal On: The Thrasher" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Metal On: The Thrasher
+https://radiometalon.com/listen/radio_metal_on_the_thrasher/radio.mp3
+#EXTINF:-1 tvg-name="Radio Metal On: Toxic" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Metal On: Toxic
+https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3
+#EXTINF:-1 tvg-name="Radio Mundial FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Radio Mundial FM
+https://sp0.redeaudio.com/8164/stream
+#EXTINF:-1 tvg-name="Radio Mundo Romance (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s129865/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",Radio Mundo Romance (Variety)
+https://emissao.radiomundoromance.com:9997/
+#EXTINF:-1 tvg-name="Radio Musgo" tvg-logo="https://radiomusgo.com/img/musgologo_verde_site_small.png" group-title="Portugal" tvg-country="PT",Radio Musgo
+https://stream.radiomusgo.com/main
+#EXTINF:-1 tvg-name="Radio Musica do Coraçao" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver.vendaslotus.pt&size=128" group-title="Portugal" tvg-country="PT",Radio Musica do Coraçao
+https://server.vendaslotus.pt/8014/stream
+#EXTINF:-1 tvg-name="RADIO MUSICA MRA (Disco Music)" tvg-logo="http://cdn-profiles.tunein.com/s290244/images/logoq.jpg?t=1657886579000" group-title="Portugal" tvg-country="PT",RADIO MUSICA MRA (Disco Music)
+https://stm1.marioaleixo.top:7002
+#EXTINF:-1 tvg-name="Radio Nigga: Alt" tvg-logo="https://nigga.pt/favicon.png" group-title="Portugal" tvg-country="PT",Radio Nigga: Alt
+https://nigga.pt/alt.ogg
+#EXTINF:-1 tvg-name="Radio Nigga: Brutal" tvg-logo="https://nigga.pt/favicon.png" group-title="Portugal" tvg-country="PT",Radio Nigga: Brutal
+https://nigga.pt/brutal.ogg
+#EXTINF:-1 tvg-name="Radio Nigga: Chill" tvg-logo="https://nigga.pt/favicon.png" group-title="Portugal" tvg-country="PT",Radio Nigga: Chill
+https://nigga.pt/chill.ogg
+#EXTINF:-1 tvg-name="Radio Nigga: Doom" tvg-logo="https://nigga.pt/favicon.png" group-title="Portugal" tvg-country="PT",Radio Nigga: Doom
+https://nigga.pt/doom.ogg
+#EXTINF:-1 tvg-name="Radio Nigga: Hood" tvg-logo="https://nigga.pt/favicon.png" group-title="Portugal" tvg-country="PT",Radio Nigga: Hood
+https://nigga.pt/hood.ogg
+#EXTINF:-1 tvg-name="Radio Nigga: Party" tvg-logo="https://nigga.pt/favicon.png" group-title="Portugal" tvg-country="PT",Radio Nigga: Party
+https://nigga.pt/party.ogg
+#EXTINF:-1 tvg-name="Radio Nova" tvg-logo="http://www.radionova.fm/favicon.ico" group-title="Portugal" tvg-country="PT",Radio Nova
+http://centova.radios.pt:9528/
+#EXTINF:-1 tvg-name="RADIO NOVA ANTENA" tvg-logo="https://radionovaantena.com/wp-content/uploads/sites/2/2024/01/Logo-RNA.png" group-title="Portugal" tvg-country="PT",RADIO NOVA ANTENA
+https://radios2.justweb.pt:8068/stream?type=http&nocache=82
+#EXTINF:-1 tvg-name="Radio Nova Era" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Nova Era
+https://centova.radio.com.pt/proxy/478?mp=/stream
+#EXTINF:-1 tvg-name="Radio Nova Era 100.1 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25161q.png" group-title="Portugal" tvg-country="PT",Radio Nova Era 100.1 (Top 40 & Pop Music)
+http://centova.radios.pt/proxy/478?mp=/stream
+#EXTINF:-1 tvg-name="Radio Nova Era 100.1 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25161q.png" group-title="Portugal" tvg-country="PT",Radio Nova Era 100.1 (Top 40 & Pop Music)
+http://link.radios.pt/novaera
+#EXTINF:-1 tvg-name="Radio Nova Era 100.1 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25161q.png" group-title="Portugal" tvg-country="PT",Radio Nova Era 100.1 (Top 40 & Pop Music)
+https://centova.radios.pt/proxy/478?mp=/stream
+#EXTINF:-1 tvg-name="Radio Nova Porto 98.9FM" tvg-logo="https://www.radionova.fm/wp-content/uploads/2023/05/cropped-favicon-32x32.png" group-title="Portugal" tvg-country="PT",Radio Nova Porto 98.9FM
+http://centova.radios.pt:9528/stream
+#EXTINF:-1 tvg-name="Radio Nove3cinco" tvg-logo="https://ui-avatars.com/api/?name=Radio+Nove3cinco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Nove3cinco
+http://centova.radios.pt:9522/listen.pls/
+#EXTINF:-1 tvg-name="Radio Observador" tvg-logo="https://s3.observador.pt/wp-content/uploads/2023/06/01150406/320-1-1.png" group-title="Portugal" tvg-country="PT",Radio Observador
+https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADORAAC.aac?dist=web-popup&devicename=aac
+#EXTINF:-1 tvg-name="Radio Observador 92.8 (Local Music)" tvg-logo="http://cdn-profiles.tunein.com/s106920/images/logoq.png?t=1729422908000" group-title="Portugal" tvg-country="PT",Radio Observador 92.8 (Local Music)
+https://centova.radio.com.pt/proxy/455?mp=/stream
+#EXTINF:-1 tvg-name="Radio OnBouge" tvg-logo="https://onbouge.eu/images/pictos/png/256/radio.png" group-title="Portugal" tvg-country="PT",Radio OnBouge
+https://onbouge.eu/flux/onbouge.mp3
+#EXTINF:-1 tvg-name="Radio Onda Viva" tvg-logo="https://ui-avatars.com/api/?name=Radio+Onda+Viva&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Onda Viva
+http://centova.radios.pt:9524/stream/
+#EXTINF:-1 tvg-name="Radio Onda Viva 96.1 (World News)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84142q.png" group-title="Portugal" tvg-country="PT",Radio Onda Viva 96.1 (World News)
+http://link.radios.pt/radioondaviva
+#EXTINF:-1 tvg-name="Radio Onda Viva 96.1 (World News)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84142q.png" group-title="Portugal" tvg-country="PT",Radio Onda Viva 96.1 (World News)
+https://link.radios.pt/radioondaviva
+#EXTINF:-1 tvg-name="radio orbital" tvg-logo="https://www.orbital.pt/icon.png" group-title="Portugal" tvg-country="PT",radio orbital
+https://centova.radio.com.pt/proxy/401?mp=/stream
+#EXTINF:-1 tvg-name="Radio Pico 100.2 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s81795q.png" group-title="Portugal" tvg-country="PT",Radio Pico 100.2 (Local Music)
+http://link.radios.pt/pico
+#EXTINF:-1 tvg-name="Radio Pico 100.2 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s81795q.png" group-title="Portugal" tvg-country="PT",Radio Pico 100.2 (Local Music)
+https://link.radios.pt/pico
+#EXTINF:-1 tvg-name="Radio Pop Lusa" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Pop Lusa
+https://stream.zeno.fm/c6cpwp17n0quv
+#EXTINF:-1 tvg-name="Radio Popular" tvg-logo="https://ui-avatars.com/api/?name=Radio+Popular&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Popular
+https://audio.serv.pt/8008/stream.mp3?_=5
+#EXTINF:-1 tvg-name="Radio Popular Afifense" tvg-logo="https://ui-avatars.com/api/?name=Radio+Popular+Afifense&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Popular Afifense
+http://centova.radios.pt:8471/stream/
+#EXTINF:-1 tvg-name="Radio Popular Afifense 87.6 (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84209q.png" group-title="Portugal" tvg-country="PT",Radio Popular Afifense 87.6 (Portuguese Music)
+http://link.radios.pt/radiopopularafifense
+#EXTINF:-1 tvg-name="Radio Popular Afifense 87.6 (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84209q.png" group-title="Portugal" tvg-country="PT",Radio Popular Afifense 87.6 (Portuguese Music)
+https://link.radios.pt/radiopopularafifense
+#EXTINF:-1 tvg-name="Radio Portalegre" tvg-logo="https://ui-avatars.com/api/?name=Radio+Portalegre&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Portalegre
+https://centova.radio.com.pt/proxy/492?mp=/stream
+#EXTINF:-1 tvg-name="Radio Portugal Mais" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Portugal Mais
+https://sv15.hdradios.net:7432/stream
+#EXTINF:-1 tvg-name="Radio Portuguesa do Var" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Portuguesa do Var
+https://sonic.servsonic.com:7003/;
+#EXTINF:-1 tvg-name="Radio Profissionais" tvg-logo="https://ui-avatars.com/api/?name=Radio+Profissionais&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Profissionais
+https://ascella.streamerr.co/radio/8050/radio.mp3
+#EXTINF:-1 tvg-name="Radio Promove Portugal (60's Music)" tvg-logo="http://cdn-profiles.tunein.com/s188975/images/logoq.png?t=158869" group-title="Portugal" tvg-country="PT",Radio Promove Portugal (60's Music)
+https://stream1.svrdedicado.org/8410/stream
+#EXTINF:-1 tvg-name="Radio QUÂNTICA" tvg-logo="https://unify-fm-bucket.s3.amazonaws.com/521fe997332647c8934b2d54146d0f57.jpg" group-title="Portugal" tvg-country="PT",Radio QUÂNTICA
+https://libretime.radioquantica.com/main.mp3
+#EXTINF:-1 tvg-name="Radio RCI" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-rci.webp" group-title="Portugal" tvg-country="PT",Radio RCI
+https://nl.digitalrm.pt:8002/stream
+#EXTINF:-1 tvg-name="RADIO RCP-VAR" tvg-logo="" group-title="Portugal" tvg-country="PT",RADIO RCP-VAR
+https://sonic.servsonic.com/8028/stream
+#EXTINF:-1 tvg-name="Radio Record Porto" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Record Porto
+https://nl.digitalrm.pt:8028/stream
+#EXTINF:-1 tvg-name="Radio Regional De Arouca" tvg-logo="https://ui-avatars.com/api/?name=Radio+Regional+De+Arouca&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Regional De Arouca
+http://centova.radios.pt:8485/stream/
+#EXTINF:-1 tvg-name="Radio Renascenca 93.7 (News)" tvg-logo="http://cdn-profiles.tunein.com/s25179/images/logoq.png?t=8" group-title="Portugal" tvg-country="PT",Radio Renascenca 93.7 (News)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCA.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODgyMjQ1NCwiaXNzIjoidGlzcnYifQ.FxkxTAiYxP2S7hLT05IWyCnLyqOvEn1GeSRyBnH8zmE
+#EXTINF:-1 tvg-name="Radio Rlcb Tuga (Portuguese Music)" tvg-logo="http://cdn-profiles.tunein.com/s270156/images/logoq.jpg?t=157363" group-title="Portugal" tvg-country="PT",Radio Rlcb Tuga (Portuguese Music)
+http://stm6.conectastreaming.com:8272/
+#EXTINF:-1 tvg-name="Radio Rlcb Tuga (Portuguese Music)" tvg-logo="http://cdn-profiles.tunein.com/s270156/images/logoq.jpg?t=157363" group-title="Portugal" tvg-country="PT",Radio Rlcb Tuga (Portuguese Music)
+https://stm6.conectastreaming.com:8272/
+#EXTINF:-1 tvg-name="Radio Rock Pirata" tvg-logo="https://radio.softshell-octatonic.ts.net/logo.jpg" group-title="Portugal" tvg-country="PT",Radio Rock Pirata
+https://radio.softshell-octatonic.ts.net/stream
+#EXTINF:-1 tvg-name="Radio Sempre Alegre" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128" group-title="Portugal" tvg-country="PT",Radio Sempre Alegre
+https://stream.zenolive.com/af3em5gbm0quv
+#EXTINF:-1 tvg-name="Radio Sol" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sol&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Sol
+https://audio.serv.pt/8010/stream.mp3?_=5
+#EXTINF:-1 tvg-name="Radio Sons de Casa" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sons+de+Casa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Sons de Casa
+https://eu8.fastcast4u.com/proxy/jotajss?mp=%2F1
+#EXTINF:-1 tvg-name="Radio Subunny" tvg-logo="https://ui-avatars.com/api/?name=Radio+Subunny&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Subunny
+https://stream.zeno.fm/wpx5kqbbnf9uv
+#EXTINF:-1 tvg-name="Radio Super Mundo Paulo Pintao" tvg-logo="https://ui-avatars.com/api/?name=Radio+Super+Mundo+Paulo+Pintao&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Super Mundo Paulo Pintao
+https://stream.zeno.fm/xg9rr7rc445vv
+#EXTINF:-1 tvg-name="Radio Sénior da Misericórdia de Pampilhosa da Serra" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Radio Sénior da Misericórdia de Pampilhosa da Serra
+https://sp0.redeaudio.com/8198/stream
+#EXTINF:-1 tvg-name="Radio Taurus (Music)" tvg-logo="http://cdn-profiles.tunein.com/s336878/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",Radio Taurus (Music)
+https://audio.serv.pt/9318/stream
+#EXTINF:-1 tvg-name="Radio Universidade De Coimbra" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fruc.pt&size=128" group-title="Portugal" tvg-country="PT",Radio Universidade De Coimbra
+https://stream.ruc.pt/high
+#EXTINF:-1 tvg-name="Radio Universitaria do Minho" tvg-logo="https://ui-avatars.com/api/?name=Radio+Universitaria+do+Minho&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Universitaria do Minho
+https://centova.radio.com.pt/proxy/558?mp=/stream
+#EXTINF:-1 tvg-name="Radio Universo PT (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Portugal" tvg-country="PT",Radio Universo PT (World Music)
+http://s1.stmxp.net:8078/
+#EXTINF:-1 tvg-name="Radio Universo PT (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Portugal" tvg-country="PT",Radio Universo PT (World Music)
+https://s1.stmxp.net:8078/
+#EXTINF:-1 tvg-name="Radio Valdevez" tvg-logo="" group-title="Portugal" tvg-country="PT",Radio Valdevez
+https://centova.radio.com.pt/proxy/508?mp=/stream
+#EXTINF:-1 tvg-name="Radio Vibe" tvg-logo="https://radio-vibe-101-stream-render-4tnt.onrender.com/static/radio-vibe.png" group-title="Portugal" tvg-country="PT",Radio Vibe
+https://radio-vibe-101-stream-render-4tnt.onrender.com/live
+#EXTINF:-1 tvg-name="Radio Vidigueira" tvg-logo="https://ui-avatars.com/api/?name=Radio+Vidigueira&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Vidigueira
+http://centova.radios.pt:8567/stream/
+#EXTINF:-1 tvg-name="Radio Voz Da Ria 90.2 (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s7600q.png" group-title="Portugal" tvg-country="PT",Radio Voz Da Ria 90.2 (Portuguese Music)
+http://link.radios.pt/vozdaria
+#EXTINF:-1 tvg-name="Radio Voz Da Ria 90.2 (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s7600q.png" group-title="Portugal" tvg-country="PT",Radio Voz Da Ria 90.2 (Portuguese Music)
+https://link.radios.pt/vozdaria
+#EXTINF:-1 tvg-name="Radio Voz De Alenquer" tvg-logo="https://ui-avatars.com/api/?name=Radio+Voz+De+Alenquer&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Voz De Alenquer
+https://ec2.yesstreaming.net:3735/stream
+#EXTINF:-1 tvg-name="Radio Voz De Esmoriz 93.1 (Media & Entertainment Podcasts)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1469q.png" group-title="Portugal" tvg-country="PT",Radio Voz De Esmoriz 93.1 (Media & Entertainment Podcasts)
+https://radio.latremendarg.com:8016/pegasso
+#EXTINF:-1 tvg-name="Radio Voz do Marao" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradios.justweb.pt&size=128" group-title="Portugal" tvg-country="PT",Radio Voz do Marao
+https://radios.justweb.pt/8016/stream
+#EXTINF:-1 tvg-name="RADIO VOZ DO NORTE (Portuguese Music)" tvg-logo="http://cdn-profiles.tunein.com/s301110/images/logoq.jpg?t=160824" group-title="Portugal" tvg-country="PT",RADIO VOZ DO NORTE (Portuguese Music)
+https://sp0.redeaudio.com:10997/
+#EXTINF:-1 tvg-name="Radio XL FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradios.justweb.pt&size=128" group-title="Portugal" tvg-country="PT",Radio XL FM
+https://radios.justweb.pt:7000/
+#EXTINF:-1 tvg-name="Radio Zarco" tvg-logo="https://ui-avatars.com/api/?name=Radio+Zarco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Radio Zarco
+https://audio.serv.pt/8014/stream.mp3?_=4
+#EXTINF:-1 tvg-name="RADIO_BRB_MATOSINHOS" tvg-logo="https://ui-avatars.com/api/?name=RADIO_BRB_MATOSINHOS&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",RADIO_BRB_MATOSINHOS
+https://stream.zeno.fm/xg1npstvz08uv/
+#EXTINF:-1 tvg-name="Radioeste" tvg-logo="https://www.celsoazevedo.com/files/2027/radioeste.jpg" group-title="Portugal" tvg-country="PT",Radioeste
+https://radios2.justweb.pt/8004/stream
+#EXTINF:-1 tvg-name="radiofutura.pt" tvg-logo="https://www.radiofutura.pt/uploads/1/3/3/3/133330486/ftr-logotipo-slogan-preto-em-branco.png" group-title="Portugal" tvg-country="PT",radiofutura.pt
+https://s4.radio.co/s7e7b6c165/low
+#EXTINF:-1 tvg-name="RadioTopLove" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",RadioTopLove
+https://sp0.redeaudio.com/radiotoplove24/stream
+#EXTINF:-1 tvg-name="Rap/Hip Hop" tvg-logo="" group-title="Portugal" tvg-country="PT",Rap/Hip Hop
+http://185.32.188.17:8097/stream
+#EXTINF:-1 tvg-name="RCA - Rádio Clube de Armamar" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/287/rca-radio-clube-de-armamar.d8198e90.png" group-title="Portugal" tvg-country="PT",RCA - Rádio Clube de Armamar
+https://radios2.justweb.pt/8054/stream
+#EXTINF:-1 tvg-name="RCA Ribatejo" tvg-logo="https://ui-avatars.com/api/?name=RCA+Ribatejo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",RCA Ribatejo
+https://stream2.soundflux.eu/8430/stream
+#EXTINF:-1 tvg-name="RCL - Rádio Clube da Lourinhã 99.0" tvg-logo="https://www.celsoazevedo.com/files/2026/rcl-radio-clube-da-lourinha.jpg" group-title="Portugal" tvg-country="PT",RCL - Rádio Clube da Lourinhã 99.0
+https://sp0.redeaudio.com:10975/stream
+#EXTINF:-1 tvg-name="RCL99fm 99.0 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s83938/images/logoq.jpg?t=157166" group-title="Portugal" tvg-country="PT",RCL99fm 99.0 (Adult Hits)
+https://sp0.redeaudio.com/8116/stream
+#EXTINF:-1 tvg-name="RCP - Rádio Clube da Pampilhosa" tvg-logo="https://www.rcpfm.com/wp-content/uploads/2024/11/92.6elogo-1024x1024.jpg" group-title="Portugal" tvg-country="PT",RCP - Rádio Clube da Pampilhosa
+https://sp0.redeaudio.com:10977/stream
+#EXTINF:-1 tvg-name="RCS 91.2 FM Lisboa" tvg-logo="https://ui-avatars.com/api/?name=RCS+91.2+FM+Lisboa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",RCS 91.2 FM Lisboa
+http://centova.radios.pt:8445/stream/
+#EXTINF:-1 tvg-name="RDP Africa (Portugal)" tvg-logo="https://www.celsoazevedo.com/files/2022/11/rdp-africa.jpg" group-title="Portugal" tvg-country="PT",RDP Africa (Portugal)
+https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
+#EXTINF:-1 tvg-name="RDP Internacional (Portugal)" tvg-logo="https://www.celsoazevedo.com/files/2022/11/rdp-internacional.png" group-title="Portugal" tvg-country="PT",RDP Internacional (Portugal)
+https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8
+#EXTINF:-1 tvg-name="RDP Internacional (Portugal)" tvg-logo="https://i.ibb.co/dKfSgKZ/95-594018101410.png" group-title="Portugal" tvg-country="PT",RDP Internacional (Portugal)
+https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="RDP Internacional - Main" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/120-344318101410.png?q=10&v=3&w=275" group-title="Portugal" tvg-country="PT",RDP Internacional - Main
+https://radiocast.rtp.pt/rdpint80a.mp3
+#EXTINF:-1 tvg-name="RDS Algarve 94.0" tvg-logo="https://www.celsoazevedo.com/files/2026/rds-algarve.png" group-title="Portugal" tvg-country="PT",RDS Algarve 94.0
+https://s9.yesstreaming.net:9070/stream
+#EXTINF:-1 tvg-name="RDS Aveiro Coimbra 92.6" tvg-logo="https://www.celsoazevedo.com/files/2026/rds-aveiro-coimbra.png" group-title="Portugal" tvg-country="PT",RDS Aveiro Coimbra 92.6
+https://s3.yesstreaming.net:7053/stream
+#EXTINF:-1 tvg-name="RDS Beira Baixa 98.7" tvg-logo="https://www.celsoazevedo.com/files/2026/rds-beira-baixa.png" group-title="Portugal" tvg-country="PT",RDS Beira Baixa 98.7
+https://s9.yesstreaming.net:9029/stream
+#EXTINF:-1 tvg-name="RDS Fado" tvg-logo="https://www.celsoazevedo.com/files/2026/rds-fado.png" group-title="Portugal" tvg-country="PT",RDS Fado
+https://s9.yesstreaming.net:9058/stream
+#EXTINF:-1 tvg-name="RDS Oeste 94.2" tvg-logo="https://www.celsoazevedo.com/files/2026/rds-oeste.png" group-title="Portugal" tvg-country="PT",RDS Oeste 94.2
+https://s9.yesstreaming.net:9033/stream
+#EXTINF:-1 tvg-name="RDS Popular" tvg-logo="https://www.celsoazevedo.com/files/2026/rds-popular.png" group-title="Portugal" tvg-country="PT",RDS Popular
+https://s9.yesstreaming.net:9062/stream
+#EXTINF:-1 tvg-name="RDS Romantica" tvg-logo="https://player.yesstreaming.com/uploads/logos/1727175777_c4e6b4b27f8127d74391.jpg" group-title="Portugal" tvg-country="PT",RDS Romantica
+https://s9.yesstreaming.net:9066/stream
+#EXTINF:-1 tvg-name="Recanto Da Dama" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.servsonic.com&size=128" group-title="Portugal" tvg-country="PT",Recanto Da Dama
+https://sonic.servsonic.com/8036/stream
+#EXTINF:-1 tvg-name="Record 101,4 FM" tvg-logo="" group-title="Portugal" tvg-country="PT",Record 101,4 FM
+https://nl.digitalrm.pt:8010/stream
+#EXTINF:-1 tvg-name="Record FM 105,5 santuário" tvg-logo="" group-title="Portugal" tvg-country="PT",Record FM 105,5 santuário
+https://nl.digitalrm.pt:8018/stream
+#EXTINF:-1 tvg-name="Record FM 91,8 Algarve" tvg-logo="" group-title="Portugal" tvg-country="PT",Record FM 91,8 Algarve
+https://nl.digitalrm.pt:8020/stream
+#EXTINF:-1 tvg-name="Record FM Leiria" tvg-logo="https://www.celsoazevedo.com/files/2027/record-fm-leiria.png" group-title="Portugal" tvg-country="PT",Record FM Leiria
+https://nl.digitalrm.pt:8026/stream
+#EXTINF:-1 tvg-name="Rede News" tvg-logo="https://ui-avatars.com/api/?name=Rede+News&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rede News
+https://stream.zeno.fm/4mpy998evnhvv
+#EXTINF:-1 tvg-name="Renascenca Elvas" tvg-logo="https://ui-avatars.com/api/?name=Renascenca+Elvas&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Renascenca Elvas
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCAAAC_SC
+#EXTINF:-1 tvg-name="Renascença 103 (News)" tvg-logo="http://cdn-profiles.tunein.com/s25179/images/logoq.png?t=8" group-title="Portugal" tvg-country="PT",Renascença 103 (News)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCA.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODgyMjM0MiwiaXNzIjoidGlzcnYifQ.3-GFmc86hlehsvrpQMpJn2fSyIIMCNvVQut_cym_1L8
+#EXTINF:-1 tvg-name="Renascença 103 (News)" tvg-logo="http://cdn-profiles.tunein.com/s25179/images/logoq.png?t=8" group-title="Portugal" tvg-country="PT",Renascença 103 (News)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCA.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODgyMjM3NSwiaXNzIjoidGlzcnYifQ.1kfw6eWsZknipdQNXTZ44ECxgVn91iO1hb1S212EdwQ
+#EXTINF:-1 tvg-name="RES FM" tvg-logo="https://resfmradio.com/wp-content/uploads/2021/09/Logo_RES-FM_Verde_2.png" group-title="Portugal" tvg-country="PT",RES FM
+http://stream2.soundflux.eu:8440/stream
+#EXTINF:-1 tvg-name="REWIND 2000's" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/KpJGgFhkNZ.png" group-title="Portugal" tvg-country="PT",REWIND 2000's
+https://2000.streeemer.com/listen/2000s/radio.aac
+#EXTINF:-1 tvg-name="RFM" tvg-logo="https://rfmsite-images.azureedge.net/icons/touch-icon-iphone-retina.png" group-title="Portugal" tvg-country="PT",RFM
+https://23603.live.streamtheworld.com/RFMAAC.aac
+#EXTINF:-1 tvg-name="RFM" tvg-logo="https://www.celsoazevedo.com/files/2026/rfm.png" group-title="Portugal" tvg-country="PT",RFM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC.aac
+#EXTINF:-1 tvg-name="RFM" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/touch-icon-iphone-retina.png" group-title="Portugal" tvg-country="PT",RFM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC_SC
+#EXTINF:-1 tvg-name="RFM - Oceano Pacífico" tvg-logo="https://rfmsite2023-images.azureedge.net/images/webrads/icons/RFM-Oceano-Pacifico-logo-1920x1080.png" group-title="Portugal" tvg-country="PT",RFM - Oceano Pacífico
+https://playerservices.streamtheworld.com/api/livestream-redirect/OCEANPACIFICAAC.aac
+#EXTINF:-1 tvg-name="RFM 00s" tvg-logo="https://www.celsoazevedo.com/files/2026/rfm-00s.png" group-title="Portugal" tvg-country="PT",RFM 00s
+https://playerservices.streamtheworld.com/api/livestream-redirect/livestreamAAC.aac
+#EXTINF:-1 tvg-name="RFM 80s" tvg-logo="https://www.celsoazevedo.com/files/2026/rfm-80s.png" group-title="Portugal" tvg-country="PT",RFM 80s
+https://playerservices.streamtheworld.com/api/livestream-redirect/GR80SRFMAAC.aac?
+#EXTINF:-1 tvg-name="RFM 90s" tvg-logo="https://www.celsoazevedo.com/files/2026/rfm-90s.png" group-title="Portugal" tvg-country="PT",RFM 90s
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_90SAAC.aac
+#EXTINF:-1 tvg-name="RFM 93 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s18720/images/logoq.png?t=4" group-title="Portugal" tvg-country="PT",RFM 93 (Top 40 & Pop Music)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODgyMjM0NSwiaXNzIjoidGlzcnYifQ.yRB1LSvXaXxLpzWO9zaRM4RID3QDYVZEjIVwjVwyd30
+#EXTINF:-1 tvg-name="RFM 93 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s18720/images/logoq.png?t=4" group-title="Portugal" tvg-country="PT",RFM 93 (Top 40 & Pop Music)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODgyMjM3NCwiaXNzIjoidGlzcnYifQ.-TDHmhyDKzHuRl0kuviBuRTLOutFQQn-TlrVWeWv0V8
+#EXTINF:-1 tvg-name="RFM DANCE IT" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" group-title="Portugal" tvg-country="PT",RFM DANCE IT
+https://25453.live.streamtheworld.com/DANCEONTHEFLOORAAC.aac
+#EXTINF:-1 tvg-name="RFM Dance It" tvg-logo="https://www.celsoazevedo.com/files/2026/rfm-dance-it.png" group-title="Portugal" tvg-country="PT",RFM Dance It
+https://playerservices.streamtheworld.com/api/livestream-redirect/DANCEONTHEFLOORAAC.aac
+#EXTINF:-1 tvg-name="RFM JAZZY" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" group-title="Portugal" tvg-country="PT",RFM JAZZY
+https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac
+#EXTINF:-1 tvg-name="RFM LATINAS" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" group-title="Portugal" tvg-country="PT",RFM LATINAS
+https://25693.live.streamtheworld.com/RFM_LATINASAAC.aac
+#EXTINF:-1 tvg-name="RFM Latinas" tvg-logo="https://www.celsoazevedo.com/files/2026/rfm-latinas.png" group-title="Portugal" tvg-country="PT",RFM Latinas
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_LATINASAAC.aac
+#EXTINF:-1 tvg-name="RFM NOVAS" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" group-title="Portugal" tvg-country="PT",RFM NOVAS
+https://22733.live.streamtheworld.com/RFM_FRESCASAAC.aac
+#EXTINF:-1 tvg-name="RFM Novas" tvg-logo="https://www.celsoazevedo.com/files/2026/rfm-novas.png" group-title="Portugal" tvg-country="PT",RFM Novas
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_FRESCASAAC.aac
+#EXTINF:-1 tvg-name="RFM Oceano Pacifico" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" group-title="Portugal" tvg-country="PT",RFM Oceano Pacifico
+https://23543.live.streamtheworld.com/OCEANPACIFICAAC.aac
+#EXTINF:-1 tvg-name="RFM Oceano Pacífico (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s366566/images/logoq.jpg?t=1" group-title="Portugal" tvg-country="PT",RFM Oceano Pacífico (00's Music)
+https://playerservices.streamtheworld.com/api/livestream-redirect/OCEANPACIFIC.mp3?dist=tunein
+#EXTINF:-1 tvg-name="RFM Rocks" tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" group-title="Portugal" tvg-country="PT",RFM Rocks
+https://25583.live.streamtheworld.com/RFMONTHEROCKAAC.aac
+#EXTINF:-1 tvg-name="RFM Rocks" tvg-logo="https://www.celsoazevedo.com/files/2026/rfm-rocks.png" group-title="Portugal" tvg-country="PT",RFM Rocks
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFMONTHEROCKAAC.aac
+#EXTINF:-1 tvg-name="RFM Toca Portugal" tvg-logo="https://www.celsoazevedo.com/files/2026/rfm-toca-portugal.png" group-title="Portugal" tvg-country="PT",RFM Toca Portugal
+https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_PORTUGALAAC.aac
+#EXTINF:-1 tvg-name="RIO - Rádio Internacional Odemira" tvg-logo="" group-title="Portugal" tvg-country="PT",RIO - Rádio Internacional Odemira
+https://hts02.brascast.com:10476/live
+#EXTINF:-1 tvg-name="RIO – Rádio Internacional Odemira" tvg-logo="https://minhawebradio.com/contents/27516/avatar/xmb453e2ea36898b581380f0a72ac3675d_27516_1775041699.jpg" group-title="Portugal" tvg-country="PT",RIO – Rádio Internacional Odemira
+https://hts02.brascast.com:10476/stream
+#EXTINF:-1 tvg-name="ROXX 2 METAL" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio24.org&size=128" group-title="Portugal" tvg-country="PT",ROXX 2 METAL
+https://myradio24.org/6359
+#EXTINF:-1 tvg-name="RTP - Radio ZigZag" tvg-logo="https://cdn-images.rtp.pt/play/zigzag/imgs/zz_logowhite.png" group-title="Portugal" tvg-country="PT",RTP - Radio ZigZag
+https://radiocast.rtp.pt/zigzag80a.mp3
+#EXTINF:-1 tvg-name="RTP Africa 101 (African Music)" tvg-logo="http://cdn-profiles.tunein.com/s25214/images/logoq.png?t=161229" group-title="Portugal" tvg-country="PT",RTP Africa 101 (African Music)
+https://radiocast.rtp.pt/rdpafrica80a.mp3
+#EXTINF:-1 tvg-name="RTP Antena 1 Fado (Folk Music)" tvg-logo="http://cdn-profiles.tunein.com/s157568/images/logoq.png?t=155725" group-title="Portugal" tvg-country="PT",RTP Antena 1 Fado (Folk Music)
+https://radiocast.rtp.pt/antena1fado80a.mp3
+#EXTINF:-1 tvg-name="RTP Antena 1 Lusitânia (Classic Hits)" tvg-logo="http://cdn-profiles.tunein.com/s76364/images/logoq.png?t=161229" group-title="Portugal" tvg-country="PT",RTP Antena 1 Lusitânia (Classic Hits)
+https://radiocast.rtp.pt/lusitania80a.mp3
+#EXTINF:-1 tvg-name="RTP Antena 2 Ópera (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s157569/images/logoq.png?t=161229" group-title="Portugal" tvg-country="PT",RTP Antena 2 Ópera (World Music)
+https://radiocast.rtp.pt/antena2opera80a.mp3
+#EXTINF:-1 tvg-name="RTP Antena 3" tvg-logo="http://cdn-profiles.tunein.com/s24930/images/logoq.png?t=161229" group-title="Portugal" tvg-country="PT",RTP Antena 3
+https://radiocast.rtp.pt/antena380a.mp3
+#EXTINF:-1 tvg-name="RTP Antena 3 Madeira" tvg-logo="" group-title="Portugal" tvg-country="PT",RTP Antena 3 Madeira
+https://radiocast.rtp.pt/antena3madeira80a.mp3
+#EXTINF:-1 tvg-name="RTP Fado (Antena 1 Fado)" tvg-logo="https://www.celsoazevedo.com/files/2026/rtp-fado.png" group-title="Portugal" tvg-country="PT",RTP Fado (Antena 1 Fado)
+https://streaming-live.rtp.pt/liveradio/antena1fado80a/playlist.m3u8
+#EXTINF:-1 tvg-name="RTP Mundo" tvg-logo="" group-title="Portugal" tvg-country="PT",RTP Mundo
+https://streaming-live.rtp.pt/liveradio/rdpint80a/chunklist_DVR.m3u
+#EXTINF:-1 tvg-name="RTP- ZIG ZAG" tvg-logo="https://ui-avatars.com/api/?name=RTP-+ZIG+ZAG&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",RTP- ZIG ZAG
+http://radiocast.rtp.pt/zigzag80a.mp3
+#EXTINF:-1 tvg-name="RUA FM - Rádio Universitária do Algarve" tvg-logo="https://rua.pt/wp-content/uploads/2021/10/Rua2.svg" group-title="Portugal" tvg-country="PT",RUA FM - Rádio Universitária do Algarve
+https://centova.radio.com.pt/proxy/037?mp=/stream
+#EXTINF:-1 tvg-name="RUC Rádio Universidade de Coimbra" tvg-logo="https://www.ruc.pt/apple-icon.png" group-title="Portugal" tvg-country="PT",RUC Rádio Universidade de Coimbra
+http://stream.ruc.pt/high
+#EXTINF:-1 tvg-name="Rude Party Web" tvg-logo="https://ui-avatars.com/api/?name=Rude+Party+Web&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rude Party Web
+http://176.9.43.216:8346/stream
+#EXTINF:-1 tvg-name="RUM - Rádio Universitária do Minho 97.5 (Indie Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s3095q.png" group-title="Portugal" tvg-country="PT",RUM - Rádio Universitária do Minho 97.5 (Indie Music)
+http://link.radios.pt/rum
+#EXTINF:-1 tvg-name="RUM - Rádio Universitária do Minho 97.5 (Indie Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s3095q.png" group-title="Portugal" tvg-country="PT",RUM - Rádio Universitária do Minho 97.5 (Indie Music)
+https://link.radios.pt/rum
+#EXTINF:-1 tvg-name="RVD Radio (90's)" tvg-logo="http://cdn-profiles.tunein.com/s209536/images/logoq.jpg?t=157311" group-title="Portugal" tvg-country="PT",RVD Radio (90's)
+https://sp0.redeaudio.com/9938/;
+#EXTINF:-1 tvg-name="RVS - Rádio Voz do Sorraia 94.7" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-voz-do-sorraia.png" group-title="Portugal" tvg-country="PT",RVS - Rádio Voz do Sorraia 94.7
+https://centova.radio.com.pt/proxy/511?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Agita" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Portugal" tvg-country="PT",Rádio Agita
+https://listen.radioking.com/radio/505570/stream/563098
+#EXTINF:-1 tvg-name="Rádio Algoritmo" tvg-logo="https://jagsilva.com/favicon.svg" group-title="Portugal" tvg-country="PT",Rádio Algoritmo
+https://jagsilva.com/stream
+#EXTINF:-1 tvg-name="Rádio Alpendorada" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Alpendorada&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Alpendorada
+https://audio.serv.pt/9316/stream
+#EXTINF:-1 tvg-name="Rádio Alpendorada (Portuguese Talk)" tvg-logo="http://cdn-profiles.tunein.com/s192283/images/logoq.jpg?t=1732807865000" group-title="Portugal" tvg-country="PT",Rádio Alpendorada (Portuguese Talk)
+http://audio.serv.pt/9316/stream
+#EXTINF:-1 tvg-name="Rádio Alta Tensao" tvg-logo="https://minharadioonline.net/contents/317/cover/logo_405322374.png" group-title="Portugal" tvg-country="PT",Rádio Alta Tensao
+https://hts06.brascast.com:9600/live
+#EXTINF:-1 tvg-name="Rádio Altitude FM" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Altitude FM
+http://centova.radios.pt:9034/;
+#EXTINF:-1 tvg-name="Rádio Alto Minho" tvg-logo="https://radioaltominho.pt/Ava//current_animator.jpg?1740106077826" group-title="Portugal" tvg-country="PT",Rádio Alto Minho
+https://ec2.yesstreaming.net:3705/stream
+#EXTINF:-1 tvg-name="Rádio Amparo" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-amparo.png" group-title="Portugal" tvg-country="PT",Rádio Amparo
+https://stream.radioamparo.pt/listen/radioamparo/live
+#EXTINF:-1 tvg-name="Rádio Amália" tvg-logo="http://cdn-radiotime-logos.tunein.com/s113888q.png" group-title="Portugal" tvg-country="PT",Rádio Amália
+http://centova.radio.com.pt:9496/;
+#EXTINF:-1 tvg-name="Rádio Amália" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Amália
+http://centova.radios.pt:9496/stream
+#EXTINF:-1 tvg-name="Rádio Amália 92.0 (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s113888q.png" group-title="Portugal" tvg-country="PT",Rádio Amália 92.0 (Portuguese Music)
+http://link.radios.pt/radioamalia
+#EXTINF:-1 tvg-name="Rádio Amália 92.0 (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s113888q.png" group-title="Portugal" tvg-country="PT",Rádio Amália 92.0 (Portuguese Music)
+https://centova.radios.pt/proxy/496?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Anjo Radical" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.servsonic.com&size=128" group-title="Portugal" tvg-country="PT",Rádio Anjo Radical
+https://sonic.servsonic.com/8002/stream
+#EXTINF:-1 tvg-name="Rádio Ansiães" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Ansiães
+http://centova.radio.com.pt:8419/;
+#EXTINF:-1 tvg-name="Rádio Antena 1" tvg-logo="https://media.rtp.pt/empresa/wp-content/uploads/sites/31/2015/07/Antena1_positivo_vert_RGB.png" group-title="Portugal" tvg-country="PT",Rádio Antena 1
+https://streaming-live.rtp.pt/liveradio/antena180a/chunklist.m3u8
+#EXTINF:-1 tvg-name="Rádio Antena Livre" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84143q.png" group-title="Portugal" tvg-country="PT",Rádio Antena Livre
+http://centova.radio.com.pt:8571/;
+#EXTINF:-1 tvg-name="Rádio Antena Minho" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Antena Minho
+http://centova.radio.com.pt:9464/;
+#EXTINF:-1 tvg-name="Rádio Antena Nove" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Antena Nove
+http://centova.radio.com.pt:8565/stream/1/
+#EXTINF:-1 tvg-name="Rádio Antena Nove 91.3 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s114330q.png" group-title="Portugal" tvg-country="PT",Rádio Antena Nove 91.3 (Local Music)
+http://link.radios.pt/antenanove
+#EXTINF:-1 tvg-name="Rádio Antena Nove 91.3 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s114330q.png" group-title="Portugal" tvg-country="PT",Rádio Antena Nove 91.3 (Local Music)
+https://link.radios.pt/antenanove
+#EXTINF:-1 tvg-name="Rádio Atalaia" tvg-logo="https://www.radioatalaia.pt/images/apple-touch-icon.png" group-title="Portugal" tvg-country="PT",Rádio Atalaia
+https://mpc.my-control-panel.eu/stream/radioatalaia
+#EXTINF:-1 tvg-name="Rádio Atalaia (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s353528/images/logoq.png?t=2" group-title="Portugal" tvg-country="PT",Rádio Atalaia (World Music)
+https://pilot.my-control-panel.eu/listen/8038/stream
+#EXTINF:-1 tvg-name="Rádio Atlântida" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-atlantida.jpg" group-title="Portugal" tvg-country="PT",Rádio Atlântida
+https://cast1.lunabroadcasting.net/listen/atlantida/radio.mp3
+#EXTINF:-1 tvg-name="Rádio Autónoma" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-autonoma.png" group-title="Portugal" tvg-country="PT",Rádio Autónoma
+https://spaudio.servers.pt/8006/stream
+#EXTINF:-1 tvg-name="Rádio AVFM" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+AVFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio AVFM
+https://uk2.streamingpulse.com/ssl/radioavfm
+#EXTINF:-1 tvg-name="Rádio Azores High" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Rádio Azores High
+https://sp0.redeaudio.com/8062/stream
+#EXTINF:-1 tvg-name="Rádio Barca" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Barca
+http://centova.radio.com.pt:8483/;
+#EXTINF:-1 tvg-name="Rádio Barca 99.6" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Barca+99.6&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Barca 99.6
+http://centova.radios.pt:8483/
+#EXTINF:-1 tvg-name="Rádio Barcelos" tvg-logo="http://cdn-radiotime-logos.tunein.com/s82123q.png" group-title="Portugal" tvg-country="PT",Rádio Barcelos
+http://centova.radio.com.pt:8563/;
+#EXTINF:-1 tvg-name="Rádio Barreirinha" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-barreirinha.jpg" group-title="Portugal" tvg-country="PT",Rádio Barreirinha
+https://mc02.streammaximum.com:7018/stream
+#EXTINF:-1 tvg-name="Rádio Beira Litoral 101.7" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-beira-litoral.png" group-title="Portugal" tvg-country="PT",Rádio Beira Litoral 101.7
+http://blitoral.ddns.net:8000/stream
+#EXTINF:-1 tvg-name="Rádio Benedita FM" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Benedita+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Benedita FM
+https://centova.radio.com.pt/proxy/446?mp=%2Fstream
+#EXTINF:-1 tvg-name="Rádio Blog" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Blog&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Blog
+https://usa15.fastcast4u.com/proxy/radioblog?mp=%2F1
+#EXTINF:-1 tvg-name="Rádio Boa Nova" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-boa-nova.jpg" group-title="Portugal" tvg-country="PT",Rádio Boa Nova
+https://nl.digitalrm.pt:8094/stream
+#EXTINF:-1 tvg-name="Rádio Bonfim 104.9" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-bonfim.png" group-title="Portugal" tvg-country="PT",Rádio Bonfim 104.9
+https://stream2.soundflux.eu/8438/stream
+#EXTINF:-1 tvg-name="Rádio Borba 93.8" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-borba.png" group-title="Portugal" tvg-country="PT",Rádio Borba 93.8
+https://centova.radio.com.pt/proxy/578?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Botaréu" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Botaréu
+https://sp0.redeaudio.com:8272/stream
+#EXTINF:-1 tvg-name="Rádio Braga" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Braga&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Braga
+https://stream.zeno.fm/msb59desrp8uv
+#EXTINF:-1 tvg-name="Rádio Brigantia" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-brigantia.png" group-title="Portugal" tvg-country="PT",Rádio Brigantia
+https://centova.radio.com.pt/proxy/491?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Caima FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fazfm.com&size=128" group-title="Portugal" tvg-country="PT",Rádio Caima FM
+https://stream.azfm.com/azfm
+#EXTINF:-1 tvg-name="Rádio Calheta" tvg-logo="https://player.radiocalheta.pt/static/uploads/radiocalheta/album_art.1762951317.png" group-title="Portugal" tvg-country="PT",Rádio Calheta
+https://player.radiocalheta.pt/listen/radiocalheta/live
+#EXTINF:-1 tvg-name="Rádio Caminha 106.2" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-caminha.png" group-title="Portugal" tvg-country="PT",Rádio Caminha 106.2
+https://sp0.redeaudio.com/9918/stream
+#EXTINF:-1 tvg-name="Rádio Cantinho da Madeira" tvg-logo="https://www.celsoazevedo.com/files/2026/cantinho-da-madeira.jpg" group-title="Portugal" tvg-country="PT",Rádio Cantinho da Madeira
+https://servidor16-3.brlogic.com:7150/live
+#EXTINF:-1 tvg-name="Rádio Capsao" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-capsao.jpg" group-title="Portugal" tvg-country="PT",Rádio Capsao
+https://capsaolisboa.ice.infomaniak.ch/capsaolisboa-128.mp3
+#EXTINF:-1 tvg-name="Rádio Cardal" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-cardal.jpg" group-title="Portugal" tvg-country="PT",Rádio Cardal
+https://emissao.radiocardal.com/live.ogg
+#EXTINF:-1 tvg-name="Rádio Casa da Bíblia (Portuguese Talk)" tvg-logo="http://cdn-profiles.tunein.com/s340864/images/logoq.png?t=1746572147000" group-title="Portugal" tvg-country="PT",Rádio Casa da Bíblia (Portuguese Talk)
+https://servidor38.brlogic.com:8794/live
+#EXTINF:-1 tvg-name="Rádio Castelo Branco" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-castelo-branco.jpg" group-title="Portugal" tvg-country="PT",Rádio Castelo Branco
+https://az11.yesstreaming.net:8580/racab
+#EXTINF:-1 tvg-name="Rádio Castrense" tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" group-title="Portugal" tvg-country="PT",Rádio Castrense
+http://centova.radio.com.pt:8431/;
+#EXTINF:-1 tvg-name="Rádio Caxinas" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-caxinas.png" group-title="Portugal" tvg-country="PT",Rádio Caxinas
+https://sp0.redeaudio.com/9826/stream
+#EXTINF:-1 tvg-name="Rádio Cidade" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Cidade&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Cidade
+https://stream.zeno.fm/q9k377tdzy8uv
+#EXTINF:-1 tvg-name="Rádio Cidade Hoje" tvg-logo="http://cdn-radiotime-logos.tunein.com/s82196q.png" group-title="Portugal" tvg-country="PT",Rádio Cidade Hoje
+http://centova.radio.com.pt:8119/;
+#EXTINF:-1 tvg-name="Rádio Cister" tvg-logo="http://cdn-radiotime-logos.tunein.com/s9924q.png" group-title="Portugal" tvg-country="PT",Rádio Cister
+http://centova.radio.com.pt:8453/;
+#EXTINF:-1 tvg-name="Rádio Clube Asas do Atlântico 103.2" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-asas-do-atlantico.jpg" group-title="Portugal" tvg-country="PT",Rádio Clube Asas do Atlântico 103.2
+https://centova.radio.com.pt/proxy/538?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Clube da Covilhã 95.6" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-clube-da-covilha.jpg" group-title="Portugal" tvg-country="PT",Rádio Clube da Covilhã 95.6
+https://centova.radio.com.pt/proxy/450?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Clube da Feira" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Clube da Feira
+http://centova.radio.com.pt:9544/;
+#EXTINF:-1 tvg-name="Rádio Clube de Angra 101.1" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-clube-de-angra.png" group-title="Portugal" tvg-country="PT",Rádio Clube de Angra 101.1
+https://nl.digitalrm.pt:8104/stream
+#EXTINF:-1 tvg-name="Rádio Clube de Arganil" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Clube de Arganil
+http://176.9.43.216:8135/stream
+#EXTINF:-1 tvg-name="Rádio clube de Colares" tvg-logo="https://www.guiadecolares.pt/radio/Favicon.ico" group-title="Portugal" tvg-country="PT",Rádio clube de Colares
+https://rs3.ptservidor.net/8012/live
+#EXTINF:-1 tvg-name="Rádio Clube de Grândola" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Clube de Grândola
+http://link.radios.pt/rcg
+#EXTINF:-1 tvg-name="Rádio Clube de Lamego" tvg-logo="http://rclamego.com/upload/5f6d3c2bc65e68.77595989.ico" group-title="Portugal" tvg-country="PT",Rádio Clube de Lamego
+http://audio.ptisp.com:8110/;
+#EXTINF:-1 tvg-name="Rádio Clube de Lamego" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Clube de Lamego
+https://stream.zeno.fm/9prct7k8h0hvv
+#EXTINF:-1 tvg-name="Rádio Clube de Mafra" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Clube de Mafra
+https://centova.radio.com.pt/proxy/551?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Clube de Paços de Ferreira 101.8 FM | (Portuguese Music)" tvg-logo="http://cdn-profiles.tunein.com/s84095/images/logoq.png?t=164779" group-title="Portugal" tvg-country="PT",Rádio Clube de Paços de Ferreira 101.8 FM | (Portuguese Music)
+https://stm31.xcast.com.br:9586/
+#EXTINF:-1 tvg-name="Rádio Clube de Penafiel 91.8" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-clube-penafiel.png" group-title="Portugal" tvg-country="PT",Rádio Clube de Penafiel 91.8
+https://centova.radios.com.pt/proxy/476?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Clube de Sintra" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Clube de Sintra
+http://centova.radio.com.pt:8445/;
+#EXTINF:-1 tvg-name="Rádio Clube do Dão" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-clube-do-dao.webp" group-title="Portugal" tvg-country="PT",Rádio Clube do Dão
+https://sp0.redeaudio.com/8052/stream
+#EXTINF:-1 tvg-name="Rádio Clube Foz do Mondego" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Clube Foz do Mondego
+http://nl.digitalrm.pt:8216/stream
+#EXTINF:-1 tvg-name="Rádio Clube Madeira (106.8 FM)" tvg-logo="https://www.celsoazevedo.com/files/random/2024/radio-clube.png" group-title="Portugal" tvg-country="PT",Rádio Clube Madeira (106.8 FM)
+https://audio.serv.pt/8020/stream.mp3
+#EXTINF:-1 tvg-name="Rádio Comercial" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/drkZNBUn6W.png" group-title="Portugal" tvg-country="PT",Rádio Comercial
+https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Comercial 90" tvg-logo="https://www.celsoazevedo.com/files/2026/comercial-90.png" group-title="Portugal" tvg-country="PT",Rádio Comercial 90
+https://stream-icy.rayo.pt/rcbest90.aac
+#EXTINF:-1 tvg-name="Rádio Comercial Brasil" tvg-logo="https://www.celsoazevedo.com/files/2026/comercial-brasil.png" group-title="Portugal" tvg-country="PT",Rádio Comercial Brasil
+https://stream-icy.rayo.pt/rcbrasil.aac
+#EXTINF:-1 tvg-name="Rádio Comercial By Night" tvg-logo="https://www.celsoazevedo.com/files/2026/comercial-by-night.png" group-title="Portugal" tvg-country="PT",Rádio Comercial By Night
+https://stream-icy.rayo.pt/rcsoft.aac
+#EXTINF:-1 tvg-name="Rádio Comercial Dance" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Comercial Dance
+https://stream-icy.bauermedia.pt/rcdance.aac
+#EXTINF:-1 tvg-name="Rádio Comercial Kids" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Comercial Kids
+https://stream-icy.bauermedia.pt/rckids.aac
+#EXTINF:-1 tvg-name="Rádio Comercial Natal" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Comercial Natal
+https://stream-icy.bauermedia.pt/rcxmas.aac
+#EXTINF:-1 tvg-name="Rádio Comercial One Hit Wonders" tvg-logo="https://www.celsoazevedo.com/files/2026/comercial-one-hit-wonders.png" group-title="Portugal" tvg-country="PT",Rádio Comercial One Hit Wonders
+https://stream-icy.rayo.pt/rchit.aac
+#EXTINF:-1 tvg-name="Rádio Comercial Santos Populares" tvg-logo="https://www.celsoazevedo.com/files/2026/comercial-santos-populares.png" group-title="Portugal" tvg-country="PT",Rádio Comercial Santos Populares
+https://stream-icy.rayo.pt/rcsantos.aac
+#EXTINF:-1 tvg-name="Rádio Condestável" tvg-logo="http://cdn-radiotime-logos.tunein.com/s11079q.png" group-title="Portugal" tvg-country="PT",Rádio Condestável
+http://centova.radio.com.pt:8427/;
+#EXTINF:-1 tvg-name="Rádio Corval Alentejo" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Corval+Alentejo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Corval Alentejo
+https://centova.radio.com.pt/proxy/184?mp=%2Fstream
+#EXTINF:-1 tvg-name="RÁDIO COUNTRY PORTUGAL (Country)" tvg-logo="http://cdn-profiles.tunein.com/s352773/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",RÁDIO COUNTRY PORTUGAL (Country)
+https://servidor33-2.brlogic.com:7136/live
+#EXTINF:-1 tvg-name="Rádio Cova da Beira" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Cova da Beira
+http://centova.radio.com.pt:8467/;
+#EXTINF:-1 tvg-name="Rádio Cova da Beira" tvg-logo="https://rcb-radiocovadabeira.pt/wp-content/uploads/2026/04/logo-rcb-radio-cova-da-beira_pequeno-0c0c46.svg" group-title="Portugal" tvg-country="PT",Rádio Cova da Beira
+https://centova.radios.pt/proxy/467?mp=/stream/;
+#EXTINF:-1 tvg-name="Rádio Cultura de Seia" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-cultura-de-seia.png" group-title="Portugal" tvg-country="PT",Rádio Cultura de Seia
+https://nl.digitalrm.pt:8042/stream
+#EXTINF:-1 tvg-name="Rádio Cultural da Filarmónica Pampilhosense" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-cultural-filarmonica-pampilhosense.jpg" group-title="Portugal" tvg-country="PT",Rádio Cultural da Filarmónica Pampilhosense
+https://stream.zeno.fm/wgwvfzzgunhvv
+#EXTINF:-1 tvg-name="Rádio Cultural de Cerveira 93.6" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-cerveira.jpg" group-title="Portugal" tvg-country="PT",Rádio Cultural de Cerveira 93.6
+http://185.32.188.17:8062/stream
+#EXTINF:-1 tvg-name="Rádio Cávado 102.4" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-cavado.jpg" group-title="Portugal" tvg-country="PT",Rádio Cávado 102.4
+https://stream.azfm.com/radiocavado
+#EXTINF:-1 tvg-name="Rádio de São Miguel 93.4" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-sao-miguel.jpg" group-title="Portugal" tvg-country="PT",Rádio de São Miguel 93.4
+https://nl.digitalrm.pt:8140/stream
+#EXTINF:-1 tvg-name="Rádio do Concelho de Mafra" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio do Concelho de Mafra
+http://centova.radio.com.pt:8551/;
+#EXTINF:-1 tvg-name="Rádio do Folclore Português" tvg-logo="https://images.zeno.fm/GbghcM1ItvtnI25keOnW9fhdq-dRB1-ZFqIl_N4C6cA/rs:fill:304:304/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMzI0YzMzZjYtMGJhMC00NzQzLWI4MTUtMDBlYTAwZDY2MWYxL2ltYWdlLz91PTE3Njk2OTQ4NDEwMDA" group-title="Portugal" tvg-country="PT",Rádio do Folclore Português
+https://sonic.servsonic.com:8012/stream/;?triton-uid=cookie%3Adb9ae7fc-4ab6-4c5f-a649-648dff09bc5a&aw_0_req_lsid=716bfac02645cd424c44b607064f87be
+#EXTINF:-1 tvg-name="Rádio Dois Corações Uma História (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s233736/images/logoq.jpg?t=158878" group-title="Portugal" tvg-country="PT",Rádio Dois Corações Uma História (World Music)
+https://sonic1.transmissaodigital.com:7001/;
+#EXTINF:-1 tvg-name="Rádio Dom Bosco FM" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-dom-bosco-fm.webp" group-title="Portugal" tvg-country="PT",Rádio Dom Bosco FM
+https://stream.streamaudio.de:8000/radio-dom-bosco-fm
+#EXTINF:-1 tvg-name="Rádio Douro Nacional" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-douro-nacional-lamego.webp" group-title="Portugal" tvg-country="PT",Rádio Douro Nacional
+https://sp0.redeaudio.com/9796/stream
+#EXTINF:-1 tvg-name="Rádio DRAFT" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio DRAFT
+https://eu8.fastcast4u.com/proxy/radiodraft/stream
+#EXTINF:-1 tvg-name="Rádio Dueça" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-dueca.png" group-title="Portugal" tvg-country="PT",Rádio Dueça
+http://109.71.41.6:8008/;stream/1
+#EXTINF:-1 tvg-name="Rádio e Televisão do Minho" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-e-televisao-do-minho.jpg" group-title="Portugal" tvg-country="PT",Rádio e Televisão do Minho
+https://radio.midiaserverbr.com/8008/stream
+#EXTINF:-1 tvg-name="Rádio Elmo" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Elmo
+http://centova.radio.com.pt:8463/;
+#EXTINF:-1 tvg-name="Rádio Elvas" tvg-logo="https://radioelvas.com/wp-content/uploads/2024/02/Logo-RE-768x341.png" group-title="Portugal" tvg-country="PT",Rádio Elvas
+https://radios2.justweb.pt:8066/stream?type=http&nocache=297
+#EXTINF:-1 tvg-name="Rádio Escuro" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-escuro.webp" group-title="Portugal" tvg-country="PT",Rádio Escuro
+https://nl.digitalrm.pt:8116/stream
+#EXTINF:-1 tvg-name="Rádio Estrela do Minho" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Estrela+do+Minho&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Estrela do Minho
+https://iguana.tejo.pro/8020/stream
+#EXTINF:-1 tvg-name="RÁDIO EU SOU GOIÁS" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEiFjuZpvO8NObJg4xbuvohiOA9-9xz5Ts80exF8_r0kycPUt_vx8D36UCecT4c1hMpBmgz_g9FoUzhVocxpJmsgXxKjKXqe-s5P5c7o7lgIbHEpejbVPMlEYioBRwOKpokdJaeRQghKznhXO6T663om4hMiXPPPFRLMfFvKh7LGCin_Sc25Iq6iDdCfrQy7=s144" group-title="Portugal" tvg-country="PT",RÁDIO EU SOU GOIÁS
+https://live9.livemus.com.br:27374/stream
+#EXTINF:-1 tvg-name="Rádio Felgueiras" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84093q.png" group-title="Portugal" tvg-country="PT",Rádio Felgueiras
+http://centova.radio.com.pt:8459/;
+#EXTINF:-1 tvg-name="Rádio FestEventos" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-festeventos.png" group-title="Portugal" tvg-country="PT",Rádio FestEventos
+http://webradio.festeventos.pt:9998/stream/1/
+#EXTINF:-1 tvg-name="Rádio Festival" tvg-logo="https://platform-upload.cdn-brlogic.com/252084/logo-horizontal/896daf7cec7f1be4da2b6fb0393eb82f.png" group-title="Portugal" tvg-country="PT",Rádio Festival
+https://servidor23.brlogic.com:7110/live
+#EXTINF:-1 tvg-name="Rádio Festival Madeira (98.4 FM)" tvg-logo="https://www.celsoazevedo.com/files/random/2024/radio-festival.png" group-title="Portugal" tvg-country="PT",Rádio Festival Madeira (98.4 FM)
+https://audio.serv.pt/8012/stream.mp3
+#EXTINF:-1 tvg-name="Rádio Filhos da Escola" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-filhos-da-escola.png" group-title="Portugal" tvg-country="PT",Rádio Filhos da Escola
+http://176.9.43.216:8021/stream/1/
+#EXTINF:-1 tvg-name="Rádio Filhos da Escola (Portuguese Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s218413q.png" group-title="Portugal" tvg-country="PT",Rádio Filhos da Escola (Portuguese Music)
+http://176.9.43.216:8021/stream
+#EXTINF:-1 tvg-name="Rádio Fixe" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-fixe.jpg" group-title="Portugal" tvg-country="PT",Rádio Fixe
+https://stream.zeno.fm/alysf0nfgirvv
+#EXTINF:-1 tvg-name="Rádio FLUX" tvg-logo="https://fluxmedia.pt/wp-content/uploads/2026/11/FLUXMEDIA_square_520x520.jpg" group-title="Portugal" tvg-country="PT",Rádio FLUX
+https://fluxmedia.radioca.st/stream/
+#EXTINF:-1 tvg-name="Rádio Foz do Mondego" tvg-logo="https://rfmondego.pt/wp-content/uploads/2021/09/cropped-LOGO-PEQ-1.png" group-title="Portugal" tvg-country="PT",Rádio Foz do Mondego
+https://nl.digitalrm.pt:8216/stream
+#EXTINF:-1 tvg-name="Rádio Freamunde" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-freamunde.png" group-title="Portugal" tvg-country="PT",Rádio Freamunde
+https://radiofreamunde.ptservidor.net/
+#EXTINF:-1 tvg-name="Rádio Freguesia de Belém" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Freguesia de Belém
+https://s2.radio.co/s0ddea4a53/listen
+#EXTINF:-1 tvg-name="Rádio Fronteira" tvg-logo="https://i.imgur.com/EB5KAvF.png" group-title="Portugal" tvg-country="PT",Rádio Fronteira
+https://radios2.justweb.pt/8074/stream
+#EXTINF:-1 tvg-name="Rádio Fundação" tvg-logo="https://radiofundacao.net/wp-content/uploads/2022/06/Logo-RadioFundacao-2.png" group-title="Portugal" tvg-country="PT",Rádio Fundação
+https://radios2.justweb.pt:8092/stream/1/
+#EXTINF:-1 tvg-name="Rádio Genial" tvg-logo="https://genialtarot.com/radio-som/logo-radio-genial-192.png" group-title="Portugal" tvg-country="PT",Rádio Genial
+https://emissao.radiogenial.com/ao-vivo.mp3
+#EXTINF:-1 tvg-name="Rádio Genial (New Age Spirituality Talk)" tvg-logo="http://cdn-profiles.tunein.com/s366815/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Rádio Genial (New Age Spirituality Talk)
+https://emissao.radiogenial.com/ao-vivo.mp3?p=tunein
+#EXTINF:-1 tvg-name="Rádio Gondomar Mix (Music Podcasts)" tvg-logo="http://cdn-profiles.tunein.com/s189282/images/logoq.png?t=152345" group-title="Portugal" tvg-country="PT",Rádio Gondomar Mix (Music Podcasts)
+https://sp0.redeaudio.com:10860/
+#EXTINF:-1 tvg-name="Rádio Gospel Seara Digital" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Gospel Seara Digital
+https://mc02.streammaximum.com:7002/stream
+#EXTINF:-1 tvg-name="Rádio Granada FM" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Granada FM
+http://centova.radio.com.pt:8549/;
+#EXTINF:-1 tvg-name="Rádio Graúna Portugal (80's)" tvg-logo="http://cdn-profiles.tunein.com/s361154/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Rádio Graúna Portugal (80's)
+https://radios3.justweb.pt/8034/stream
+#EXTINF:-1 tvg-name="Rádio Hertz" tvg-logo="https://radiohertz.pt/wp-content/uploads/2017/01/cropped-Teste1-192x192.png" group-title="Portugal" tvg-country="PT",Rádio Hertz
+https://radios2.justweb.pt/8042/stream
+#EXTINF:-1 tvg-name="Rádio Horizonte Algarve" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1653q.png" group-title="Portugal" tvg-country="PT",Rádio Horizonte Algarve
+http://centova.radio.com.pt:9458/;
+#EXTINF:-1 tvg-name="Rádio Horizonte Açores Terceira" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Horizonte+A%C3%A7ores+Terceira&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Horizonte Açores Terceira
+https://horizonte-radiohorizonte.radioca.st/stream
+#EXTINF:-1 tvg-name="Rádio Imagem 87.6" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-imagem.jpg" group-title="Portugal" tvg-country="PT",Rádio Imagem 87.6
+https://sp0.redeaudio.com:10884/stream
+#EXTINF:-1 tvg-name="Rádio Inquieta" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Inquieta
+https://servidor20-3.brlogic.com:7022/live
+#EXTINF:-1 tvg-name="Rádio JB Nostalgia ON" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-jb-nostalgia-on.png" group-title="Portugal" tvg-country="PT",Rádio JB Nostalgia ON
+https://radios3.justweb.pt/8006/stream
+#EXTINF:-1 tvg-name="Rádio JM" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+JM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio JM
+https://radios3.justweb.pt/8014/stream
+#EXTINF:-1 tvg-name="Rádio JM (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s281342/images/logoq.png?t=162508" group-title="Portugal" tvg-country="PT",Rádio JM (Variety)
+https://radios3.justweb.pt/8014/stream.
+#EXTINF:-1 tvg-name="Rádio Jornal de Setúbal 88.6" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-jornal-de-setubal.png" group-title="Portugal" tvg-country="PT",Rádio Jornal de Setúbal 88.6
+https://centova.radio.com.pt/proxy/421?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Jornal do Centro" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-jornal-do-centro.webp" group-title="Portugal" tvg-country="PT",Rádio Jornal do Centro
+https://sp0.redeaudio.com:9120//stream
+#EXTINF:-1 tvg-name="Rádio Kiss FM" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-kiss-fm.jpg" group-title="Portugal" tvg-country="PT",Rádio Kiss FM
+https://nl.digitalrm.pt:8024/stream
+#EXTINF:-1 tvg-name="Rádio Lafões FM" tvg-logo="https://www.radiolafoes.pt/favicon.ico" group-title="Portugal" tvg-country="PT",Rádio Lafões FM
+https://sp0.redeaudio.com/9304/stream
+#EXTINF:-1 tvg-name="Rádio Lagoa" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Lagoa
+http://centova.radio.com.pt:9488/;
+#EXTINF:-1 tvg-name="Rádio Lezíria 89.1" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-leziria.jpg" group-title="Portugal" tvg-country="PT",Rádio Lezíria 89.1
+https://stream2.svrdedicado.org/8112/stream
+#EXTINF:-1 tvg-name="Rádio Limite" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84216q.png" group-title="Portugal" tvg-country="PT",Rádio Limite
+http://centova.radio.com.pt:9408/;
+#EXTINF:-1 tvg-name="Rádio Limite" tvg-logo="https://radiolimite.net/wp-content/uploads/2025/03/mainlogo-300x208.png" group-title="Portugal" tvg-country="PT",Rádio Limite
+http://centova.radios.pt:9408/stream
+#EXTINF:-1 tvg-name="Rádio Lisboa" tvg-logo="https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/42/78/103539/1/c175.png" group-title="Portugal" tvg-country="PT",Rádio Lisboa
+http://radiolisboa.ddns.net:8080/stream/1/
+#EXTINF:-1 tvg-name="Rádio Lumena 107.1 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s48706q.png" group-title="Portugal" tvg-country="PT",Rádio Lumena 107.1 (Adult Hits)
+http://rs2.ptservidor.com:8047/stream
+#EXTINF:-1 tvg-name="Rádio Lusitânia" tvg-logo="https://www.celsoazevedo.com/files/2022/11/radio-lusitania.png" group-title="Portugal" tvg-country="PT",Rádio Lusitânia
+https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio M24 (Antena Miróbriga)" tvg-logo="https://www.celsoazevedo.com/files/2027/antena-mirobriga.png" group-title="Portugal" tvg-country="PT",Rádio M24 (Antena Miróbriga)
+https://rs2.ptservidor.com/proxy/paulo1?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Maiorca" tvg-logo="https://maiorcafm.pt/maiorcafm_logo.png" group-title="Portugal" tvg-country="PT",Rádio Maiorca
+https://nl.digitalrm.pt:8182/stream
+#EXTINF:-1 tvg-name="Rádio Marcoense" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Marcoense
+http://137.74.160.250:8000/stream
+#EXTINF:-1 tvg-name="Rádio Marginal" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25146q.png" group-title="Portugal" tvg-country="PT",Rádio Marginal
+http://centova.radio.com.pt:8499/;
+#EXTINF:-1 tvg-name="Rádio Marginal" tvg-logo="http://cdn-profiles.tunein.com/s25146/images/logoq.png?t=155740" group-title="Portugal" tvg-country="PT",Rádio Marginal
+https://centova.radios.pt/proxy/499?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Marinahais" tvg-logo="https://www.radiomarinhais.pt/wp-content/uploads/2023/06/cropped-favicon_rm-192x192.png" group-title="Portugal" tvg-country="PT",Rádio Marinahais
+https://radios2.justweb.pt/8052/stream
+#EXTINF:-1 tvg-name="Rádio Marmeleira" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-marmeleira.jpg" group-title="Portugal" tvg-country="PT",Rádio Marmeleira
+https://stream.zeno.fm/ymqxcfkr4a0uv
+#EXTINF:-1 tvg-name="Rádio Melodias de Amor (Ambient Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Portugal" tvg-country="PT",Rádio Melodias de Amor (Ambient Music)
+https://server.vendaslotus.pt:7042/
+#EXTINF:-1 tvg-name="Rádio MEO Music" tvg-logo="http://cdn-radiotime-logos.tunein.com/s81786q.png" group-title="Portugal" tvg-country="PT",Rádio MEO Music
+http://centova.radio.com.pt:8495/;
+#EXTINF:-1 tvg-name="Rádio Meo Music 100.8 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s81786/images/logoq.png?t=155740" group-title="Portugal" tvg-country="PT",Rádio Meo Music 100.8 (Adult Hits)
+http://centova.radios.pt/proxy/495?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Meo Music 100.8 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s81786/images/logoq.png?t=155740" group-title="Portugal" tvg-country="PT",Rádio Meo Music 100.8 (Adult Hits)
+http://link.radios.pt/meomusic
+#EXTINF:-1 tvg-name="Rádio Meo Sudoeste" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Meo+Sudoeste&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Meo Sudoeste
+http://centova.radios.pt:8495/
+#EXTINF:-1 tvg-name="Rádio Mira" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-mira.jpg" group-title="Portugal" tvg-country="PT",Rádio Mira
+https://stm18.xcast.com.br:10374/;
+#EXTINF:-1 tvg-name="Rádio Miradouro" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Miradouro
+http://radio.miradouro.pt:8000/stream/
+#EXTINF:-1 tvg-name="Rádio Miudos" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Miudos
+http://109.71.41.6:8020/live
+#EXTINF:-1 tvg-name="Rádio Miúdos" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Mi%C3%BAdos&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Miúdos
+https://s5.radio.co/s9c516a065/listen
+#EXTINF:-1 tvg-name="Rádio Montalegre" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Montalegre
+http://centova.radio.com.pt:9566/;
+#EXTINF:-1 tvg-name="Rádio Monte Carmelo" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-monte-carmelo.png" group-title="Portugal" tvg-country="PT",Rádio Monte Carmelo
+https://rs2.ptservidor.com/proxy/ordemdos?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Montemuro" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-montemuro.webp" group-title="Portugal" tvg-country="PT",Rádio Montemuro
+https://shoutcast.htt.pt:8060/radio.mp3
+#EXTINF:-1 tvg-name="Rádio Motard FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Rádio Motard FM
+https://sp0.redeaudio.com/8096/stream
+#EXTINF:-1 tvg-name="Rádio Movimento" tvg-logo="http://radiomovimento.pt/images/rm-logo_2023.png" group-title="Portugal" tvg-country="PT",Rádio Movimento
+https://stream.rcast.net/61025
+#EXTINF:-1 tvg-name="Rádio Médio Tejo" tvg-logo="https://i0.wp.com/mediotejo.net/wp-content/uploads/2022/04/cropped-LogoMT800x800.png" group-title="Portugal" tvg-country="PT",Rádio Médio Tejo
+https://stream.expandenarrativa.pt/radio
+#EXTINF:-1 tvg-name="Rádio Mértola" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+M%C3%A9rtola&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Mértola
+https://is.ntradio.pt/radiomer
+#EXTINF:-1 tvg-name="Rádio Neptuno" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-neptuno.webp" group-title="Portugal" tvg-country="PT",Rádio Neptuno
+http://85.25.185.202:8801/autodj
+#EXTINF:-1 tvg-name="Rádio no Ar" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio no Ar
+https://radios3.justweb.pt:8026/stream
+#EXTINF:-1 tvg-name="Rádio NoAr" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio NoAr
+https://radios.justweb.pt/8034/stream
+#EXTINF:-1 tvg-name="Rádio Noar 107 (Portuguese Music)" tvg-logo="http://cdn-profiles.tunein.com/s107133/images/logoq.png?t=156140" group-title="Portugal" tvg-country="PT",Rádio Noar 107 (Portuguese Music)
+https://radios.justweb.pt:7016/
+#EXTINF:-1 tvg-name="Rádio Nostalgia Elvas" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-nostalgia-elvas.jpg" group-title="Portugal" tvg-country="PT",Rádio Nostalgia Elvas
+http://stm1.brstream.com.br:6699/stream
+#EXTINF:-1 tvg-name="Rádio Nova" tvg-logo="https://www.radionova.fm/wp-content/uploads/2023/05/cropped-favicon-180x180.png" group-title="Portugal" tvg-country="PT",Rádio Nova
+http://centova.radios.pt:9528/;
+#EXTINF:-1 tvg-name="Rádio Nova 98.9 FM" tvg-logo="https://www.radionova.fm/wp-content/uploads/2023/05/cropped-favicon-180x180.png" group-title="Portugal" tvg-country="PT",Rádio Nova 98.9 FM
+http://centova.radio.com.pt:9528/
+#EXTINF:-1 tvg-name="Rádio Nova Era" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Nova Era
+http://centova.radio.com.pt:9478/
+#EXTINF:-1 tvg-name="Rádio nove3cinco" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio nove3cinco
+http://centova.radio.com.pt:9522/;
+#EXTINF:-1 tvg-name="Rádio Nove3cinco (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s83746/images/logoq.png?t=636415" group-title="Portugal" tvg-country="PT",Rádio Nove3cinco (Top 40 & Pop Music)
+https://centova.radio.com.pt/proxy/522?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Observador" tvg-logo="https://observador.pt/wp-content/themes/observador-child/assets/build/img/favicon.ico" group-title="Portugal" tvg-country="PT",Rádio Observador
+http://195.23.85.126:8455/stream
+#EXTINF:-1 tvg-name="Rádio OnBouge Português" tvg-logo="https://onbouge.eu/images/pictos/png/256/radio.png" group-title="Portugal" tvg-country="PT",Rádio OnBouge Português
+https://onbouge.eu/flux/onbouge-pt.mp3
+#EXTINF:-1 tvg-name="Rádio Onda Azul" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-onda-azul.webp" group-title="Portugal" tvg-country="PT",Rádio Onda Azul
+https://ecmanager4.pro-fhi.net:1540/stream
+#EXTINF:-1 tvg-name="Rádio Onda Lusa (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s226260q.png" group-title="Portugal" tvg-country="PT",Rádio Onda Lusa (Adult Hits)
+http://s2.stmxp.net:7008/
+#EXTINF:-1 tvg-name="Rádio Onda Viva" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Onda Viva
+http://centova.radio.com.pt:9524/;
+#EXTINF:-1 tvg-name="Rádio Ondas do Lima" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Ondas do Lima
+http://centova.radio.com.pt:8407/;
+#EXTINF:-1 tvg-name="Rádio Ourique" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-ourique.png" group-title="Portugal" tvg-country="PT",Rádio Ourique
+https://is.ntradio.pt/radioour
+#EXTINF:-1 tvg-name="Rádio Ovos Moles" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-ovos-moles.png" group-title="Portugal" tvg-country="PT",Rádio Ovos Moles
+https://sp0.redeaudio.com/9330/;
+#EXTINF:-1 tvg-name="Rádio Oxigénio" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Oxig%C3%A9nio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Oxigénio
+http://176.9.92.205/oxigenio_mp3
+#EXTINF:-1 tvg-name="Rádio Oxigénio 102.6 (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s83943/images/logoq.jpg?t=151488" group-title="Portugal" tvg-country="PT",Rádio Oxigénio 102.6 (Dance & Electronic)
+http://proic1.redeaudio.com/oxigenio_mp3
+#EXTINF:-1 tvg-name="Rádio Paixão Pela Música" tvg-logo="https://cdn.radio-addict.com/media/stream/e617e676-64cc-4f3b-ba56-caf3124b4667_8EB38342E24CF2532D118117C09851B6_130481.v3.png" group-title="Portugal" tvg-country="PT",Rádio Paixão Pela Música
+https://stream-177.surfernetwork.com/oytriyteuelvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJveXRyaXl0ZXVlbHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJRbU0wWmppaVJ4bS1KVzBfcjh2VlJnIiwiaWF0IjoxNzk1OTY2ODc2LCJleHAiOjE3OTU5NjY5MzZ9.sCYSjyzKIIgC0LxskobraTNdDPLlcxZUAD_5rrJb33E
+#EXTINF:-1 tvg-name="Rádio Palavra Antiga" tvg-logo="https://palavraantiga.org/web/image/717-e4330d3e/logo-palavraantiga-512.png" group-title="Portugal" tvg-country="PT",Rádio Palavra Antiga
+https://radio.palavraantiga.org/listen/palavraantiga/radio.mp3
+#EXTINF:-1 tvg-name="Rádio Palmeira Madeira (96.1 FM)" tvg-logo="https://www.celsoazevedo.com/files/random/2024/radio-palmeira.png" group-title="Portugal" tvg-country="PT",Rádio Palmeira Madeira (96.1 FM)
+https://audio.serv.pt/8018/stream.mp3
+#EXTINF:-1 tvg-name="Rádio Pax" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Pax
+https://centova.radio.com.pt/proxy/484?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Pensar Fora da Caixa" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-pensar-fora-da-caixa.png" group-title="Portugal" tvg-country="PT",Rádio Pensar Fora da Caixa
+https://sp0.redeaudio.com:8022/stream
+#EXTINF:-1 tvg-name="Rádio Perlépia" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Perlépia
+https://radio.nitro-server.uk/listen/rdioperlpia/radio.mp3
+#EXTINF:-1 tvg-name="Rádio Pico" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Pico
+http://centova.radios.pt:9420/stream
+#EXTINF:-1 tvg-name="Rádio Planície 92.8" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-planicie.jpg" group-title="Portugal" tvg-country="PT",Rádio Planície 92.8
+https://rs2.ptservidor.com/proxy/sebsoced?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Popular 101.0 FM (Madeira)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-popular.png" group-title="Portugal" tvg-country="PT",Rádio Popular 101.0 FM (Madeira)
+https://audio.serv.pt/8008/stream.mp3
+#EXTINF:-1 tvg-name="Rádio Popular Afifense" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84209q.png" group-title="Portugal" tvg-country="PT",Rádio Popular Afifense
+http://centova.radio.com.pt:8471/;
+#EXTINF:-1 tvg-name="Rádio Popular de Source" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Popular de Source
+https://nl.digitalrm.pt:8072/stream?1671016403075=
+#EXTINF:-1 tvg-name="Rádio Portalegre" tvg-logo="http://www.radioportalegre.pt/favicon.ico" group-title="Portugal" tvg-country="PT",Rádio Portalegre
+http://centova.radio.com.pt:9492/;
+#EXTINF:-1 tvg-name="Rádio Portimão" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Rádio Portimão
+https://sp0.redeaudio.com/9440/stream
+#EXTINF:-1 tvg-name="Rádio Portuense (Portuguese Music)" tvg-logo="http://cdn-profiles.tunein.com/s226263/images/logoq.jpg?t=159016" group-title="Portugal" tvg-country="PT",Rádio Portuense (Portuguese Music)
+https://sp0.redeaudio.com/8160/stream
+#EXTINF:-1 tvg-name="Rádio Portuense Online" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Portuense+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Portuense Online
+https://player.stmxp.net/proxy/7066
+#EXTINF:-1 tvg-name="Rádio Portugal News FM" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Portugal+News+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Portugal News FM
+https://stream.zeno.fm/7h57ce07ec9uv
+#EXTINF:-1 tvg-name="Rádio Positiva" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-positiva.jpg" group-title="Portugal" tvg-country="PT",Rádio Positiva
+https://nl.digitalrm.pt:8016/stream
+#EXTINF:-1 tvg-name="Rádio Praia 91.6" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-praia.png" group-title="Portugal" tvg-country="PT",Rádio Praia 91.6
+https://centova.radio.com.pt/proxy/548?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Prazeres Interrompidos (Arts & Culture)" tvg-logo="http://cdn-profiles.tunein.com/s360404/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Rádio Prazeres Interrompidos (Arts & Culture)
+https://streampanel.online/8165/stream
+#EXTINF:-1 tvg-name="Rádio Quinta do Conde" tvg-logo="http://cdn-radiotime-logos.tunein.com/s185909q.png" group-title="Portugal" tvg-country="PT",Rádio Quinta do Conde
+https://sp0.redeaudio.com/8100/stream
+#EXTINF:-1 tvg-name="Rádio RADAR 97.8 (Indie Rock)" tvg-logo="http://cdn-profiles.tunein.com/s84192/images/logoq.png" group-title="Portugal" tvg-country="PT",Rádio RADAR 97.8 (Indie Rock)
+http://proic1.redeaudio.com/radar_mp3
+#EXTINF:-1 tvg-name="Rádio RCS 91.2 (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s83945/images/logoq.png?t=1680611261000" group-title="Portugal" tvg-country="PT",Rádio RCS 91.2 (Christian Contemporary)
+https://centova.radio.com.pt/proxy/445?mp=/stream
+#EXTINF:-1 tvg-name="Rádio RCS 91.2 FM" tvg-logo="https://www.novotempo.pt/favicon.ico" group-title="Portugal" tvg-country="PT",Rádio RCS 91.2 FM
+http://centova.radio.com.pt:8445/stream
+#EXTINF:-1 tvg-name="Rádio RDS" tvg-logo="https://scontent.flis5-4.fna.fbcdn.net/v/t39.30808-6/500655283_1250058963794271_2889443567232358165_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=w4U8bIGVv8QQ7kNvwFQYb3f&_nc_oc=Adl1a0tjkODtR6LsxYNF4xmjU3R7pnfIY4H62LN4IULEhOBmH867pgTZecknGItgI7w&_nc_zt=23&_nc_ht=scontent.flis5-4.fna&_nc_gid=VljbMq8gQlSef4mDIf-KBg&_nc_ss=8&oh=00_AfxZw2tULhaZnOXBJD5gH-GRFgzQ7so9glsW0xIr7XUahg&oe=69BAF319BoPBYDAYDIafnv8BMyMWrREjVeQAAAAASUVORK5CYII=" group-title="Portugal" tvg-country="PT",Rádio RDS
+https://s9.yesstreaming.net:7070/stream
+#EXTINF:-1 tvg-name="Rádio Redes na Maré" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-redes-na-mare.jpg" group-title="Portugal" tvg-country="PT",Rádio Redes na Maré
+https://stream.zeno.fm/2as8wjveo5dtv
+#EXTINF:-1 tvg-name="RÁDIO REGIONAL" tvg-logo="https://ui-avatars.com/api/?name=R%C3%81DIO+REGIONAL&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",RÁDIO REGIONAL
+https://play2.radioregional.pt/stream/1/
+#EXTINF:-1 tvg-name="Rádio Regional - Bragança" tvg-logo="https://radioregional.pt/wp-content/uploads/2022/02/rr-logo-1.png" group-title="Portugal" tvg-country="PT",Rádio Regional - Bragança
+https://play.radioregional.pt/stream/5/
+#EXTINF:-1 tvg-name="Rádio Regional - Chaves" tvg-logo="https://radioregional.pt/wp-content/uploads/2022/02/rr-logo-1.png" group-title="Portugal" tvg-country="PT",Rádio Regional - Chaves
+https://play.radioregional.pt/stream/4/
+#EXTINF:-1 tvg-name="Rádio Regional - Portugal" tvg-logo="https://radioregional.pt/wp-content/uploads/2022/02/rr-logo-1.png" group-title="Portugal" tvg-country="PT",Rádio Regional - Portugal
+https://play.radioregional.pt/stream/1/
+#EXTINF:-1 tvg-name="Rádio Regional - Vila Real" tvg-logo="https://radioregional.pt/wp-content/uploads/2022/02/rr-logo-1.png" group-title="Portugal" tvg-country="PT",Rádio Regional - Vila Real
+https://play.radioregional.pt/stream/3/
+#EXTINF:-1 tvg-name="Rádio regional de Arouca 103.2 FM" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio regional de Arouca 103.2 FM
+http://centova.radio.com.pt:8485/;
+#EXTINF:-1 tvg-name="Rádio Região de Basto" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-regiao-de-basto.jpg" group-title="Portugal" tvg-country="PT",Rádio Região de Basto
+https://shoutcast.htt.pt:8040/radio.mp3
+#EXTINF:-1 tvg-name="Rádio Renascença" tvg-logo="https://rrsite-images.azureedge.net/favicon/apple-touch-icon.png" group-title="Portugal" tvg-country="PT",Rádio Renascença
+http://20103.live.streamtheworld.com/RADIO_RENASCENCA_SC
+#EXTINF:-1 tvg-name="Rádio Renascença" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Renascença
+http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCA.mp3
+#EXTINF:-1 tvg-name="Rádio Resistência (Christian Rock)" tvg-logo="http://cdn-profiles.tunein.com/s343252/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Rádio Resistência (Christian Rock)
+https://servidor38.brlogic.com:7130/live
+#EXTINF:-1 tvg-name="Rádio Riba-Távora" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Riba-Távora
+http://centova.radio.com.pt:9542/;
+#EXTINF:-1 tvg-name="Rádio Ritmos" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-ritmos.jpg" group-title="Portugal" tvg-country="PT",Rádio Ritmos
+https://cast2.hoost.com.br:20063/stream
+#EXTINF:-1 tvg-name="Rádio Romântica (Romanian Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Portugal" tvg-country="PT",Rádio Romântica (Romanian Music)
+https://sp0.redeaudio.com:10982/
+#EXTINF:-1 tvg-name="Rádio Salesiana" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-salesiana.png" group-title="Portugal" tvg-country="PT",Rádio Salesiana
+https://ec2.yesstreaming.net:5125/stream
+#EXTINF:-1 tvg-name="Rádio Santiago" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Santiago
+http://eu6.fastcast4u.com:5002/stream
+#EXTINF:-1 tvg-name="Rádio Sem Limites Sintra" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-sem-limites-sintra.png" group-title="Portugal" tvg-country="PT",Rádio Sem Limites Sintra
+https://sv16.hdradios.net:7390/stream
+#EXTINF:-1 tvg-name="Rádio Sines 95.9" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-sines.png" group-title="Portugal" tvg-country="PT",Rádio Sines 95.9
+https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Sintonia" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Rádio Sintonia
+https://sp0.redeaudio.com/9832/stream
+#EXTINF:-1 tvg-name="Rádio Sintonia Feirense 92.0" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-sintonia-feirense.png" group-title="Portugal" tvg-country="PT",Rádio Sintonia Feirense 92.0
+https://radios2.justweb.pt/8084/stream
+#EXTINF:-1 tvg-name="Rádio Sol Madeira (103.7 FM)" tvg-logo="https://www.celsoazevedo.com/files/random/2024/radio-sol.png" group-title="Portugal" tvg-country="PT",Rádio Sol Madeira (103.7 FM)
+https://audio.serv.pt/8010/stream.mp3
+#EXTINF:-1 tvg-name="Rádio Sonho Lindo" tvg-logo="https://ui-avatars.com/api/?name=R%C3%A1dio+Sonho+Lindo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",Rádio Sonho Lindo
+https://tonyvendas.top/8506/stream
+#EXTINF:-1 tvg-name="Rádio Sudoeste" tvg-logo="https://radiosudoeste.pt/favicon.ico" group-title="Portugal" tvg-country="PT",Rádio Sudoeste
+https://centova.radios.pt/proxy/495?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Surpresa" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Surpresa
+https://stream.zeno.fm/plbns1nfuhavv
+#EXTINF:-1 tvg-name="Rádio São Tomás (80's)" tvg-logo="http://cdn-profiles.tunein.com/s365359/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Rádio São Tomás (80's)
+https://streamer.radio.co/s5cfd78519/listen
+#EXTINF:-1 tvg-name="Rádio TDS - Telefonia do Sul 93.9" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-tds.png" group-title="Portugal" tvg-country="PT",Rádio TDS - Telefonia do Sul 93.9
+https://sp0.redeaudio.com/9150/stream
+#EXTINF:-1 tvg-name="Rádio Telefonia do Alentejo 103.2" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-telefonia-do-alentejo.png" group-title="Portugal" tvg-country="PT",Rádio Telefonia do Alentejo 103.2
+https://nl.digitalrm.pt:8046/stream
+#EXTINF:-1 tvg-name="RÁDIO TERERE" tvg-logo="" group-title="Portugal" tvg-country="PT",RÁDIO TERERE
+https://stm1.voxhd.com.br:9094/stream
+#EXTINF:-1 tvg-name="Rádio Terra Nova" tvg-logo="http://cdn-radiotime-logos.tunein.com/s171052q.png" group-title="Portugal" tvg-country="PT",Rádio Terra Nova
+http://centova.radio.com.pt:9404/;
+#EXTINF:-1 tvg-name="Rádio Terras de Lanhoso" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-terras-de-lanhoso.jpg" group-title="Portugal" tvg-country="PT",Rádio Terras de Lanhoso
+https://s1.stmxp.net:7028/stream
+#EXTINF:-1 tvg-name="RÁDIO THE MIC 707" tvg-logo="https://cp-1.owh.radio.br/static/uploads/owh_s35813/album_art.1798468878.jpg" group-title="Portugal" tvg-country="PT",RÁDIO THE MIC 707
+https://cp-1.owh.radio.br/listen/owh_s35813/radio-mp3
+#EXTINF:-1 tvg-name="Rádio TM TUCAMAYA" tvg-logo="http://cdn-profiles.tunein.com/s367080/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Rádio TM TUCAMAYA
+https://usa6.fastcast4u.com/proxy/tmtucamaya/stream
+#EXTINF:-1 tvg-name="Rádio Toca a Dançar" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-toca-a-dancar.jpg" group-title="Portugal" tvg-country="PT",Rádio Toca a Dançar
+https://sp0.redeaudio.com:7086/stream
+#EXTINF:-1 tvg-name="Rádio Toca a Dançar (Brazilian Popular)" tvg-logo="http://cdn-profiles.tunein.com/s219263/images/logoq.png?t=159042" group-title="Portugal" tvg-country="PT",Rádio Toca a Dançar (Brazilian Popular)
+https://sp0.redeaudio.com/9974/stream
+#EXTINF:-1 tvg-name="Rádio Torre de Moncorvo 95.9" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-torre-de-moncorvo.jpg" group-title="Portugal" tvg-country="PT",Rádio Torre de Moncorvo 95.9
+https://centova.radio.com.pt/proxy/534?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Tranquilidade" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-tranquilidade.png" group-title="Portugal" tvg-country="PT",Rádio Tranquilidade
+http://www.iasdcoimbra.tv:8000/stream/1/
+#EXTINF:-1 tvg-name="Rádio Tágide" tvg-logo="https://radiotagide.pt/wp-content/uploads/2022/04/cropped-SIMBOLO_TAGIDE-32x32.png" group-title="Portugal" tvg-country="PT",Rádio Tágide
+https://azuracast.rhoster.pt/listen/radio_tagide/radio.mp3
+#EXTINF:-1 tvg-name="Rádio Universitária do Minho" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Universitária do Minho
+http://centova.radio.com.pt:9558/;
+#EXTINF:-1 tvg-name="Rádio Universitária UMinho" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/773/rum-radio-universitaria-do-minho.b70e0901.png" group-title="Portugal" tvg-country="PT",Rádio Universitária UMinho
+http://centova.radio.com.pt:9558/stream
+#EXTINF:-1 tvg-name="Rádio União - A nossa Voz" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Rádio União - A nossa Voz
+https://sp0.redeaudio.com/8204/stream
+#EXTINF:-1 tvg-name="Rádio US Nelas" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-us-nelas.webp" group-title="Portugal" tvg-country="PT",Rádio US Nelas
+https://sp0.redeaudio.com/8054/stream
+#EXTINF:-1 tvg-name="Rádio Valdevez" tvg-logo="http://cdn-radiotime-logos.tunein.com/s84205q.png" group-title="Portugal" tvg-country="PT",Rádio Valdevez
+http://centova.radios.pt:9508/stream
+#EXTINF:-1 tvg-name="Rádio Valor Local" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-valor-local.jpg" group-title="Portugal" tvg-country="PT",Rádio Valor Local
+https://radios2.justweb.pt/8078/stream
+#EXTINF:-1 tvg-name="Rádio VFM" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-vfm.webp" group-title="Portugal" tvg-country="PT",Rádio VFM
+https://cast.redewt.net/proxy/vfm/stream
+#EXTINF:-1 tvg-name="Rádio Vida FM 97.1" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Vida FM 97.1
+http://centova.radio.com.pt:9482/;
+#EXTINF:-1 tvg-name="Rádio Vida FM 97.1 (Portuguese Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s114303q.png" group-title="Portugal" tvg-country="PT",Rádio Vida FM 97.1 (Portuguese Talk)
+http://link.radios.pt/radiovidafm
+#EXTINF:-1 tvg-name="Rádio Vida FM 97.1 (Portuguese Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s114303q.png" group-title="Portugal" tvg-country="PT",Rádio Vida FM 97.1 (Portuguese Talk)
+https://link.radios.pt/radiovidafm
+#EXTINF:-1 tvg-name="Rádio Vida Terra Rica" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Vida Terra Rica
+https://stm1.voxhd.com.br:7706/
+#EXTINF:-1 tvg-name="Rádio Vidigueira" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Vidigueira
+http://centova.radio.com.pt:8567/;
+#EXTINF:-1 tvg-name="Rádio Viriato" tvg-logo="https://cdn.radoxo.com/images/portugal/radio-viriato.webp" group-title="Portugal" tvg-country="PT",Rádio Viriato
+https://smartmedia.stmxp.net:8066/stream
+#EXTINF:-1 tvg-name="Rádio Vizela" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Vizela
+https://proxy-audio.ptisp.com:8100/stream
+#EXTINF:-1 tvg-name="Rádio Voz da Planície 104.5" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-voz-da-planicie.png" group-title="Portugal" tvg-country="PT",Rádio Voz da Planície 104.5
+https://rs2.ptservidor.com/proxy/vozdapla/stream
+#EXTINF:-1 tvg-name="Rádio Voz da Raia 87.7" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-voz-da-raia.jpg" group-title="Portugal" tvg-country="PT",Rádio Voz da Raia 87.7
+https://centova.radio.com.pt/proxy/557?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Voz da Ria 90.2" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-voz-da-ria.png" group-title="Portugal" tvg-country="PT",Rádio Voz da Ria 90.2
+https://centova.radio.com.pt/proxy/541?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Voz de Basto" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-voz-de-basto.jpg" group-title="Portugal" tvg-country="PT",Rádio Voz de Basto
+https://radios.justweb.pt/8018/;
+#EXTINF:-1 tvg-name="Rádio Voz de Esmoriz" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-voz-de-esmoriz.png" group-title="Portugal" tvg-country="PT",Rádio Voz de Esmoriz
+https://cast.redewt.net:9820/stream
+#EXTINF:-1 tvg-name="Rádio Voz de Tarouca" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-voz-de-tarouca.jpg" group-title="Portugal" tvg-country="PT",Rádio Voz de Tarouca
+https://stream.zeno.fm/jeaj1r9drchvv
+#EXTINF:-1 tvg-name="Rádio Voz do Douro" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-voz-do-douro.jpg" group-title="Portugal" tvg-country="PT",Rádio Voz do Douro
+https://radios3.justweb.pt:8032/stream
+#EXTINF:-1 tvg-name="Rádio Voz do Tua" tvg-logo="https://www.celsoazevedo.com/files/2027/radio-voz-do-tua.jpg" group-title="Portugal" tvg-country="PT",Rádio Voz do Tua
+https://servidor37-3.brlogic.com:7128/live
+#EXTINF:-1 tvg-name="Rádio Voz Online (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s299573/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Rádio Voz Online (Variety)
+http://stream.radiojar.com/e4kgynu5a5zuv
+#EXTINF:-1 tvg-name="Rádio XL FM" tvg-logo="https://radioxlfm.pt/wp-content/uploads/2020/07/cropped-favicon-novo-180x180.png" group-title="Portugal" tvg-country="PT",Rádio XL FM
+https://radios.justweb.pt/8002/stream
+#EXTINF:-1 tvg-name="Rádio Zarco Madeira (89.6 FM)" tvg-logo="https://www.celsoazevedo.com/files/random/2024/radio-zarco.png" group-title="Portugal" tvg-country="PT",Rádio Zarco Madeira (89.6 FM)
+https://audio.serv.pt/8014/stream.mp3
+#EXTINF:-1 tvg-name="Rádio Zig Zag" tvg-logo="https://www.celsoazevedo.com/files/2022/11/radio-zig-zag.png" group-title="Portugal" tvg-country="PT",Rádio Zig Zag
+https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
+#EXTINF:-1 tvg-name="Saudade Cidade (80's)" tvg-logo="http://cdn-profiles.tunein.com/s159210/images/logoq.jpg?t=162550" group-title="Portugal" tvg-country="PT",Saudade Cidade (80's)
+http://stream.zeno.fm/q9k377tdzy8uv
+#EXTINF:-1 tvg-name="Sempre NOAR" tvg-logo="https://cdn.radoxo.com/images/portugal/sempre-noar.webp" group-title="Portugal" tvg-country="PT",Sempre NOAR
+https://stream.zeno.fm/x6s194sq4ehvv
+#EXTINF:-1 tvg-name="Sesimbra FM 103.9" tvg-logo="https://www.celsoazevedo.com/files/2026/sesimbra-fm.jpg" group-title="Portugal" tvg-country="PT",Sesimbra FM 103.9
+https://centova.radio.com.pt/proxy/444?mp=/stream
+#EXTINF:-1 tvg-name="Sexy Radio (Soul)" tvg-logo="http://cdn-profiles.tunein.com/s343186/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Sexy Radio (Soul)
+https://servidor18.brlogic.com:7682/live?identifier=Sexy%20Radio&source=2503
+#EXTINF:-1 tvg-name="SFTD RADIO" tvg-logo="" group-title="Portugal" tvg-country="PT",SFTD RADIO
+http://hyades.shoutca.st:8270/stream/1/
+#EXTINF:-1 tvg-name="SFTD Radio (Metal)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s162753q.png" group-title="Portugal" tvg-country="PT",SFTD Radio (Metal)
+http://hyades.shoutca.st:8270/stream
+#EXTINF:-1 tvg-name="Singa FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s82204q.png" group-title="Portugal" tvg-country="PT",Singa FM
+http://centova.radio.com.pt:8487/;
+#EXTINF:-1 tvg-name="Smooth FM" tvg-logo="https://smoothfm.pt/images/seo-logo-512.png" group-title="Portugal" tvg-country="PT",Smooth FM
+https://stream-icy.bauermedia.pt/smooth.mp3
+#EXTINF:-1 tvg-name="Smooth FM" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm.png" group-title="Portugal" tvg-country="PT",Smooth FM
+https://stream-icy.rayo.pt/smooth.aac
+#EXTINF:-1 tvg-name="Smooth FM (MP3)" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm.png" group-title="Portugal" tvg-country="PT",Smooth FM (MP3)
+https://stream-icy.rayo.pt/smooth.mp3
+#EXTINF:-1 tvg-name="Smooth Fm Blues" tvg-logo="" group-title="Portugal" tvg-country="PT",Smooth Fm Blues
+https://stream-hls.rayo.pt/smoblues.aac/playlist.m3u8
+#EXTINF:-1 tvg-name="Smooth FM Blues" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-blues.png" group-title="Portugal" tvg-country="PT",Smooth FM Blues
+https://stream-icy.rayo.pt/smoblues.aac
+#EXTINF:-1 tvg-name="Smooth FM Bossa Nova" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-bossa-nova.png" group-title="Portugal" tvg-country="PT",Smooth FM Bossa Nova
+https://stream-icy.rayo.pt/smobossa.aac
+#EXTINF:-1 tvg-name="Smooth FM Classic Soul" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-classic-soul.png" group-title="Portugal" tvg-country="PT",Smooth FM Classic Soul
+https://stream-icy.rayo.pt/smooth_classic_soul.aac
+#EXTINF:-1 tvg-name="Smooth FM Cool" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-cool.png" group-title="Portugal" tvg-country="PT",Smooth FM Cool
+https://stream-icy.rayo.pt/smocool.aac
+#EXTINF:-1 tvg-name="Smooth FM Covers" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-covers.png" group-title="Portugal" tvg-country="PT",Smooth FM Covers
+https://stream-icy.rayo.pt/smooth_covers.aac
+#EXTINF:-1 tvg-name="Smooth FM Fusion" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-fusion.png" group-title="Portugal" tvg-country="PT",Smooth FM Fusion
+https://stream-icy.rayo.pt/smooth_fusion.aac
+#EXTINF:-1 tvg-name="Smooth FM Jazz" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-jazz.png" group-title="Portugal" tvg-country="PT",Smooth FM Jazz
+https://stream-icy.rayo.pt/smojazz.aac
+#EXTINF:-1 tvg-name="Smooth FM New Soul" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-new-soul.png" group-title="Portugal" tvg-country="PT",Smooth FM New Soul
+https://stream-icy.rayo.pt/smooth_new_soul.aac
+#EXTINF:-1 tvg-name="Smooth FM Soul" tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-soul.png" group-title="Portugal" tvg-country="PT",Smooth FM Soul
+https://stream-icy.rayo.pt/smoothsoul.aac
+#EXTINF:-1 tvg-name="Smooth Jazz Portugal" tvg-logo="https://bauermedia.pt/favicon.ico" group-title="Portugal" tvg-country="PT",Smooth Jazz Portugal
+https://stream-hls.bauermedia.pt/smojazz.aac/playlist.m3u8
+#EXTINF:-1 tvg-name="SmoothFM Soul" tvg-logo="https://smoothfm.pt/favicon.ico" group-title="Portugal" tvg-country="PT",SmoothFM Soul
+https://stream-icy.bauermedia.pt/smoothsoul.aac
+#EXTINF:-1 tvg-name="Som da Baixa Setubal (Music News)" tvg-logo="http://cdn-profiles.tunein.com/s214598/images/logoq.png?t=157202" group-title="Portugal" tvg-country="PT",Som da Baixa Setubal (Music News)
+https://sp0.redeaudio.com/8500/stream
+#EXTINF:-1 tvg-name="Soundscape Radio (Alternative Rock)" tvg-logo="http://cdn-profiles.tunein.com/s364799/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Soundscape Radio (Alternative Rock)
+https://soundscape-radio.duckdns.org/listen/soundscape_radio/radio.mp3
+#EXTINF:-1 tvg-name="SUN RADIO (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s357254/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",SUN RADIO (World Music)
+https://servidor18-2.brlogic.com:7682/live?identifier=SUN%20RADIO&source=3089
+#EXTINF:-1 tvg-name="SuperFM" tvg-logo="https://www.superfm.com/wp-content/uploads/2015/09/superfmlogo.png" group-title="Portugal" tvg-country="PT",SuperFM
+https://play.radioregional.pt:8210/stream/2/;/stream.mp3
+#EXTINF:-1 tvg-name="SuperFM - A Tua Radio Rock 104.8 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s15269/images/logoq.png?t=151739" group-title="Portugal" tvg-country="PT",SuperFM - A Tua Radio Rock 104.8 (Rock)
+https://play.radioregional.pt:8210/stream/2/
+#EXTINF:-1 tvg-name="Tejo Rádio Jornal" tvg-logo="https://www.tejofm.pt/favicon.ico" group-title="Portugal" tvg-country="PT",Tejo Rádio Jornal
+http://centova.radio.com.pt:8531/;
+#EXTINF:-1 tvg-name="Terra Quente FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s83751q.png" group-title="Portugal" tvg-country="PT",Terra Quente FM
+http://centova.radio.com.pt:9402/;
+#EXTINF:-1 tvg-name="Terranova 105" tvg-logo="https://www.terranova.pt/themes/custom/terranova/favicon.ico" group-title="Portugal" tvg-country="PT",Terranova 105
+http://centova.radios.pt/proxy/404?mp=/stream
+#EXTINF:-1 tvg-name="The VIBE - Dancefloor Radio" tvg-logo="https://vibe.pt/favicon-96x96.png" group-title="Portugal" tvg-country="PT",The VIBE - Dancefloor Radio
+https://radio.vibe.pt/stream
+#EXTINF:-1 tvg-name="TLA Radio" tvg-logo="https://ui-avatars.com/api/?name=TLA+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",TLA Radio
+https://centova.radio.com.pt/proxy/545?mp=%2Fstream
+#EXTINF:-1 tvg-name="TLA Rádio" tvg-logo="http://cdn-radiotime-logos.tunein.com/s87851q.png" group-title="Portugal" tvg-country="PT",TLA Rádio
+http://centova.radio.com.pt:8545/;
+#EXTINF:-1 tvg-name="TOP 80 - Todos Os Exitos De 80 A 2000" tvg-logo="" group-title="Portugal" tvg-country="PT",TOP 80 - Todos Os Exitos De 80 A 2000
+http://live.top80.fm:8086/
+#EXTINF:-1 tvg-name="Top FM 95.9" tvg-logo="https://www.celsoazevedo.com/files/2026/top-fm.jpg" group-title="Portugal" tvg-country="PT",Top FM 95.9
+https://radios3.justweb.pt:8012/stream
+#EXTINF:-1 tvg-name="Torres Novas FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s107330q.png" group-title="Portugal" tvg-country="PT",Torres Novas FM
+http://centova.radio.com.pt:8475/;
+#EXTINF:-1 tvg-name="Total FM" tvg-logo="https://totalfm.pt/wp-content/uploads/fbrfg/favicon.ico" group-title="Portugal" tvg-country="PT",Total FM
+https://eu57-sonic.instainternet.com:8068/stream
+#EXTINF:-1 tvg-name="Tropical FM" tvg-logo="https://www.celsoazevedo.com/files/2027/tropical-fm.png" group-title="Portugal" tvg-country="PT",Tropical FM
+https://s03.transmissaodigital.com:7652/stream
+#EXTINF:-1 tvg-name="TSF" tvg-logo="https://ui-avatars.com/api/?name=TSF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",TSF
+https://tsfdirecto.tsf.pt/tsfdirecto.mp3
+#EXTINF:-1 tvg-name="TSF Radio Noticias (Economics)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110774q.png" group-title="Portugal" tvg-country="PT",TSF Radio Noticias (Economics)
+http://tsfdirecto.tsf.pt/tsfdirecto.mp3
+#EXTINF:-1 tvg-name="TSF Radio Noticias (Economics)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110774q.png" group-title="Portugal" tvg-country="PT",TSF Radio Noticias (Economics)
+http://tsfdirecto.tsf.pt/tsfdirecto_32K.mp3
+#EXTINF:-1 tvg-name="TSF Radio Noticias (Economics)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110774q.png" group-title="Portugal" tvg-country="PT",TSF Radio Noticias (Economics)
+https://tsfdirecto.tsf.pt/tsfdirecto_32K.mp3
+#EXTINF:-1 tvg-name="TSF Rádio Açores" tvg-logo="http://www.acorianooriental.pt/favicon.ico" group-title="Portugal" tvg-country="PT",TSF Rádio Açores
+http://centova.radio.com.pt:8243/;
+#EXTINF:-1 tvg-name="TSF Rádio Madeira" tvg-logo="" group-title="Portugal" tvg-country="PT",TSF Rádio Madeira
+http://centova.radio.com.pt:9470/;
+#EXTINF:-1 tvg-name="TSF Rádio Notícias" tvg-logo="https://www.celsoazevedo.com/files/2024/tsf.png" group-title="Portugal" tvg-country="PT",TSF Rádio Notícias
+https://directo.tsf.pt/tsfdirecto.mp3
+#EXTINF:-1 tvg-name="TugaFm" tvg-logo="https://ui-avatars.com/api/?name=TugaFm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",TugaFm
+https://stream.zeno.fm/sy89zzvs0rquv
+#EXTINF:-1 tvg-name="TugaFm" tvg-logo="http://cdn-profiles.tunein.com/s230655/images/logoq.png?t=161825" group-title="Portugal" tvg-country="PT",TugaFm
+https://tugafm.stream.laut.fm/tugafm
+#EXTINF:-1 tvg-name="Ultra FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s87852q.png" group-title="Portugal" tvg-country="PT",Ultra FM
+http://centova.radio.com.pt:9506/;
+#EXTINF:-1 tvg-name="Ultra FM 88.2 (Variety)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s87852q.png" group-title="Portugal" tvg-country="PT",Ultra FM 88.2 (Variety)
+http://link.radios.pt/ultrafm
+#EXTINF:-1 tvg-name="Ultra FM 88.2 (Variety)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s87852q.png" group-title="Portugal" tvg-country="PT",Ultra FM 88.2 (Variety)
+https://link.radios.pt/ultrafm
+#EXTINF:-1 tvg-name="Universidade FM" tvg-logo="" group-title="Portugal" tvg-country="PT",Universidade FM
+http://centova.radio.com.pt:8405/;
+#EXTINF:-1 tvg-name="Vagos FM" tvg-logo="https://www.celsoazevedo.com/files/2027/vagos-fm.png" group-title="Portugal" tvg-country="PT",Vagos FM
+https://nl.digitalrm.pt:8110/stream
+#EXTINF:-1 tvg-name="VFM 94.6" tvg-logo="http://cdn-profiles.tunein.com/s107023/images/logoq.jpg?t=162628" group-title="Portugal" tvg-country="PT",VFM 94.6
+http://cast.redewt.net:9141/live
+#EXTINF:-1 tvg-name="Vicentina FM 94.6" tvg-logo="https://www.celsoazevedo.com/files/2027/vicentina-fm.png" group-title="Portugal" tvg-country="PT",Vicentina FM 94.6
+https://sp-ca.instainternet.com:8028/stream
+#EXTINF:-1 tvg-name="Voz do Neiva" tvg-logo="http://cdn-profiles.tunein.com/s349300/images/logoq.png?t=1" group-title="Portugal" tvg-country="PT",Voz do Neiva
+https://sp0.redeaudio.com/8092/stream
+#EXTINF:-1 tvg-name="Voz Online Rádio" tvg-logo="https://www.celsoazevedo.com/files/2027/voz-online-radio.png" group-title="Portugal" tvg-country="PT",Voz Online Rádio
+https://stream.radiojar.com/e4kgynu5a5zuv
+#EXTINF:-1 tvg-name="Wave Vibes" tvg-logo="" group-title="Portugal" tvg-country="PT",Wave Vibes
+https://a6.asurahosting.com/listen/wave_vibes/radio.mp3
+#EXTINF:-1 tvg-name="Web Radio Apollo" tvg-logo="https://cdn.radoxo.com/images/portugal/web-radio-apollo.webp" group-title="Portugal" tvg-country="PT",Web Radio Apollo
+https://smartmedia.stmxp.net:8048/stream
+#EXTINF:-1 tvg-name="Web Radio Voz de Queimada" tvg-logo="https://cdn.radoxo.com/images/portugal/web-radio-voz-de-queimada-armamar.webp" group-title="Portugal" tvg-country="PT",Web Radio Voz de Queimada
+https://spaudio.servers.pt/8010/stream
+#EXTINF:-1 tvg-name="Web Rádio Portugal Online" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Portugal" tvg-country="PT",Web Rádio Portugal Online
+https://sp0.redeaudio.com/9838/stream
+#EXTINF:-1 tvg-name="West Portugal Radio" tvg-logo="https://www.celsoazevedo.com/files/2027/west-portugal-radio.jpg" group-title="Portugal" tvg-country="PT",West Portugal Radio
+https://streams.radio.co/s58fa97b95/listen
+#EXTINF:-1 tvg-name="wh line on" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream2.svrdedicado.org&size=128" group-title="Portugal" tvg-country="PT",wh line on
+https://stream2.svrdedicado.org/8012/stream
+#EXTINF:-1 tvg-name="Wonder 80's" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/2C5DZ9pVXS.jpg" group-title="Portugal" tvg-country="PT",Wonder 80's
+https://80.streeemer.com/listen/80s/radio.mp3
+#EXTINF:-1 tvg-name="WRF - Web Rádio Figueiró" tvg-logo="https://ui-avatars.com/api/?name=WRF+-+Web+R%C3%A1dio+Figueir%C3%B3&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",WRF - Web Rádio Figueiró
+https://rs2.ptservidor.com/proxy/orlando?mp=%2Fstream%3Ftype%3D.mp3
+#EXTINF:-1 tvg-name="XRádio" tvg-logo="https://www.celsoazevedo.com/files/2027/xradio.png" group-title="Portugal" tvg-country="PT",XRádio
+https://radio.xradio.pt/listen/xradio/radio.mp3
+#EXTINF:-1 tvg-name="YÉYÉ rádio" tvg-logo="https://ui-avatars.com/api/?name=Y%C3%89Y%C3%89+r%C3%A1dio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Portugal" tvg-country="PT",YÉYÉ rádio
+https://s4.radio.co/s32bfb521e/listen
+#EXTINF:-1 tvg-name="Zona Rock (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s259011/images/logoq.png?t=158991" group-title="Portugal" tvg-country="PT",Zona Rock (Rock)
+https://sp0.redeaudio.com/9996/stream

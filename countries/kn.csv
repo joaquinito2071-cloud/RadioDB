@@ -1,0 +1,5 @@
+name,url,country_code,country,categories,tags,sources,language,homepage,logo,codec,bitrate,source_id
+2020 Vision Radio,http://perseus.shoutca.st:8218/;,KN,Saint Kitts and Nevis,Other,,Radio Browser,,https://www.2020visionradio.com/,https://static.wixstatic.com/media/81047c_cee147cd5a07454fa40c53b68e7bed10%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/81047c_cee147cd5a07454fa40c53b68e7bed10%7emv2.png,MP3,320,5b419f91-8bb8-4b1c-8b10-9e04a7eec245
+Sugar City 90.3 FM,http://104.131.13.48:8000/radio.mp3,KN,Saint Kitts and Nevis,Other,,Radio Browser,,http://www.sugarcityfm.com/wp-content/uploads/2012/06/logo2.png,,MP3,128,13bb8871-5262-4549-83e7-4078bd3661cd
+VON Radio,http://vonradio.streamon.fm:8000/vonradio-24k.aac?type=.mp3/;stream.mp3,KN,Saint Kitts and Nevis,Other,,Radio Browser,english,https://vonradio.com/,https://vonradio.com/wp-content/uploads/2019/02/logo-von-fav.png,AAC,96,a1f15641-5778-11ea-be63-52543be04c81
+ZIZ Radio,http://media.slactech.com:8014/stream,KN,Saint Kitts and Nevis,Other,,Radio Browser,,https://zizonline.com/,https://zizonline.com/wp-content/uploads/2021/04/ziz-logo-web-2021-v1.jpg,MP3,64,a2e1f5fa-0bbf-405f-8124-590cc1349cc7

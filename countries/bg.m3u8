@@ -1,0 +1,757 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="1 Rock Bulgaria" tvg-logo="http://www.radio1rock.bg/theme_assets/radio1rock/images/favicon.png" group-title="Bulgaria" tvg-country="BG",1 Rock Bulgaria
+http://31.13.223.148:8000/1_rock.mp3
+#EXTINF:-1 tvg-name="ARHEA ORG" tvg-logo="" group-title="Bulgaria" tvg-country="BG",ARHEA ORG
+http://stream.zeno.fm/na6nbx6qqwzuv
+#EXTINF:-1 tvg-name="Art Berry Music" tvg-logo="https://air.artberry.eu/icon-512.png" group-title="Bulgaria" tvg-country="BG",Art Berry Music
+https://stream.artberry.eu/public/stream8434/index.m3u8
+#EXTINF:-1 tvg-name="Art Berry Music (Lounge)" tvg-logo="http://cdn-profiles.tunein.com/s363694/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Art Berry Music (Lounge)
+https://stream.artberry.eu/pub/tunein/artberry.mp3
+#EXTINF:-1 tvg-name="Avto Radio" tvg-logo="https://www.avtoradio.bg/ar_logo.f88b409f.png" group-title="Bulgaria" tvg-country="BG",Avto Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_L.aac
+#EXTINF:-1 tvg-name="Bad Rock Radio 1" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Bad Rock Radio 1
+https://play-radio0.jump.bg:7028/live
+#EXTINF:-1 tvg-name="BadRock 681 ROCK" tvg-logo="https://badrockradio.net/assets/badrock-artwork-2026/BadRock-681-ROCK.jpg" group-title="Bulgaria" tvg-country="BG",BadRock 681 ROCK
+https://streams.badrockradio.net/681-rock
+#EXTINF:-1 tvg-name="BadRock 90s Rock" tvg-logo="https://badrockradio.net/assets/badrock-artwork-2026/BadRock-90s-Rock.jpg" group-title="Bulgaria" tvg-country="BG",BadRock 90s Rock
+https://streams.badrockradio.net/90s-rock
+#EXTINF:-1 tvg-name="BadRock Classic Rock" tvg-logo="http://cdn-profiles.tunein.com/s358071/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",BadRock Classic Rock
+https://streams.badrockradio.net/classic-rock
+#EXTINF:-1 tvg-name="BadRock Classic Rock" tvg-logo="https://badrockradio.net/wp-content/themes/proradio-child/img/badrock_app_icon.jpg" group-title="Bulgaria" tvg-country="BG",BadRock Classic Rock
+https://streams.badrockradio.net/classic-rock?station=badrock-classic-rock
+#EXTINF:-1 tvg-name="Badrock Golden Era" tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock-Logo-tvoyat1.png" group-title="Bulgaria" tvg-country="BG",Badrock Golden Era
+https://streams.badrockradio.net/golden-era
+#EXTINF:-1 tvg-name="Badrock Hard & Heavy" tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock-Logo-tvoyat1.png" group-title="Bulgaria" tvg-country="BG",Badrock Hard & Heavy
+https://streams.badrockradio.net/hard-heavy
+#EXTINF:-1 tvg-name="BadRock Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",BadRock Radio
+https://streams.badrockradio.net/national
+#EXTINF:-1 tvg-name="BadRock Radio" tvg-logo="https://badrockradio.net/wp-content/themes/proradio-child/img/badrock_app_icon.jpg" group-title="Bulgaria" tvg-country="BG",BadRock Radio
+https://streams.badrockradio.net/national?station=badrock
+#EXTINF:-1 tvg-name="BadRock Radio National" tvg-logo="https://badrockradio.net/wp-content/themes/proradio-child/img/badrock_app_icon.jpg" group-title="Bulgaria" tvg-country="BG",BadRock Radio National
+https://streams.badrockradio.net/national?station=badrock-national
+#EXTINF:-1 tvg-name="Balkan Party Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Balkan Party Radio
+https://a13.my-control-panel.com/listen/balkan_party_radio_/radio.mp3
+#EXTINF:-1 tvg-name="Balkan Radio" tvg-logo="https://balkanradio.com/img/Icon.png" group-title="Bulgaria" tvg-country="BG",Balkan Radio
+https://home.radionrg.com/listen/balkanradio/radio.mp3
+#EXTINF:-1 tvg-name="Bar Friends Pernik" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Bar Friends Pernik
+http://79.98.108.170:8278/autodj
+#EXTINF:-1 tvg-name="Berezka" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Bulgaria" tvg-country="BG",Berezka
+https://listen.radioking.com/radio/568073/stream/627956
+#EXTINF:-1 tvg-name="BG Estrada" tvg-logo="https://www.radioplay.bg/assets/logos/bgestrada.png" group-title="Bulgaria" tvg-country="BG",BG Estrada
+https://play.global.audio/bgestrada
+#EXTINF:-1 tvg-name="BG Estrada" tvg-logo="https://www.radioplay.bg/assets/logos/bgestrada.png" group-title="Bulgaria" tvg-country="BG",BG Estrada
+https://play.global.audio/bgestradahi.aac
+#EXTINF:-1 tvg-name="Bg Estrada" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Bg Estrada
+https://playerservices.streamtheworld.com/api/livestream-redirect/BG_ESTRADAAAC_L.aac?dist=onlineradiobox
+#EXTINF:-1 tvg-name="BG Metal Radio" tvg-logo="https://ui-avatars.com/api/?name=BG+Metal+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",BG Metal Radio
+https://stream.zeno.fm/f9hky6qs6s8uv
+#EXTINF:-1 tvg-name="BG Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",BG Radio
+http://stream.metacast.eu/bgradio128
+#EXTINF:-1 tvg-name="BG Radio" tvg-logo="http://bgradio.net/theme_assets/bgradio/images/favicon.png" group-title="Bulgaria" tvg-country="BG",BG Radio
+http://stream.radioreklama.bg/bgradio128
+#EXTINF:-1 tvg-name="Blade Radio" tvg-logo="https://i.postimg.cc/7ZycjgfC/file-00000000301481f4b4b09cd4a6d1786c.png" group-title="Bulgaria" tvg-country="BG",Blade Radio
+https://listen.nobexradio.com/station_bladeradio
+#EXTINF:-1 tvg-name="BNR - Hristo Botev" tvg-logo="https://bnrnews.bg/cms/media?Name=bnr-logo&Size=default&v=1761045061564" group-title="Bulgaria" tvg-country="BG",BNR - Hristo Botev
+https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="BNR Horizont" tvg-logo="https://bnr.bg/img/logos/logo-white-horizont.png" group-title="Bulgaria" tvg-country="BG",BNR Horizont
+https://play.global.audio/testb.aac?dist=RADIOPLAY
+#EXTINF:-1 tvg-name="Braille FM" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Braille FM
+http://play-radio0.jump.bg:8181/live
+#EXTINF:-1 tvg-name="Briefley Radio" tvg-logo="https://www.briefley.com/images/logo_only_black.png" group-title="Bulgaria" tvg-country="BG",Briefley Radio
+https://listen.radioking.com/radio/772229/stream/839543
+#EXTINF:-1 tvg-name="bTV Radio" tvg-logo="https://btvradio.bg/static/bg/microsites/btv/img/favicon.ico" group-title="Bulgaria" tvg-country="BG",bTV Radio
+https://cdn.bweb.bg/radio/btv-radio.mp3
+#EXTINF:-1 tvg-name="bTV Radio Русе 89.9 FM" tvg-logo="https://btvradio.bg/static/bg/microsites/btvradio/img/new/logo.svg" group-title="Bulgaria" tvg-country="BG",bTV Radio Русе 89.9 FM
+https://cdn.btv.bg/radio/btv-radio.mp3
+#EXTINF:-1 tvg-name="Chanove" tvg-logo="http://www.chanove.com/templates/beez_20/images/plus.png" group-title="Bulgaria" tvg-country="BG",Chanove
+http://radio.chanove.com:8000/stream
+#EXTINF:-1 tvg-name="Cherveniat Papagal" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Cherveniat Papagal
+https://stream-64.zeno.fm/80qzq207rm0uv?zs=_xFVUn2nS3qDiPZ-lCCmIQ
+#EXTINF:-1 tvg-name="Christmas Soul & Jazz | G-Tunes" tvg-logo="https://g-tunes.app/radio/christmas-share.jpg" group-title="Bulgaria" tvg-country="BG",Christmas Soul & Jazz | G-Tunes
+https://radio.g-tunes.app/christmas.mp3
+#EXTINF:-1 tvg-name="City HipHop R&B" tvg-logo="https://www.radioplay.bg/assets/logos/cityrab.png" group-title="Bulgaria" tvg-country="BG",City HipHop R&B
+https://play.global.audio/cityrabhi.aac
+#EXTINF:-1 tvg-name="City HipHop RaB" tvg-logo="https://www.radioplay.bg/assets/logos/cityrab.png" group-title="Bulgaria" tvg-country="BG",City HipHop RaB
+https://play.global.audio/cityrab.aac
+#EXTINF:-1 tvg-name="City K-Pop" tvg-logo="" group-title="Bulgaria" tvg-country="BG",City K-Pop
+https://play.global.audio/citykpophi.aac
+#EXTINF:-1 tvg-name="City Latin" tvg-logo="https://www.radioplay.bg/assets/logos/citylatin.png" group-title="Bulgaria" tvg-country="BG",City Latin
+https://play.global.audio/citylatin.aac
+#EXTINF:-1 tvg-name="City Latin" tvg-logo="https://www.radioplay.bg/assets/logos/citylatin.png" group-title="Bulgaria" tvg-country="BG",City Latin
+https://play.global.audio/citylatinhi.aac
+#EXTINF:-1 tvg-name="City Radio" tvg-logo="https://www.radioplay.bg/assets/logos/radiocity.png" group-title="Bulgaria" tvg-country="BG",City Radio
+http://play.global.audio/cityhi.aac
+#EXTINF:-1 tvg-name="City Radio" tvg-logo="https://city.bg/theme_assets/city/images/sharing/radio_default_banner.jpg" group-title="Bulgaria" tvg-country="BG",City Radio
+https://27913.live.streamtheworld.com/RADIO_CITYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP
+#EXTINF:-1 tvg-name="City Radio Bulgaria" tvg-logo="" group-title="Bulgaria" tvg-country="BG",City Radio Bulgaria
+https://play.global.audio/city.opus
+#EXTINF:-1 tvg-name="Classic FM" tvg-logo="https://classicfm.bg/static/bg/microsites/classicfm/img/logo_header.png" group-title="Bulgaria" tvg-country="BG",Classic FM
+https://cdn.bweb.bg/radio/classic-fm.mp3
+#EXTINF:-1 tvg-name="Classic FM 89.1 (Classical)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110527q.png" group-title="Bulgaria" tvg-country="BG",Classic FM 89.1 (Classical)
+https://cdn.btv.bg/radio/classic-fm.mp3
+#EXTINF:-1 tvg-name="Coda Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Coda Radio
+https://radio.jump.bg/proxy/feed82?mp=/coda
+#EXTINF:-1 tvg-name="Darik Nostalgie" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Darik Nostalgie
+https://a10.asurahosting.com:7600/radio.mp3
+#EXTINF:-1 tvg-name="Dark Wave Radomir" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Dark Wave Radomir
+https://dwrstream.eu/
+#EXTINF:-1 tvg-name="Dark wave Radomir" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Dark wave Radomir
+https://dwrstream.eu/?ver=209395
+#EXTINF:-1 tvg-name="Darki Wolf Radio (24/7 Podcast Streams)" tvg-logo="http://cdn-profiles.tunein.com/s358392/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Darki Wolf Radio (24/7 Podcast Streams)
+https://a12.asurahosting.com/listen/darki_wolf_radio/radio.mp3
+#EXTINF:-1 tvg-name="Deep House Radio" tvg-logo="https://deephouseradio.co/img/deephouseradio.png" group-title="Bulgaria" tvg-country="BG",Deep House Radio
+https://home.radionrg.com/hls/deephouse/live.m3u8
+#EXTINF:-1 tvg-name="Deluxe Radio Bulgaria | HQ" tvg-logo="https://radiomaxxfm.com/wp-content/uploads/2021/09/deluxe.png" group-title="Bulgaria" tvg-country="BG",Deluxe Radio Bulgaria | HQ
+https://play.radiomaxxfm.com/deluxe-high
+#EXTINF:-1 tvg-name="DJ ZONE HOUSE RADIO 24/7" tvg-logo="http://cdn-profiles.tunein.com/s244163/images/logoq.jpg?t=152906" group-title="Bulgaria" tvg-country="BG",DJ ZONE HOUSE RADIO 24/7
+https://stream.djzone.mobi/djzone
+#EXTINF:-1 tvg-name="E-volutionMedia" tvg-logo="https://e-volution.media/wp-content/uploads/2026/05/cropped-E-volution-4-150x150.png" group-title="Bulgaria" tvg-country="BG",E-volutionMedia
+https://cast4.my-control-panel.com/proxy/rosen/stream
+#EXTINF:-1 tvg-name="Easy Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Easy Radio
+http://live.easyradio.bg/flac
+#EXTINF:-1 tvg-name="Easy Radio" tvg-logo="https://easyradio.bg/apple-touch-icon.png" group-title="Bulgaria" tvg-country="BG",Easy Radio
+https://live.easyradio.bg/aac?type=.mp3
+#EXTINF:-1 tvg-name="Easy Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Easy Radio
+https://live.easyradio.bg/flac
+#EXTINF:-1 tvg-name="Easy Radio BG" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Easy Radio BG
+https://live.easyradio.bg/192?type=.mp3
+#EXTINF:-1 tvg-name="Easy Radio FLAC" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Easy Radio FLAC
+https://c30.radioboss.fm:8758/autodj
+#EXTINF:-1 tvg-name="EasyRadio.Bg (FLAC)" tvg-logo="https://static-media.streema.com/media/cache/be/44/be44390943e863372f8c554897327595.png" group-title="Bulgaria" tvg-country="BG",EasyRadio.Bg (FLAC)
+https://c30.radioboss.fm:8758/live
+#EXTINF:-1 tvg-name="EILO Ambient & Chill Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO Ambient & Chill Radio
+https://eilo.org/streamer.php?ch=ambient
+#EXTINF:-1 tvg-name="EILO Drum & Bass Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO Drum & Bass Radio
+https://eilo.org/streamer.php?ch=drum
+#EXTINF:-1 tvg-name="EILO Dubstep Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO Dubstep Radio
+https://eilo.org/streamer.php?ch=dubstep
+#EXTINF:-1 tvg-name="EILO Earth & Beat Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO Earth & Beat Radio
+https://eilo.org/streamer.php?ch=earthbeat
+#EXTINF:-1 tvg-name="EILO Hard Techno Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO Hard Techno Radio
+https://eilo.org/streamer.php?ch=hard
+#EXTINF:-1 tvg-name="EILO House Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO House Radio
+https://eilo.org/streamer.php?ch=house
+#EXTINF:-1 tvg-name="EILO Jazz, Funk & Soul Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO Jazz, Funk & Soul Radio
+https://eilo.org/streamer.php?ch=jazzfunksoul
+#EXTINF:-1 tvg-name="EILO Mixotic Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO Mixotic Radio
+https://eilo.org/streamer.php?ch=mixotic
+#EXTINF:-1 tvg-name="EILO Psychedelic Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO Psychedelic Radio
+https://eilo.org/streamer.php?ch=psychedelic
+#EXTINF:-1 tvg-name="Eilo Radio - Progressive Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Eilo Radio - Progressive Radio
+https://eilo.org/streamer.php?ch=progressive
+#EXTINF:-1 tvg-name="EILO Techno Radio" tvg-logo="https://i.postimg.cc/jdVgYPdj/logo600.jpg" group-title="Bulgaria" tvg-country="BG",EILO Techno Radio
+https://eilo.org/streamer.php?ch=techno
+#EXTINF:-1 tvg-name="EILO Trance Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EILO Trance Radio
+https://eilo.org/streamer.php?ch=trance
+#EXTINF:-1 tvg-name="Energy 90s" tvg-logo="https://radioenergy.bg/theme_assets/radioenergy/images/logo.png?v=3" group-title="Bulgaria" tvg-country="BG",Energy 90s
+https://play.global.audio/energy-90s
+#EXTINF:-1 tvg-name="Energy NRJ Bulgaria" tvg-logo="https://media.metacast.eu/pictures/10_2015/OdriLYWpbHJqKDAcGCMv-7384.png" group-title="Bulgaria" tvg-country="BG",Energy NRJ Bulgaria
+http://play.global.audio/nrj128
+#EXTINF:-1 tvg-name="Energy NRJ Bulgaria 00s Only" tvg-logo="https://media.metacast.eu/pictures/02_2023/Aud5WKLJ6ZOzqVThrMmU-84388.png" group-title="Bulgaria" tvg-country="BG",Energy NRJ Bulgaria 00s Only
+http://play.global.audio/energy-00s.aac
+#EXTINF:-1 tvg-name="Energy NRJ Bulgaria 00s Only (AAC 128)" tvg-logo="https://media.metacast.eu/pictures/02_2023/Aud5WKLJ6ZOzqVThrMmU-84388.png" group-title="Bulgaria" tvg-country="BG",Energy NRJ Bulgaria 00s Only (AAC 128)
+https://play.global.audio/energy-00shi.aac
+#EXTINF:-1 tvg-name="Energy NRJ Bulgaria 90s Only" tvg-logo="https://media.metacast.eu/pictures/05_2016/1u3XLwvIqfH9hrgS24iT-12813.png" group-title="Bulgaria" tvg-country="BG",Energy NRJ Bulgaria 90s Only
+http://play.global.audio/energy-90s
+#EXTINF:-1 tvg-name="Energy NRJ Bulgaria 90s Only (AAC 128)" tvg-logo="https://media.metacast.eu/pictures/05_2016/1u3XLwvIqfH9hrgS24iT-12813.png" group-title="Bulgaria" tvg-country="BG",Energy NRJ Bulgaria 90s Only (AAC 128)
+https://play.global.audio/energy-90shi.aac
+#EXTINF:-1 tvg-name="Energy NRJ Bulgaria 90s Only (aac)" tvg-logo="https://media.metacast.eu/pictures/05_2016/1u3XLwvIqfH9hrgS24iT-12813.png" group-title="Bulgaria" tvg-country="BG",Energy NRJ Bulgaria 90s Only (aac)
+http://play.global.audio/energy-90s.aac
+#EXTINF:-1 tvg-name="Energy NRJ Bulgaria 90s Only (ogg)" tvg-logo="https://media.metacast.eu/pictures/05_2016/1u3XLwvIqfH9hrgS24iT-12813.png" group-title="Bulgaria" tvg-country="BG",Energy NRJ Bulgaria 90s Only (ogg)
+http://play.global.audio/energy-90s.ogg
+#EXTINF:-1 tvg-name="equestria radio" tvg-logo="https://ui-avatars.com/api/?name=equestria+radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",equestria radio
+https://stream.zeno.fm/u49px795kuhvv
+#EXTINF:-1 tvg-name="Eternal Radio" tvg-logo="https://radio.eternalnetworktm.com/images/favicon.png" group-title="Bulgaria" tvg-country="BG",Eternal Radio
+http://79.98.108.170:8217/stream
+#EXTINF:-1 tvg-name="Eurovison Radio" tvg-logo="https://assets.laut.fm/ca6a0cffca9448b2d88621701e9aac95?t=_120x120" group-title="Bulgaria" tvg-country="BG",Eurovison Radio
+https://eurovisonradio.stream.laut.fm/eurovisonradio
+#EXTINF:-1 tvg-name="Evo Radio (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s355886/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Evo Radio (Top 40 & Pop Music)
+https://stream.evoradio.eu:28443/free
+#EXTINF:-1 tvg-name="Extreme Deep House" tvg-logo="https://scontent.fbre4-1.fna.fbcdn.net/v/t39.30808-6/294865141_110190498433524_6398220129326637406_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=5f2048&_nc_ohc=gM8-afZumNgAX_ZBvv7&_nc_ht=scontent.fbre4-1.fna&oh=00_AfAuZDwZvdbnXoKWuNCS_pjQFLhTjwwOpzpD2aKQuDVF3Q&oe=65F139C1" group-title="Bulgaria" tvg-country="BG",Extreme Deep House
+http://whsh4u-panel.com:14113/stream
+#EXTINF:-1 tvg-name="Extreme Deep House Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Extreme Deep House Radio
+https://stream1.rcast.net/72921
+#EXTINF:-1 tvg-name="Extreme Deep House Radio" tvg-logo="https://scontent.fbre4-1.fna.fbcdn.net/v/t39.30808-6/294865141_110190498433524_6398220129326637406_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=5f2048&_nc_ohc=gM8-afZumNgAX_ZBvv7&_nc_ht=scontent.fbre4-1.fna&oh=00_AfAuZDwZvdbnXoKWuNCS_pjQFLhTjwwOpzpD2aKQuDVF3Q&oe=65F139C1" group-title="Bulgaria" tvg-country="BG",Extreme Deep House Radio
+https://whsh4u-panel.com/proxy/yfryujzw/stream
+#EXTINF:-1 tvg-name="Extreme Deep House Radio (Public Radio)" tvg-logo="http://cdn-profiles.tunein.com/s209105/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Extreme Deep House Radio (Public Radio)
+https://stream.zeno.fm/iujlmf9gyuntv
+#EXTINF:-1 tvg-name="Extreme Deep House Radio (Public Radio)" tvg-logo="http://cdn-profiles.tunein.com/s209105/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Extreme Deep House Radio (Public Radio)
+https://stream3.rcast.net/72921
+#EXTINF:-1 tvg-name="EYE SEE CHAOS RADIO STATION" tvg-logo="" group-title="Bulgaria" tvg-country="BG",EYE SEE CHAOS RADIO STATION
+https://radio.eyeseechaos.net/listen/eye_see_chaos_radio/radio.mp3
+#EXTINF:-1 tvg-name="Feelings Radio" tvg-logo="https://ui-avatars.com/api/?name=Feelings+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Feelings Radio
+https://cast2.radiohost.ovh:2200/proxy/feelingsradio?mp=%2Fstream
+#EXTINF:-1 tvg-name="FM +" tvg-logo="" group-title="Bulgaria" tvg-country="BG",FM +
+http://193.108.24.21:8000/fmplus
+#EXTINF:-1 tvg-name="folk mix" tvg-logo="" group-title="Bulgaria" tvg-country="BG",folk mix
+https://listen.radiofolkmix.com/folkmixios
+#EXTINF:-1 tvg-name="FolkBG" tvg-logo="https://folkbg.net/wp-content/uploads/2020/02/logo.png" group-title="Bulgaria" tvg-country="BG",FolkBG
+http://listen.folkbg.net:8002/folkbg
+#EXTINF:-1 tvg-name="FolkBG Player 2" tvg-logo="https://folkbg.net/wp-content/uploads/2020/02/logo.png" group-title="Bulgaria" tvg-country="BG",FolkBG Player 2
+http://folkbg.ombadmin.com:8001/folkbg
+#EXTINF:-1 tvg-name="Fred Film Radio(Български език)" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Fred Film Radio(Български език)
+https://s10.webradio-hosting.com/proxy/fredradiobg/stream
+#EXTINF:-1 tvg-name="Fresh!" tvg-logo="http://1.bp.blogspot.com/_RoR-1v43z1E/TToGkbRBWuI/AAAAAAAAAU0/0VrxqD0ipm8/s1600/radiofresh.jpg" group-title="Bulgaria" tvg-country="BG",Fresh!
+http://193.108.24.21:8000/fresh
+#EXTINF:-1 tvg-name="Fusion7" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Fusion7
+https://radio.palamarka.com/listen/fusion7/radio.mp3
+#EXTINF:-1 tvg-name="Glarus Retro FM" tvg-logo="https://glarusretro.com/wp-content/uploads/2026/01/logo-white.webp" group-title="Bulgaria" tvg-country="BG",Glarus Retro FM
+https://radio.comnet.bg:12301/radio-glarus-retro.mp3
+#EXTINF:-1 tvg-name="Greek Web Radio (Greek Music)" tvg-logo="http://cdn-profiles.tunein.com/s116916/images/logoq.jpg" group-title="Bulgaria" tvg-country="BG",Greek Web Radio (Greek Music)
+http://gwr.no-ip.biz:8000/
+#EXTINF:-1 tvg-name="Hit FM Bulgaria" tvg-logo="https://hitfmbg.com/wp-content/uploads/2022/02/258722985_656534952441912_2844578166020211988_n.png" group-title="Bulgaria" tvg-country="BG",Hit FM Bulgaria
+https://play.hitfmbg.com/hitfm-high
+#EXTINF:-1 tvg-name="Hot FM Vratsa" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Hot FM Vratsa
+http://77.76.184.254:8000/cch256
+#EXTINF:-1 tvg-name="Hot FM Vratsa" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Hot FM Vratsa
+http://77.76.184.254:8000/tx320
+#EXTINF:-1 tvg-name="Hot Hits FM" tvg-logo="https://hothitsfm.com/hhfm-290.png" group-title="Bulgaria" tvg-country="BG",Hot Hits FM
+https://live.hothitsfm.com/stream
+#EXTINF:-1 tvg-name="House Music Radio" tvg-logo="https://housemusic.co/img/housemusic.png" group-title="Bulgaria" tvg-country="BG",House Music Radio
+https://home.radionrg.com/hls/housemusic/live.m3u8
+#EXTINF:-1 tvg-name="House Radio Wave" tvg-logo="http://cdn-profiles.tunein.com/s342904/images/logoq.jpg?t=2" group-title="Bulgaria" tvg-country="BG",House Radio Wave
+https://stream.zeno.fm/t6sudsu00f8uv
+#EXTINF:-1 tvg-name="House Venture Radio" tvg-logo="https://imperia.dedyn.io/favicon.png" group-title="Bulgaria" tvg-country="BG",House Venture Radio
+https://imperia.dedyn.io/stream2.aac
+#EXTINF:-1 tvg-name="Interhit" tvg-logo="https://desicenov-vr.github.io/radio/favicon.png" group-title="Bulgaria" tvg-country="BG",Interhit
+https://play.123castbg.eu:18425/stream
+#EXTINF:-1 tvg-name="Internacional 1" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Internacional 1
+https://play-radio0.jump.bg:7598/;
+#EXTINF:-1 tvg-name="International_1 (2010s)" tvg-logo="http://cdn-profiles.tunein.com/s357587/images/logoq.jpg?t=1" group-title="Bulgaria" tvg-country="BG",International_1 (2010s)
+https://play-radio0.jump.bg:7598
+#EXTINF:-1 tvg-name="internet radio zig zag (Music)" tvg-logo="http://cdn-profiles.tunein.com/s340943/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",internet radio zig zag (Music)
+https://radyo.yayin.com.tr:4474/
+#EXTINF:-1 tvg-name="Jazz FM" tvg-logo="https://ui-avatars.com/api/?name=Jazz+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Jazz FM
+https://web.static.btv.bg/radio/jazzfm-radio-proxy/index.php
+#EXTINF:-1 tvg-name="Jazz FM - Sofia" tvg-logo="https://jazzfm.bg/static/bg/microsites/jazzfm/img/logo.png" group-title="Bulgaria" tvg-country="BG",Jazz FM - Sofia
+https://cdn.bweb.bg/radio/jazz-fm.mp3
+#EXTINF:-1 tvg-name="KATRA FM" tvg-logo="https://katrafm.com/wp-content/uploads/2025/09/kfm-170x170.webp" group-title="Bulgaria" tvg-country="BG",KATRA FM
+https://live.katrafm.com/
+#EXTINF:-1 tvg-name="Katra FM 100.4 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s9633q.png" group-title="Bulgaria" tvg-country="BG",Katra FM 100.4 (Adult Hits)
+http://www.katrafm.net:8010/live
+#EXTINF:-1 tvg-name="KISS LOUNGE RADIO" tvg-logo="https://play.nova.bg/_next/image?url=https%3A%2F%2Fnbg-img.fite.tv%2Fimg%2F611102_460x260.jpg&w=1080&q=85" group-title="Bulgaria" tvg-country="BG",KISS LOUNGE RADIO
+https://nova-radio.neterra.tv/kiss
+#EXTINF:-1 tvg-name="KOLEDNOTO RADIO" tvg-logo="https://www.radioplay.bg/assets/logos/koledno.png" group-title="Bulgaria" tvg-country="BG",KOLEDNOTO RADIO
+https://play.global.audio/radio1-koleda.aac
+#EXTINF:-1 tvg-name="Lele Male" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Lele Male
+http://79.98.108.170:8332/;
+#EXTINF:-1 tvg-name="Lele Male" tvg-logo="https://www.predavatel.com/theme/images/favicon.gif" group-title="Bulgaria" tvg-country="BG",Lele Male
+http://79.98.108.170:8332/;stream.mp3
+#EXTINF:-1 tvg-name="linr radio" tvg-logo="https://getlinr.com/radio/icons/app-512.png" group-title="Bulgaria" tvg-country="BG",linr radio
+https://niko-pc.tail25c6e1.ts.net/radio.aac
+#EXTINF:-1 tvg-name="Lozenets Radio" tvg-logo="http://cdn-profiles.tunein.com/s357044/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Lozenets Radio
+https://c18.radioboss.fm/stream/784
+#EXTINF:-1 tvg-name="Magic FM" tvg-logo="https://www.magic.bg/resources/assets/images/favicon/apple-touch-icon.png" group-title="Bulgaria" tvg-country="BG",Magic FM
+https://nova-radio.neterra.tv/magicfm
+#EXTINF:-1 tvg-name="MAGIC PARTY" tvg-logo="" group-title="Bulgaria" tvg-country="BG",MAGIC PARTY
+https://nova-radio.neterra.tv/magicparty
+#EXTINF:-1 tvg-name="Maxx FM Bulgaria | HQ" tvg-logo="https://radiomaxxfm.com/wp-content/uploads/2021/09/maxxfmlogo.png" group-title="Bulgaria" tvg-country="BG",Maxx FM Bulgaria | HQ
+https://play.radiomaxxfm.com/maxx-high
+#EXTINF:-1 tvg-name="Metro Country Rock" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Metro Country Rock
+https://eu1.reliastream.com/proxy/feedb?mp=/CRR64
+#EXTINF:-1 tvg-name="Metro Country Rock HD" tvg-logo="https://metrocast.top/wp-content/uploads/2023/03/COUNTRY-ROCK-HD-LOGO-FINAL.png" group-title="Bulgaria" tvg-country="BG",Metro Country Rock HD
+https://radio.jump.bg/proxy/feed104?mp=/MSRR
+#EXTINF:-1 tvg-name="Metro Dance Radio" tvg-logo="https://metrocast.top/wp-content/uploads/2021/09/metrodance.png" group-title="Bulgaria" tvg-country="BG",Metro Dance Radio
+https://eu1.reliastream.com/proxy/mdr?mp=/MDR
+#EXTINF:-1 tvg-name="Metro Dance Radio HD" tvg-logo="https://metrocast.top/wp-content/uploads/2021/09/metrodance.png" group-title="Bulgaria" tvg-country="BG",Metro Dance Radio HD
+https://radio.jump.bg/proxy/predp?mp=/MDR
+#EXTINF:-1 tvg-name="Metro Dance Xtra Radio" tvg-logo="https://ui-avatars.com/api/?name=Metro+Dance+Xtra+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Metro Dance Xtra Radio
+https://radio.jump.bg/proxy/servicech1?mp=%2FMDRXTRA
+#EXTINF:-1 tvg-name="Metro HITS Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Metro HITS Radio
+https://eu1.reliastream.com/proxy/mhr?mp=/MHR
+#EXTINF:-1 tvg-name="Metro Love 00s" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Metro Love 00s
+https://eu1.reliastream.com/proxy/metroplusc?mp=/MLR2K
+#EXTINF:-1 tvg-name="Metro Love 2K Radio" tvg-logo="https://ui-avatars.com/api/?name=Metro+Love+2K+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Metro Love 2K Radio
+https://radio.jump.bg/proxy/feed81?mp=%2FMLR2K
+#EXTINF:-1 tvg-name="Metro Love 80s" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Metro Love 80s
+https://eu1.reliastream.com/proxy/love80?mp=/MLR80S
+#EXTINF:-1 tvg-name="Metro Love 90s Plus" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Metro Love 90s Plus
+https://eu1.reliastream.com/proxy/love80?mp=/MLR90S
+#EXTINF:-1 tvg-name="Metro Love Hits" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Metro Love Hits
+https://eu1.reliastream.com/proxy/service?mp=/service
+#EXTINF:-1 tvg-name="Metro Love Xmas Radio" tvg-logo="https://metrocast.top/wp-content/uploads/2022/10/metro-love-xmas.png" group-title="Bulgaria" tvg-country="BG",Metro Love Xmas Radio
+https://radio.jump.bg/proxy/feedyyy02?mp=/MLR70S
+#EXTINF:-1 tvg-name="Metro Top Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Metro Top Radio
+https://eu1.reliastream.com/proxy/mgr?mp=/MGR
+#EXTINF:-1 tvg-name="Metro Urban Hits" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Metro Urban Hits
+https://eu1.reliastream.com/proxy/metroxmas?mp=/MCR
+#EXTINF:-1 tvg-name="Metro Virtuoso Hits" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Metro Virtuoso Hits
+https://eu1.reliastream.com/proxy/mvr?mp=/MVR
+#EXTINF:-1 tvg-name="MHT Radio Petrich" tvg-logo="https://mht.hopto.org/MHTRadio/mht-radio-icon.png" group-title="Bulgaria" tvg-country="BG",MHT Radio Petrich
+https://mht.hopto.org:8444/stream/1
+#EXTINF:-1 tvg-name="MIXX" tvg-logo="" group-title="Bulgaria" tvg-country="BG",MIXX
+https://radio.comnet.bg:12301/radio-mixx.mp3
+#EXTINF:-1 tvg-name="N-Joy BG" tvg-logo="" group-title="Bulgaria" tvg-country="BG",N-Joy BG
+https://cdn.bweb.bg/radio/njoy.mp3
+#EXTINF:-1 tvg-name="NJS Radio - New Jack Swing" tvg-logo="https://njsradio.com/assets/img/logo.png" group-title="Bulgaria" tvg-country="BG",NJS Radio - New Jack Swing
+https://stream.njsradio.com/njs
+#EXTINF:-1 tvg-name="Note FM" tvg-logo="https://radiodns.mpbnl.nl/logos/note/note-fm.png" group-title="Bulgaria" tvg-country="BG",Note FM
+https://sc.mpbnl.nl/notefm.mp3
+#EXTINF:-1 tvg-name="Note Party" tvg-logo="https://notefmbg.free.bg/note.png" group-title="Bulgaria" tvg-country="BG",Note Party
+http://stream.zeno.fm/ux3k5mabt18uv
+#EXTINF:-1 tvg-name="Nova" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Nova
+http://stream.metacast.eu/nova.ogg
+#EXTINF:-1 tvg-name="Nova Bulgaria" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Nova Bulgaria
+http://31.13.223.148:8000/nova.mp3
+#EXTINF:-1 tvg-name="Nova News" tvg-logo="https://nstatic.nova.bg/files/nova/images/apple-touch-icon.png" group-title="Bulgaria" tvg-country="BG",Nova News
+http://149.13.0.80/novanews.mp4
+#EXTINF:-1 tvg-name="Nova News" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Nova News
+http://stream.radioreklama.bg/novanews.aac
+#EXTINF:-1 tvg-name="Nova News (AAC 128)" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Nova News (AAC 128)
+https://play.global.audio/novanewshi.aac
+#EXTINF:-1 tvg-name="NOVA NEWS 95.7 (Euro Hits)" tvg-logo="http://cdn-profiles.tunein.com/s273454/images/logoq.jpg?t=1" group-title="Bulgaria" tvg-country="BG",NOVA NEWS 95.7 (Euro Hits)
+https://play.global.audio/novanews.mp3
+#EXTINF:-1 tvg-name="NovaNews Bulgaria" tvg-logo="https://nstatic.nova.bg/files/nova/images/nova-logo.svg" group-title="Bulgaria" tvg-country="BG",NovaNews Bulgaria
+https://play.global.audio/novanews.aac
+#EXTINF:-1 tvg-name="Offbeat" tvg-logo="https://ui-avatars.com/api/?name=Offbeat&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Offbeat
+https://offbeat.out.airtime.pro/offbeat_a
+#EXTINF:-1 tvg-name="Online DJ Radio 64" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Online DJ Radio 64
+http://play-radio11.jump.bg:8000/stream64_autodj
+#EXTINF:-1 tvg-name="onlineDJradio" tvg-logo="http://cdn-profiles.tunein.com/s169406/images/logoq.jpg?t=1" group-title="Bulgaria" tvg-country="BG",onlineDJradio
+https://play.onlinedjradio.com:7000/live
+#EXTINF:-1 tvg-name="Party FM" tvg-logo="https://archive.org/download/radiostationlogos/Bulgaria/party-fm.jpg" group-title="Bulgaria" tvg-country="BG",Party FM
+https://solid48.streamupsolutions.com:2199/proxy/mwyoslyl?mp=/partyfm.aac
+#EXTINF:-1 tvg-name="PetiPolk Radio" tvg-logo="https://petipolk.com/wp-content/uploads/2026/01/cropped-mLogo-Clean-192x192.png" group-title="Bulgaria" tvg-country="BG",PetiPolk Radio
+https://cast4.my-control-panel.com/proxy/anatoli1/stream
+#EXTINF:-1 tvg-name="R.NOSTALGIA BKP" tvg-logo="https://radiodns.mpbnl.nl/logos/note/radio-nostalgia.png" group-title="Bulgaria" tvg-country="BG",R.NOSTALGIA BKP
+https://icy1.mpbnl.nl/radionostalgia.mp3
+#EXTINF:-1 tvg-name="R1 Melodic Dubstep" tvg-logo="https://ui-avatars.com/api/?name=R1+Melodic+Dubstep&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",R1 Melodic Dubstep
+https://stream.zeno.fm/xcaubmtj5dquv
+#EXTINF:-1 tvg-name="Radio 1" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio 1
+http://149.13.0.80/radio1128
+#EXTINF:-1 tvg-name="Radio 1" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio 1
+http://stream.metacast.eu/radio1128
+#EXTINF:-1 tvg-name="Radio 1 (Bulgaria)" tvg-logo="http://radio1.bg/theme_assets/radio1/images/favicon.png" group-title="Bulgaria" tvg-country="BG",Radio 1 (Bulgaria)
+http://149.13.0.81/radio1.ogg
+#EXTINF:-1 tvg-name="Radio 1 (Радио 1 -Едно Русе0 -Ruse 88.9 FM" tvg-logo="https://top-radio.ru/assets/image/radio/180/radio1bg.jpg" group-title="Bulgaria" tvg-country="BG",Radio 1 (Радио 1 -Едно Русе0 -Ruse 88.9 FM
+https://28933.live.streamtheworld.com/RADIO_1AAC_H.aac
+#EXTINF:-1 tvg-name="Radio 1 Bulgaria" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio 1 Bulgaria
+https://play.global.audio:80/radio164
+#EXTINF:-1 tvg-name="RADIO 1 ROCK" tvg-logo="https://radio1rock.bg/theme_assets/radio1rock/images/logo.png?v=3" group-title="Bulgaria" tvg-country="BG",RADIO 1 ROCK
+http://play.global.audio/radio1rock.ogg
+#EXTINF:-1 tvg-name="Radio 1 Rock" tvg-logo="https://www.radio1rock.bg/theme_assets/radio1rock/images/logo.png" group-title="Bulgaria" tvg-country="BG",Radio 1 Rock
+http://play.global.audio/radio1rockhi.aac
+#EXTINF:-1 tvg-name="Radio 1 Rock" tvg-logo="http://www.radio1rock.bg/theme_assets/radio1rock/images/favicon.png" group-title="Bulgaria" tvg-country="BG",Radio 1 Rock
+http://stream.metacast.eu/radio1rock.ogg
+#EXTINF:-1 tvg-name="Radio 1 Rock" tvg-logo="https://radio1rock.bg/theme_assets/radio1rock/images/sharing/radio_default_banner.jpg" group-title="Bulgaria" tvg-country="BG",Radio 1 Rock
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac?dist=WEBSITEBG
+#EXTINF:-1 tvg-name="Radio 1 Rock (AAC 128)" tvg-logo="https://www.radio1rock.bg/theme_assets/radio1rock/images/logo.png" group-title="Bulgaria" tvg-country="BG",Radio 1 Rock (AAC 128)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
+#EXTINF:-1 tvg-name="Radio 1 радио 1 класическите хитове" tvg-logo="http://www.radio1.bg/theme_assets/radio1/images/favicon.png" group-title="Bulgaria" tvg-country="BG",Radio 1 радио 1 класическите хитове
+http://stream.radioreklama.bg/radio164
+#EXTINF:-1 tvg-name="Radio 3:16" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio 3:16
+https://stream.3-16.bg:8010/radio.mp3
+#EXTINF:-1 tvg-name="Radio 865" tvg-logo="https://ui-avatars.com/api/?name=Radio+865&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Radio 865
+http://94.26.60.47:3690/live
+#EXTINF:-1 tvg-name="Radio 999" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio 999
+http://62.204.158.5:8081/live
+#EXTINF:-1 tvg-name="Radio Atlantic" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Atlantic
+https://c32.radioboss.fm:8853/stream
+#EXTINF:-1 tvg-name="Radio AXE Project" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio AXE Project
+http://79.98.108.170:8004/autodj
+#EXTINF:-1 tvg-name="Radio Bansko" tvg-logo="https://archive.org/download/radiostationlogos/Bulgaria/radio-bansko.jpg" group-title="Bulgaria" tvg-country="BG",Radio Bansko
+https://stream.radiobansko.bg/listen/radio_bansko/radio.mp3
+#EXTINF:-1 tvg-name="Radio Beatport" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Beatport
+http://79.98.108.170:8014/autodj
+#EXTINF:-1 tvg-name="Radio Beinsa Duno" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Beinsa Duno
+http://87.252.182.193:8000/;
+#EXTINF:-1 tvg-name="Radio Bella" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Bella
+https://online.radiobella.com/listen/radio.bella/radio.mp3
+#EXTINF:-1 tvg-name="RADIO BGRADIO" tvg-logo="https://bgradio.bg/theme_assets/bgradio/images/favicon.png" group-title="Bulgaria" tvg-country="BG",RADIO BGRADIO
+https://play.global.audio/bgradio128
+#EXTINF:-1 tvg-name="Radio Bizonio" tvg-logo="https://archive.org/download/radiostationlogos/Bulgaria/radio-bizonio.jpg" group-title="Bulgaria" tvg-country="BG",Radio Bizonio
+https://azura.radiobizonio.com/listen/radio_bizonio/radio.mp3
+#EXTINF:-1 tvg-name="Radio City" tvg-logo="https://www.city.bg/theme_assets/city/images/logo.png?v=2" group-title="Bulgaria" tvg-country="BG",Radio City
+http://play.global.audio/city128
+#EXTINF:-1 tvg-name="RADIO CITY" tvg-logo="https://www.city.bg/theme_assets/city/images/logo.png" group-title="Bulgaria" tvg-country="BG",RADIO CITY
+http://play.global.audio/city64
+#EXTINF:-1 tvg-name="Radio City (Bulgaria)" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio City (Bulgaria)
+http://play.global.audio/city_low.ogg
+#EXTINF:-1 tvg-name="Radio Contact" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Contact
+https://listen.radioking.com/radio/490082/stream/546899
+#EXTINF:-1 tvg-name="Radio Dance With Me" tvg-logo="http://www.dancewithme-bg.com/images/liveradio/logo.png" group-title="Bulgaria" tvg-country="BG",Radio Dance With Me
+http://g5.turbohost.eu:8002/stream128
+#EXTINF:-1 tvg-name="Radio Dance With Me (MP3 320)" tvg-logo="http://www.dancewithme-bg.com/images/liveradio/logo.png" group-title="Bulgaria" tvg-country="BG",Radio Dance With Me (MP3 320)
+http://g5.turbohost.eu:8002/stream320
+#EXTINF:-1 tvg-name="Radio Dobrudja" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110540q.png" group-title="Bulgaria" tvg-country="BG",Radio Dobrudja
+http://5.104.174.128:8000/radiodobrudja
+#EXTINF:-1 tvg-name="Radio Dobrudja 91.9 (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110540q.png" group-title="Bulgaria" tvg-country="BG",Radio Dobrudja 91.9 (World Music)
+http://radio.dtp-bg.bg:8000/radiodobrudja
+#EXTINF:-1 tvg-name="Radio Dolce Vita" tvg-logo="https://radiodolcevita.bg/i/dolcevita.png" group-title="Bulgaria" tvg-country="BG",Radio Dolce Vita
+https://streamer2.atlantis.bg:8443/dolcevita
+#EXTINF:-1 tvg-name="Radio El Shada" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio El Shada
+https://stream-40.zeno.fm/hku46gxdexquv?zs=d8gnzJrzS0GpfjuXp_Lx_Q
+#EXTINF:-1 tvg-name="Radio El Shadai" tvg-logo="https://ui-avatars.com/api/?name=Radio+El+Shadai&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Radio El Shadai
+https://stream.zeno.fm/hku46gxdexquv
+#EXTINF:-1 tvg-name="Radio El Shadai" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128" group-title="Bulgaria" tvg-country="BG",Radio El Shadai
+https://stream.zenolive.com/hku46gxdexquv
+#EXTINF:-1 tvg-name="Radio Energy" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fplay.global.audio&size=128" group-title="Bulgaria" tvg-country="BG",Radio Energy
+https://play.global.audio/nrj.aac
+#EXTINF:-1 tvg-name="Radio Energy" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fplay.global.audio&size=128" group-title="Bulgaria" tvg-country="BG",Radio Energy
+https://play.global.audio/nrj.opus
+#EXTINF:-1 tvg-name="Radio Energy NRJ Bulgaria" tvg-logo="https://www.radioenergy.bg/theme_assets/radioenergy/images/sharing/radio_default_banner.jpg" group-title="Bulgaria" tvg-country="BG",Radio Energy NRJ Bulgaria
+https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP
+#EXTINF:-1 tvg-name="Radio Euronews Bulgaria" tvg-logo="http://cdn-profiles.tunein.com/s350788/images/logoq.jpg?t=2" group-title="Bulgaria" tvg-country="BG",Radio Euronews Bulgaria
+https://play.euronews.bg/euronews-high
+#EXTINF:-1 tvg-name="Radio Evangelie" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Evangelie
+http://79.98.108.170:8078/autodj
+#EXTINF:-1 tvg-name="Radio Favorit" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Favorit
+http://79.98.108.170:8235/stream
+#EXTINF:-1 tvg-name="Radio FM +" tvg-logo="https://ui-avatars.com/api/?name=Radio+FM+%2B&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Radio FM +
+http://193.108.24.21:8000/fmplus?file=.mp3
+#EXTINF:-1 tvg-name="Radio FM+" tvg-logo="https://shorturl.at/jfGEP" group-title="Bulgaria" tvg-country="BG",Radio FM+
+http://31.13.223.148:8000/fmplus.ogg
+#EXTINF:-1 tvg-name="Radio Focus" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Focus
+http://213.91.195.242:2524/stream
+#EXTINF:-1 tvg-name="Radio Fresh" tvg-logo="http://radiofresh.bg/i/logo.png" group-title="Bulgaria" tvg-country="BG",Radio Fresh
+http://31.13.223.148:8000/fresh.ogg
+#EXTINF:-1 tvg-name="Radio Fresh -Ruse 93,6 FM" tvg-logo="https://radiofresh.bg/i/logo.png" group-title="Bulgaria" tvg-country="BG",Radio Fresh -Ruse 93,6 FM
+https://streamer2.atlantis.bg:8443/fresh
+#EXTINF:-1 tvg-name="Radio Fresh!" tvg-logo="https://radiofresh.bg/i/favicon.png" group-title="Bulgaria" tvg-country="BG",Radio Fresh!
+https://streamer.atlantis.bg:8443/fresh
+#EXTINF:-1 tvg-name="Radio Gamma" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Gamma
+http://g5.turbohost.eu:8003/gama128
+#EXTINF:-1 tvg-name="Radio Globe" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Globe
+http://79.98.108.170:8019/autodj
+#EXTINF:-1 tvg-name="Radio Gorchivo (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s358019/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Radio Gorchivo (Dance & Electronic)
+https://cast5.asurahosting.com/proxy/ivan1239/stream
+#EXTINF:-1 tvg-name="Radio Hashove" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Hashove
+http://79.98.108.173:8006/radioxashove
+#EXTINF:-1 tvg-name="Radio Helikon" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Helikon
+http://87.121.90.229:9000/live_128
+#EXTINF:-1 tvg-name="Radio Helikon" tvg-logo="http://radio.helikon.bg/images_v2/icons/android-icon-192x192.png" group-title="Bulgaria" tvg-country="BG",Radio Helikon
+http://radio.helikon.bg:9000/live_128
+#EXTINF:-1 tvg-name="Radio Helikon" tvg-logo="https://archive.org/download/radiostationlogos/Bulgaria/radio-helikon.png" group-title="Bulgaria" tvg-country="BG",Radio Helikon
+http://radio.helikon.bg:9000/live_256
+#EXTINF:-1 tvg-name="Radio Horo" tvg-logo="http://www.radiohoro.com/images/logo.png" group-title="Bulgaria" tvg-country="BG",Radio Horo
+http://g5.turbohost.eu:8020/stream256
+#EXTINF:-1 tvg-name="Radio Hushove" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Hushove
+http://79.98.108.173:8006/radioxaschove
+#EXTINF:-1 tvg-name="Radio Jega" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Jega
+http://g5.turbohost.eu:8004/stream
+#EXTINF:-1 tvg-name="Radio Jugomania" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Jugomania
+https://s8.yesstreaming.net:17051/autodj
+#EXTINF:-1 tvg-name="Radio K2" tvg-logo="http://www.radiok2.bg/blacklabel2.gif" group-title="Bulgaria" tvg-country="BG",Radio K2
+http://stream.radiok2.bg:8000/rk2
+#EXTINF:-1 tvg-name="radio kesarevo" tvg-logo="" group-title="Bulgaria" tvg-country="BG",radio kesarevo
+https://ssl22.radyotelekom.com/8136/stream
+#EXTINF:-1 tvg-name="Radio Lagoshevtsi" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Lagoshevtsi
+https://radio.vidinlan.com/mp3
+#EXTINF:-1 tvg-name="Radio Lele Male" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Lele Male
+http://79.98.108.170:8332/
+#EXTINF:-1 tvg-name="Radio Lele Male (Music)" tvg-logo="http://cdn-profiles.tunein.com/s341101/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Radio Lele Male (Music)
+https://play-radio0.jump.bg:7332/stream64
+#EXTINF:-1 tvg-name="Radio Magic Fm" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Magic Fm
+https://bss1.neterra.tv/magicfm/magicfm.m3u8
+#EXTINF:-1 tvg-name="radio Maia" tvg-logo="https://radiomaia.com/wp-content/themes/radio/images/favicons/apple-touch-icon-120x120.png" group-title="Bulgaria" tvg-country="BG",radio Maia
+https://radio.rn-tv.com:8000/stream/1/
+#EXTINF:-1 tvg-name="Radio Maxx FM Bulgaria" tvg-logo="https://ui-avatars.com/api/?name=Radio+Maxx+FM+Bulgaria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Radio Maxx FM Bulgaria
+http://play.radiomaxxfm.com:8000/maxx-high?ver=583633
+#EXTINF:-1 tvg-name="Radio Maxx FM Bulgaria" tvg-logo="https://ui-avatars.com/api/?name=Radio+Maxx+FM+Bulgaria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Radio Maxx FM Bulgaria
+https://play.radiomaxxfm.com/maxx-lo
+#EXTINF:-1 tvg-name="Radio Mega Hit" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Mega Hit
+http://sunaer-stream.com:7824/
+#EXTINF:-1 tvg-name="Radio Melodia Silistra" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Melodia Silistra
+http://g5.turbohost.eu:8010/stream128
+#EXTINF:-1 tvg-name="Radio Melody" tvg-logo="https://radiomelody.bg/i/logo.png" group-title="Bulgaria" tvg-country="BG",Radio Melody
+http://193.108.24.6:8000/melody?file=.mp3
+#EXTINF:-1 tvg-name="Radio Metronom" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Metronom
+http://radiometronom.com:8010/
+#EXTINF:-1 tvg-name="Radio Milena BG" tvg-logo="https://ui-avatars.com/api/?name=Radio+Milena+BG&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Radio Milena BG
+https://stream.zeno.fm/a3xmp50makhvv
+#EXTINF:-1 tvg-name="Radio Music BG" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Music BG
+http://79.98.108.170:8243/stream
+#EXTINF:-1 tvg-name="Radio N-JOY" tvg-logo="https://ui-avatars.com/api/?name=Radio+N-JOY&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Radio N-JOY
+https://web.static.btv.bg/radio/njoy-radio-proxy/index.php
+#EXTINF:-1 tvg-name="Radio NET" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio NET
+https://icecast.haskovo.net:9443/
+#EXTINF:-1 tvg-name="Radio Nova" tvg-logo="https://i.postimg.cc/x8sLgGC6/radio-default-banner.jpg" group-title="Bulgaria" tvg-country="BG",Radio Nova
+https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac
+#EXTINF:-1 tvg-name="Radio Nova" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Nova
+https://25453.live.streamtheworld.com/RADIO_NOVAAAC_L.aac
+#EXTINF:-1 tvg-name="Radio Nova 101.7" tvg-logo="https://radionova.bg/theme_assets/radionova/images/sharing/radio_default_banner.jpg" group-title="Bulgaria" tvg-country="BG",Radio Nova 101.7
+https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP
+#EXTINF:-1 tvg-name="Radio Nova Bulgaria" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Nova Bulgaria
+https://play.global.audio/nova.opus
+#EXTINF:-1 tvg-name="Radio NRG" tvg-logo="https://radionrg.com/img/radionrg.png" group-title="Bulgaria" tvg-country="BG",Radio NRG
+https://home.radionrg.com/hls/live/live.m3u8
+#EXTINF:-1 tvg-name="Radio Orgazam Folk" tvg-logo="https://ui-avatars.com/api/?name=Radio+Orgazam+Folk&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Radio Orgazam Folk
+https://ams-pioneer02.dedicateware.com:1185/stream
+#EXTINF:-1 tvg-name="Radio ORV" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110688q.png" group-title="Bulgaria" tvg-country="BG",Radio ORV
+http://radio.orvmedia.com:8005/stream
+#EXTINF:-1 tvg-name="Radio OxFM" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio OxFM
+https://mpc.my-control-panel.eu:8002/stream
+#EXTINF:-1 tvg-name="Radio OxFM" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/395/radio-oxfm.0f8e106a.jpg" group-title="Bulgaria" tvg-country="BG",Radio OxFM
+https://mpc.my-control-panel.eu:8002/stream;
+#EXTINF:-1 tvg-name="Radio Party Mix" tvg-logo="https://pozdravite.net/images/favicon.png" group-title="Bulgaria" tvg-country="BG",Radio Party Mix
+https://cast6.asurahosting.com/proxy/iliyan12/stream.mp3
+#EXTINF:-1 tvg-name="Radio Powerplay" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Powerplay
+http://player.radio-powerplay.com:1300/stream
+#EXTINF:-1 tvg-name="Radio Powerplay (Decades Music)" tvg-logo="http://cdn-profiles.tunein.com/s366619/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Radio Powerplay (Decades Music)
+https://player.radio-powerplay.com:1300/stream
+#EXTINF:-1 tvg-name="Radio Rashi online" tvg-logo="https://radiorashi.alle.bg/-link-rel-icon-192" group-title="Bulgaria" tvg-country="BG",Radio Rashi online
+https://s2.free-shoutcast.com/stream/18214
+#EXTINF:-1 tvg-name="Radio Retro Folk" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Retro Folk
+http://79.98.108.170:8053/
+#EXTINF:-1 tvg-name="Radio Retro Samokov" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Retro Samokov
+https://radio.jump.bg/proxy/stanimi1/radioRETRO
+#EXTINF:-1 tvg-name="Radio Rezonans" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Rezonans
+http://88.87.10.53:8000/*.ogg
+#EXTINF:-1 tvg-name="Radio Romantic" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Romantic
+https://g5.turbohost.eu/proxy/romantic/stream
+#EXTINF:-1 tvg-name="Radio Ruse" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Ruse
+https://radio.ruse.bg:8010/radioruse
+#EXTINF:-1 tvg-name="Radio Sladko Izkushenie" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Sladko Izkushenie
+http://g5.turbohost.eu:8006/autodj
+#EXTINF:-1 tvg-name="Radio Slavianska Parodia" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Slavianska Parodia
+http://79.98.108.170:8033/autodj
+#EXTINF:-1 tvg-name="Radio Strimonika" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Strimonika
+https://play-radio0.jump.bg:7666/stream
+#EXTINF:-1 tvg-name="Radio Tangra (Metal)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s10042q.png" group-title="Bulgaria" tvg-country="BG",Radio Tangra (Metal)
+http://stream-02.radiotangra.com:8000/Tangra-middle
+#EXTINF:-1 tvg-name="Radio Teteven" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Teteven
+http://g5.turbohost.eu:8001/teteven
+#EXTINF:-1 tvg-name="Radio The Voice" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio The Voice
+https://bss1.neterra.tv/thevoicefm/thevoicefm.m3u8
+#EXTINF:-1 tvg-name="Radio Tomeko" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Tomeko
+http://79.98.108.170:8024/live
+#EXTINF:-1 tvg-name="Radio Tuturutka 97.4 Evropa" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Tuturutka 97.4 Evropa
+https://stream.zeno.fm/uc2rmbyhvd5uv
+#EXTINF:-1 tvg-name="Radio Ultra 107.9 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110897q.png" group-title="Bulgaria" tvg-country="BG",Radio Ultra 107.9 (Top 40 & Pop Music)
+http://88.80.96.25:8020/
+#EXTINF:-1 tvg-name="Radio Ultra Pernik" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Ultra Pernik
+http://88.80.96.25:8020/;
+#EXTINF:-1 tvg-name="Radio Vega +" tvg-logo="https://radiovega.bg/wp-content/uploads/2022/05/logo.png" group-title="Bulgaria" tvg-country="BG",Radio Vega +
+http://88.80.96.25:3050/;?1705023133784
+#EXTINF:-1 tvg-name="Radio Vega Plus" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Vega Plus
+http://88.80.96.25:40070/vega.mp3
+#EXTINF:-1 tvg-name="Radio Veronika" tvg-logo="https://www.radioplay.bg/assets/logos/radioveronika.png" group-title="Bulgaria" tvg-country="BG",Radio Veronika
+http://play.global.audio/veronikahi.aac
+#EXTINF:-1 tvg-name="RADIO VERONIKA" tvg-logo="https://radioveronika.bg/theme_assets/radioveronika/images/logo.png" group-title="Bulgaria" tvg-country="BG",RADIO VERONIKA
+https://play.global.audio/veronika64
+#EXTINF:-1 tvg-name="Radio Veselina Bulgaria" tvg-logo="https://www.radioveselina.bg/resources/assets/images/favicon/apple-touch-icon.png" group-title="Bulgaria" tvg-country="BG",Radio Veselina Bulgaria
+https://bss1.neterra.tv/veselina/veselina.m3u8
+#EXTINF:-1 tvg-name="Radio Vis Vitalis" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Vis Vitalis
+http://185.228.27.130:8000/stream
+#EXTINF:-1 tvg-name="Radio Vitosha" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Vitosha
+https://bss1.neterra.tv/vitosha/vitosha.m3u8
+#EXTINF:-1 tvg-name="Radio Viva - Ruse (MP3 192)" tvg-logo="https://radioviva.at.ua/.s/t/1241/slide.jpg" group-title="Bulgaria" tvg-country="BG",Radio Viva - Ruse (MP3 192)
+http://stream.radioextra-bg.net:8000/viva
+#EXTINF:-1 tvg-name="Radio Viva -Ruse" tvg-logo="https://radioviva.at.ua/.s/t/1241/slide.jpg" group-title="Bulgaria" tvg-country="BG",Radio Viva -Ruse
+http://stream.radioextra-bg.net:8000/viva-eurodance
+#EXTINF:-1 tvg-name="Radio Winbet" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Winbet
+http://79.98.108.170:8010/autodj
+#EXTINF:-1 tvg-name="Radio ZARA" tvg-logo="https://www.radiozara.bg/logo.png" group-title="Bulgaria" tvg-country="BG",Radio ZARA
+https://www.radiozara.bg/play
+#EXTINF:-1 tvg-name="Radio Zone Mix" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Zone Mix
+http://79.98.108.170:8036/autodj
+#EXTINF:-1 tvg-name="Radio Zorana Sofia" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radio Zorana Sofia
+https://radio.jump.bg/proxy/radio12/stream
+#EXTINF:-1 tvg-name="Radio1 Rock 98.3 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s9745/images/logoq.jpg?t=1" group-title="Bulgaria" tvg-country="BG",Radio1 Rock 98.3 (Rock)
+http://149.13.0.81/radio1rock128
+#EXTINF:-1 tvg-name="RadioAdrenalina" tvg-logo="" group-title="Bulgaria" tvg-country="BG",RadioAdrenalina
+https://ssl22.radyotelekom.com/8386/stream
+#EXTINF:-1 tvg-name="Radioplay Cafe" tvg-logo="https://www.radioplay.bg/assets/logos/cafe.png" group-title="Bulgaria" tvg-country="BG",Radioplay Cafe
+https://play.global.audio/cafehi.aac
+#EXTINF:-1 tvg-name="Radioto.bg" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radioto.bg
+https://radio.jump.bg/proxy/radiotobg2?mp=/stream
+#EXTINF:-1 tvg-name="Radioto.bg (Classic Dance)" tvg-logo="http://cdn-profiles.tunein.com/s356647/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Radioto.bg (Classic Dance)
+https://play-radio0.jump.bg:7013/stream
+#EXTINF:-1 tvg-name="Radioxaschove" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Radioxaschove
+http://79.98.108.173:8006/
+#EXTINF:-1 tvg-name="Rila Folk" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Rila Folk
+https://play-radio6.jump.bg:7016/play;
+#EXTINF:-1 tvg-name="Rosen Dimitrov" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Rosen Dimitrov
+https://stream.sweetradio.online:8001/HD
+#EXTINF:-1 tvg-name="Shine" tvg-logo="https://ui-avatars.com/api/?name=Shine&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Shine
+http://caster05.streampakket.com:9320/stream
+#EXTINF:-1 tvg-name="Shtastika" tvg-logo="https://archive.org/download/radiostationlogos/Bulgaria/shtastika.png" group-title="Bulgaria" tvg-country="BG",Shtastika
+http://listen.shtastika.com:8000/listen
+#EXTINF:-1 tvg-name="Smooth One Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Smooth One Radio
+https://radio.jump.bg/proxy/servicech1?mp=/SMOOTHONE
+#EXTINF:-1 tvg-name="SoulFreak - Soulful House Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",SoulFreak - Soulful House Radio
+https://soulfreak.djzone.mobi/soulfreak
+#EXTINF:-1 tvg-name="Stream House Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Stream House Radio
+http://79.98.108.170:8018/autodj
+#EXTINF:-1 tvg-name="Sunny Beach Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Sunny Beach Radio
+https://sunny-beachradio.stream.laut.fm/sunny-beachradio
+#EXTINF:-1 tvg-name="sunnybeach" tvg-logo="https://assets.laut.fm/668a1b7c5b00823a85b9ac8871ff9146?t=_120x120" group-title="Bulgaria" tvg-country="BG",sunnybeach
+https://sunnybeach.stream.laut.fm/sunnybeach
+#EXTINF:-1 tvg-name="Sweet Radio" tvg-logo="https://sweetradio.online/icon-512.png" group-title="Bulgaria" tvg-country="BG",Sweet Radio
+https://stream.sweetradio.online:8001/live
+#EXTINF:-1 tvg-name="Tangra Mega Rock" tvg-logo="https://radiotangra.com/wp-content/uploads/2023/02/Vector-Smart-Object.svg" group-title="Bulgaria" tvg-country="BG",Tangra Mega Rock
+http://stream-03.radiotangra.com/Tangra-middle
+#EXTINF:-1 tvg-name="Tangra Mega Rock" tvg-logo="https://radiotangra.com/wp-content/uploads/2023/02/Vector-Smart-Object.svg" group-title="Bulgaria" tvg-country="BG",Tangra Mega Rock
+http://stream-bg-01.radiotangra.com/Tangra-high.aac
+#EXTINF:-1 tvg-name="Tangra Mega Rock" tvg-logo="https://radiotangra.com/wp-content/uploads/2023/02/Vector-Smart-Object.svg" group-title="Bulgaria" tvg-country="BG",Tangra Mega Rock
+http://stream-bg-01.radiotangra.com:8000/Tangra-high
+#EXTINF:-1 tvg-name="Tangra Mega Rock" tvg-logo="https://radiotangra.com/wp-content/uploads/2023/02/Vector-Smart-Object.svg" group-title="Bulgaria" tvg-country="BG",Tangra Mega Rock
+http://stream-bg-01.radiotangra.com:8000/Tangra.ogg
+#EXTINF:-1 tvg-name="Test NRJ Sergio IP" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Test NRJ Sergio IP
+http://149.13.0.80/energy-90s
+#EXTINF:-1 tvg-name="The Vibe Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",The Vibe Radio
+https://stream.thevibe.tv/hls/the_vibe_balkan/aac_hifi.m3u8
+#EXTINF:-1 tvg-name="The Voice" tvg-logo="https://m.netinfo.bg/thevoice/resources/assets/images/favicon/apple-icon-180x180.png" group-title="Bulgaria" tvg-country="BG",The Voice
+https://nova-radio.neterra.tv/thevoice
+#EXTINF:-1 tvg-name="The Voice of Bulgaria" tvg-logo="" group-title="Bulgaria" tvg-country="BG",The Voice of Bulgaria
+https://nova-radio.neterra.tv/voiceofbg
+#EXTINF:-1 tvg-name="Turbo Lounge" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Turbo Lounge
+http://79.98.108.170:8115/autodj
+#EXTINF:-1 tvg-name="Tvoeto Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Tvoeto Radio
+https://co.tvoetoradio.net:8001/tvoetoradio
+#EXTINF:-1 tvg-name="Ultra Blagoevgrad" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Ultra Blagoevgrad
+http://88.80.96.25:3060/
+#EXTINF:-1 tvg-name="Ultra Pernik" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Ultra Pernik
+http://88.80.96.25:8000/
+#EXTINF:-1 tvg-name="Vanilla" tvg-logo="https://www.radioplay.bg/assets/logos/vanilla.png" group-title="Bulgaria" tvg-country="BG",Vanilla
+https://play.global.audio/vanillahi.aac
+#EXTINF:-1 tvg-name="Vega+ Sandaski" tvg-logo="https://radiovega.bg/wp-content/uploads/2022/05/cropped-favicon-180x180.png" group-title="Bulgaria" tvg-country="BG",Vega+ Sandaski
+http://88.80.96.25:8040/
+#EXTINF:-1 tvg-name="Veronika" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Veronika
+http://stream.metacast.eu/veronika.ogg
+#EXTINF:-1 tvg-name="Veronika 6 bez 10" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Veronika 6 bez 10
+https://play.global.audio/6bez10.aac
+#EXTINF:-1 tvg-name="Veronika 6 bez 10 (AAC 128)" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Veronika 6 bez 10 (AAC 128)
+https://play.global.audio/6bez10hi.aac
+#EXTINF:-1 tvg-name="Veselina Folk" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Veselina Folk
+https://nova-radio.neterra.tv/veselinafolk
+#EXTINF:-1 tvg-name="Veselina Retro" tvg-logo="https://nbg-img.fite.tv/img/611098_980x551.jpg" group-title="Bulgaria" tvg-country="BG",Veselina Retro
+https://nova-radio.neterra.tv/veselinaretro
+#EXTINF:-1 tvg-name="Victoria Radio" tvg-logo="https://radiomaxxfm.com/wp-content/uploads/2021/09/victoriafm.png" group-title="Bulgaria" tvg-country="BG",Victoria Radio
+https://play.radiomaxxfm.com/victoriafm
+#EXTINF:-1 tvg-name="Viva Rock" tvg-logo="https://vivarock.bg/app/view/i/favicon.png" group-title="Bulgaria" tvg-country="BG",Viva Rock
+https://streamer2.atlantis.bg:8443/zrocknew
+#EXTINF:-1 tvg-name="Vocal Mix Radio" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Vocal Mix Radio
+http://79.98.108.170:8015/autodj
+#EXTINF:-1 tvg-name="XRaydio 1 – Your Kaleidoscope Of Sounds" tvg-logo="" group-title="Bulgaria" tvg-country="BG",XRaydio 1 – Your Kaleidoscope Of Sounds
+https://xraydio.ddns.net/live
+#EXTINF:-1 tvg-name="XRaydio 2 – Your Vintage Jukebox" tvg-logo="https://xraydio.net/wp-content/uploads/2024/03/2.jpg" group-title="Bulgaria" tvg-country="BG",XRaydio 2 – Your Vintage Jukebox
+https://xraydio.ddns.net/jukebox
+#EXTINF:-1 tvg-name="XRaydio 3 – Your Rock & Roll Partner In Crime" tvg-logo="https://xraydio.net/wp-content/uploads/2024/03/3.jpg" group-title="Bulgaria" tvg-country="BG",XRaydio 3 – Your Rock & Roll Partner In Crime
+https://xraydio.ddns.net/xraydio3
+#EXTINF:-1 tvg-name="Z-Rock Alt" tvg-logo="http://zrockradio.bg/wp-content/uploads/2017/08/zrock_logo.png" group-title="Bulgaria" tvg-country="BG",Z-Rock Alt
+http://193.108.24.6:8000/zrock
+#EXTINF:-1 tvg-name="Zone" tvg-logo="https://ui-avatars.com/api/?name=Zone&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Zone
+http://79.98.108.170:8036/live
+#EXTINF:-1 tvg-name="Zorana FM" tvg-logo="https://ui-avatars.com/api/?name=Zorana+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Zorana FM
+https://play-radio7.jump.bg:7000/stream
+#EXTINF:-1 tvg-name="Авто Радио" tvg-logo="https://avtoradio.bg/ar_logo.f88b409f.png" group-title="Bulgaria" tvg-country="BG",Авто Радио
+http://stream80.metacast.eu/avtoradiohi.aac
+#EXTINF:-1 tvg-name="Авторадио" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Авторадио
+http://play.global.audio/avtoradio.opus
+#EXTINF:-1 tvg-name="Авторадио (Avto Radio)" tvg-logo="https://avtoradio.bg/icon.83aa3da3.png" group-title="Bulgaria" tvg-country="BG",Авторадио (Avto Radio)
+https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
+#EXTINF:-1 tvg-name="Астра Плюс" tvg-logo="https://ui-avatars.com/api/?name=%D0%90%D1%81%D1%82%D1%80%D0%B0+%D0%9F%D0%BB%D1%8E%D1%81&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Астра Плюс
+https://radio.jump.bg/proxy/aleksan3/stream
+#EXTINF:-1 tvg-name="БГ Радио" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fplay.global.audio&size=128" group-title="Bulgaria" tvg-country="BG",БГ Радио
+https://play.global.audio/bgradio.opus
+#EXTINF:-1 tvg-name="БГ Радио" tvg-logo="https://ui-avatars.com/api/?name=%D0%91%D0%93+%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",БГ Радио
+https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_L_SC
+#EXTINF:-1 tvg-name="БГ Радио (BG Radio)" tvg-logo="https://bgradio.bg/theme_assets/bgradio/images/sharing/radio_default_banner.jpg" group-title="Bulgaria" tvg-country="BG",БГ Радио (BG Radio)
+https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac
+#EXTINF:-1 tvg-name="БГ радио (opus)" tvg-logo="https://bgradio.bg/theme_assets/bgradio/images/favicon.png" group-title="Bulgaria" tvg-country="BG",БГ радио (opus)
+http://stream.radioreklama.bg/bgradio.opus
+#EXTINF:-1 tvg-name="Бинар - БГ Поп" tvg-logo="https://ui-avatars.com/api/?name=%D0%91%D0%B8%D0%BD%D0%B0%D1%80+-+%D0%91%D0%93+%D0%9F%D0%BE%D0%BF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Бинар - БГ Поп
+https://lb-hls.cdn.bg/2003/fls/BINAR-BgPop.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="БНР Радио Русе 98.6 FM" tvg-logo="https://top-radio.ru/assets/image/radio/180/bnr.png" group-title="Bulgaria" tvg-country="BG",БНР Радио Русе 98.6 FM
+https://e106-ts.cdn.bg/regstations/fls/Shumen.stream/chunklist.m3u8
+#EXTINF:-1 tvg-name="БНР – Радио Благоевград" tvg-logo="" group-title="Bulgaria" tvg-country="BG",БНР – Радио Благоевград
+http://stream.bnr.bg:8035/radio-blagoevgrad.aac
+#EXTINF:-1 tvg-name="БНР – Радио Благоевград" tvg-logo="" group-title="Bulgaria" tvg-country="BG",БНР – Радио Благоевград
+https://lb-hls.cdn.bg/2032/fls/Blagoevgrad.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="БНР – Радио Видин" tvg-logo="" group-title="Bulgaria" tvg-country="BG",БНР – Радио Видин
+http://stream.bnr.bg:8036/radio-vidin.aac
+#EXTINF:-1 tvg-name="БНР – Радио Видин" tvg-logo="" group-title="Bulgaria" tvg-country="BG",БНР – Радио Видин
+https://lb-hls.cdn.bg/2032/fls/Vidin.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="БНР – Радио Кърджали" tvg-logo="" group-title="Bulgaria" tvg-country="BG",БНР – Радио Кърджали
+http://stream.bnr.bg:8038/radio-kardzhali.aac
+#EXTINF:-1 tvg-name="Дарик Радио (Darik Radio)" tvg-logo="https://darik.bg/assets/images/apple.png" group-title="Bulgaria" tvg-country="BG",Дарик Радио (Darik Radio)
+https://a12.asurahosting.com/listen/darik_radio/radio.mp3?station=darik-radio
+#EXTINF:-1 tvg-name="Енерджи (opus)" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Енерджи (opus)
+http://stream.radioreklama.bg/nrj.opus
+#EXTINF:-1 tvg-name="Коледно радио" tvg-logo="https://www.radioplay.bg/assets/logos/koledno_lilly.png" group-title="Bulgaria" tvg-country="BG",Коледно радио
+https://play.global.audio/radio1-koledahi.aac
+#EXTINF:-1 tvg-name="Общинско радио Разград" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Общинско радио Разград
+http://stream.radioextra-bg.net:8000/razgrad
+#EXTINF:-1 tvg-name="Онлайн радио „Червеният Папагал“" tvg-logo="https://ui-avatars.com/api/?name=%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD+%D1%80%D0%B0%D0%B4%D0%B8%D0%BE+%E2%80%9E%D0%A7%D0%B5%D1%80%D0%B2%D0%B5%D0%BD%D0%B8%D1%8F%D1%82+%D0%9F%D0%B0%D0%BF%D0%B0%D0%B3%D0%B0%D0%BB%E2%80%9C&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Онлайн радио „Червеният Папагал“
+https://stream.zeno.fm/80qzq207rm0uv
+#EXTINF:-1 tvg-name="Радио 1" tvg-logo="https://i.imgur.com/BYAvFT9.png" group-title="Bulgaria" tvg-country="BG",Радио 1
+https://29053.live.streamtheworld.com/RADIO_1AAC_H.aac
+#EXTINF:-1 tvg-name="Радио Bulgaria ON AIR Русе 103.9 FM" tvg-logo="https://top-radio.ru/assets/image/radio/180/bgonair-new3.png" group-title="Bulgaria" tvg-country="BG",Радио Bulgaria ON AIR Русе 103.9 FM
+https://live.radio.bgonair.bg/RadioBOA
+#EXTINF:-1 tvg-name="Радио CITY" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Радио CITY
+http://31.13.223.148:8000/city.mp3
+#EXTINF:-1 tvg-name="Радио Energy Болгария Русе 100.5 FM" tvg-logo="https://top-radio.ru/assets/image/radio/180/nrj.png" group-title="Bulgaria" tvg-country="BG",Радио Energy Болгария Русе 100.5 FM
+https://29103.live.streamtheworld.com/RADIO_ENERGYAAC_H.aac
+#EXTINF:-1 tvg-name="Радио FM+ (FM Plus)" tvg-logo="https://radiofmplus.bg/i/logo.png" group-title="Bulgaria" tvg-country="BG",Радио FM+ (FM Plus)
+https://pulsar.atlantis.bg:8443/fmplusnew?station=fmplus
+#EXTINF:-1 tvg-name="Радио FM+ Русе 94.4 FM" tvg-logo="https://radiofmplus.bg/i/logo.png" group-title="Bulgaria" tvg-country="BG",Радио FM+ Русе 94.4 FM
+https://pulsar.atlantis.bg:8443/fmplusnew
+#EXTINF:-1 tvg-name="Радио Fresh!" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Радио Fresh!
+http://31.13.223.148:8000/fresh.mp3
+#EXTINF:-1 tvg-name="Радио N-JOY Русе 101.6 FM" tvg-logo="https://top-radio.ru/assets/image/radio/180/njoy.png" group-title="Bulgaria" tvg-country="BG",Радио N-JOY Русе 101.6 FM
+https://cdn.btv.bg/radio/njoy.mp3
+#EXTINF:-1 tvg-name="Радио TV9" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE+TV9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Радио TV9
+http://88.80.96.25:30500/stream.nsv
+#EXTINF:-1 tvg-name="Радио Ultra" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE+Ultra&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Радио Ultra
+http://88.80.96.25:40070/ultra.mp3
+#EXTINF:-1 tvg-name="Радио БГ Русе 97.4 FM" tvg-logo="https://www.bgradio.bg/theme_assets/bgradio/images/hb_bgradio_logo.png" group-title="Bulgaria" tvg-country="BG",Радио БГ Русе 97.4 FM
+https://27913.live.streamtheworld.com/BG_RADIOAAC_H.aac
+#EXTINF:-1 tvg-name="Радио БНР програма Хоризонт Русе 103.0 FM" tvg-logo="https://bnrnews.bg/favicon.ico" group-title="Bulgaria" tvg-country="BG",Радио БНР програма Хоризонт Русе 103.0 FM
+https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Радио БНР програма Христо Ботев Русе 95.7 FM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjJusaIg46ObkF14JycLTOLnA-K2KxiIsRPQ&s" group-title="Bulgaria" tvg-country="BG",Радио БНР програма Христо Ботев Русе 95.7 FM
+https://e106-ts.cdn.bg/regstations/fls/HrBotev.stream/chunklist.m3u8
+#EXTINF:-1 tvg-name="Радио Варна" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Bulgaria" tvg-country="BG",Радио Варна
+http://broadcast.masters.bg:8000/live
+#EXTINF:-1 tvg-name="Радио Вероника" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fplay.global.audio&size=128" group-title="Bulgaria" tvg-country="BG",Радио Вероника
+https://play.global.audio/veronika.opus
+#EXTINF:-1 tvg-name="Радио Вероника" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE+%D0%92%D0%B5%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Радио Вероника
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_L_SC
+#EXTINF:-1 tvg-name="Радио Вероника Русе 99.0 FM" tvg-logo="https://top-radio.ru/assets/image/radio/180/veronika.png" group-title="Bulgaria" tvg-country="BG",Радио Вероника Русе 99.0 FM
+https://28933.live.streamtheworld.com/RADIO_VERONIKAAAC_H.aac
+#EXTINF:-1 tvg-name="Радио Веселина Русе 93.1 FM" tvg-logo="https://top-radio.ru/assets/image/radio/180/radio-Veselina.png" group-title="Bulgaria" tvg-country="BG",Радио Веселина Русе 93.1 FM
+https://bss1.neterra.tv/veselina/stream_0.m3u8
+#EXTINF:-1 tvg-name="Радио Дарик Русе 91.6 FM" tvg-logo="https://top-radio.ru/assets/image/radio/180/darickbg.png" group-title="Bulgaria" tvg-country="BG",Радио Дарик Русе 91.6 FM
+https://a12.asurahosting.com/listen/darik_radio/radio.mp3
+#EXTINF:-1 tvg-name="Радио Жега 96" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Радио Жега 96
+http://g5.turbohost.eu:8004/stream96
+#EXTINF:-1 tvg-name="Радио Зиг Заг - Най-яките парчета" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20250508_104839446.jpg?alt=media&token=aa505737-c1ae-4e42-8996-c73e0d8c575f" group-title="Bulgaria" tvg-country="BG",Радио Зиг Заг - Най-яките парчета
+https://radyo.yayin.com.tr:4474/stream
+#EXTINF:-1 tvg-name="Радио Канон - Radio Kanon" tvg-logo="http://www.radiokanon.com/images/favicon.png" group-title="Bulgaria" tvg-country="BG",Радио Канон - Radio Kanon
+http://79.98.108.170:8059/stream
+#EXTINF:-1 tvg-name="Радио Плевен" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE+%D0%9F%D0%BB%D0%B5%D0%B2%D0%B5%D0%BD&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bulgaria" tvg-country="BG",Радио Плевен
+http://stream.metacast.eu/radio1.opus
+#EXTINF:-1 tvg-name="Радио Поздрави" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Радио Поздрави
+https://pozdrav.eu:7004/;
+#EXTINF:-1 tvg-name="Радио Рибка.бг" tvg-logo="https://xn--80abuj1a.xn--90ae/wp-content/uploads/2026/08/cropped-a-fish-is-caught-on-a-fishing-rod-hooked-and-struggling-to-get-free-a-minimalist-logo-of-a-fishing-rod-and-reel-minimalist-simple-modern-logo-design-free-vector-1-192x192.jpg" group-title="Bulgaria" tvg-country="BG",Радио Рибка.бг
+https://xn--80abuj1a.xn--90ae/live-radio
+#EXTINF:-1 tvg-name="Радио Севтополис" tvg-logo="https://radiosevtopolis.eu/wp-content/uploads/2022/09/cropped-RadiosevtopolisEU-logo.fw_-1-192x192.png" group-title="Bulgaria" tvg-country="BG",Радио Севтополис
+https://radio.jump.bg/proxy/radio123/
+#EXTINF:-1 tvg-name="Радио Татковина" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Радио Татковина
+http://www.tatkovina.eu:8000/stream
+#EXTINF:-1 tvg-name="Радио Фокус (Radio Focus)" tvg-logo="https://top-radio.ru/assets/image/radio/180/focusbg.png" group-title="Bulgaria" tvg-country="BG",Радио Фокус (Radio Focus)
+https://focusradio.dataserv.cc/1?station=focus
+#EXTINF:-1 tvg-name="Радио Фокус Русе 99.7 FM" tvg-logo="https://top-radio.ru/assets/image/radio/180/focusbg.png" group-title="Bulgaria" tvg-country="BG",Радио Фокус Русе 99.7 FM
+https://focusradio.dataserv.cc/1
+#EXTINF:-1 tvg-name="Радио Фолк 91.5" tvg-logo="http://cdn-profiles.tunein.com/s338949/images/logoq.png?t=1" group-title="Bulgaria" tvg-country="BG",Радио Фолк 91.5
+https://radio.comnet.bg:12301/radio-folk.mp3
+#EXTINF:-1 tvg-name="Радио Шлагер" tvg-logo="" group-title="Bulgaria" tvg-country="BG",Радио Шлагер
+http://185.134.228.80:8888/shlager
+#EXTINF:-1 tvg-name="��� � ����� �����" tvg-logo="" group-title="Bulgaria" tvg-country="BG",��� � ����� �����
+https://lb-hls.cdn.bg/2032/fls/Shumen.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="��� � ����� �����" tvg-logo="" group-title="Bulgaria" tvg-country="BG",��� � ����� �����
+https://lb-hls.cdn.bg/2032/fls/Sofia.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="��� � ����� ������" tvg-logo="" group-title="Bulgaria" tvg-country="BG",��� � ����� ������
+https://lb-hls.cdn.bg/2032/fls/Burgas.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="��� � ����� �������" tvg-logo="" group-title="Bulgaria" tvg-country="BG",��� � ����� �������
+https://lb-hls.cdn.bg/2032/fls/Plovdiv.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="��� � ����� ��������" tvg-logo="" group-title="Bulgaria" tvg-country="BG",��� � ����� ��������
+https://lb-hls.cdn.bg/2032/fls/Kardzhali.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="��� ��������" tvg-logo="" group-title="Bulgaria" tvg-country="BG",��� ��������
+https://play.global.audio/testbhi.aac
+#EXTINF:-1 tvg-name="����� ������ �������" tvg-logo="" group-title="Bulgaria" tvg-country="BG",����� ������ �������
+http://195.34.121.140:8002/high
+#EXTINF:-1 tvg-name="����� ����������� ����" tvg-logo="" group-title="Bulgaria" tvg-country="BG",����� ����������� ����
+http://radio.mitropolia-sofia.org:8610/stream
+#EXTINF:-1 tvg-name="������ �������" tvg-logo="" group-title="Bulgaria" tvg-country="BG",������ �������
+https://play-radio0.jump.bg:7146/;stream

@@ -1,0 +1,30 @@
+[playlist]
+File1=https://stream.radio.co/sb947e1883/listen
+Title1=Inside Seychelles
+Length1=-1
+File2=https://443-1.autopo.st/79/RadioActive
+Title2=ISKC Radio Active
+Length2=-1
+File3=https://443-1.autopo.st/79/XXL
+Title3=ISKC Rock Radio XXL
+Length3=-1
+File4=https://live.offshoreradio.net/listen/offshore_radio/radio.mp3
+Title4=Offshore Radio
+Length4=-1
+File5=http://radio078.shoutcaststream.com:8244/stream
+Title5=Radio 078
+Length5=-1
+File6=https://cc6.beheerstream.com/proxy/radio078?mp=%2Fstream
+Title6=Radio 078
+Length6=-1
+File7=https://streaming.fabrik.fm/paradise-fm/echocast/audio/index.m3u8
+Title7=SBC Paradise FM - Seychelles Best Mix
+Length7=-1
+File8=https://streaming.fabrik.fm/radyo-sesel/echocast/audio/index.m3u8
+Title8=SBC Radyo Sesel
+Length8=-1
+File9=https://studio26radio.beheerstream.nl/8044/stream
+Title9=Studio 26 Radio
+Length9=-1
+NumberOfEntries=9
+Version=2

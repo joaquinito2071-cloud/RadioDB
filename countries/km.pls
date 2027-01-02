@@ -1,0 +1,24 @@
+[playlist]
+File1=https://stream.zeno.fm/gzsfna8zxqzuv
+Title1=M'Radio
+Length1=-1
+File2=http://164.132.107.52:8000/main
+Title2=Radio Chifa
+Length2=-1
+File3=http://www.radiochifa.fr:8000/main
+Title3=Radio Chifa
+Length3=-1
+File4=https://tinyurl.com/Radio-Chifa
+Title4=Radio Chifa
+Length4=-1
+File5=http://www.domoni-inter.org:8000/live
+Title5=Radio Domoni Inter
+Length5=-1
+File6=https://stream.vestaradio.com/RadioMRV
+Title6=Radio Océan Indien
+Length6=-1
+File7=https://listen.radioking.com/radio/400576/stream/452719
+Title7=ZAWIYA FM
+Length7=-1
+NumberOfEntries=7
+Version=2

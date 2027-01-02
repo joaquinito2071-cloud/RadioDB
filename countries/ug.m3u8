@@ -1,0 +1,529 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="101.8 Radio Maria" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_225514758.jpg?alt=media&token=4e49dcdf-f742-4ed3-bf7b-81e10b861d4f" group-title="Uganda" tvg-country="UG",101.8 Radio Maria
+http://dreamsiteradiocp.com:8052/stream
+#EXTINF:-1 tvg-name="102 MEGA FM 102.1 (African Music)" tvg-logo="http://cdn-profiles.tunein.com/s362459/images/logoq.png?t=1" group-title="Uganda" tvg-country="UG",102 MEGA FM 102.1 (African Music)
+https://s31.myradiostream.com/9022/listen.mp3
+#EXTINF:-1 tvg-name="104.1 Favour FM - Gulu - 104.1 FM (MP3)" tvg-logo="https://res.cloudinary.com/djo14ik7t/image/upload/v1733712575/favicon_drktfs.png" group-title="Uganda" tvg-country="UG",104.1 Favour FM - Gulu - 104.1 FM (MP3)
+http://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream
+#EXTINF:-1 tvg-name="104.4 Kaboozi Fm" tvg-logo="http://cdn-radiotime-logos.tunein.com/s162693q.png" group-title="Uganda" tvg-country="UG",104.4 Kaboozi Fm
+http://162.244.80.52:8732/;stream.mp3
+#EXTINF:-1 tvg-name="105.5 Sauti FM Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",105.5 Sauti FM Radio
+https://stream.zeno.fm/md9n92aiw5gvv
+#EXTINF:-1 tvg-name="106.1 NxtRadio" tvg-logo="" group-title="Uganda" tvg-country="UG",106.1 NxtRadio
+https://stream-154.zeno.fm/lbca7zintcnuv?zs=P9UBEqoSSr69riqZniMYMw
+#EXTINF:-1 tvg-name="107.3 BBC Radio Uganda" tvg-logo="" group-title="Uganda" tvg-country="UG",107.3 BBC Radio Uganda
+https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_west_africa
+#EXTINF:-1 tvg-name="107.9 Pearl Fm" tvg-logo="" group-title="Uganda" tvg-country="UG",107.9 Pearl Fm
+https://dc4.serverse.com/proxy/pearlfm/stream
+#EXTINF:-1 tvg-name="107.9 Pearl Fm" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_215046925.jpg?alt=media&token=bf172eb6-577e-4f36-b025-68e36f614765" group-title="Uganda" tvg-country="UG",107.9 Pearl Fm
+https://dc4.serverse.com/proxy/pearlfm/stream/1/
+#EXTINF:-1 tvg-name="303 Radio (Entertainment)" tvg-logo="http://cdn-profiles.tunein.com/s333687/images/logoq.jpg?t=2" group-title="Uganda" tvg-country="UG",303 Radio (Entertainment)
+https://a5.asurahosting.com:6750/radio.mp3
+#EXTINF:-1 tvg-name="80's 90's old music radio" tvg-logo="" group-title="Uganda" tvg-country="UG",80's 90's old music radio
+https://maggie.torontocast.com:2020/stream/100greatestofthe80s
+#EXTINF:-1 tvg-name="88.2 Sanyu Fm" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_230827656.jpg?alt=media&token=74ae2676-d017-457e-bf98-f5481ad246fb" group-title="Uganda" tvg-country="UG",88.2 Sanyu Fm
+http://s44.myradiostream.com:8138/stream
+#EXTINF:-1 tvg-name="88.2 Sanyu FM (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s304220/images/logoq.png" group-title="Uganda" tvg-country="UG",88.2 Sanyu FM (World Music)
+http://s44.myradiostream.com:8138/
+#EXTINF:-1 tvg-name="88.2 Sanyu FM (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s304220/images/logoq.png" group-title="Uganda" tvg-country="UG",88.2 Sanyu FM (World Music)
+https://s44.myradiostream.com:8138/
+#EXTINF:-1 tvg-name="88.2 Sanyu FM - Kampala - 88.2 FM (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",88.2 Sanyu FM - Kampala - 88.2 FM (MP3)
+http://s44.myradiostream.com/8138/listen.mp3
+#EXTINF:-1 tvg-name="88.6 Kiira Fm" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240130_184334083.jpg?alt=media&token=4bca77d4-a15c-47e2-90ba-2d832e3c8fc7" group-title="Uganda" tvg-country="UG",88.6 Kiira Fm
+http://stream.zeno.fm/iydttapi8rguv
+#EXTINF:-1 tvg-name="89 SMART FM" tvg-logo="https://ui-avatars.com/api/?name=89+SMART+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",89 SMART FM
+https://smart.radioca.st/stream
+#EXTINF:-1 tvg-name="90.1 Discovery fm Jamaica" tvg-logo="" group-title="Uganda" tvg-country="UG",90.1 Discovery fm Jamaica
+http://usa14.fastcast4u.com:5192/;
+#EXTINF:-1 tvg-name="90.6 Busoga One Fm" tvg-logo="https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8" group-title="Uganda" tvg-country="UG",90.6 Busoga One Fm
+https://stream.zeno.fm/xna2aad7gc9uv
+#EXTINF:-1 tvg-name="90FM Radio One (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s253296/images/logoq.jpg?t=155783" group-title="Uganda" tvg-country="UG",90FM Radio One (Adult Hits)
+http://162.244.80.52:8740/
+#EXTINF:-1 tvg-name="91.2 Capital FM" tvg-logo="" group-title="Uganda" tvg-country="UG",91.2 Capital FM
+https://capitalfm.cloudrad.io/stream
+#EXTINF:-1 tvg-name="91.2 Crooze FM" tvg-logo="https://croozefm.com/wp-content/uploads/2024/09/cropped-site-icon-180x180.png" group-title="Uganda" tvg-country="UG",91.2 Crooze FM
+https://stream-159.zeno.fm/vyxwdk08apxtv
+#EXTINF:-1 tvg-name="91.3 Lift Worship US" tvg-logo="" group-title="Uganda" tvg-country="UG",91.3 Lift Worship US
+https://emg.streamguys1.com/lift-website
+#EXTINF:-1 tvg-name="91.4 Nup Radio | (Music)" tvg-logo="http://cdn-profiles.tunein.com/s339413/images/logoq.jpg?t=1" group-title="Uganda" tvg-country="UG",91.4 Nup Radio | (Music)
+https://stream-172.zeno.fm/gxjhbloltwluv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJneGpoYmxvbHR3bHV2IiwiaG9zdCI6InN0cmVhbS0xNzIuemVuby5mbSIsInJ0dGwiOjQsImp0aSI6IlZkU19tM2RuUXFxY3VyMmRtcDJmMGciLCJpYXQiOjE3MzgyNDIxNzAsImV4cCI6MTczODI0MjIzMH0.7JMtv0mJGVQ3FcvPxh2zUlXZ2txjK_Y0Jmhz27skjGY
+#EXTINF:-1 tvg-name="91.6 Christ Fm" tvg-logo="" group-title="Uganda" tvg-country="UG",91.6 Christ Fm
+http://5.135.154.69:15664/;
+#EXTINF:-1 tvg-name="91.9 Prime Radio Kampala" tvg-logo="" group-title="Uganda" tvg-country="UG",91.9 Prime Radio Kampala
+https://stream10.awr.live/listen/primeradio/web
+#EXTINF:-1 tvg-name="92.0 Crest FM" tvg-logo="" group-title="Uganda" tvg-country="UG",92.0 Crest FM
+https://stream.zeno.fm/gqgde3bnxq5uv
+#EXTINF:-1 tvg-name="93.0 Kingdom FM" tvg-logo="https://kingdommediaug.com/93kfm.png" group-title="Uganda" tvg-country="UG",93.0 Kingdom FM
+https://stream.zeno.fm/8aczu67pwwauv
+#EXTINF:-1 tvg-name="93.3 KFM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fworldradio.online&size=128" group-title="Uganda" tvg-country="UG",93.3 KFM
+https://worldradio.online/proxy/?q=http%3A%2F%2Fradio.kfm.co.ug%3A8000%2Fstream&plugin_id=13399&site_id=13513928
+#EXTINF:-1 tvg-name="94.0 Jamaica fm" tvg-logo="" group-title="Uganda" tvg-country="UG",94.0 Jamaica fm
+https://stream.zeno.fm/cub84trbgy5tv
+#EXTINF:-1 tvg-name="94.8 XFM Kampala" tvg-logo="https://i.ibb.co/VBfTj1z/xfm.jpg" group-title="Uganda" tvg-country="UG",94.8 XFM Kampala
+http://stream.hydeinnovations.com:2020/stream/xfm/stream
+#EXTINF:-1 tvg-name="95.0 Fame fm Jamaica" tvg-logo="" group-title="Uganda" tvg-country="UG",95.0 Fame fm Jamaica
+https://stream.zenolive.com/d5mn12bchkeuv
+#EXTINF:-1 tvg-name="96.4 Kyaka FM" tvg-logo="https://kyakafmradio.com/wp-content/uploads/2025/02/cropped-KYAKA-FM-Logo-180x180.jpg" group-title="Uganda" tvg-country="UG",96.4 Kyaka FM
+https://radiocomnetu.org/kyakafm-stream
+#EXTINF:-1 tvg-name="97.0 Radio City" tvg-logo="" group-title="Uganda" tvg-country="UG",97.0 Radio City
+https://cast1.asurahosting.com/proxy/richar16/stream
+#EXTINF:-1 tvg-name="97.7 Record FM" tvg-logo="https://recordradio.co.ug/image/Record-App-Logo-512.png" group-title="Uganda" tvg-country="UG",97.7 Record FM
+https://a7.asurahosting.com/listen/record_fm_97.7/radio.mp3
+#EXTINF:-1 tvg-name="97fm Radiocity 97.0 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s166644/images/logoq.png?t=156094" group-title="Uganda" tvg-country="UG",97fm Radiocity 97.0 (Top 40 & Pop Music)
+http://65.108.105.26:8332/stream
+#EXTINF:-1 tvg-name="99.5 Global Fm Bahamas" tvg-logo="" group-title="Uganda" tvg-country="UG",99.5 Global Fm Bahamas
+http://ice64.securenetsystems.net/GLOBALBS
+#EXTINF:-1 tvg-name="Afribeats Mixnet Radio" tvg-logo="https://ui-avatars.com/api/?name=Afribeats+Mixnet+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Afribeats Mixnet Radio
+https://stream.zeno.fm/duf0fay5kpduv
+#EXTINF:-1 tvg-name="AfroBeats FM (African Music)" tvg-logo="http://cdn-profiles.tunein.com/s229577/images/logoq.jpg?t=158713" group-title="Uganda" tvg-country="UG",AfroBeats FM (African Music)
+http://152.228.170.37:8000/;
+#EXTINF:-1 tvg-name="Akaboozi 87.9 FM" tvg-logo="https://akaboozi.com/wp-content/uploads/2024/06/favicon-150x150.png" group-title="Uganda" tvg-country="UG",Akaboozi 87.9 FM
+http://162.244.80.52:8732/stream
+#EXTINF:-1 tvg-name="Armour Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Armour Radio
+https://s46.myradiostream.com:11566/;
+#EXTINF:-1 tvg-name="Aura Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Uganda" tvg-country="UG",Aura Radio
+https://listen.radioking.com/radio/708821/stream/774344
+#EXTINF:-1 tvg-name="Baba FM 87.7" tvg-logo="https://ui-avatars.com/api/?name=Baba+FM+87.7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Baba FM 87.7
+https://stream.zeno.fm/ns28rp24dkhvv
+#EXTINF:-1 tvg-name="Bantu Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Bantu Radio
+https://stream-176.surfernetwork.com/7u8xbck3v7zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3dTh4YmNrM3Y3enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJVa2syYm9STFRjbUlYQWR6MXh3NWR3IiwiaWF0IjoxNzg5MjI4NTI4LCJleHAiOjE3ODkyMjg1ODh9.R3IJRMouYPA3v8QgxdGVW3xG312xLrXnEfYwhtl6em0
+#EXTINF:-1 tvg-name="Banyakigezi FM 104.5" tvg-logo="" group-title="Uganda" tvg-country="UG",Banyakigezi FM 104.5
+https://stream.zeno.fm/2yabwhybs7zuv
+#EXTINF:-1 tvg-name="Beat FM - Kampala - 96.3 FM (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",Beat FM - Kampala - 96.3 FM (MP3)
+http://5230.cloudrad.io:8354/live
+#EXTINF:-1 tvg-name="Beat FM 96.3" tvg-logo="https://www.facebook.com/favicon.ico" group-title="Uganda" tvg-country="UG",Beat FM 96.3
+http://5230.cloudrad.io:8354/
+#EXTINF:-1 tvg-name="BEAT FM 96.3 FM ,UGANDA | (Music News)" tvg-logo="http://cdn-profiles.tunein.com/s255517/images/logoq.jpg?t=162308" group-title="Uganda" tvg-country="UG",BEAT FM 96.3 FM ,UGANDA | (Music News)
+http://5230.cloudrad.io:8354/;
+#EXTINF:-1 tvg-name="BIBLE 24/7" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240205_182906758.jpg?alt=media&token=16f8e335-131d-439b-9827-caf40a592f3b" group-title="Uganda" tvg-country="UG",BIBLE 24/7
+http://c28.radioboss.fm:8335/stream
+#EXTINF:-1 tvg-name="Bible Indepth Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Bible Indepth Radio
+https://stream.radiojar.com/n6c576nrga0uv
+#EXTINF:-1 tvg-name="Blackstates Media (40's Music)" tvg-logo="http://cdn-profiles.tunein.com/s366928/images/logoq.jpg?t=1" group-title="Uganda" tvg-country="UG",Blackstates Media (40's Music)
+https://usa3.fastcast4u.com/proxy/blackstatesfm/stream
+#EXTINF:-1 tvg-name="Block FM" tvg-logo="https://ui-avatars.com/api/?name=Block+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Block FM
+https://stream.zeno.fm/jmhdmkxfjkxuv
+#EXTINF:-1 tvg-name="BLOCK FM 103.2" tvg-logo="http://cdn-profiles.tunein.com/s336810/images/logoq.png?t=1" group-title="Uganda" tvg-country="UG",BLOCK FM 103.2
+https://stream.zeno.fm/gxjhbloltwluv
+#EXTINF:-1 tvg-name="BNX Media FM - Kampala (MP3)" tvg-logo="https://i.ibb.co/WvFm73NN/images.jpg" group-title="Uganda" tvg-country="UG",BNX Media FM - Kampala (MP3)
+http://stream.zeno.fm/6icyyzi1hawuv
+#EXTINF:-1 tvg-name="Boona fm" tvg-logo="https://ui-avatars.com/api/?name=Boona+fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Boona fm
+https://stream.zeno.fm/ndi9k9r4lp9uv
+#EXTINF:-1 tvg-name="BUDDU FM" tvg-logo="https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8" group-title="Uganda" tvg-country="UG",BUDDU FM
+https://dc4.serverse.com/proxy/ccmxrgub/stream
+#EXTINF:-1 tvg-name="Bugwere Fm" tvg-logo="" group-title="Uganda" tvg-country="UG",Bugwere Fm
+https://stream-174.zeno.fm/jddn0e0z9f0uv?zt
+#EXTINF:-1 tvg-name="Bugwere Online Radio" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGqzjpeSb1qq3HtWwzqmWms-jt3Jqgafefd_ZUX-ri3A&s=10" group-title="Uganda" tvg-country="UG",Bugwere Online Radio
+https://stream-177.surfernetwork.com/64ol1dwqvuzvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2NG9sMWR3cXZ1enZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJCWjJyNkhjaVJBYTQ5Y3RVdVZJVlZ3IiwiaWF0IjoxNzg5MjI4MDQ1LCJleHAiOjE3ODkyMjgxMDV9.sq56yT7Ihva_xRxXdZ2x62273v6Af-4MNb71KbFzTl4
+#EXTINF:-1 tvg-name="Bugwere online radio (Music)" tvg-logo="http://cdn-profiles.tunein.com/s340527/images/logoq.png?t=1" group-title="Uganda" tvg-country="UG",Bugwere online radio (Music)
+https://stream.zeno.fm/64ol1dwqvuzvv
+#EXTINF:-1 tvg-name="Bukedde FM" tvg-logo="https://www.bukedde.co.ug/_nuxt/logo_red.BnzDZ_g8.png" group-title="Uganda" tvg-country="UG",Bukedde FM
+https://stream.hydeinnovations.com:2020/stream/bukeddefm/stream
+#EXTINF:-1 tvg-name="Bunyaruguru FM 99.9" tvg-logo="https://bunyarugurufm.com/wp-content/uploads/2024/01/cropped-logo-icon-180x180.png" group-title="Uganda" tvg-country="UG",Bunyaruguru FM 99.9
+https://stream.zeno.fm/3dpscn1fk48uv
+#EXTINF:-1 tvg-name="BUSOGA ROYAL RADIO" tvg-logo="" group-title="Uganda" tvg-country="UG",BUSOGA ROYAL RADIO
+https://cast5.my-control-panel.com/proxy/busogaroyalradio/stream
+#EXTINF:-1 tvg-name="Buyinza FM (MP3)" tvg-logo="https://images.zeno.fm/ZCOUrj_lTg8BY5gs3x_fsiA7aasxYg8BlCEvoHPEFTc/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzcyNThjMWRkLTEzZTEtNGQwYi04YzQzLWNlZWQ2NmUxYzlmMC9pbWFnZS8_dXBkYXRlZD0xNjY2MTAzNjYwMDAw.webp" group-title="Uganda" tvg-country="UG",Buyinza FM (MP3)
+http://stream.zeno.fm/wcancipcbrevv
+#EXTINF:-1 tvg-name="Campus Radio UG" tvg-logo="https://ui-avatars.com/api/?name=Campus+Radio+UG&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Campus Radio UG
+https://stream.zeno.fm/qiaxrpbyzq2uv
+#EXTINF:-1 tvg-name="Canton News Radio China" tvg-logo="" group-title="Uganda" tvg-country="UG",Canton News Radio China
+http://ls.qingting.fm/live/4848.m3u8
+#EXTINF:-1 tvg-name="CAPITAL FM UG" tvg-logo="https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8" group-title="Uganda" tvg-country="UG",CAPITAL FM UG
+http://capitalfm.cloudrad.io/stream
+#EXTINF:-1 tvg-name="Capital FM UK" tvg-logo="http://media-ice.musicradio.com/favicon.ico" group-title="Uganda" tvg-country="UG",Capital FM UK
+http://media-ice.musicradio.com/CapitalLiverpoolMP3
+#EXTINF:-1 tvg-name="CAPITAL FM,91.3 FM ,UGANDA | (Music News)" tvg-logo="http://cdn-profiles.tunein.com/s255518/images/logoq.jpg?t=162308" group-title="Uganda" tvg-country="UG",CAPITAL FM,91.3 FM ,UGANDA | (Music News)
+https://capitalfm.cloudrad.io/
+#EXTINF:-1 tvg-name="CBN Christian" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240205_211217900.jpg?alt=media&token=924374ee-399b-4f6a-b8b3-a71b19eddd6f" group-title="Uganda" tvg-country="UG",CBN Christian
+http://cbnradio.streamguys1.com/news-128K?app=cbnplayer
+#EXTINF:-1 tvg-name="CBS News" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240201_174909722.jpg?alt=media&token=0c84c890-148c-4c2d-a406-1ef3df9e810a" group-title="Uganda" tvg-country="UG",CBS News
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+#EXTINF:-1 tvg-name="CBS Radio Buganda 88.8 FM" tvg-logo="" group-title="Uganda" tvg-country="UG",CBS Radio Buganda 88.8 FM
+http://s5.voscast.com:9908/EYOBUJJAJJA
+#EXTINF:-1 tvg-name="Centenary Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Centenary Radio
+https://stream.zeno.fm/kzbapkwffafvv
+#EXTINF:-1 tvg-name="CGTN Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",CGTN Radio
+http://sk.cri.cn/am846.m3u8
+#EXTINF:-1 tvg-name="CHENNAI LIVE" tvg-logo="" group-title="Uganda" tvg-country="UG",CHENNAI LIVE
+http://216.55.178.11:8008/
+#EXTINF:-1 tvg-name="Chosen Radio Uganda (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",Chosen Radio Uganda (MP3)
+http://stream.zeno.fm/6uxwuag3srhvv
+#EXTINF:-1 tvg-name="Christ FM 91.6 - Kampala - 91.6 FM (AAC)" tvg-logo="" group-title="Uganda" tvg-country="UG",Christ FM 91.6 - Kampala - 91.6 FM (AAC)
+http://s39.myradiostream.com/:15664/;
+#EXTINF:-1 tvg-name="Christ Love Radio (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",Christ Love Radio (MP3)
+http://stream.zeno.fm/orioba9siustv
+#EXTINF:-1 tvg-name="Christ Radio - Lira (MP3)" tvg-logo="https://images.zeno.fm/e7wHxzwNw5tapurdmFopRIkL4ygwXvGg38HUqOX8x4g/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzdiOWQ2ZWQ3LWY1Y2YtNGE3YS04MThkLWU3YWQ3ODY5YzExMy9pbWFnZS8_dXBkYXRlZD0xNjc5OTgyNTY5MDAw.webp" group-title="Uganda" tvg-country="UG",Christ Radio - Lira (MP3)
+http://stream.zeno.fm/zupkzgrj4dauv
+#EXTINF:-1 tvg-name="Christ The King FM 98.3" tvg-logo="https://christthekingfm.org/wp-content/uploads/2026/07/cropped-IMG-20260709-WA0017-180x180.jpg" group-title="Uganda" tvg-country="UG",Christ The King FM 98.3
+https://stream.zeno.fm/bgdufdg71k8uv
+#EXTINF:-1 tvg-name="Christ's Heart Radio (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s305371/images/logoq.jpg" group-title="Uganda" tvg-country="UG",Christ's Heart Radio (Christian Contemporary)
+http://ample.radiojar.com/u31u2awpxbwtv
+#EXTINF:-1 tvg-name="Christ's Heart Radio (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s305371/images/logoq.jpg" group-title="Uganda" tvg-country="UG",Christ's Heart Radio (Christian Contemporary)
+https://ample.radiojar.com/u31u2awpxbwtv
+#EXTINF:-1 tvg-name="Christian fm" tvg-logo="" group-title="Uganda" tvg-country="UG",Christian fm
+http://stream.dar.fm/27203
+#EXTINF:-1 tvg-name="Christian life radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Christian life radio
+https://ice64.securenetsystems.net/CLR1MP3
+#EXTINF:-1 tvg-name="Christian music channel" tvg-logo="" group-title="Uganda" tvg-country="UG",Christian music channel
+http://streaming.live365.com/a08828
+#EXTINF:-1 tvg-name="Christmas choir" tvg-logo="" group-title="Uganda" tvg-country="UG",Christmas choir
+https://christmas-chor-high.rautemusik.fm/?ref=radiobrowser%20Find%20more%20stations%20in%20app%20:%20https://play.google.com/store/apps/details?id=com.atf.radiogalaxy
+#EXTINF:-1 tvg-name="Church Radio (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",Church Radio (MP3)
+http://stream.zeno.fm/k0weys53f78uv
+#EXTINF:-1 tvg-name="Cool Fm" tvg-logo="https://ui-avatars.com/api/?name=Cool+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Cool Fm
+https://stream.zeno.fm/i1eekifhvoztv
+#EXTINF:-1 tvg-name="Country Music" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_035102736.jpg?alt=media&token=1413f958-9b3e-4d6d-b611-2a190957ed0d" group-title="Uganda" tvg-country="UG",Country Music
+http://ais-sa2.cdnstream1.com/2365_128.mp3
+#EXTINF:-1 tvg-name="Country music (80's)" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_034805993.jpg?alt=media&token=15b4d339-334b-444d-b0ff-b90b5e8499ab" group-title="Uganda" tvg-country="UG",Country music (80's)
+http://listen.181fm.com/181-80scountry_128k.mp3
+#EXTINF:-1 tvg-name="Cride Radio" tvg-logo="https://ui-avatars.com/api/?name=Cride+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Cride Radio
+https://stream.zeno.fm/caagjpu9qxcuv
+#EXTINF:-1 tvg-name="crooze fm" tvg-logo="" group-title="Uganda" tvg-country="UG",crooze fm
+https://stream-159.zeno.fm/vyxwdk08apxtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2eXh3ZGswOGFweHR2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Imt4VUtoZGRnU0dLRGdSc0NkOE1CRHciLCJpYXQiOjE
+#EXTINF:-1 tvg-name="Dema Gospel Promotions (MP3)" tvg-logo="https://i.ibb.co/S5XYRs3/demagpwhite.jpg" group-title="Uganda" tvg-country="UG",Dema Gospel Promotions (MP3)
+http://stream.zeno.fm/m96foqqk7bxuv
+#EXTINF:-1 tvg-name="Dove Radio" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_195126328.jpg?alt=media&token=2fdca8aa-06c4-41a2-bd6b-b217df4731ab" group-title="Uganda" tvg-country="UG",Dove Radio
+https://ice64.securenetsystems.net/DOVEMAIN
+#EXTINF:-1 tvg-name="Dream FM Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Dream FM Radio
+https://stream.zeno.fm/637ltowui9tvv
+#EXTINF:-1 tvg-name="DW News" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240129_162731236.jpg?alt=media&token=3ae70718-017b-4ccc-88f9-5c7c84e0a675" group-title="Uganda" tvg-country="UG",DW News
+https://dw.audiostream.io/dw/1027/mp3/64/dw08
+#EXTINF:-1 tvg-name="East Africa Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",East Africa Radio
+https://eatv.radioca.st/;
+#EXTINF:-1 tvg-name="EJazz Extra" tvg-logo="https://extra.ejazzug.com/wp-content/uploads/2021/02/cropped-EJazz-Extra-Transparent-1-180x180.png" group-title="Uganda" tvg-country="UG",EJazz Extra
+https://stream.ejazzug.com/listen/ejazzxtra/radio.mp3
+#EXTINF:-1 tvg-name="EJAZZ Radio" tvg-logo="http://cdn-profiles.tunein.com/s304002/images/logoq.png" group-title="Uganda" tvg-country="UG",EJAZZ Radio
+https://eu1.reliastream.com/proxy/ejazzug?mp=/stream
+#EXTINF:-1 tvg-name="ELECTRIC FM uganda (African Music)" tvg-logo="http://cdn-profiles.tunein.com/s367021/images/logoq.jpg?t=1" group-title="Uganda" tvg-country="UG",ELECTRIC FM uganda (African Music)
+https://icecast-node1.streamrepeater.com:8009/ws-398rzfkh/electric-fm-uganda-2
+#EXTINF:-1 tvg-name="Emambya FM Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Emambya FM Radio
+https://stream.zeno.fm/onihkcgbc90uv
+#EXTINF:-1 tvg-name="EMC Radio" tvg-logo="https://edenmiracleministries.org/wp-content/uploads/2022/06/cropped-android-chrome-512x512-1-1-180x180.png" group-title="Uganda" tvg-country="UG",EMC Radio
+https://c22.radioboss.fm:18040/stream
+#EXTINF:-1 tvg-name="Enjiri Radio (MP3)" tvg-logo="https://images.zeno.fm/Ul6bCR7O_skhKp8i0XZo40RCJPV82us0PbqQYpWYYvE/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FkYTJlNDI3LTdlMmItNDIzNS05ZDNmLTllNjExOTk0NWMzNy9pbWFnZS8_dXBkYXRlZD0xNzA4MDg4NzU1MDAw.webp" group-title="Uganda" tvg-country="UG",Enjiri Radio (MP3)
+http://stream.zeno.fm/xdb8nazajqcvv
+#EXTINF:-1 tvg-name="Enjiri Radio (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s340920/images/logoq.jpg?t=1" group-title="Uganda" tvg-country="UG",Enjiri Radio (Religious Music)
+https://stream.zeno.fm/xdb8nazajqcvv
+#EXTINF:-1 tvg-name="Epikaizo FM" tvg-logo="http://cdn-profiles.tunein.com/s366118/images/logoq.png?t=1" group-title="Uganda" tvg-country="UG",Epikaizo FM
+https://c34.radioboss.fm:9040/stream
+#EXTINF:-1 tvg-name="Etoil Akaramoja Fm" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiocomnetu.org&size=128" group-title="Uganda" tvg-country="UG",Etoil Akaramoja Fm
+https://www.radiocomnetu.org/etoilakaramoja-stream
+#EXTINF:-1 tvg-name="Exodus Comfort Radio" tvg-logo="https://mynoise.net/apple-touch-icon.png" group-title="Uganda" tvg-country="UG",Exodus Comfort Radio
+http://stream.zeno.fm/k2zma0qewtjvv
+#EXTINF:-1 tvg-name="Free Sports Radio" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_040932953.jpg?alt=media&token=02bb8749-ab43-4244-9e31-f317573e5aa5" group-title="Uganda" tvg-country="UG",Free Sports Radio
+https://stream.zeno.fm/31nnibfpnxktv
+#EXTINF:-1 tvg-name="Freedom Experience Radio" tvg-logo="https://ui-avatars.com/api/?name=Freedom+Experience+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Freedom Experience Radio
+https://live.ionradios.com:1045/stream
+#EXTINF:-1 tvg-name="FUN KIDS RADIO" tvg-logo="" group-title="Uganda" tvg-country="UG",FUN KIDS RADIO
+https://listen-funkids.sharp-stream.com/funkids.mp3
+#EXTINF:-1 tvg-name="Galaxy FM 100.2 FM ZZinna!" tvg-logo="https://www.galaxyfm.co.ug/wp-content/uploads/2018/01/Galaxy-FM-Logo.png" group-title="Uganda" tvg-country="UG",Galaxy FM 100.2 FM ZZinna!
+https://stream.zeno.fm/ahtmyttw5mftv
+#EXTINF:-1 tvg-name="Glory FM Maganjo - Kampala (MP3)" tvg-logo="https://i.ibb.co/fnTZJLC/image-2.webp" group-title="Uganda" tvg-country="UG",Glory FM Maganjo - Kampala (MP3)
+http://stream.zeno.fm/bn7dbg8w0nhvv
+#EXTINF:-1 tvg-name="Glory Of The Holy Spirit Radio" tvg-logo="https://ui-avatars.com/api/?name=Glory+Of+The+Holy+Spirit+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Glory Of The Holy Spirit Radio
+https://stream.zeno.fm/m72v88992k0uv
+#EXTINF:-1 tvg-name="Good News Radio" tvg-logo="http://www.goodnewsradio.org.au/apple-touch-icon-120x120.png" group-title="Uganda" tvg-country="UG",Good News Radio
+http://node-01.zeno.fm/km203bn6qnruv
+#EXTINF:-1 tvg-name="Gospel Kingz (MP3)" tvg-logo="https://i.ibb.co/1Rwx7GC/image-1.webp" group-title="Uganda" tvg-country="UG",Gospel Kingz (MP3)
+http://stream.zeno.fm/vstzctms6rhvv
+#EXTINF:-1 tvg-name="Gospel Radio East Africa" tvg-logo="" group-title="Uganda" tvg-country="UG",Gospel Radio East Africa
+https://c32.radioboss.fm:18451/stream?1641237600584
+#EXTINF:-1 tvg-name="Gospel Radio East Africa (Christian Contemporary)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s288592q.png" group-title="Uganda" tvg-country="UG",Gospel Radio East Africa (Christian Contemporary)
+http://c32.radioboss.fm:8451/stream
+#EXTINF:-1 tvg-name="Gospel Radio East Africa (Christian Contemporary)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s288592q.png" group-title="Uganda" tvg-country="UG",Gospel Radio East Africa (Christian Contemporary)
+https://c32.radioboss.fm:8451/stream
+#EXTINF:-1 tvg-name="Great Hits Manchester" tvg-logo="https://www.celsoazevedo.com/files/2026/nation-radio-yorkshire.png" group-title="Uganda" tvg-country="UG",Great Hits Manchester
+https://listen-nation.sharp-stream.com/hull.mp3
+#EXTINF:-1 tvg-name="Heart Xmas" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_212519647.jpg?alt=media&token=837c27d8-56b1-4d0a-82b3-84a083c6c9b8" group-title="Uganda" tvg-country="UG",Heart Xmas
+https://media-ssl.musicradio.com/HeartXmas
+#EXTINF:-1 tvg-name="Heathafro FM" tvg-logo="" group-title="Uganda" tvg-country="UG",Heathafro FM
+http://stream.zeno.fm/rdf0qac95p8uv
+#EXTINF:-1 tvg-name="Heavenly Altar Church Radio - Kampala (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",Heavenly Altar Church Radio - Kampala (MP3)
+http://stream.zeno.fm/6s8719ctbphvv
+#EXTINF:-1 tvg-name="HG Radio" tvg-logo="https://ui-avatars.com/api/?name=HG+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",HG Radio
+https://stream.zeno.fm/3zwhdz1uawzvv
+#EXTINF:-1 tvg-name="Hills FM 100.4" tvg-logo="https://hillsfm.co.ug/wp-content/uploads/2018/03/logo-radio-180x180.png" group-title="Uganda" tvg-country="UG",Hills FM 100.4
+https://s40.myradiostream.com:21392/;
+#EXTINF:-1 tvg-name="Hut Radio" tvg-logo="https://ui-avatars.com/api/?name=Hut+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Hut Radio
+https://stream.zeno.fm/80bfp9gsks8uv
+#EXTINF:-1 tvg-name="Infinity Radio" tvg-logo="https://legenduganda.com/wp-content/uploads/2026/09/og-legenduganda.jpg" group-title="Uganda" tvg-country="UG",Infinity Radio
+https://radio.legenduganda.com/live
+#EXTINF:-1 tvg-name="Innerman Fm 107.5" tvg-logo="https://ui-avatars.com/api/?name=Innerman+Fm+107.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Innerman Fm 107.5
+https://dc4.serverse.com/proxy/aqzyrakq/stream
+#EXTINF:-1 tvg-name="Isaiah Fm" tvg-logo="" group-title="Uganda" tvg-country="UG",Isaiah Fm
+https://ice66.securenetsystems.net/FFBN?playSessionID=8D29A2B7-D966-0B14-AFCD7A340AFA6C15
+#EXTINF:-1 tvg-name="ISLANDS FM" tvg-logo="" group-title="Uganda" tvg-country="UG",ISLANDS FM
+http://radio.canstream.co.uk:8040/live.mp3
+#EXTINF:-1 tvg-name="IUIU FM Uganda" tvg-logo="" group-title="Uganda" tvg-country="UG",IUIU FM Uganda
+https://stream.zeno.fm/m240uhuph98uv
+#EXTINF:-1 tvg-name="Jawu FM" tvg-logo="" group-title="Uganda" tvg-country="UG",Jawu FM
+https://radio.filmrights.uk/listen/jawu_fm/radio.mp3
+#EXTINF:-1 tvg-name="Jembe Fm" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240129_151358444.jpg?alt=media&token=253d7a5f-64db-4d49-ab9c-de31c964a476" group-title="Uganda" tvg-country="UG",Jembe Fm
+https://cast3.asurahosting.com/proxy/jembemed/stream
+#EXTINF:-1 tvg-name="Jewish music channel" tvg-logo="https://jewishmusicstream.com/favicon.ico" group-title="Uganda" tvg-country="UG",Jewish music channel
+https://stream.jewishmusicstream.com:8000/
+#EXTINF:-1 tvg-name="Jogoo FM 93.8" tvg-logo="" group-title="Uganda" tvg-country="UG",Jogoo FM 93.8
+https://stream.zeno.fm/fnzh5sn3k18uv
+#EXTINF:-1 tvg-name="Joy hits channel" tvg-logo="" group-title="Uganda" tvg-country="UG",Joy hits channel
+http://joyhits.online/joyhitshq.mp3
+#EXTINF:-1 tvg-name="Jubilee Radio - Fort Portal - 105.6 FM (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",Jubilee Radio - Fort Portal - 105.6 FM (MP3)
+http://stream.zeno.fm/f3y3up2k07zuv
+#EXTINF:-1 tvg-name="Jubilee Radio 105.6" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Uganda" tvg-country="UG",Jubilee Radio 105.6
+https://stream.zeno.fm/f3y3up2k07zuv
+#EXTINF:-1 tvg-name="KABOOZI FM" tvg-logo="https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8" group-title="Uganda" tvg-country="UG",KABOOZI FM
+http://162.244.80.52:8732/stream.mp3
+#EXTINF:-1 tvg-name="Kanungu FM 91.5" tvg-logo="" group-title="Uganda" tvg-country="UG",Kanungu FM 91.5
+https://stream.zeno.fm/fu1mtjbhoxbtv
+#EXTINF:-1 tvg-name="Kazo FM" tvg-logo="https://ui-avatars.com/api/?name=Kazo+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Kazo FM
+https://stream.zeno.fm/xaebasjtt0vuv
+#EXTINF:-1 tvg-name="KBS 93.0 FM - Ekisweko" tvg-logo="https://kookikingdom.org/wp-content/uploads/2025/12/cropped-Kooki-Kingdom-Favicon-180x180.png" group-title="Uganda" tvg-country="UG",KBS 93.0 FM - Ekisweko
+http://139.162.195.139:8030/radio.mp3
+#EXTINF:-1 tvg-name="KBS FM 95.4" tvg-logo="" group-title="Uganda" tvg-country="UG",KBS FM 95.4
+https://stream.zeno.fm/ioqimpql0ketv
+#EXTINF:-1 tvg-name="Kcfch Radio (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s279676/images/logoq.jpg?t=1" group-title="Uganda" tvg-country="UG",Kcfch Radio (Christian Contemporary)
+http://c24.radioboss.fm/stream/185
+#EXTINF:-1 tvg-name="KDR 100.3FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiocomnetu.org&size=128" group-title="Uganda" tvg-country="UG",KDR 100.3FM
+https://radiocomnetu.org/kdrfm-stream
+#EXTINF:-1 tvg-name="KFM - Kampala - 93.3 FM (MP3)" tvg-logo="https://i.ibb.co/PZXM2c1C/517718440-10162980039425138-9078622882750722647-n.jpg" group-title="Uganda" tvg-country="UG",KFM - Kampala - 93.3 FM (MP3)
+http://radio.kfm.co.ug:8000/stream
+#EXTINF:-1 tvg-name="KICO Rhythm Radio" tvg-logo="https://ui-avatars.com/api/?name=KICO+Rhythm+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",KICO Rhythm Radio
+https://r1.comcities.com/proxy/vwbsmpkb/stream
+#EXTINF:-1 tvg-name="KIIS 100.9 - Kampala - 100.9 FM (MP3)" tvg-logo="https://i.ibb.co/xq6pTwv/302142045-131711916253380-781783264782417610-n.jpg" group-title="Uganda" tvg-country="UG",KIIS 100.9 - Kampala - 100.9 FM (MP3)
+http://14867.cloudrad.io:9224/live
+#EXTINF:-1 tvg-name="Kiruhura FM 98.6" tvg-logo="" group-title="Uganda" tvg-country="UG",Kiruhura FM 98.6
+https://c18.radioboss.fm:8597/stream
+#EXTINF:-1 tvg-name="Kitintale Christian Fellowship" tvg-logo="" group-title="Uganda" tvg-country="UG",Kitintale Christian Fellowship
+https://c24.radioboss.fm:18185/stream
+#EXTINF:-1 tvg-name="KKCR 91.7FM" tvg-logo="https://ui-avatars.com/api/?name=KKCR+91.7FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",KKCR 91.7FM
+https://kkcradio.urdt.net:8000/radio.mp3
+#EXTINF:-1 tvg-name="Krak On Radio" tvg-logo="https://ui-avatars.com/api/?name=Krak+On+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Krak On Radio
+https://stream.zeno.fm/ejtgiokrnnkvv
+#EXTINF:-1 tvg-name="Kyoga Veritas Radio - Soroti - 91.5 FM (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",Kyoga Veritas Radio - Soroti - 91.5 FM (MP3)
+http://stream.zeno.fm/hyyzuphrsg0uv
+#EXTINF:-1 tvg-name="Lastrol FM" tvg-logo="https://ui-avatars.com/api/?name=Lastrol+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Lastrol FM
+https://stream.zeno.fm/4scq4ykxzv8uv
+#EXTINF:-1 tvg-name="LBC RADIO" tvg-logo="" group-title="Uganda" tvg-country="UG",LBC RADIO
+http://media-ice.musicradio.com/LBCUK
+#EXTINF:-1 tvg-name="LBS Radio 90.3 FM" tvg-logo="" group-title="Uganda" tvg-country="UG",LBS Radio 90.3 FM
+https://stream.zeno.fm/uff7j1wzzaxvv
+#EXTINF:-1 tvg-name="LCC Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",LCC Radio
+https://lcc-radio-a85e0d.stream.aloncast.com/lcc-radio-a85e0d.mp3
+#EXTINF:-1 tvg-name="Mawokota Radio 99.9" tvg-logo="https://ui-avatars.com/api/?name=Mawokota+Radio+99.9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Mawokota Radio 99.9
+https://stream.zeno.fm/le9vbqo47hotv
+#EXTINF:-1 tvg-name="MJF radio" tvg-logo="https://ui-avatars.com/api/?name=MJF+radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",MJF radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAM07AAC134_SC
+#EXTINF:-1 tvg-name="Mktaba Cafe" tvg-logo="" group-title="Uganda" tvg-country="UG",Mktaba Cafe
+https://a1.asurahosting.com/listen/mktaba/radio.mp3
+#EXTINF:-1 tvg-name="MPD Radio" tvg-logo="https://ui-avatars.com/api/?name=MPD+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",MPD Radio
+https://play.radioking.io/preach-and-deliver-radio
+#EXTINF:-1 tvg-name="Mpondwe FM" tvg-logo="" group-title="Uganda" tvg-country="UG",Mpondwe FM
+https://cast.julyhost.net/listen/mpondwe_fm/mpondwe.mp3
+#EXTINF:-1 tvg-name="Mugisha Bob Brian" tvg-logo="https://ui-avatars.com/api/?name=Mugisha+Bob+Brian&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Mugisha Bob Brian
+https://stream.zeno.fm/5k5c5xwrtqruv
+#EXTINF:-1 tvg-name="Music for kids" tvg-logo="" group-title="Uganda" tvg-country="UG",Music for kids
+http://air.radioart.com/fMusic_for_kids.mp3
+#EXTINF:-1 tvg-name="My Radio" tvg-logo="http://cdn-profiles.tunein.com/s353733/images/logoq.png?t=1" group-title="Uganda" tvg-country="UG",My Radio
+https://myradioug.duckdns.org:8000/radio.mp3
+#EXTINF:-1 tvg-name="MyRadio" tvg-logo="https://econews.digital/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-14-at-15.21.28_a76b6284.jpg" group-title="Uganda" tvg-country="UG",MyRadio
+http://myradioug.duckdns.org:8000/radio.mp3
+#EXTINF:-1 tvg-name="Nakawa Online Radio - Kampala (MP3)" tvg-logo="https://i.ibb.co/4Knx6nq/image-1.webp" group-title="Uganda" tvg-country="UG",Nakawa Online Radio - Kampala (MP3)
+http://stream.zeno.fm/6hs5suuvqfhvv
+#EXTINF:-1 tvg-name="Namirembe FM 93.9" tvg-logo="" group-title="Uganda" tvg-country="UG",Namirembe FM 93.9
+https://s11.myradiostream.com/24382/listen.mp3
+#EXTINF:-1 tvg-name="NBS 89.4 FM" tvg-logo="https://ui-avatars.com/api/?name=NBS+89.4+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",NBS 89.4 FM
+https://khodeyo.radioca.st/stream
+#EXTINF:-1 tvg-name="NRG Radio Uganda" tvg-logo="" group-title="Uganda" tvg-country="UG",NRG Radio Uganda
+https://dc4.serverse.com/proxy/nrgugstream/stream
+#EXTINF:-1 tvg-name="Nufflove Radio" tvg-logo="https://www.nuff-love.com/static/assets/images/icons/apple-touch-icon.png" group-title="Uganda" tvg-country="UG",Nufflove Radio
+https://stream.zeno.fm/sgsmsbmlrfytv
+#EXTINF:-1 tvg-name="Nup Radio 91.4 | (Politics)" tvg-logo="http://cdn-profiles.tunein.com/s338749/images/logoq.jpg?t=1" group-title="Uganda" tvg-country="UG",Nup Radio 91.4 | (Politics)
+https://stream-172.zeno.fm/gxjhbloltwluv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJneGpoYmxvbHR3bHV2IiwiaG9zdCI6InN0cmVhbS0xNzIuemVuby5mbSIsInJ0dGwiOjQsImp0aSI6IlZkU19tM2RuUXFxY3VyMmRtcDJmMGciLCJpYXQiOjE3MzgyNDIxNzAsImV4cCI6MTczODI0MjIzMH0.7JMtv0mJGVQ3FcvPxh
+#EXTINF:-1 tvg-name="NXT Radio" tvg-logo="https://ui-avatars.com/api/?name=NXT+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",NXT Radio
+https://stream.zeno.fm/lbca7zintcnuv
+#EXTINF:-1 tvg-name="old Christmas hit channel" tvg-logo="" group-title="Uganda" tvg-country="UG",old Christmas hit channel
+http://streams.80s80s.de/christmas/mp3-192/streams.80s80s.de/%20Find%20more%20stations%20in%20app%20:%20https://play.google.com/store/apps/details?id=com.atf.radiogalaxy
+#EXTINF:-1 tvg-name="Oldtymerz Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.co&size=128" group-title="Uganda" tvg-country="UG",Oldtymerz Radio
+https://stream.radio.co/scf650032a/listen
+#EXTINF:-1 tvg-name="Paradigm FM 100.0" tvg-logo="" group-title="Uganda" tvg-country="UG",Paradigm FM 100.0
+https://stream.zeno.fm/6bw1h754rrhvv
+#EXTINF:-1 tvg-name="Pine Radio - Uganda" tvg-logo="https://ui-avatars.com/api/?name=Pine+Radio+-+Uganda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Pine Radio - Uganda
+https://stream.zeno.fm/bbecse7al2ruv
+#EXTINF:-1 tvg-name="Point FM" tvg-logo="" group-title="Uganda" tvg-country="UG",Point FM
+https://stream.zeno.fm/hg0axyr5bzzuv
+#EXTINF:-1 tvg-name="Power FM 104.1" tvg-logo="http://cdn-profiles.tunein.com/s339972/images/logoq.jpg?t=1" group-title="Uganda" tvg-country="UG",Power FM 104.1
+https://orbit.citrus3.com:8026/stream
+#EXTINF:-1 tvg-name="Prayer Alter Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Prayer Alter Radio
+https://node-33.zeno.fm/1gfmyttkephvv
+#EXTINF:-1 tvg-name="Prayer Tower Radio - Kampala (MP3)" tvg-logo="https://i.ibb.co/rvjLt1n/image-2.jpg" group-title="Uganda" tvg-country="UG",Prayer Tower Radio - Kampala (MP3)
+http://stream.zeno.fm/ymapb78yznhvv
+#EXTINF:-1 tvg-name="Progressive Radio Network" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240205_210129856.jpg?alt=media&token=d3eb6e99-47bc-450e-91fa-b99e0370e06a" group-title="Uganda" tvg-country="UG",Progressive Radio Network
+http://216.55.165.146:8000/;
+#EXTINF:-1 tvg-name="Promise Radio UG (MP3)" tvg-logo="https://i.ibb.co/YFBWs4tp/images-1.jpg" group-title="Uganda" tvg-country="UG",Promise Radio UG (MP3)
+http://stream.zeno.fm/hkzgeqlcjoxuv
+#EXTINF:-1 tvg-name="Radio Ankole 99.3 FM" tvg-logo="https://static.wixstatic.com/media/a5aa64_e10e4e24eb244457bb8fbf3954fbb926~mv2.png/v1/fill/w_265,h_289,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/LOGO_PNG.png" group-title="Uganda" tvg-country="UG",Radio Ankole 99.3 FM
+https://stream.zeno.fm/xvslsscul2wvv
+#EXTINF:-1 tvg-name="Radio Benediction Dominican" tvg-logo="" group-title="Uganda" tvg-country="UG",Radio Benediction Dominican
+https://samuel.i-radio.co:9000/radiobendicion
+#EXTINF:-1 tvg-name="Radio Divine 90.6 FM" tvg-logo="" group-title="Uganda" tvg-country="UG",Radio Divine 90.6 FM
+https://audio-edge-ey5nr.ams.s.radiomast.io/e834750f-ace2-41c1-9922-34d182933a6d
+#EXTINF:-1 tvg-name="RADIO EAST NIGERIA" tvg-logo="" group-title="Uganda" tvg-country="UG",RADIO EAST NIGERIA
+http://stream.zeno.fm/7f4w4us5wp8uv
+#EXTINF:-1 tvg-name="Radio Kontakt" tvg-logo="https://ui-avatars.com/api/?name=Radio+Kontakt&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Radio Kontakt
+https://stream.zeno.fm/iu4niw828tqtv
+#EXTINF:-1 tvg-name="Radio Maria" tvg-logo="https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Radio Maria
+https://dreamsiteradiocp2.com/proxy/rmuganda2?mp=%2Fstream%3Fver%3D896679
+#EXTINF:-1 tvg-name="Radio One" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240201_175336188.jpg?alt=media&token=3d347a3d-d4e8-4468-9304-1922c57af678" group-title="Uganda" tvg-country="UG",Radio One
+http://162.244.80.52:8740/stream
+#EXTINF:-1 tvg-name="Radio Pacis 90.9" tvg-logo="" group-title="Uganda" tvg-country="UG",Radio Pacis 90.9
+https://radiopacisuganda.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Paidha FM 87.8" tvg-logo="" group-title="Uganda" tvg-country="UG",Radio Paidha FM 87.8
+https://stream.zeno.fm/cxhyxmawdzsvv
+#EXTINF:-1 tvg-name="Radio Sapientia 94.4" tvg-logo="http://cdn-profiles.tunein.com/s114921/images/logoq.jpg?t=157617" group-title="Uganda" tvg-country="UG",Radio Sapientia 94.4
+https://www.radiosapientia.com/live
+#EXTINF:-1 tvg-name="Radio Simba" tvg-logo="https://www.radiosimba.ug/wp-content/uploads/2022/03/cropped-favicon-32x32-1-192x192.png" group-title="Uganda" tvg-country="UG",Radio Simba
+https://radiosimba-atunwadigital.streamguys1.com/radiosimba
+#EXTINF:-1 tvg-name="Radio Simba 97.3 (African Music)" tvg-logo="http://cdn-profiles.tunein.com/s18569/images/logoq.jpg?t=156621" group-title="Uganda" tvg-country="UG",Radio Simba 97.3 (African Music)
+https://www.radiosimba.ug:8000/stream
+#EXTINF:-1 tvg-name="Radio Sinza" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sinza&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Radio Sinza
+https://stream.zeno.fm/zajwav6sescuv
+#EXTINF:-1 tvg-name="Radio Sinza (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",Radio Sinza (MP3)
+http://stream.zeno.fm/raoopfak6k2vv
+#EXTINF:-1 tvg-name="RADIO SSESE 101.9 FM" tvg-logo="http://cdn-profiles.tunein.com/s363563/images/logoq.jpg?t=1" group-title="Uganda" tvg-country="UG",RADIO SSESE 101.9 FM
+https://stream.zeno.fm/bphnslpg8p1uv
+#EXTINF:-1 tvg-name="Radio Voice Of Life Fm 100.9 Arua" tvg-logo="https://ui-avatars.com/api/?name=Radio+Voice+Of+Life+Fm+100.9+Arua&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Radio Voice Of Life Fm 100.9 Arua
+https://stream.zeno.fm/ugm9puqlsdeuv
+#EXTINF:-1 tvg-name="Radio West 100.2" tvg-logo="" group-title="Uganda" tvg-country="UG",Radio West 100.2
+https://stream.hydeinnovations.com:2020/stream/radiowest/stream
+#EXTINF:-1 tvg-name="Radio YOO" tvg-logo="https://ui-avatars.com/api/?name=Radio+YOO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Radio YOO
+https://stream.zeno.fm/xesdk5gwaphvv
+#EXTINF:-1 tvg-name="Radio Yoo (MP3)" tvg-logo="https://images.zeno.fm/bm9Qljp5KBGgX-jj3APC401Q1f3LUvLWUJpACYAXseY/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNJby1MT3hBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNJNDh6eGlnb01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2ODk3NjkxNzYwMDA.webp" group-title="Uganda" tvg-country="UG",Radio Yoo (MP3)
+http://stream.zeno.fm/v73tc5gwaphvv
+#EXTINF:-1 tvg-name="Radiocity" tvg-logo="https://ui-avatars.com/api/?name=Radiocity&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Radiocity
+https://cast1.my-control-panel.com/proxy/richar16/stream
+#EXTINF:-1 tvg-name="Rafa radio music" tvg-logo="" group-title="Uganda" tvg-country="UG",Rafa radio music
+https://gains.reviveradio.net/proxy/rafaradio?mp=/stream
+#EXTINF:-1 tvg-name="Remedial Radio Uganda" tvg-logo="" group-title="Uganda" tvg-country="UG",Remedial Radio Uganda
+https://stream.remedialcorner.com/listen/radio_remedial_uganda/radio.mp3
+#EXTINF:-1 tvg-name="RFI Kiswahili" tvg-logo="" group-title="Uganda" tvg-country="UG",RFI Kiswahili
+https://rfienswahili64k.ice.infomaniak.ch/rfienswahili-64.mp3
+#EXTINF:-1 tvg-name="RFI Kiswahili" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240130_210746225.jpg?alt=media&token=6f04f020-4c9f-442a-b605-3dac29a4190f" group-title="Uganda" tvg-country="UG",RFI Kiswahili
+https://rfiswahili96k.ice.infomaniak.ch/rfiswahili-96k.mp3
+#EXTINF:-1 tvg-name="Rock FM Uganda - Kampala (MP3)" tvg-logo="https://i.ibb.co/h1d0xd1/107725-v8.jpg" group-title="Uganda" tvg-country="UG",Rock FM Uganda - Kampala (MP3)
+http://titan.shoutca.st:8341/;
+#EXTINF:-1 tvg-name="Rubanda Tukore Fm" tvg-logo="https://ui-avatars.com/api/?name=Rubanda+Tukore+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Rubanda Tukore Fm
+https://stream.zeno.fm/449xd1stlsqtv
+#EXTINF:-1 tvg-name="Rukundo FM 95.8" tvg-logo="" group-title="Uganda" tvg-country="UG",Rukundo FM 95.8
+https://stream.zeno.fm/19wm8qq9ps8uv
+#EXTINF:-1 tvg-name="Rwenzori FM 89.7" tvg-logo="" group-title="Uganda" tvg-country="UG",Rwenzori FM 89.7
+https://stream.zeno.fm/jvdkav9peaztv
+#EXTINF:-1 tvg-name="RX Radio" tvg-logo="https://static.wixstatic.com/media/d258bf_9ee2ce20728d4cf48214cf55c12914de~mv2.png/v1/crop/x_0,y_168,w_600,h_278/fill/w_140,h_67,al_c,q_85,usm_0.66_1.00_0.01/reckless%20logo%20black%20clear.webp" group-title="Uganda" tvg-country="UG",RX Radio
+https://c14.radioboss.fm:18223/stream?1615807421100=
+#EXTINF:-1 tvg-name="Sanctuary FM - Kampala (MP3)" tvg-logo="https://i.ibb.co/Fs942G3/113203.jpg" group-title="Uganda" tvg-country="UG",Sanctuary FM - Kampala (MP3)
+http://stream.zeno.fm/vyx334hsbphvv
+#EXTINF:-1 tvg-name="Scripture for America" tvg-logo="" group-title="Uganda" tvg-country="UG",Scripture for America
+http://67.225.254.37:5530/
+#EXTINF:-1 tvg-name="SDA Missions radio" tvg-logo="" group-title="Uganda" tvg-country="UG",SDA Missions radio
+https://stream-57.zeno.fm/mkkr2bcgkf9uv
+#EXTINF:-1 tvg-name="SDN Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradios.solumedia.com&size=128" group-title="Uganda" tvg-country="UG",SDN Radio
+https://radios.solumedia.com/6432/stream
+#EXTINF:-1 tvg-name="Sevenz Radio (Religion & Spirituality)" tvg-logo="http://cdn-profiles.tunein.com/s347465/images/logoq.png?t=1" group-title="Uganda" tvg-country="UG",Sevenz Radio (Religion & Spirituality)
+https://servidor21.brlogic.com:7066/live
+#EXTINF:-1 tvg-name="Shalom Radio Jinja (MP3)" tvg-logo="https://images.zeno.fm/GUt5TDjhdYkQGV2xE7zHtzM9WqxXdzmWkj6fO5Aoob8/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzYxNjc2NTg1LTMzMWYtNDVhNy05YmMxLTEwYWFmOWQ2ZDAyMi9pbWFnZS8_dXBkYXRlZD0xNjkxMTUxMDU3MDAw.webp" group-title="Uganda" tvg-country="UG",Shalom Radio Jinja (MP3)
+http://stream.zeno.fm/rvnov6bmdhsvv
+#EXTINF:-1 tvg-name="SKYNET FM" tvg-logo="" group-title="Uganda" tvg-country="UG",SKYNET FM
+https://stream-44.zeno.fm/1uhqawtfk5zuv
+#EXTINF:-1 tvg-name="Smooth" tvg-logo="http://media-the.musicradio.com/favicon.ico" group-title="Uganda" tvg-country="UG",Smooth
+http://media-the.musicradio.com/SmoothLondonMP3
+#EXTINF:-1 tvg-name="Smooth country" tvg-logo="https://media-ssl.musicradio.com/favicon.ico" group-title="Uganda" tvg-country="UG",Smooth country
+https://media-ssl.musicradio.com/SmoothCountry
+#EXTINF:-1 tvg-name="Smooth Radio" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_220647011.jpg?alt=media&token=1e224c71-df0a-40ea-9d54-0a76e133bd47" group-title="Uganda" tvg-country="UG",Smooth Radio
+http://media-the.musicradio.com/SmoothEastMids
+#EXTINF:-1 tvg-name="Son Life TV (SNB)" tvg-logo="" group-title="Uganda" tvg-country="UG",Son Life TV (SNB)
+https://live.radio.sonlife.olympusatmedia.com/index.m3u8
+#EXTINF:-1 tvg-name="Sonlife Broadcasting Network" tvg-logo="" group-title="Uganda" tvg-country="UG",Sonlife Broadcasting Network
+https://storage.sardius.media/archives/Ea867F3e1F56B06/events/site_5F46D0A41C/playlist-eng.m3u8
+#EXTINF:-1 tvg-name="Sound City" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_042200676.jpg?alt=media&token=4c28f790-ffe6-4120-9e78-610412ef61be" group-title="Uganda" tvg-country="UG",Sound City
+http://pureplay.cdnstream1.com/6038_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRu
+#EXTINF:-1 tvg-name="Sport Fm" tvg-logo="" group-title="Uganda" tvg-country="UG",Sport Fm
+http://n0b.radiojar.com/yb7bcbkfewzuv?rj-ttl=5&rj-tok=AAABhE8OfscAWLZ-gC5hhZqxPA
+#EXTINF:-1 tvg-name="Step FM Mbale" tvg-logo="" group-title="Uganda" tvg-country="UG",Step FM Mbale
+http://139.162.195.139:8020/radio.mp3
+#EXTINF:-1 tvg-name="StreamUG Radio" tvg-logo="https://play-lh.googleusercontent.com/QCubFoSjKzUtPRKNacVo11rDcgqdsIeG2dNMLdGy5i9ywl4Cr41DuhD50ioMqtxzLPsyjhD4ox7cIybhnBSgWBk=w240-h480-rw" group-title="Uganda" tvg-country="UG",StreamUG Radio
+https://c22.radioboss.fm:8814/stream
+#EXTINF:-1 tvg-name="Street Deejays Radio - Mbarara (MP3)" tvg-logo="https://images.zeno.fm/psoaqXYCmiMezzEGvnQMZ79oLFbyP29TsIyimZh13E8/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURnck92Y2tRa01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURReUplSnh3b01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE2NzcxNjUwMDA.webp" group-title="Uganda" tvg-country="UG",Street Deejays Radio - Mbarara (MP3)
+http://stream.zeno.fm/nbwdnxz7na0uv
+#EXTINF:-1 tvg-name="Sure Fm 99.9" tvg-logo="https://ui-avatars.com/api/?name=Sure+Fm+99.9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Sure Fm 99.9
+https://surefm.radioca.st/stream
+#EXTINF:-1 tvg-name="surefm 99.9 | (Music)" tvg-logo="http://cdn-profiles.tunein.com/s344336/images/logoq.png?t=1" group-title="Uganda" tvg-country="UG",surefm 99.9 | (Music)
+https://surefm.radioca.st/stream?ver=149937
+#EXTINF:-1 tvg-name="TALK RADIO" tvg-logo="https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8" group-title="Uganda" tvg-country="UG",TALK RADIO
+https://playerservices.streamtheworld.com/api/livestream-redirect/TALK_RADIO_EUROPE.mp3
+#EXTINF:-1 tvg-name="talkRADIO" tvg-logo="" group-title="Uganda" tvg-country="UG",talkRADIO
+https://radio.talkradio.co.uk/stream
+#EXTINF:-1 tvg-name="Talksport" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241102_165602672.jpg?alt=media&token=e2a175e1-3810-4929-84e8-77833dbb5cfd" group-title="Uganda" tvg-country="UG",Talksport
+https://radio.talksport.com/stream?aw_0_1st.platform=website&aw_0_1st.playerid=wireless-website&aw_0_req.gdpr=true&aw_0_awz.listenerid=#ADVERTISINGID&_=383957
+#EXTINF:-1 tvg-name="Talksport Spanish" tvg-logo="" group-title="Uganda" tvg-country="UG",Talksport Spanish
+http://live.talksport.com/channel1m-es
+#EXTINF:-1 tvg-name="Teshuvah radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Teshuvah radio
+https://stream.zeno.fm/3qpkku63z5quv
+#EXTINF:-1 tvg-name="Theo Radio 101.8 FM" tvg-logo="" group-title="Uganda" tvg-country="UG",Theo Radio 101.8 FM
+https://stream.zeno.fm/eflfbhu2xjquv
+#EXTINF:-1 tvg-name="THROWBACK RADIO" tvg-logo="" group-title="Uganda" tvg-country="UG",THROWBACK RADIO
+https://ilikeitoldskool.radioca.st/stream
+#EXTINF:-1 tvg-name="Tintik's media" tvg-logo="https://ui-avatars.com/api/?name=Tintik%27s+media&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Tintik's media
+https://dc4.serverse.com/proxy/tintik/stream
+#EXTINF:-1 tvg-name="Top Cristiano Dominican" tvg-logo="" group-title="Uganda" tvg-country="UG",Top Cristiano Dominican
+https://radio.dominiserver.com/proxy/topcristianoradio?mp=/stream
+#EXTINF:-1 tvg-name="TOYAL SOUL RADIO" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240903_073148457.jpg?alt=media&token=55f996a9-841a-494f-804a-63dbab90b018" group-title="Uganda" tvg-country="UG",TOYAL SOUL RADIO
+https://onair7.xdevel.com/proxy/xautocloud_atvn_1069?mp=/;1/
+#EXTINF:-1 tvg-name="Trace Gospel" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_043324215.jpg?alt=media&token=f234a106-84cf-4a3a-aa79-afcc92fa4813" group-title="Uganda" tvg-country="UG",Trace Gospel
+https://c25.radioboss.fm:8130/4rm8tzo7qirtv
+#EXTINF:-1 tvg-name="Trace Urban" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240317_041715699.jpg?alt=media&token=c31d04ca-d48f-4e05-b516-24db2673fe46" group-title="Uganda" tvg-country="UG",Trace Urban
+http://hydra.cdnstream.com/1531_backup
+#EXTINF:-1 tvg-name="Tradio/tfm Tororo" tvg-logo="https://ui-avatars.com/api/?name=Tradio%2Ftfm+Tororo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Tradio/tfm Tororo
+https://streaming.radio.co/se495a11f2/listen
+#EXTINF:-1 tvg-name="Truth & Freedom Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Uganda" tvg-country="UG",Truth & Freedom Radio
+https://listen.radioking.com/radio/267544/stream/312847
+#EXTINF:-1 tvg-name="Turn Radio" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0Z0r_fTaC4st26J4Hvd9Z3RoI74nn5lQdEIfgsLNex2fovbiP1JQ8a0WLoq3PUz8UHLrsPMfvN7kg6o6CeEJAnUUBdYY2pL4-WZVc_cihQ2XvDy3Fza_VX3v8QRXvpKzoKB205xarDncSFp2TU2aSVSWbumg8sGyYjdoS1ZMKbu1_c-r7hiOKVniRhA/s1240/Turn-Radio.jpg" group-title="Uganda" tvg-country="UG",Turn Radio
+http://stream.zeno.fm/cuejngegi8btv
+#EXTINF:-1 tvg-name="Uganda DJs" tvg-logo="" group-title="Uganda" tvg-country="UG",Uganda DJs
+https://stream.zeno.fm/muzrp86994zuv
+#EXTINF:-1 tvg-name="UgOnlineMedia - Kampala (MP3)" tvg-logo="https://i.ibb.co/M2HDS4N/image.jpg" group-title="Uganda" tvg-country="UG",UgOnlineMedia - Kampala (MP3)
+http://stream.zeno.fm/8t4dtkxfgkuuv
+#EXTINF:-1 tvg-name="UMCA Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",UMCA Radio
+https://a11.asurahosting.com:6850/radio.mp3
+#EXTINF:-1 tvg-name="Unity FM Lira Uganda" tvg-logo="https://ui-avatars.com/api/?name=Unity+FM+Lira+Uganda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Unity FM Lira Uganda
+https://stream.zeno.fm/1g8bb8ueuuhvv
+#EXTINF:-1 tvg-name="US Local News" tvg-logo="" group-title="Uganda" tvg-country="UG",US Local News
+http://usa8.fastcast4u.com:5168/1/
+#EXTINF:-1 tvg-name="VISION RADIO" tvg-logo="https://ui-avatars.com/api/?name=VISION+RADIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",VISION RADIO
+https://stream.zeno.fm/rmtdek37zxhvv
+#EXTINF:-1 tvg-name="Voice of Africa Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Voice of Africa Radio
+https://s13.myradiostream.com:40212/;
+#EXTINF:-1 tvg-name="Voice Of Heaven - Kampala (MP3)" tvg-logo="https://i.ibb.co/Kz9VR9n/119909.jpg" group-title="Uganda" tvg-country="UG",Voice Of Heaven - Kampala (MP3)
+http://stream.zeno.fm/s961sfesdmntv
+#EXTINF:-1 tvg-name="Voice of Kigezi FM 89.5" tvg-logo="" group-title="Uganda" tvg-country="UG",Voice of Kigezi FM 89.5
+https://s32.myradiostream.com/17762/listen.mp3
+#EXTINF:-1 tvg-name="Voice of Kyankwanzi - Kiboga - 89.7 FM (MP3)" tvg-logo="" group-title="Uganda" tvg-country="UG",Voice of Kyankwanzi - Kiboga - 89.7 FM (MP3)
+http://stream.zeno.fm/eyzf4ddwqcmvv
+#EXTINF:-1 tvg-name="Voice of Muhabura FM 88.9" tvg-logo="" group-title="Uganda" tvg-country="UG",Voice of Muhabura FM 88.9
+https://s28.myradiostream.com/27018/listen.mp3
+#EXTINF:-1 tvg-name="Voice of Sheema 90.9 FM" tvg-logo="https://ui-avatars.com/api/?name=Voice+of+Sheema+90.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Voice of Sheema 90.9 FM
+https://stream.zeno.fm/wt8dvrwwrf9uv
+#EXTINF:-1 tvg-name="Voice of Teso 88 (African Rhythms)" tvg-logo="http://cdn-profiles.tunein.com/s354916/images/logoq.jpg?t=1" group-title="Uganda" tvg-country="UG",Voice of Teso 88 (African Rhythms)
+https://s46.webcastserver.com:12368/listen.mp3?nocache=1775202880
+#EXTINF:-1 tvg-name="Voice of Teso FM 88.4" tvg-logo="" group-title="Uganda" tvg-country="UG",Voice of Teso FM 88.4
+https://s46.webcastserver.com/12368/listen.mp3
+#EXTINF:-1 tvg-name="VU Radio" tvg-logo="https://vu.ac.ug/_nuxt/vu-radio-logo.DxA6imYj.png" group-title="Uganda" tvg-country="UG",VU Radio
+https://s5.radio.co/sdf8bf7e2a/listen
+#EXTINF:-1 tvg-name="Way To God Radio (MP3)" tvg-logo="https://images.zeno.fm/WZoX_AarzsL-ubF-VgFKQu5HZqjWjRlRujPZmVvt53o/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNRNEthUjdBc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNRa1AyamhRc01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NTAxODg3MjQwMDA.webp" group-title="Uganda" tvg-country="UG",Way To God Radio (MP3)
+http://stream.zeno.fm/g876nxxz8vzuv
+#EXTINF:-1 tvg-name="Witness Radio" tvg-logo="" group-title="Uganda" tvg-country="UG",Witness Radio
+https://c25.radioboss.fm:8473/stream
+#EXTINF:-1 tvg-name="XFM 94.8" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhydeinnovations.com&size=128" group-title="Uganda" tvg-country="UG",XFM 94.8
+https://stream.hydeinnovations.com:2020/stream/xfm/stream
+#EXTINF:-1 tvg-name="xkonjo radio" tvg-logo="https://ui-avatars.com/api/?name=xkonjo+radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",xkonjo radio
+https://stream.zeno.fm/mkjmr7lzfe6tv
+#EXTINF:-1 tvg-name="Xtra radio Uganda" tvg-logo="https://ui-avatars.com/api/?name=Xtra+radio+Uganda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Uganda" tvg-country="UG",Xtra radio Uganda
+https://stream.zeno.fm/xnkrclewfviuv

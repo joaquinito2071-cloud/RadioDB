@@ -1,0 +1,24 @@
+[playlist]
+File1=http://n0a.radiojar.com/u0yz7p0mb.mp3
+Title1=HITI FM
+Length1=-1
+File2=https://n01.radiojar.com/u0yz7p0mb.mp3
+Title2=Hiti FM
+Length2=-1
+File3=https://polynesie.ice.infomaniak.ch/polynesie-128.mp3
+Title3=Polynesie Première
+Length3=-1
+File4=http://polynesie.ice.infomaniak.ch/polynesie-128.mp3
+Title4=Polynésie la 1ère
+Length4=-1
+File5=https://live.radio1.pf:8443/radio1
+Title5=Radio 1 PF
+Length5=-1
+File6=http://live.radio1.pf:8001/radio1
+Title6=Radio 1 Tahiti
+Length6=-1
+File7=https://live.tiarefm.pf:8443/tiarefm
+Title7=Tiare FM
+Length7=-1
+NumberOfEntries=7
+Version=2

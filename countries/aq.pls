@@ -1,0 +1,24 @@
+[playlist]
+File1=https://stream.zeno.fm/y513614qvzzuv
+Title1=Gachi Station #1
+Length1=-1
+File2=https://stream.zeno.fm/p7ume1dmbd0uv
+Title2=Gachi Station #2
+Length2=-1
+File3=https://stream.zeno.fm/cucqe20mixktv
+Title3=Gachi Station #3
+Length3=-1
+File4=https://stream.zeno.fm/bmb6ihzfbpdtv
+Title4=Gachi Station (Ukrainian playlist) #1
+Length4=-1
+File5=http://radio.lassul.us/radio.mp3
+Title5=lassulus radio
+Length5=-1
+File6=https://stream.radiumfm.com/world
+Title6=RadiumFM World
+Length6=-1
+File7=http://uknr.org:8000/
+Title7=UKNova
+Length7=-1
+NumberOfEntries=7
+Version=2

@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="3FM (128Kbps MP3)" tvg-logo="https://mmo.aiircdn.com/5/654dfce44e0a2.png" group-title="Isle of Man" tvg-country="IM",3FM (128Kbps MP3)
+https://n07a-eu.rcs.revma.com/0kv9v43t87zuv
+#EXTINF:-1 tvg-name="3FM (48Kbps AAC+)" tvg-logo="https://mmo.aiircdn.com/5/654dfce44e0a2.png" group-title="Isle of Man" tvg-country="IM",3FM (48Kbps AAC+)
+https://n07a-eu.rcs.revma.com/s1q7dc4c0znwv
+#EXTINF:-1 tvg-name="Alive - Live Music Radio around the clock (24h Blues, Rock, Pop)" tvg-logo="" group-title="Isle of Man" tvg-country="IM",Alive - Live Music Radio around the clock (24h Blues, Rock, Pop)
+http://stream.laut.fm/alive
+#EXTINF:-1 tvg-name="Energy FM (Isle Of Man)" tvg-logo="https://www.energyfm.net/images2015/logo.png" group-title="Isle of Man" tvg-country="IM",Energy FM (Isle Of Man)
+http://ukwesta.streaming.broadcast.radio:15580/energyfm
+#EXTINF:-1 tvg-name="EnergyFM" tvg-logo="https://www.energyfm.net/images2015/logo.png" group-title="Isle of Man" tvg-country="IM",EnergyFM
+https://ukwesta.streaming.broadcast.radio/energyfm
+#EXTINF:-1 tvg-name="Isle of Man Free Radio" tvg-logo="" group-title="Isle of Man" tvg-country="IM",Isle of Man Free Radio
+https://play.radioking.io/ian-byrne
+#EXTINF:-1 tvg-name="Manx Radio AM" tvg-logo="https://cdn-profiles.tunein.com/s37235/images/logog.jpg" group-title="Isle of Man" tvg-country="IM",Manx Radio AM
+https://listen-manxradio.sharp-stream.com/manxradioam.aac
+#EXTINF:-1 tvg-name="Manx Radio FM" tvg-logo="https://cdn-profiles.tunein.com/s46782/images/logog.jpg" group-title="Isle of Man" tvg-country="IM",Manx Radio FM
+https://listen-manxradio.sharp-stream.com/manxradiofm.aac
+#EXTINF:-1 tvg-name="Manx Radio Gold" tvg-logo="https://www.celsoazevedo.com/files/2026/manx-radio-gold.jpg" group-title="Isle of Man" tvg-country="IM",Manx Radio Gold
+https://listen-manxradio.sharp-stream.com/manxgoldhigh.aac

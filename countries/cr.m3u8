@@ -1,0 +1,465 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="101 Retro (80's)" tvg-logo="http://cdn-profiles.tunein.com/s363422/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",101 Retro (80's)
+https://radio.101retro.com/listen/101_retro/radio.mp3
+#EXTINF:-1 tvg-name="103 (FM 103.1)" tvg-logo="https://mmo.aiircdn.com/943/63d062c743beb.png" group-title="Costa Rica" tvg-country="CR",103 (FM 103.1)
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_103_1AAC.aac
+#EXTINF:-1 tvg-name="104.7 Hit | (Alternative Rock)" tvg-logo="http://cdn-profiles.tunein.com/s361447/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",104.7 Hit | (Alternative Rock)
+https://live.turadio.stream:7004/
+#EXTINF:-1 tvg-name="1047hit" tvg-logo="" group-title="Costa Rica" tvg-country="CR",1047hit
+https://live.turadio.stream:7004/stream;
+#EXTINF:-1 tvg-name="107 Radio (Music)" tvg-logo="http://cdn-profiles.tunein.com/s345744/images/logoq.png?t=3" group-title="Costa Rica" tvg-country="CR",107 Radio (Music)
+https://play10.tikast.com:20038
+#EXTINF:-1 tvg-name="420 Radio Costa Rica (Reggae)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s241712q.png" group-title="Costa Rica" tvg-country="CR",420 Radio Costa Rica (Reggae)
+http://stream.zenolive.com/q6zmxup12zquv
+#EXTINF:-1 tvg-name="420 Radio Costa Rica (Reggae)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s241712q.png" group-title="Costa Rica" tvg-country="CR",420 Radio Costa Rica (Reggae)
+https://stream.zenolive.com/q6zmxup12zquv
+#EXTINF:-1 tvg-name="506ROCK Radio" tvg-logo="http://cdn-radiotime-logos.tunein.com/s251380q.png" group-title="Costa Rica" tvg-country="CR",506ROCK Radio
+https://servidor37.brlogic.com:7534/live
+#EXTINF:-1 tvg-name="88 Stereo" tvg-logo="https://i0.wp.com/www.88stereo.com/wp-content/uploads/2017/06/cropped-88Stereo-favicon.jpg?fit=180%2C180&ssl=1" group-title="Costa Rica" tvg-country="CR",88 Stereo
+https://stream4.305stream.com:9146/stream/;
+#EXTINF:-1 tvg-name="88.2 FM Control Music" tvg-logo="" group-title="Costa Rica" tvg-country="CR",88.2 FM Control Music
+https://stream.zeno.fm/47m7nuzbrfeuv
+#EXTINF:-1 tvg-name="Actual FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Actual FM
+https://sa1.azulstream.com/listen/actualfm/stream
+#EXTINF:-1 tvg-name="Afterbeat CR (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s353361/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Afterbeat CR (Dance & Electronic)
+https://stream.sonocastcr.com/listen/afterbeat_cr/radio.mp3
+#EXTINF:-1 tvg-name="Agradeci2cr (Gospel)" tvg-logo="http://cdn-profiles.tunein.com/s361712/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Agradeci2cr (Gospel)
+https://servidor38-4.brlogic.com:7136/live
+#EXTINF:-1 tvg-name="Alternative Radio" tvg-logo="https://alternativeradiocr.com/wp-content/uploads/2024/08/cropped-images-2-180x180.png" group-title="Costa Rica" tvg-country="CR",Alternative Radio
+https://panel.gruponovaradial.com/listen/gruponovaradial/radio.mp3
+#EXTINF:-1 tvg-name="Amor Eterno FM" tvg-logo="https://horizons-cdn.hostinger.com/7f7dc094-60a6-4cec-8aae-1d18b6721f60/logo-coraza3n-amor-ilustrado-rojo-JjDG9.png" group-title="Costa Rica" tvg-country="CR",Amor Eterno FM
+https://live.streamingradiosmr.com/8110/stream
+#EXTINF:-1 tvg-name="Amor FM 93.9" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Amor FM 93.9
+https://player.hostingtico.com/proxy/8094
+#EXTINF:-1 tvg-name="Amplify Radio 95.5 (80's)" tvg-logo="http://cdn-profiles.tunein.com/s357734/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Amplify Radio 95.5 (80's)
+https://streams.radiomast.io/0b8ce8e2-25db-49da-95ad-dfbea6d4b584
+#EXTINF:-1 tvg-name="Antena Joven CR" tvg-logo="https://antenajoven.com/apple-touch-icon.png" group-title="Costa Rica" tvg-country="CR",Antena Joven CR
+https://custom-azura1.asurahosting.com/listen/antena_joven_cr/radio.mp3
+#EXTINF:-1 tvg-name="ArsenicMusic Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",ArsenicMusic Radio
+https://stream.zeno.fm/atfvtjlh4lktv
+#EXTINF:-1 tvg-name="Avance Radio" tvg-logo="https://avanceradio.com/images/logo.svg" group-title="Costa Rica" tvg-country="CR",Avance Radio
+https://radios.solumedia.com:6512/;
+#EXTINF:-1 tvg-name="Avance Radio (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s343083/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Avance Radio (Religious Music)
+https://radios.solumedia.com/6512/stream
+#EXTINF:-1 tvg-name="Aviva Puntarenas" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Aviva Puntarenas
+https://miestacion.turadioonline.com.ar/8192/stream
+#EXTINF:-1 tvg-name="Ayer & Rock Radio (Alternative Rock)" tvg-logo="http://cdn-profiles.tunein.com/s359966/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Ayer & Rock Radio (Alternative Rock)
+https://live.streamingradiosmr.com/8644/stream
+#EXTINF:-1 tvg-name="Aztek Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Aztek Radio
+https://stream.zeno.fm/ffqrp8m7cy8uv
+#EXTINF:-1 tvg-name="Azul 99.9 FM" tvg-logo="https://mmo.aiircdn.com/943/63d062c6d0e2c.png" group-title="Costa Rica" tvg-country="CR",Azul 99.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_999AAC.aac
+#EXTINF:-1 tvg-name="Barberia Lara Radio (Romántica)" tvg-logo="http://cdn-profiles.tunein.com/s359280/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Barberia Lara Radio (Romántica)
+https://live.streamingradiosmr.com/8676/stream
+#EXTINF:-1 tvg-name="Barvak Radio" tvg-logo="https://static.wixstatic.com/media/c3e62d_023bd0a803274919af5579eaae2806f4~mv2.png/v1/fill/w_274,h_275,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20Barvak_PNG2.png" group-title="Costa Rica" tvg-country="CR",Barvak Radio
+https://stream.zeno.fm/g3p6s6mlijxtv
+#EXTINF:-1 tvg-name="Bésame 89.9" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Bésame 89.9
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_CRAAC.aac
+#EXTINF:-1 tvg-name="Bésame FM 89.9 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110346q.png" group-title="Costa Rica" tvg-country="CR",Bésame FM 89.9 (Adult Hits)
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_CR.mp3?dist=TuneIn&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMyODcxMCwiaXNzIjoidGlzcnYifQ.dX9_YMWLLK6lqK_rOk4ODw68xPMVg3Lt5zuWvI2bksk
+#EXTINF:-1 tvg-name="Bésame FM 89.9 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110346q.png" group-title="Costa Rica" tvg-country="CR",Bésame FM 89.9 (Adult Hits)
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_CR.mp3?dist=TuneIn&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMyODgyNiwiaXNzIjoidGlzcnYifQ.9cnf0GY2SRLDzy62066LnKlPPkiRPqkN1SA34l5vvsY
+#EXTINF:-1 tvg-name="Classics Pop & Rock" tvg-logo="https://static.wixstatic.com/media/88b483_c2a525ad452f44a9881d8d1414a67d25~mv2.jpg/v1/fill/w_510,h_510,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/88b483_c2a525ad452f44a9881d8d1414a67d25~mv2.jpg" group-title="Costa Rica" tvg-country="CR",Classics Pop & Rock
+http://c9.radioboss.fm:8035/stream
+#EXTINF:-1 tvg-name="CLUB DANCE MUSIC" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FjzOzGtt3a2s_feaaAtASbR2wIxZEDnx6tYu91XxoAr0%2Frs%3Afit%3A1500%3A600%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURncl9MWTZBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURnNzZLSHNRb01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE3MTI3NjU4ODUwMDA.webp&w=1920&q=70" group-title="Costa Rica" tvg-country="CR",CLUB DANCE MUSIC
+https://stream.zeno.fm/5x4sda9kxtzuv
+#EXTINF:-1 tvg-name="Clásicos Costa Rica Español" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Clásicos Costa Rica Español
+https://phoebe.streamerr.co:2140/;
+#EXTINF:-1 tvg-name="Clásicos de Costa Rica" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Clásicos de Costa Rica
+https://phoebe.streamerr.co:2100/;
+#EXTINF:-1 tvg-name="Clásicos de Oro" tvg-logo="https://clasicosdeoro.com/uploads/sitio/logo_6831c82e8a056.jpg" group-title="Costa Rica" tvg-country="CR",Clásicos de Oro
+https://host.rowrigo.com:8060/clasicosdeoro
+#EXTINF:-1 tvg-name="Colosal FM 88.3" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Colosal FM 88.3
+https://5eac7b031d945.streamlock.net/canal3/canal3/playlist.m3u8
+#EXTINF:-1 tvg-name="Columbia Estéreo 92.7 FM" tvg-logo="https://columbiaestereo.com/wp-content/uploads/2022/09/fndo-rosa-05-2-768x244.png" group-title="Costa Rica" tvg-country="CR",Columbia Estéreo 92.7 FM
+https://s5.radio.co/sca838cc60/listen
+#EXTINF:-1 tvg-name="Conexion56Dance (Eclectic Music)" tvg-logo="http://cdn-profiles.tunein.com/s340585/images/logoq.png?t=3" group-title="Costa Rica" tvg-country="CR",Conexion56Dance (Eclectic Music)
+https://radioscanal10.radiosportstv.online/8806/stream
+#EXTINF:-1 tvg-name="Conexion56Retro (Spanish Music)" tvg-logo="http://cdn-profiles.tunein.com/s344144/images/logoq.png?t=2" group-title="Costa Rica" tvg-country="CR",Conexion56Retro (Spanish Music)
+https://radioscanal10.radiosportstv.online/8808/stream
+#EXTINF:-1 tvg-name="Conexiones del Ayer" tvg-logo="http://cdn-profiles.tunein.com/s354386/images/logoq.png?t=2" group-title="Costa Rica" tvg-country="CR",Conexiones del Ayer
+https://stream.conexionpositivaradio.com/listen/conexiones_del_ayer/radio.mp3
+#EXTINF:-1 tvg-name="Conexión Positiva Radio" tvg-logo="http://cdn-profiles.tunein.com/s344708/images/logoq.png?t=3" group-title="Costa Rica" tvg-country="CR",Conexión Positiva Radio
+https://stream.conexionpositivaradio.com/listen/conexion_positiva/radio.mp3
+#EXTINF:-1 tvg-name="CosechaRadio (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s363206/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",CosechaRadio (Christian Spanish)
+https://usa19.fastcast4u.com:2205/stream
+#EXTINF:-1 tvg-name="CRC 89.1 RADIO" tvg-logo="https://mmo.aiircdn.com/943/63d05efc1bbc6.png" group-title="Costa Rica" tvg-country="CR",CRC 89.1 RADIO
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_89_1AAC.aac
+#EXTINF:-1 tvg-name="CristoMix Radio" tvg-logo="http://cdn-profiles.tunein.com/s353402/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",CristoMix Radio
+https://a12.asurahosting.com/listen/cristomix_radio/radio.mp3
+#EXTINF:-1 tvg-name="Dabar" tvg-logo="http://cdn-profiles.tunein.com/s156944/images/logoq.jpg?t=161375" group-title="Costa Rica" tvg-country="CR",Dabar
+https://a1.asurahosting.com:8720/radio.mp3
+#EXTINF:-1 tvg-name="Dabar Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Dabar Radio
+https://a1.asurahosting.com:8720/radio.mp3/;
+#EXTINF:-1 tvg-name="Easypro Radio (Music)" tvg-logo="http://cdn-profiles.tunein.com/s343145/images/logoq.png?t=2" group-title="Costa Rica" tvg-country="CR",Easypro Radio (Music)
+https://radio.g-easypro.com/listen/radio_easypro/radio.mp3
+#EXTINF:-1 tvg-name="Elite radio 88.5 FM" tvg-logo="https://eliteradiocr.com/wp-content/uploads/2023/01/cropped-cropped-Logotipo-1.png" group-title="Costa Rica" tvg-country="CR",Elite radio 88.5 FM
+https://stream20.usastreams.com/8008/stream
+#EXTINF:-1 tvg-name="En lo secreto Radio (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s337224/images/logoq.png?t=2" group-title="Costa Rica" tvg-country="CR",En lo secreto Radio (Religious Music)
+https://stream.zeno.fm/mzilnsyrzibtv
+#EXTINF:-1 tvg-name="Enlace Juvenil CR" tvg-logo="https://static.wixstatic.com/media/dac284_276982c02ba14397be618d8a3df6bbb6%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/dac284_276982c02ba14397be618d8a3df6bbb6%7Emv2.jpg" group-title="Costa Rica" tvg-country="CR",Enlace Juvenil CR
+https://stream.zenolive.com/52hf40q405quv
+#EXTINF:-1 tvg-name="ENLACE JUVENIL CR - RADIO CRISTIANA. (Music)" tvg-logo="http://cdn-profiles.tunein.com/s353855/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",ENLACE JUVENIL CR - RADIO CRISTIANA. (Music)
+https://stream.zeno.fm/tsbr1z76azzuv
+#EXTINF:-1 tvg-name="Entre Dos FM" tvg-logo="https://entredosfm.live/assets/img/icons/apple-touch-icon.png?v=1786821428" group-title="Costa Rica" tvg-country="CR",Entre Dos FM
+https://stream.hazteunsitio.net/streams/marco_d3f207
+#EXTINF:-1 tvg-name="Estereo Visión 98.3 FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s10495q.png" group-title="Costa Rica" tvg-country="CR",Estereo Visión 98.3 FM
+https://live.turadio.stream:7009/
+#EXTINF:-1 tvg-name="Faro del Caribe 97.1 FM y 1080 AM" tvg-logo="https://www.farodelcaribe.org/images/emisoras-cintillo.png" group-title="Costa Rica" tvg-country="CR",Faro del Caribe 97.1 FM y 1080 AM
+https://sp.unoredcdn.net/8032/stream
+#EXTINF:-1 tvg-name="FCN Radio (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s100449/images/logoq.jpg?t=163406" group-title="Costa Rica" tvg-country="CR",FCN Radio (Christian Contemporary)
+https://radio.hitmedios.com/listen/fcn_radio_latam/radio.mp3
+#EXTINF:-1 tvg-name="flow radio cr (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s333355/images/logoq.jpg?t=4" group-title="Costa Rica" tvg-country="CR",flow radio cr (Variety)
+https://stream2.mcvhost.com/flowradiocr
+#EXTINF:-1 tvg-name="FPC Radio" tvg-logo="http://cdn-profiles.tunein.com/s353473/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",FPC Radio
+https://stream.zeno.fm/rirluvas8thvv
+#EXTINF:-1 tvg-name="FRECUENCIA CCI" tvg-logo="https://static.wixstatic.com/media/8b4d79_81c53da55c504638ab0a4fc8cdd084cb~mv2.png/v1/fill/w_513,h_326,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20Naranja-blanco-1000x800-transparente.png" group-title="Costa Rica" tvg-country="CR",FRECUENCIA CCI
+https://streaming.radio.co/s6729aeaac/listen
+#EXTINF:-1 tvg-name="Glam Nation Radio (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s341865/images/logoq.jpg?t=2" group-title="Costa Rica" tvg-country="CR",Glam Nation Radio (Rock)
+https://live.streamingradiosmr.com/8684/stream
+#EXTINF:-1 tvg-name="Golden Oldies FM" tvg-logo="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/ALpe2qWvxZszP509/logo-golden-oldies-standard-v1.0-03feb2025-Y4LDPreVzQUjwqjZ.png" group-title="Costa Rica" tvg-country="CR",Golden Oldies FM
+https://live.streamingradiosmr.com/8632/stream
+#EXTINF:-1 tvg-name="Guanacaste FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Guanacaste FM
+https://stream10.usastreams.com/8008/guanacastefm
+#EXTINF:-1 tvg-name="Guatuso Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Guatuso Radio
+https://centova01.logicahost.com.br:20001/stream
+#EXTINF:-1 tvg-name="Highway 66 Radio (Classic Rock)" tvg-logo="http://cdn-profiles.tunein.com/s345556/images/logoq.jpg?t=2" group-title="Costa Rica" tvg-country="CR",Highway 66 Radio (Classic Rock)
+https://live.streamingradiosmr.com/8774/stream
+#EXTINF:-1 tvg-name="HIT La Radio (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s265059/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",HIT La Radio (Christian Contemporary)
+https://radio.hitmedios.com/listen/hit_la_radio/radio.mp3
+#EXTINF:-1 tvg-name="Hot 78 Radio - Reggae Music" tvg-logo="https://www.hot78radio.com/wp-content/uploads/2020/08/cropped-20200802_213007_0000-1-180x180.png" group-title="Costa Rica" tvg-country="CR",Hot 78 Radio - Reggae Music
+https://us5new.listen2myradio.com:2199/live.mp3?typeportmount=s2_8266_stream
+#EXTINF:-1 tvg-name="Impact Radio (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s305471/images/logoq.png?t=164723" group-title="Costa Rica" tvg-country="CR",Impact Radio (Dance & Electronic)
+https://streamingcwsradio30.com:7169?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMyODc5NiwiaXNzIjoidGlzcnYifQ.g97oSZ27E68nLy-tlE_JNsTRZ-fUJ03lUsvHxE0AE10
+#EXTINF:-1 tvg-name="Influencia Positiva Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Influencia Positiva Radio
+https://panel.gruponovaradial.com/listen/influencia_positiva_radio/radio.mp3
+#EXTINF:-1 tvg-name="IQ Radio" tvg-logo="https://cdn-radiotime-logos.tunein.com/s50287q.png" group-title="Costa Rica" tvg-country="CR",IQ Radio
+http://rtvhd.net:9942/;stream/1
+#EXTINF:-1 tvg-name="IQ Radio 105.5 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",IQ Radio 105.5 FM
+http://rtvhd.net:9942/;
+#EXTINF:-1 tvg-name="JAZZ 95.5 FM" tvg-logo="https://955jazz.com/wp-content/uploads/2022/08/Logo-Jazz.png" group-title="Costa Rica" tvg-country="CR",JAZZ 95.5 FM
+https://streaming.radio.co/s36bd2a451/listen
+#EXTINF:-1 tvg-name="Juan Robles RTV" tvg-logo="http://cdn-profiles.tunein.com/s335465/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Juan Robles RTV
+https://server.laradio.online/proxy/juan_robles_rtv?mp=/stream
+#EXTINF:-1 tvg-name="Jukebox Nova Hits" tvg-logo="https://jukeboxnovahits.com/wp-content/uploads/2023/10/cropped-cropped-JUKEBOX-NOVAHITS-Agua-180x180.png" group-title="Costa Rica" tvg-country="CR",Jukebox Nova Hits
+https://panel.gruponovaradial.com/listen/jukebox_nova_hits/radio.mp3
+#EXTINF:-1 tvg-name="La 23FM (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s360102/images/logoq.jpg?t=3" group-title="Costa Rica" tvg-country="CR",La 23FM (Adult Hits)
+https://c46.radioboss.fm:8402/stream
+#EXTINF:-1 tvg-name="La Caliente 90.7 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",La Caliente 90.7 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LA_CALIENTE_CR.mp3
+#EXTINF:-1 tvg-name="La Caliente 90.7 FM | (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s323181/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",La Caliente 90.7 FM | (Latin Music)
+https://playerservices.streamtheworld.com/api/livestream-redirect/LA_CALIENTE_CR.mp3?dist=TuneIn
+#EXTINF:-1 tvg-name="La Mega" tvg-logo="" group-title="Costa Rica" tvg-country="CR",La Mega
+https://laradio.stream/proxy/lamega/stream
+#EXTINF:-1 tvg-name="La Voz de Talamanca 88.3 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",La Voz de Talamanca 88.3 FM
+https://stream.zeno.fm/r7h1v4t5kv8uv
+#EXTINF:-1 tvg-name="Latidos Radio (Romántica)" tvg-logo="http://cdn-profiles.tunein.com/s342288/images/logoq.jpg?t=2" group-title="Costa Rica" tvg-country="CR",Latidos Radio (Romántica)
+https://live.streamingradiosmr.com/8310/stream
+#EXTINF:-1 tvg-name="Latropicalisima Radio" tvg-logo="https://assets.laut.fm/e7ceee065409ef24c830c5656b888402?t=_120x120" group-title="Costa Rica" tvg-country="CR",Latropicalisima Radio
+https://latropicalisimaradio.stream.laut.fm/latropicalisimaradio
+#EXTINF:-1 tvg-name="Lex Radio" tvg-logo="https://www.lexxradio.com/logo-lexradio.png" group-title="Costa Rica" tvg-country="CR",Lex Radio
+https://stream.zeno.fm/rgfniwauxxdtv
+#EXTINF:-1 tvg-name="LIBERTAD RADIO (Religion & Spirituality)" tvg-logo="http://cdn-profiles.tunein.com/s330227/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",LIBERTAD RADIO (Religion & Spirituality)
+https://stream.zeno.fm/jpokvleegydvv
+#EXTINF:-1 tvg-name="Life FM" tvg-logo="https://lifemedios.com/wp-content/uploads/2020/07/cropped-favicon-180x180.jpg" group-title="Costa Rica" tvg-country="CR",Life FM
+https://radio.zarza.com/proxy/life?mp=/stream
+#EXTINF:-1 tvg-name="Limón Roots Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Limón Roots Radio
+https://ramiro-rowrigos.radioca.st/live
+#EXTINF:-1 tvg-name="Los 40 104.3 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Los 40 104.3 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS_40_CR.mp3
+#EXTINF:-1 tvg-name="Los 40 Costa Rica 104.3 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s125958/images/logoq.png?t=155378" group-title="Costa Rica" tvg-country="CR",Los 40 Costa Rica 104.3 (Top 40 & Pop Music)
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS_40_CR.mp3?dist=TuneIn&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMyODcwNCwiaXNzIjoidGlzcnYifQ.4gGqoy0zy4hAU7Hx1rF9eZcGKIhyR07vs2vcrYCkkUg
+#EXTINF:-1 tvg-name="Los 40 Principales (Pérez Zeledón) 104.3 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s125958/images/logoq.png?t=155378" group-title="Costa Rica" tvg-country="CR",Los 40 Principales (Pérez Zeledón) 104.3 (Top 40 & Pop Music)
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS_40_CR.mp3?dist=TuneIn&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMyODc4NiwiaXNzIjoidGlzcnYifQ.GFe3MtvxjJIh_8apH3w1_JRstBmS-NaNyoxwqqLtmnY
+#EXTINF:-1 tvg-name="Mala Fama Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Mala Fama Radio
+https://live.streamingradiosmr.com/8818/stream
+#EXTINF:-1 tvg-name="Match Costa Rica" tvg-logo="https://matchcr.fm/wp-content/uploads/2026/12/match-costa-rica-logo.jpg" group-title="Costa Rica" tvg-country="CR",Match Costa Rica
+https://stream01.cyberfuel.com:9000/stream/1/
+#EXTINF:-1 tvg-name="MATCH COSTA RICA (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s337370/images/logoq.jpg?t=3" group-title="Costa Rica" tvg-country="CR",MATCH COSTA RICA (Adult Hits)
+https://stream01.cyberfuel.com:9000/
+#EXTINF:-1 tvg-name="Matiz Al Suave Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Matiz Al Suave Radio
+https://guri.tepuyserver.net/8106/stream
+#EXTINF:-1 tvg-name="MCC Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",MCC Radio
+https://stream.zeno.fm/ufd5gasyvn0tv
+#EXTINF:-1 tvg-name="MEGAHITS RADIO (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s365278/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",MEGAHITS RADIO (Latin Music)
+https://sonic.portalstreaming.com/megahits/stream
+#EXTINF:-1 tvg-name="Melodía CR" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Melodía CR
+https://stream.zeno.fm/l5w0sg63ya1tv
+#EXTINF:-1 tvg-name="Melodías del Trópico (Salsa Music)" tvg-logo="http://cdn-profiles.tunein.com/s353580/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Melodías del Trópico (Salsa Music)
+https://stream.sonocastcr.com/listen/melodias_del_tropico/radio.mp3
+#EXTINF:-1 tvg-name="MIXIA FM Latinoamérica (MP3)" tvg-logo="https://www.mixiafm.com/_api/app/icon?size=512" group-title="Costa Rica" tvg-country="CR",MIXIA FM Latinoamérica (MP3)
+https://www.mixiafm.com/_api/radio/mp3?ed=cr
+#EXTINF:-1 tvg-name="Mundo Beatles Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Mundo Beatles Radio
+https://live.streamingradiosmr.com/8512/stream
+#EXTINF:-1 tvg-name="Mundo Rock Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Mundo Rock Radio
+https://as100.globalhost1.com/8046/stream
+#EXTINF:-1 tvg-name="Máxima Digital" tvg-logo="http://cdn-profiles.tunein.com/s354981/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Máxima Digital
+https://host.rowrigo.com:8030/maximacr
+#EXTINF:-1 tvg-name="Nova Stereo" tvg-logo="https://static.wixstatic.com/media/73e3f8_4e925d9eef834d9da575e5704b870fad%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/73e3f8_4e925d9eef834d9da575e5704b870fad%7Emv2.png" group-title="Costa Rica" tvg-country="CR",Nova Stereo
+https://streaming.rapidocdn.us:8220/radio.mp3
+#EXTINF:-1 tvg-name="Nueve Cuatro Siete - 94.7 FM" tvg-logo="https://mmo.aiircdn.com/943/63d062c76c332.png" group-title="Costa Rica" tvg-country="CR",Nueve Cuatro Siete - 94.7 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_947AAC.aac?_=819140
+#EXTINF:-1 tvg-name="Nuevecinconueve" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Nuevecinconueve
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_959AAC.aac
+#EXTINF:-1 tvg-name="Oldies Hits Inglés" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Oldies Hits Inglés
+https://centova01.logicahost.com.br:20037/live
+#EXTINF:-1 tvg-name="On My Radio (Reggae)" tvg-logo="http://cdn-profiles.tunein.com/s346588/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",On My Radio (Reggae)
+https://panel.gruponovaradial.com/listen/on_my_radio/radio.mp3
+#EXTINF:-1 tvg-name="Onda Brava" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Onda Brava
+https://cast4.my-control-panel.com/proxy/ondabra3/stream
+#EXTINF:-1 tvg-name="onda digital fm sancarlos" tvg-logo="" group-title="Costa Rica" tvg-country="CR",onda digital fm sancarlos
+https://radio.serviciosderadio.com/listen/onda_digital_fm_costa_rica/radio.aac
+#EXTINF:-1 tvg-name="One Hits Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",One Hits Radio
+https://stream.zeno.fm/qd59r9pdx98uv
+#EXTINF:-1 tvg-name="Open Radio Costa Rica" tvg-logo="https://www.openradiocr.net/wp-content/uploads/2020/06/cropped-Logo-Rojo-Open-1-180x180.jpg" group-title="Costa Rica" tvg-country="CR",Open Radio Costa Rica
+https://stream.zeno.fm/0dqffefm21zuv
+#EXTINF:-1 tvg-name="Orbit Live" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Orbit Live
+https://stream.zeno.fm/v5z8tg2cswzuv
+#EXTINF:-1 tvg-name="ORBITA CERO (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s365726/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",ORBITA CERO (Adult Hits)
+https://a1.asurahosting.com/listen/orbita_cero/radio.mp3
+#EXTINF:-1 tvg-name="Osa Radio Online" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Osa Radio Online
+https://radioscr.digitaltvcr.xyz/listen/osaonline/osaradio
+#EXTINF:-1 tvg-name="Planet 107.5" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Planet 107.5
+https://stream20.usastreams.com/8094/stream
+#EXTINF:-1 tvg-name="Poas Viva Radio (Culture)" tvg-logo="http://cdn-profiles.tunein.com/s349718/images/logoq.jpg?t=2" group-title="Costa Rica" tvg-country="CR",Poas Viva Radio (Culture)
+https://live.streamingradiosmr.com/8386/stream
+#EXTINF:-1 tvg-name="Power Beats (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s361127/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Power Beats (00's Music)
+https://powerbeats.uk/listen/powerbeats/radio.mp3
+#EXTINF:-1 tvg-name="Proyecto Metal del Cielo (Christian Rock)" tvg-logo="http://cdn-profiles.tunein.com/s361631/images/logoq.png?t=2" group-title="Costa Rica" tvg-country="CR",Proyecto Metal del Cielo (Christian Rock)
+https://panel.lifestreammedia.net:8068/stream
+#EXTINF:-1 tvg-name="Puerto Limón Radio" tvg-logo="https://puertolimonradio.com/uploads/pwa/icon-512x512_1766111294.png" group-title="Costa Rica" tvg-country="CR",Puerto Limón Radio
+https://puertolimonradio-rowrigos.radioca.st/live
+#EXTINF:-1 tvg-name="Pura Vida FM 106.3 (Christian Rock)" tvg-logo="http://cdn-profiles.tunein.com/s161703/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Pura Vida FM 106.3 (Christian Rock)
+https://live.turadio.stream:9986/
+#EXTINF:-1 tvg-name="RADIO 1075" tvg-logo="http://www.radio1075.com/assets/img/basic/logo2.png" group-title="Costa Rica" tvg-country="CR",RADIO 1075
+http://65.60.45.74:8400/;stream/1;
+#EXTINF:-1 tvg-name="Radio 88 Stereo 88.7 (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s10749/images/logoq.jpg?t=161478" group-title="Costa Rica" tvg-country="CR",Radio 88 Stereo 88.7 (Latin Music)
+http://stream.zeno.fm/h9vuh859bm8uv
+#EXTINF:-1 tvg-name="Radio 88 Stereo 88.7 (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s10749/images/logoq.jpg?t=161478" group-title="Costa Rica" tvg-country="CR",Radio 88 Stereo 88.7 (Latin Music)
+https://stream.zeno.fm/h9vuh859bm8uv
+#EXTINF:-1 tvg-name="Radio Ambiente 102.1 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Ambiente 102.1 FM
+https://stream.zeno.fm/lwvdix3ppnytv
+#EXTINF:-1 tvg-name="Radio Aserri" tvg-logo="http://cdn-profiles.tunein.com/s344377/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Radio Aserri
+https://lapotentecr.com/radio/lapotente
+#EXTINF:-1 tvg-name="Radio Bahía Limón 107.9 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Bahía Limón 107.9 FM
+https://s44.myradiostream.com:8368/;
+#EXTINF:-1 tvg-name="Radio Bahía Puntarenas 107.9 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Bahía Puntarenas 107.9 FM
+https://s40.myradiostream.com/20178/;
+#EXTINF:-1 tvg-name="Radio Batalents" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Batalents
+https://stream.zeno.fm/419zyn1p6x8uv
+#EXTINF:-1 tvg-name="Radio Brumosa" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Brumosa
+https://stream.zeno.fm/a2pt2bdcfphvv
+#EXTINF:-1 tvg-name="Radio Casino" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Casino
+https://host.rowrigo.com/listen/radiocasino/radiocasino
+#EXTINF:-1 tvg-name="Radio Casino 98.3 (Baladas)" tvg-logo="http://cdn-profiles.tunein.com/s9913/images/logoq.jpg?t=1652439443000" group-title="Costa Rica" tvg-country="CR",Radio Casino 98.3 (Baladas)
+https://host.rowrigo.com/radio/8090/radiocasino
+#EXTINF:-1 tvg-name="Radio Centro" tvg-logo="http://cdn-profiles.tunein.com/s353055/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Radio Centro
+https://radio.standishco.com:8200/stream
+#EXTINF:-1 tvg-name="Radio Columbia 98.7 FM" tvg-logo="http://cdn-profiles.tunein.com/s25102/images/logoq.png?t=157528" group-title="Costa Rica" tvg-country="CR",Radio Columbia 98.7 FM
+https://s2.radio.co/s83b86382e/listen
+#EXTINF:-1 tvg-name="Radio CR NIC" tvg-logo="https://static.wixstatic.com/media/6245ae_d32b65ac4c2e42808018074e871fd195~mv2.png" group-title="Costa Rica" tvg-country="CR",Radio CR NIC
+https://stream.zeno.fm/mvz2kbyr6s8uv
+#EXTINF:-1 tvg-name="Radio Cristiana Costa Rica" tvg-logo="http://cdn-profiles.tunein.com/s366339/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Radio Cristiana Costa Rica
+https://stream.zeno.fm/mxvhs9rxcfhvv
+#EXTINF:-1 tvg-name="Radio Cultural de Turrialba" tvg-logo="https://radioculturalturrialba.com/uploads/pwa/icon-512x512_1761869655.png" group-title="Costa Rica" tvg-country="CR",Radio Cultural de Turrialba
+https://host.rowrigo.com:8150/radioculturalturrialba
+#EXTINF:-1 tvg-name="Radio Cultural Maleku" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Cultural Maleku
+https://stream.zeno.fm/btufrmu8cm0uv
+#EXTINF:-1 tvg-name="Radio Cultural Tilarán" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Cultural Tilarán
+https://stream.zeno.fm/4he9aae3mv8uv
+#EXTINF:-1 tvg-name="Radio Diriá" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/756/radio-diria.87fda3c0.png" group-title="Costa Rica" tvg-country="CR",Radio Diriá
+https://stream.zeno.fm/xk0xpwtc4ttvv.mp3
+#EXTINF:-1 tvg-name="Radio Dos (2) Costa Rica" tvg-logo="https://radiodos.com/assets/LogoRadio2.svg" group-title="Costa Rica" tvg-country="CR",Radio Dos (2) Costa Rica
+https://s5.radio.co/sd515b7b34/listen
+#EXTINF:-1 tvg-name="Radio Emmanuel" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Emmanuel
+https://stream.zeno.fm/82kpcdb7m48uv
+#EXTINF:-1 tvg-name="Radio Emunah CR" tvg-logo="https://platform-upload.cdn-brlogic.com/251793/mobileicon/2f83035b8a18814fbb0249ca466b1fdd.png" group-title="Costa Rica" tvg-country="CR",Radio Emunah CR
+https://servidor39.brlogic.com:7010/live
+#EXTINF:-1 tvg-name="Radio Extrema de Costa Rica" tvg-logo="https://img1.wsimg.com/isteam/ip/75380f17-280f-498d-bd00-2b95796dbc8f/favicon/36822f9c-a9dd-4dd7-9ee9-abc74eb083f7.png/:/rs=w:180,h:180,m" group-title="Costa Rica" tvg-country="CR",Radio Extrema de Costa Rica
+https://sp.unoredcdn.net:7065/stream
+#EXTINF:-1 tvg-name="Radio Extrema de Costa Rica (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s221359/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Radio Extrema de Costa Rica (Christian Contemporary)
+https://sp.unoredcdn.net/8132/stream
+#EXTINF:-1 tvg-name="Radio Extrema de Costa Rica (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s221359/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Radio Extrema de Costa Rica (Christian Contemporary)
+https://sp.unoredcdn.net/radioextrema/stream
+#EXTINF:-1 tvg-name="Radio Fides 93.1" tvg-logo="https://radiofides.co.cr/wp-content/uploads/2026/08/cropped-icono-web-fides-192x192.png" group-title="Costa Rica" tvg-country="CR",Radio Fides 93.1
+https://stream20.usastreams.com/8004/;
+#EXTINF:-1 tvg-name="Radio Folklórica" tvg-logo="https://6d55210151.cbaul-cdnwnd.com/bf76b3c5effab9507036a76df4be8d71/200000000-b5cc4b5cc6/Radio%20Folkl%C3%B3rica%20%20Logo.png?ph=6d55210151" group-title="Costa Rica" tvg-country="CR",Radio Folklórica
+https://stream.zeno.fm/1vc70hy6u7zuv
+#EXTINF:-1 tvg-name="Radio Francismar" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Francismar
+https://www.radiofrancismar.com/radio/
+#EXTINF:-1 tvg-name="Radio Frecuencia Cristiana" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Frecuencia Cristiana
+https://servers58.com/proxy/wwwradio/stream
+#EXTINF:-1 tvg-name="Radio Frecuencia Tierra" tvg-logo="https://www.frecuenciatierra.com/wp-content/uploads/2012/11/cropped-cuadrado-125-x-1251-180x180.png" group-title="Costa Rica" tvg-country="CR",Radio Frecuencia Tierra
+http://68.235.35.243:9008/stream
+#EXTINF:-1 tvg-name="Radio Guachi" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Guachi
+https://stream.zeno.fm/jaovug37fhztv
+#EXTINF:-1 tvg-name="Radio Hit" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Hit
+https://live.turadio.stream:7004/stream?type=http&nocache=596
+#EXTINF:-1 tvg-name="Radio IanJesus" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio IanJesus
+https://virtual3.emisorasvirtuales.com:8110/live
+#EXTINF:-1 tvg-name="Radio Kabod" tvg-logo="https://kabod.cr/assets/apple-touch-icon.png" group-title="Costa Rica" tvg-country="CR",Radio Kabod
+https://stream.zeno.fm/xt0cg7k0pnhvv
+#EXTINF:-1 tvg-name="Radio Live Power" tvg-logo="https://radiolivepower.net/wp-content/uploads/2025/06/iconolivepower-300x300.webp" group-title="Costa Rica" tvg-country="CR",Radio Live Power
+https://cdn4.onstream.audio/proxy/livepow/stream
+#EXTINF:-1 tvg-name="Radio María Costa Rica - 100.7 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio María Costa Rica - 100.7 FM
+http://dreamsiteradiocp2.com:8044/stream
+#EXTINF:-1 tvg-name="Radio Mejim HS" tvg-logo="https://radiomejimhs.com/uploads/pwa/icon-512x512_1763989923.jpg" group-title="Costa Rica" tvg-country="CR",Radio Mejim HS
+https://host.rowrigo.com/radio/8130/radiomejimhs
+#EXTINF:-1 tvg-name="Radio Mil Recuerdos Stereo" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Mil Recuerdos Stereo
+https://sechin.grupocentroserver.com/radio/8060/radio.mp3
+#EXTINF:-1 tvg-name="Radio Misericordia Juvenil" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Misericordia Juvenil
+https://stream.zeno.fm/4uwe49beakhvv
+#EXTINF:-1 tvg-name="RADIO MIX CR 88 (Classical)" tvg-logo="http://cdn-profiles.tunein.com/s337744/images/logoq.jpg?t=2" group-title="Costa Rica" tvg-country="CR",RADIO MIX CR 88 (Classical)
+https://mixcr-rowrigos.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Mondovi (Oldies Music)" tvg-logo="http://cdn-profiles.tunein.com/s348274/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Radio Mondovi (Oldies Music)
+https://a5.asurahosting.com:7400/radio.mp3
+#EXTINF:-1 tvg-name="Radio Monumental 93.5 FM" tvg-logo="https://www.monumental.co.cr/wp-content/themes/ned-radio/assets/images/icons/apple-touch-icon.png" group-title="Costa Rica" tvg-country="CR",Radio Monumental 93.5 FM
+https://ddycmnicl95kp.cloudfront.net/live/zbzsy31mnb4q/master.m3u8
+#EXTINF:-1 tvg-name="Radio Musical 97.5" tvg-logo="https://radiomusical.com/wp-content/uploads/2020/11/logo-musical.png" group-title="Costa Rica" tvg-country="CR",Radio Musical 97.5
+https://live.turadio.stream:7005/stream?type=http&nocache=596
+#EXTINF:-1 tvg-name="Radio Musical 97.5 (Romántica)" tvg-logo="http://cdn-profiles.tunein.com/s361445/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Radio Musical 97.5 (Romántica)
+https://live.turadio.stream:7005
+#EXTINF:-1 tvg-name="Radio Nosara" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Nosara
+https://sonicpanel.zonaradio.net/8038/stream
+#EXTINF:-1 tvg-name="Radio Omega 105.1 (Cumbia)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s82770q.png" group-title="Costa Rica" tvg-country="CR",Radio Omega 105.1 (Cumbia)
+https://centova.hostingtico.com:7008/
+#EXTINF:-1 tvg-name="Radio Omega 105.1 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Omega 105.1 FM
+http://rtvhd.net:9932/stream
+#EXTINF:-1 tvg-name="Radio Omega 105.1 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Omega 105.1 FM
+https://centova.hostingtico.com:7008/;
+#EXTINF:-1 tvg-name="Radio Pop Machine (Sertanejo Pop)" tvg-logo="http://cdn-profiles.tunein.com/s349673/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Radio Pop Machine (Sertanejo Pop)
+https://stream.popnonstop.radio:8072/live
+#EXTINF:-1 tvg-name="Radio Pulso de Fe 24/7" tvg-logo="https://pulsodefe.org/img/icon-512.png" group-title="Costa Rica" tvg-country="CR",Radio Pulso de Fe 24/7
+https://pulsodefe.org/api/radio/stream
+#EXTINF:-1 tvg-name="Radio Punto 9" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Punto 9
+https://radios.mediosdecostarica.com/8092/stream
+#EXTINF:-1 tvg-name="Radio PZ CR" tvg-logo="https://www.radiopzcr.com/wp-content/uploads/2022/10/disco1-300x300.png" group-title="Costa Rica" tvg-country="CR",Radio PZ CR
+http://stream.shoutcastservices.com:8172/:
+#EXTINF:-1 tvg-name="Radio Recuerdos Reloj (Baladas)" tvg-logo="http://cdn-profiles.tunein.com/s365402/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Radio Recuerdos Reloj (Baladas)
+https://streampanel.online/8704/stream
+#EXTINF:-1 tvg-name="Radio rock Nation (80's)" tvg-logo="http://cdn-profiles.tunein.com/s252461/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Radio rock Nation (80's)
+http://stream.shoutcastservices.com:8087/
+#EXTINF:-1 tvg-name="Radio Rocola FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Rocola FM
+https://stream.zeno.fm/g1iir6nh5guuv
+#EXTINF:-1 tvg-name="Radio Sideral 1340 AM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s10340q.png" group-title="Costa Rica" tvg-country="CR",Radio Sideral 1340 AM
+http://cdn4.onstream.audio:9125/sideral
+#EXTINF:-1 tvg-name="Radio Sinaí 103.9 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Sinaí 103.9 FM
+https://centova12.instainternet.com/proxy/sinaicr/stream;
+#EXTINF:-1 tvg-name="Radio Sinfonola" tvg-logo="http://cdn-radiotime-logos.tunein.com/s158637q.png" group-title="Costa Rica" tvg-country="CR",Radio Sinfonola
+https://live.turadio.stream:7006/
+#EXTINF:-1 tvg-name="Radio Sinfonola 90.3 (Latin Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s158637q.png" group-title="Costa Rica" tvg-country="CR",Radio Sinfonola 90.3 (Latin Music)
+http://live.turadio.stream:9972/
+#EXTINF:-1 tvg-name="Radio Sinfonola 90.3 (Latin Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s158637q.png" group-title="Costa Rica" tvg-country="CR",Radio Sinfonola 90.3 (Latin Music)
+https://live.turadio.stream:9972/
+#EXTINF:-1 tvg-name="Radio Sonidos de fe (Religion & Spirituality)" tvg-logo="http://cdn-profiles.tunein.com/s331554/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Radio Sonidos de fe (Religion & Spirituality)
+https://stream.zeno.fm/f7zirkfuh36vv
+#EXTINF:-1 tvg-name="Radio Sonora 700 AM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Sonora 700 AM
+https://stream20.usastreams.com/8022/stream
+#EXTINF:-1 tvg-name="Radio Spectro" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Spectro
+https://stream20.usastreams.com/8090/stream
+#EXTINF:-1 tvg-name="Radio Tabernáculo de adoración Online (Local Music)" tvg-logo="http://cdn-profiles.tunein.com/s363108/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Radio Tabernáculo de adoración Online (Local Music)
+https://stream.zeno.fm/fd3uu5rwo0jtv
+#EXTINF:-1 tvg-name="Radio Tica" tvg-logo="https://radiotica.com/wp-content/uploads/2026/06/cropped-Radio-Tica-Logo-180x180.png" group-title="Costa Rica" tvg-country="CR",Radio Tica
+https://radiotica-rowrigos.radioca.st/;.mp3
+#EXTINF:-1 tvg-name="Radio Ticosound" tvg-logo="https://ticosound.com/wp-content/uploads/TS-favicon-180x180.png" group-title="Costa Rica" tvg-country="CR",Radio Ticosound
+https://live.streamingradiosmr.com/8152/stream
+#EXTINF:-1 tvg-name="Radio Tiempo Final" tvg-logo="http://cdn-profiles.tunein.com/s330643/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Radio Tiempo Final
+https://sonic.mediacp.eu/8126/stream
+#EXTINF:-1 tvg-name="Radio Torre Stereo" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Torre Stereo
+https://ssl.hostingtico.com:7000/stream/1/
+#EXTINF:-1 tvg-name="Radio Tropicalisima CR" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Tropicalisima CR
+https://cdn4.onstream.audio/proxy/tropicalisimacr/stream
+#EXTINF:-1 tvg-name="Radio Turrialba" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Turrialba
+https://stream.zeno.fm/4nmxaa0n9bhvv
+#EXTINF:-1 tvg-name="Radio Uncion 106.7 fm | (Christian Contemporary)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25054q.png" group-title="Costa Rica" tvg-country="CR",Radio Uncion 106.7 fm | (Christian Contemporary)
+http://radiouncion.rtvhd.net:9946/
+#EXTINF:-1 tvg-name="Radio Unción 106.7 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Unción 106.7 FM
+http://radiouncion.rtvhd.net:9946/;
+#EXTINF:-1 tvg-name="Radio Universidad 96.7 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Universidad 96.7 FM
+https://r90.letio.com/io/?gs=8120&gsm=8120&type=live.m3u8
+#EXTINF:-1 tvg-name="Radio Vida Celestial CR" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Vida Celestial CR
+https://stream.zeno.fm/2q28yxda568uv
+#EXTINF:-1 tvg-name="Radio Zona Latina" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Radio Zona Latina
+https://guri.tepuyserver.net/8068/stream
+#EXTINF:-1 tvg-name="Raizonic Radio (Music)" tvg-logo="http://cdn-profiles.tunein.com/s344737/images/logoq.png?t=2" group-title="Costa Rica" tvg-country="CR",Raizonic Radio (Music)
+https://a2.asurahosting.com:7210/radio.mp3
+#EXTINF:-1 tvg-name="Raver Nation Radio Online" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Raver Nation Radio Online
+https://stream.zeno.fm/1eu9wzr8uc9uv
+#EXTINF:-1 tvg-name="Reggae Mistico Radio" tvg-logo="http://cdn-profiles.tunein.com/s332598/images/logoq.jpg?t=5" group-title="Costa Rica" tvg-country="CR",Reggae Mistico Radio
+https://stream.zeno.fm/nt3g6u0pe6quv
+#EXTINF:-1 tvg-name="ReggaeTico Radio" tvg-logo="https://i0.wp.com/reggaetico.com/wp-content/uploads/2020/09/cropped-sesion-logo_Mesa-de-trabajo-1-copia.png?fit=180%2C180&ssl=1" group-title="Costa Rica" tvg-country="CR",ReggaeTico Radio
+https://usa17.fastcast4u.com/proxy/tico?mp=/1
+#EXTINF:-1 tvg-name="ReggaeWorld Radio" tvg-logo="http://cdn-profiles.tunein.com/s140223/images/logoq.png?t=157105" group-title="Costa Rica" tvg-country="CR",ReggaeWorld Radio
+https://usa18.fastcast4u.com/proxy/frortega?mp=/1
+#EXTINF:-1 tvg-name="RENACER OROTINA CR (Evangélica)" tvg-logo="http://cdn-profiles.tunein.com/s264534/images/logoq.png?t=157289" group-title="Costa Rica" tvg-country="CR",RENACER OROTINA CR (Evangélica)
+http://centova.hostingtico.com:8020/stream
+#EXTINF:-1 tvg-name="Retro Hits Radio CR" tvg-logo="https://retrohitsradio.co/images/logo-radio-transparent.png" group-title="Costa Rica" tvg-country="CR",Retro Hits Radio CR
+https://retrohitsradio.radioca.st/stream.mp3
+#EXTINF:-1 tvg-name="Rj Radio" tvg-logo="http://cdn-profiles.tunein.com/s336188/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Rj Radio
+https://servidor36.brlogic.com:7486/live
+#EXTINF:-1 tvg-name="Rock a La 2" tvg-logo="https://cdn1.artcltn.com/storage/39578/01a25b54-9b44-702c-b47c-9fa6aaa80dc2/logo_de_rockala2.jpg" group-title="Costa Rica" tvg-country="CR",Rock a La 2
+https://streaming.radio.co/s0ebd65fd5/listen
+#EXTINF:-1 tvg-name="Rock a La 2 (Metal)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s250446q.png" group-title="Costa Rica" tvg-country="CR",Rock a La 2 (Metal)
+http://streaming.radio.co/s0ebd65fd5/listen
+#EXTINF:-1 tvg-name="Ruaj Radio Internacional (Gospel)" tvg-logo="http://cdn-profiles.tunein.com/s354843/images/logoq.jpg?t=2" group-title="Costa Rica" tvg-country="CR",Ruaj Radio Internacional (Gospel)
+https://servidor40.brlogic.com:7110/live
+#EXTINF:-1 tvg-name="Señal Radio Elite" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Señal Radio Elite
+https://stream20.usastreams.com/8008/;
+#EXTINF:-1 tvg-name="Shiloh Costa Rica Radio" tvg-logo="https://www.radioshiloh.com/icons/apple-touch-icon.png?v=20260715" group-title="Costa Rica" tvg-country="CR",Shiloh Costa Rica Radio
+https://c15.radioboss.fm:8626/stream
+#EXTINF:-1 tvg-name="Siglo 21 Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Siglo 21 Radio
+https://stream.zeno.fm/53f898p741zuv
+#EXTINF:-1 tvg-name="Skandalo Radio (Punk)" tvg-logo="http://cdn-profiles.tunein.com/s341784/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Skandalo Radio (Punk)
+https://live.streamingradiosmr.com/8062/stream
+#EXTINF:-1 tvg-name="Smooth Feeling" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Smooth Feeling
+https://stream.zeno.fm/eqrf9mmfeg8uv
+#EXTINF:-1 tvg-name="Sonido360CR (Salsa Music)" tvg-logo="http://cdn-profiles.tunein.com/s365717/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Sonido360CR (Salsa Music)
+https://radio13.servidorderadio.net:8152/stream
+#EXTINF:-1 tvg-name="Stereo Vida 102.1 FM" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Stereo Vida 102.1 FM
+https://stream.zeno.fm/5et6h417m5zuv
+#EXTINF:-1 tvg-name="Stereo Visión 98.3 (Religion)" tvg-logo="http://cdn-profiles.tunein.com/s361452/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Stereo Visión 98.3 (Religion)
+https://live.turadio.stream:9984/
+#EXTINF:-1 tvg-name="Super Radio 102.3" tvg-logo="https://s3.amazonaws.com/cdn.radionewproject.com/159483f7bfc97d1739e349a93daa2baa.jpg" group-title="Costa Rica" tvg-country="CR",Super Radio 102.3
+http://superradio.rtvhd.net:8010/stream/1/
+#EXTINF:-1 tvg-name="Super Radio FM 102.3 (Tropical)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s178157q.png" group-title="Costa Rica" tvg-country="CR",Super Radio FM 102.3 (Tropical)
+http://superradio.rtvhd.net:8010/
+#EXTINF:-1 tvg-name="T80´s (80's)" tvg-logo="http://cdn-profiles.tunein.com/s341864/images/logoq.jpg?t=3" group-title="Costa Rica" tvg-country="CR",T80´s (80's)
+https://live.streamingradiosmr.com/8660/stream
+#EXTINF:-1 tvg-name="Teletica Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Teletica Radio
+https://g2qd375ol7an-hls-live.5centscdn.com/Radio/eae835e83c0494a376229f254f7d3392.sdp/chunks.m3u8
+#EXTINF:-1 tvg-name="The Beatles Radio" tvg-logo="https://thebeatlesradio.com/uploads/sitio/logo_6867de12580c3.png" group-title="Costa Rica" tvg-country="CR",The Beatles Radio
+https://host.rowrigo.com:8100/thebeatlesradio
+#EXTINF:-1 tvg-name="The Old School Music Show Radio (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s341866/images/logoq.jpg?t=3" group-title="Costa Rica" tvg-country="CR",The Old School Music Show Radio (Rock)
+https://live.streamingradiosmr.com/8038/stream
+#EXTINF:-1 tvg-name="Tico CR Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Tico CR Radio
+https://ticocr-rowrigos.radioca.st/stream
+#EXTINF:-1 tvg-name="Tiquicia Rock" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Tiquicia Rock
+https://usa19.fastcast4u.com:5860/;?type=http&nocache=1690470873
+#EXTINF:-1 tvg-name="TV Radio Gracia y Verdad" tvg-logo="http://cdn-profiles.tunein.com/s361611/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",TV Radio Gracia y Verdad
+https://radio.grscr.com/listen/radio_gracia_y_verdad/radio.mp3
+#EXTINF:-1 tvg-name="Underground Radio (Dance & Electronic)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Costa Rica" tvg-country="CR",Underground Radio (Dance & Electronic)
+http://solid41.streamupsolutions.com:10095/stream
+#EXTINF:-1 tvg-name="Underground Radio (Dance & Electronic)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Costa Rica" tvg-country="CR",Underground Radio (Dance & Electronic)
+https://solid41.streamupsolutions.com/proxy/pugiojzl?mp=/stream.mp3
+#EXTINF:-1 tvg-name="Urbano 106 (Music Talk)" tvg-logo="http://cdn-profiles.tunein.com/s228862/images/logoq.png?t=157105" group-title="Costa Rica" tvg-country="CR",Urbano 106 (Music Talk)
+http://s27.myradiostream.com:4236/
+#EXTINF:-1 tvg-name="Urbano 106 (Music Talk)" tvg-logo="http://cdn-profiles.tunein.com/s228862/images/logoq.png?t=157105" group-title="Costa Rica" tvg-country="CR",Urbano 106 (Music Talk)
+http://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1
+#EXTINF:-1 tvg-name="Urbano 106 - 105.9 FM - San José, Costa Rica" tvg-logo="https://i0.wp.com/www.urbano106.com/wp-content/uploads/2018/10/LOGO-PARA-WEBS.png" group-title="Costa Rica" tvg-country="CR",Urbano 106 - 105.9 FM - San José, Costa Rica
+https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1
+#EXTINF:-1 tvg-name="Urbano 106 105.9" tvg-logo="https://s3.amazonaws.com/cdn.radionewproject.com/2ceff7f48f0d205be4d94c74a052623f.jpg" group-title="Costa Rica" tvg-country="CR",Urbano 106 105.9
+https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/stream/1/
+#EXTINF:-1 tvg-name="Vida al Máximo Radio" tvg-logo="" group-title="Costa Rica" tvg-country="CR",Vida al Máximo Radio
+https://stream.zeno.fm/0z2k0tsmx38uv
+#EXTINF:-1 tvg-name="Vieven FM" tvg-logo="http://cdn-profiles.tunein.com/s345667/images/logoq.png?t=1" group-title="Costa Rica" tvg-country="CR",Vieven FM
+https://a7.asurahosting.com:7440/radio.mp3
+#EXTINF:-1 tvg-name="Visiticas" tvg-logo="https://visiticas.com/images/visiticas-logo-600.png" group-title="Costa Rica" tvg-country="CR",Visiticas
+https://radio.triptica.com/listen/visiticas/visiticas.aac
+#EXTINF:-1 tvg-name="Volcán Radio (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s365614/images/logoq.jpg?t=1" group-title="Costa Rica" tvg-country="CR",Volcán Radio (Adult Hits)
+https://stream.biszo.com:8646
+#EXTINF:-1 tvg-name="X Generation Radio Tropical (Tropical)" tvg-logo="http://cdn-profiles.tunein.com/s345557/images/logoq.jpg?t=2" group-title="Costa Rica" tvg-country="CR",X Generation Radio Tropical (Tropical)
+https://live.streamingradiosmr.com/8034/stream
+#EXTINF:-1 tvg-name="X Radio Generation (80's)" tvg-logo="http://cdn-profiles.tunein.com/s341783/images/logoq.jpg?t=2" group-title="Costa Rica" tvg-country="CR",X Radio Generation (80's)
+https://live.streamingradiosmr.com/8816/stream
+#EXTINF:-1 tvg-name="X Radio Generation Spanish (80's)" tvg-logo="http://cdn-profiles.tunein.com/s341854/images/logoq.jpg?t=2" group-title="Costa Rica" tvg-country="CR",X Radio Generation Spanish (80's)
+https://live.streamingradiosmr.com/8550/stream

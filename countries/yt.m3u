@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Kwezi FM 106.9" tvg-logo="" group-title="Mayotte" tvg-country="YT",Kwezi FM 106.9
+http://kwezifm.ice.infomaniak.ch/kwezifm-128.mp3
+#EXTINF:-1 tvg-name="Mayotte FM" tvg-logo="http://cdn-profiles.tunein.com/s341820/images/logoq.png?t=1" group-title="Mayotte" tvg-country="YT",Mayotte FM
+https://hosting.radiomedia.fr/mayottefm
+#EXTINF:-1 tvg-name="Mayotte La 1ère" tvg-logo="http://cdn-profiles.tunein.com/s6283/images/logoq.png?t=160460" group-title="Mayotte" tvg-country="YT",Mayotte La 1ère
+http://mayotte.ice.infomaniak.ch/mayotte-128.mp3
+#EXTINF:-1 tvg-name="Mayotte La 1ère" tvg-logo="http://cdn-profiles.tunein.com/s6283/images/logoq.png?t=160460" group-title="Mayotte" tvg-country="YT",Mayotte La 1ère
+https://mayotte.ice.infomaniak.ch/mayotte-128.mp3
+#EXTINF:-1 tvg-name="Radio Dziani" tvg-logo="" group-title="Mayotte" tvg-country="YT",Radio Dziani
+https://www.radioking.com/play/radio-dziani-la-voix-du-lac/63166

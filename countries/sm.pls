@@ -1,0 +1,21 @@
+[playlist]
+File1=https://d18ufyp3q60j7u.cloudfront.net/radio-ch01/radio-ch01/playlist.m3u8
+Title1=Public Radio of San Marino
+Length1=-1
+File2=https://d18ufyp3q60j7u.cloudfront.net/radio-ch01/radio-ch01/chunklist_w213256444.m3u8
+Title2=Radio San Marino
+Length2=-1
+File3=http://d18ufyp3q60j7u.cloudfront.net/radio-ch01/radio-ch02/playlist.m3u8
+Title3=Radio San Marino Classic
+Length3=-1
+File4=https://d18ufyp3q60j7u.cloudfront.net/radio-ch01/radio-ch02/playlist.m3u8
+Title4=Radio San Marino Classic
+Length4=-1
+File5=http://usmaradio.out.airtime.pro:8000/usmaradio_a
+Title5=USMARADIO
+Length5=-1
+File6=https://usmaradio.out.airtime.pro:8000/usmaradio_a
+Title6=Usmaradio
+Length6=-1
+NumberOfEntries=6
+Version=2

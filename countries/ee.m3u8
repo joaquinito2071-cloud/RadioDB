@@ -1,0 +1,349 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="AiEon" tvg-logo="https://raadio.aieon.ee/static/icons/production/192.png" group-title="Estonia" tvg-country="EE",AiEon
+https://raadio.aieon.ee/radio.mp3
+#EXTINF:-1 tvg-name="AutoRadio (80's)" tvg-logo="http://cdn-profiles.tunein.com/s353969/images/logoq.jpg?t=1" group-title="Estonia" tvg-country="EE",AutoRadio (80's)
+https://stream.zeno.fm/fgd6dr0mhy8uv
+#EXTINF:-1 tvg-name="BIGfm" tvg-logo="" group-title="Estonia" tvg-country="EE",BIGfm
+https://sc2.flamebox.org/bigfm-hd
+#EXTINF:-1 tvg-name="BIGfm 105.8 (40's Music)" tvg-logo="http://cdn-profiles.tunein.com/s366173/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",BIGfm 105.8 (40's Music)
+https://sc2.flamebox.org/tallinn
+#EXTINF:-1 tvg-name="Chat Raadio" tvg-logo="http://cdn-radiotime-logos.tunein.com/s246680q.png" group-title="Estonia" tvg-country="EE",Chat Raadio
+https://puma.streemlion.com:1830/stream
+#EXTINF:-1 tvg-name="Chat Raadio (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s246680q.png" group-title="Estonia" tvg-country="EE",Chat Raadio (Top 40 & Pop Music)
+https://server.jasva.com:7878/stream
+#EXTINF:-1 tvg-name="Cool FM" tvg-logo="https://coolfm.ee/assets/logo/coolfm-logo-on-cobalt.svg" group-title="Estonia" tvg-country="EE",Cool FM
+http://94.130.105.20/listen/coolfm/radio.mp3
+#EXTINF:-1 tvg-name="Cool FM (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s364916/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",Cool FM (Top 40 & Pop Music)
+https://stream.coolfm.ee/listen/coolfm/radio.mp3
+#EXTINF:-1 tvg-name="Duo Country" tvg-logo="" group-title="Estonia" tvg-country="EE",Duo Country
+http://router.euddn.net/8103046e16b71d15d692b57c187875c7/dc_duocountry.aac
+#EXTINF:-1 tvg-name="Duo Country" tvg-logo="https://www.celsoazevedo.com/files/2026/duo-country.png" group-title="Estonia" tvg-country="EE",Duo Country
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/dc_duocountry.aac
+#EXTINF:-1 tvg-name="Duo Gold (Estonia)" tvg-logo="https://pleier.ee/favicons/pleier/favicon-32x32.png" group-title="Estonia" tvg-country="EE",Duo Gold (Estonia)
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuld.aac
+#EXTINF:-1 tvg-name="Duo GreatestHits (Estonia)" tvg-logo="https://pleier.ee/favicons/pleier/favicon-32x32.png" group-title="Estonia" tvg-country="EE",Duo GreatestHits (Estonia)
+http://router.euddn.net/8103046e16b71d15d692b57c187875c7/hitmix.aac
+#EXTINF:-1 tvg-name="Duo Party" tvg-logo="https://f302.pmo.ee/L3qQOIrm8IQjKoZDAoI7ouLHfe8=/460x460/smart/filters:quality(90)/https://f303.pmo.ee/media/2024/03/duoparty-ruut.jpg" group-title="Estonia" tvg-country="EE",Duo Party
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/duodance.aac
+#EXTINF:-1 tvg-name="Duo Rock" tvg-logo="https://f302.pmo.ee/9fiNHF2zDHnAOorNiKg4V0He9XM=/460x460/smart/filters:quality(90)/https://f303.pmo.ee/media/2023/07/duo-rock.png" group-title="Estonia" tvg-country="EE",Duo Rock
+http://router.euddn.net/8103046e16b71d15d692b57c187875c7/rokk.aac
+#EXTINF:-1 tvg-name="Duo Softmix" tvg-logo="https://www.celsoazevedo.com/files/2026/duo-softmix.png" group-title="Estonia" tvg-country="EE",Duo Softmix
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/DS_softmix.aac
+#EXTINF:-1 tvg-name="Elmari ballaadid" tvg-logo="" group-title="Estonia" tvg-country="EE",Elmari ballaadid
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/EB_elmariballaadid.aac
+#EXTINF:-1 tvg-name="Elmari Kuld" tvg-logo="https://www.celsoazevedo.com/files/2026/elmari-kuld.png" group-title="Estonia" tvg-country="EE",Elmari Kuld
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmarikuld.aac
+#EXTINF:-1 tvg-name="Elmari tantsuõhtu" tvg-logo="" group-title="Estonia" tvg-country="EE",Elmari tantsuõhtu
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmaritantsuohtu.aac
+#EXTINF:-1 tvg-name="Elmari tantsuõhtu 24/7" tvg-logo="" group-title="Estonia" tvg-country="EE",Elmari tantsuõhtu 24/7
+http://le06.euddn.net/ae8821b28a7ca7c6ddaf673b4ee3c0458a952561d983bb63ec515fa5d7770f7309dc7883405cad14b4e6d606be0c2e88cf797f09212f2fac552f26ffe4c1ce6aec65ef71ad9508fefc3ec62528c09b3ec49f63d556f3f18b205a4443f6074e9675c7e31610197735b447dc2343bf9fe282cfc05c4272b471b2bd5b07b254d9cf4ddd6dba52319f62a590b206d5144be1c6a4fb61bfa69e3344f293ba1432ef47ef3ea702ad52b3c3d19db1cce7f44d8b04927aef2c3cc776aaf8fa295de1faea/elmaritantsuohtu.aac
+#EXTINF:-1 tvg-name="ERR Klassikaraadio" tvg-logo="" group-title="Estonia" tvg-country="EE",ERR Klassikaraadio
+http://icecast.err.ee/klassikaraadio.mp3
+#EXTINF:-1 tvg-name="ERR Klassikaraadio 106.6 (Classical)" tvg-logo="http://cdn-profiles.tunein.com/s15707/images/logoq.jpg?t=1" group-title="Estonia" tvg-country="EE",ERR Klassikaraadio 106.6 (Classical)
+http://icecast.err.ee:80/klassikaraadiomadal.mp3
+#EXTINF:-1 tvg-name="ERR Raadio 2" tvg-logo="" group-title="Estonia" tvg-country="EE",ERR Raadio 2
+http://icecast.err.ee/raadio2.mp3
+#EXTINF:-1 tvg-name="ERR Raadio 2 101 (Alternative Rock)" tvg-logo="http://cdn-profiles.tunein.com/s15759/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",ERR Raadio 2 101 (Alternative Rock)
+http://icecast.err.ee:80/raadio2madal.mp3
+#EXTINF:-1 tvg-name="ERR Raadio 2 101 (Alternative Rock)" tvg-logo="http://cdn-profiles.tunein.com/s15759/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",ERR Raadio 2 101 (Alternative Rock)
+https://icecast.err.ee/raadio2.mp3
+#EXTINF:-1 tvg-name="ERR Raadio 4" tvg-logo="" group-title="Estonia" tvg-country="EE",ERR Raadio 4
+http://icecast.err.ee/raadio4.mp3?type=.mp3/;stream.mp3
+#EXTINF:-1 tvg-name="Estonian Party Radio" tvg-logo="https://cdn.instant.audio/images/brand/icon_192x192.png" group-title="Estonia" tvg-country="EE",Estonian Party Radio
+http://maggie.torontocast.com:8110/stream
+#EXTINF:-1 tvg-name="FinEst Radio" tvg-logo="https://finestfm.fi/upload/623c699818c312.68089185.ico" group-title="Estonia" tvg-country="EE",FinEst Radio
+https://shoutcast.finestfm.fi/stream/1/:80/;stream
+#EXTINF:-1 tvg-name="Global Export FM" tvg-logo="https://radio.globalexport.ee/logo-192.png" group-title="Estonia" tvg-country="EE",Global Export FM
+https://radio.globalexport.ee/stream.mp3
+#EXTINF:-1 tvg-name="Hardcore Predictor FM" tvg-logo="" group-title="Estonia" tvg-country="EE",Hardcore Predictor FM
+https://azura.hpsbassline.club/listen/hardcore_predictorfm/radio.mp3
+#EXTINF:-1 tvg-name="Hitmix Estonia" tvg-logo="https://hitmix.ee/wp-content/uploads/2020/12/cropped-hitmix-fav-180x180.png" group-title="Estonia" tvg-country="EE",Hitmix Estonia
+https://stream.hitmix.ee:8443/HIT_320
+#EXTINF:-1 tvg-name="HITS RADIO ESTONIA" tvg-logo="" group-title="Estonia" tvg-country="EE",HITS RADIO ESTONIA
+https://artemis.streamerr.co/listen/hitsradioestonia/radio.mp3
+#EXTINF:-1 tvg-name="Hits Radio Estonia (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s356117/images/logoq.png?t=2" group-title="Estonia" tvg-country="EE",Hits Radio Estonia (Top 40 & Pop Music)
+https://artemis.streamerr.co/listen/hitsradioestonia/MPGE
+#EXTINF:-1 tvg-name="Hits Show Radio" tvg-logo="https://static.wixstatic.com/media/95be61_02d07ad6f61f44d39a9d02873253eb24%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/95be61_02d07ad6f61f44d39a9d02873253eb24%7Emv2.png" group-title="Estonia" tvg-country="EE",Hits Show Radio
+https://stream.zeno.fm/7sreyeyustkuv
+#EXTINF:-1 tvg-name="Hits Show Radio - EST" tvg-logo="" group-title="Estonia" tvg-country="EE",Hits Show Radio - EST
+https://stream.zeno.fm/dghp9excl67vv
+#EXTINF:-1 tvg-name="Hot Fields AI Radio" tvg-logo="" group-title="Estonia" tvg-country="EE",Hot Fields AI Radio
+https://radio.citrina.ee/listen/hot_fields_ai_radio/radio.mp3
+#EXTINF:-1 tvg-name="HPS Bassline" tvg-logo="https://www.hpsbassline.club/favicon.ico" group-title="Estonia" tvg-country="EE",HPS Bassline
+https://azura.hpsbassline.club/listen/haapsaly_bassline/radio.mp3
+#EXTINF:-1 tvg-name="IDA Radio" tvg-logo="" group-title="Estonia" tvg-country="EE",IDA Radio
+https://broadcast.idaidaida.net:8000/stream
+#EXTINF:-1 tvg-name="Jumor FM Estonia" tvg-logo="https://jumorfm.ee/wp-content/uploads/superpwa-splashIcons/super_splash_screens/icon_640x1136.png" group-title="Estonia" tvg-country="EE",Jumor FM Estonia
+https://a10.asurahosting.com:7640/radio.mp3
+#EXTINF:-1 tvg-name="Kaguraadio" tvg-logo="https://kaguraadio.ee/wp-content/uploads/2019/11/cropped-Kaguraadio-logo-roheline3-2.jpg" group-title="Estonia" tvg-country="EE",Kaguraadio
+https://radio.vlevelscdn.net/radio/kaguraadio.stream/chunklist_w936127105.m3u8
+#EXTINF:-1 tvg-name="Kiss FM" tvg-logo="https://site.prelive.sky.ee/sites/default/files/2023-11/mini_kissfm.svg" group-title="Estonia" tvg-country="EE",Kiss FM
+https://stream.skymedia.ee/live/KISS
+#EXTINF:-1 tvg-name="Klara Jazz" tvg-logo="https://klara.err.ee/assets/icons/favicon.png" group-title="Estonia" tvg-country="EE",Klara Jazz
+http://icecast.err.ee/klarajazz.opus
+#EXTINF:-1 tvg-name="KlaRa Jazz" tvg-logo="" group-title="Estonia" tvg-country="EE",KlaRa Jazz
+https://icecast.err.ee/klarajazz.mp3
+#EXTINF:-1 tvg-name="Klara Jazz (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/klara-jazz.png" group-title="Estonia" tvg-country="EE",Klara Jazz (320 kbps)
+https://icecast.err.ee/klarajazzkorge.mp3
+#EXTINF:-1 tvg-name="KlaRa Klassika" tvg-logo="http://cdn-profiles.tunein.com/s350633/images/logoq.png?t=3" group-title="Estonia" tvg-country="EE",KlaRa Klassika
+https://icecast.err.ee/klaraklassika.mp3
+#EXTINF:-1 tvg-name="Klara Klassika (128 kbps Ogg Opus) | Eesti Rahvusringhääling | err.ee" tvg-logo="https://klara.err.ee/assets/icons/favicon.png" group-title="Estonia" tvg-country="EE",Klara Klassika (128 kbps Ogg Opus) | Eesti Rahvusringhääling | err.ee
+http://icecast.err.ee/klaraklassika.opus
+#EXTINF:-1 tvg-name="Klara Klassika (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/klara-klassika.png" group-title="Estonia" tvg-country="EE",Klara Klassika (320 kbps)
+https://icecast.err.ee/klaraklassikakorge.mp3
+#EXTINF:-1 tvg-name="Klara Meditatsioon (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/klara-meditatsioon.png" group-title="Estonia" tvg-country="EE",Klara Meditatsioon (320 kbps)
+https://icecast.err.ee/klarameditatsioonkorge.mp3
+#EXTINF:-1 tvg-name="KlaRa Meditatsioon (New Age & Relaxation Music)" tvg-logo="http://cdn-profiles.tunein.com/s350639/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",KlaRa Meditatsioon (New Age & Relaxation Music)
+https://icecast.err.ee/klarameditatsioon.mp3
+#EXTINF:-1 tvg-name="KlaRa Nostalgia" tvg-logo="http://cdn-profiles.tunein.com/s350635/images/logoq.png?t=2" group-title="Estonia" tvg-country="EE",KlaRa Nostalgia
+https://icecast.err.ee/klaranostalgia.mp3
+#EXTINF:-1 tvg-name="Klara Nostalgia (128 kbps Ogg Opus) | Eesti Rahvusringhääling | err.ee" tvg-logo="https://klara.err.ee/assets/icons/favicon.png" group-title="Estonia" tvg-country="EE",Klara Nostalgia (128 kbps Ogg Opus) | Eesti Rahvusringhääling | err.ee
+http://icecast.err.ee/klaranostalgia.opus
+#EXTINF:-1 tvg-name="Klara Nostalgia (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/klara-nostalgia.png" group-title="Estonia" tvg-country="EE",Klara Nostalgia (320 kbps)
+https://icecast.err.ee/klaranostalgiakorge.mp3
+#EXTINF:-1 tvg-name="Klassikaraadio (128 kbps Ogg Opus) | Eesti Rahvusringhääling | klassikaraadio.err.ee" tvg-logo="" group-title="Estonia" tvg-country="EE",Klassikaraadio (128 kbps Ogg Opus) | Eesti Rahvusringhääling | klassikaraadio.err.ee
+http://icecast.err.ee/klassikaraadio.opus
+#EXTINF:-1 tvg-name="Klassikaraadio (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/klassikaraadio.png" group-title="Estonia" tvg-country="EE",Klassikaraadio (320 kbps)
+https://icecast.err.ee/klassikaraadiokorge.mp3
+#EXTINF:-1 tvg-name="Legendaarne Raadio" tvg-logo="https://site.prelive.sky.ee/sites/default/files/2024-11/legendaarne_3.svg" group-title="Estonia" tvg-country="EE",Legendaarne Raadio
+https://stream.skymedia.ee/live/Legendaarne
+#EXTINF:-1 tvg-name="MyHits" tvg-logo="https://myhits.pleier.ee/favicons/myhits/apple-touch-icon.png" group-title="Estonia" tvg-country="EE",MyHits
+http://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits.aac
+#EXTINF:-1 tvg-name="MyHits (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/myhits.png" group-title="Estonia" tvg-country="EE",MyHits (320 kbps)
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits_high.mp3
+#EXTINF:-1 tvg-name="MyHits Dance" tvg-logo="" group-title="Estonia" tvg-country="EE",MyHits Dance
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/md_mhdance.aac
+#EXTINF:-1 tvg-name="MyHits K-Pop" tvg-logo="https://www.celsoazevedo.com/files/2026/myhits-k-pop.jpg" group-title="Estonia" tvg-country="EE",MyHits K-Pop
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/MHKPop.aac
+#EXTINF:-1 tvg-name="MyHits Rock" tvg-logo="" group-title="Estonia" tvg-country="EE",MyHits Rock
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/MHR_myhitsrock.aac
+#EXTINF:-1 tvg-name="NEUROSCOPE FM" tvg-logo="http://cdn-profiles.tunein.com/s365193/images/logoq.jpg?t=1" group-title="Estonia" tvg-country="EE",NEUROSCOPE FM
+https://a13.asurahosting.com/listen/neuroscope_fm/radio.mp3
+#EXTINF:-1 tvg-name="NEUROSCOPE FM (mobile 128k)" tvg-logo="https://neuroscope.fm/icons/icon-512.png" group-title="Estonia" tvg-country="EE",NEUROSCOPE FM (mobile 128k)
+https://a13.asurahosting.com/listen/neuroscope_fm/mobile.mp3
+#EXTINF:-1 tvg-name="NRJ DnB" tvg-logo="http://cdn-profiles.tunein.com/s335902/images/logoq.png?t=2" group-title="Estonia" tvg-country="EE",NRJ DnB
+https://stream.skymedia.ee/live/NRJdnb
+#EXTINF:-1 tvg-name="NRJ Estonia" tvg-logo="http://cdn-radiotime-logos.tunein.com/s6483q.png" group-title="Estonia" tvg-country="EE",NRJ Estonia
+https://stream.skymedia.ee/live/NRJ
+#EXTINF:-1 tvg-name="PCR.FM (Parnu Club Radio)" tvg-logo="https://pcr.fm/favicon.png" group-title="Estonia" tvg-country="EE",PCR.FM (Parnu Club Radio)
+https://pcrfm.radiocult.fm/stream
+#EXTINF:-1 tvg-name="Pereraadio Kuressaare" tvg-logo="" group-title="Estonia" tvg-country="EE",Pereraadio Kuressaare
+http://icecast.pereraadio.ee:8000/Kuressaare
+#EXTINF:-1 tvg-name="Pereraadio Tallinn" tvg-logo="" group-title="Estonia" tvg-country="EE",Pereraadio Tallinn
+http://icecast.pereraadio.ee:8000/Tallinn
+#EXTINF:-1 tvg-name="Pereraadio Tartu" tvg-logo="" group-title="Estonia" tvg-country="EE",Pereraadio Tartu
+http://icecast.pereraadio.ee:8000/Tartu
+#EXTINF:-1 tvg-name="Power Hit Radio" tvg-logo="" group-title="Estonia" tvg-country="EE",Power Hit Radio
+https://ice.leviracloud.eu/phr96-aac?
+#EXTINF:-1 tvg-name="Power Hit Radio Estonia (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/power-hit-radio.png" group-title="Estonia" tvg-country="EE",Power Hit Radio Estonia (320 kbps)
+https://ice.leviracloud.eu/phr320-mp3
+#EXTINF:-1 tvg-name="R2 Altpop (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/r2-altpop.png" group-title="Estonia" tvg-country="EE",R2 Altpop (320 kbps)
+https://icecast.err.ee/r2alternatiivkorge.mp3
+#EXTINF:-1 tvg-name="R2 Chill (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/r2-chill.png" group-title="Estonia" tvg-country="EE",R2 Chill (320 kbps)
+https://icecast.err.ee/r2chillkorge.mp3
+#EXTINF:-1 tvg-name="R2 Eesti" tvg-logo="" group-title="Estonia" tvg-country="EE",R2 Eesti
+https://icecast.err.ee/r2eestikorge.mp3
+#EXTINF:-1 tvg-name="R2 Music" tvg-logo="https://www.celsoazevedo.com/files/2026/r2-music.png" group-title="Estonia" tvg-country="EE",R2 Music
+https://icecast.err.ee/r2musickorge.mp3
+#EXTINF:-1 tvg-name="R2 Pop" tvg-logo="https://r2extra.err.ee/assets/icons/405_favicon.png" group-title="Estonia" tvg-country="EE",R2 Pop
+http://icecast.err.ee/r2pop.opus
+#EXTINF:-1 tvg-name="R2 Pop (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/r2-pop.png" group-title="Estonia" tvg-country="EE",R2 Pop (320 kbps)
+https://icecast.err.ee/r2popkorge.mp3
+#EXTINF:-1 tvg-name="R2 Rap" tvg-logo="https://www.celsoazevedo.com/files/2026/r2-rap.png" group-title="Estonia" tvg-country="EE",R2 Rap
+https://icecast.err.ee/r2pkorge.mp3
+#EXTINF:-1 tvg-name="R2 Rock" tvg-logo="https://r2extra.err.ee/assets/icons/405_favicon.png" group-title="Estonia" tvg-country="EE",R2 Rock
+http://icecast.err.ee/r2rock.mp3
+#EXTINF:-1 tvg-name="R2 Rock (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/r2-rock.png" group-title="Estonia" tvg-country="EE",R2 Rock (320 kbps)
+https://icecast.err.ee/r2rockkorge.mp3
+#EXTINF:-1 tvg-name="R2Altpop" tvg-logo="" group-title="Estonia" tvg-country="EE",R2Altpop
+http://icecast.err.ee/r2alternatiiv.opus
+#EXTINF:-1 tvg-name="r2chill" tvg-logo="" group-title="Estonia" tvg-country="EE",r2chill
+http://icecast.err.ee/r2chill.opus
+#EXTINF:-1 tvg-name="R2Extra - AltPop" tvg-logo="" group-title="Estonia" tvg-country="EE",R2Extra - AltPop
+https://live.err.ee/live/r2alt.m3u8?short=true
+#EXTINF:-1 tvg-name="R2Extra - Chill" tvg-logo="" group-title="Estonia" tvg-country="EE",R2Extra - Chill
+https://sb.err.ee/live/r2chill.m3u8?short=true
+#EXTINF:-1 tvg-name="R2Extra - Rap" tvg-logo="" group-title="Estonia" tvg-country="EE",R2Extra - Rap
+http://icecast.err.ee/r2pkorge.mp3
+#EXTINF:-1 tvg-name="R2Extra - Rock" tvg-logo="" group-title="Estonia" tvg-country="EE",R2Extra - Rock
+https://sb.err.ee/live/r2rock.m3u8
+#EXTINF:-1 tvg-name="R2Extra Pop" tvg-logo="" group-title="Estonia" tvg-country="EE",R2Extra Pop
+https://live.err.ee/live/r2pop.m3u8?short=true
+#EXTINF:-1 tvg-name="R2p" tvg-logo="" group-title="Estonia" tvg-country="EE",R2p
+https://icecast.err.ee/r2p.opus
+#EXTINF:-1 tvg-name="R2Rock" tvg-logo="" group-title="Estonia" tvg-country="EE",R2Rock
+http://icecast.err.ee/r2rock.opus
+#EXTINF:-1 tvg-name="R4 Retro (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/r4-retro.png" group-title="Estonia" tvg-country="EE",R4 Retro (320 kbps)
+https://icecast.err.ee/r4retrokorge.mp3
+#EXTINF:-1 tvg-name="Raadio 2" tvg-logo="https://www.celsoazevedo.com/files/2026/raadio-2.png" group-title="Estonia" tvg-country="EE",Raadio 2
+https://icecast.err.ee/raadio2korge.mp3
+#EXTINF:-1 tvg-name="Raadio 2 (128 kbps Ogg Opus) | Eesti Rahvusringhääling | r2.err.ee" tvg-logo="https://s.err.ee/www/images/favicon/R2Favicon@2x.png?2740" group-title="Estonia" tvg-country="EE",Raadio 2 (128 kbps Ogg Opus) | Eesti Rahvusringhääling | r2.err.ee
+http://icecast.err.ee/raadio2.opus
+#EXTINF:-1 tvg-name="Raadio 2 (HQ)" tvg-logo="http://cdn-profiles.tunein.com/s15759/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",Raadio 2 (HQ)
+http://icecast.err.ee/raadio2korge.mp3
+#EXTINF:-1 tvg-name="Raadio 4" tvg-logo="https://s.err.ee/www/images/favicon/R4_favicon@2x.png?3006" group-title="Estonia" tvg-country="EE",Raadio 4
+http://icecast.err.ee/r4retro.mp3
+#EXTINF:-1 tvg-name="Raadio 4 (320 kbps)" tvg-logo="https://s.err.ee/www/images/favicon/R4_favicon@2x.png" group-title="Estonia" tvg-country="EE",Raadio 4 (320 kbps)
+https://icecast.err.ee/raadio4korge.mp3
+#EXTINF:-1 tvg-name="Raadio 4 - ER4" tvg-logo="https://ui-avatars.com/api/?name=Raadio+4+-+ER4&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Estonia" tvg-country="EE",Raadio 4 - ER4
+https://icecast.err.ee/raadio4madal.mp3
+#EXTINF:-1 tvg-name="Raadio 4 94.5 (Classical)" tvg-logo="http://cdn-profiles.tunein.com/s15700/images/logoq.jpg?t=1" group-title="Estonia" tvg-country="EE",Raadio 4 94.5 (Classical)
+http://icecast.err.ee:80/raadio4.mp3
+#EXTINF:-1 tvg-name="Raadio 4 94.5 (Classical)" tvg-logo="http://cdn-profiles.tunein.com/s15700/images/logoq.jpg?t=1" group-title="Estonia" tvg-country="EE",Raadio 4 94.5 (Classical)
+http://icecast.err.ee:80/raadio4madal.mp3
+#EXTINF:-1 tvg-name="Raadio 7" tvg-logo="https://raadio7.ee/static/2013/06/cropped-stp-toeta-270x270.jpg" group-title="Estonia" tvg-country="EE",Raadio 7
+https://stream.skymedia.ee/live/R7
+#EXTINF:-1 tvg-name="Raadio Duo" tvg-logo="https://www.celsoazevedo.com/files/2026/raadio-duo.png" group-title="Estonia" tvg-country="EE",Raadio Duo
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/radioduo.aac
+#EXTINF:-1 tvg-name="Raadio Elmar" tvg-logo="" group-title="Estonia" tvg-country="EE",Raadio Elmar
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmar.aac
+#EXTINF:-1 tvg-name="Raadio Kadi" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Estonia" tvg-country="EE",Raadio Kadi
+https://edge06.cdn.bitflip.ee:8888/kadi
+#EXTINF:-1 tvg-name="Raadio Kidzone" tvg-logo="https://f302.pmo.ee/XCwVL9vwguHbm8jFYYsRXolq8Xg=/460x460/smart/filters:quality(90)/https://f303.pmo.ee/media/2023/12/raadio-kidzone-logo.png" group-title="Estonia" tvg-country="EE",Raadio Kidzone
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kidzone.aac
+#EXTINF:-1 tvg-name="Raadio KUKU" tvg-logo="" group-title="Estonia" tvg-country="EE",Raadio KUKU
+http://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_low.mp3
+#EXTINF:-1 tvg-name="Raadio Kuku" tvg-logo="" group-title="Estonia" tvg-country="EE",Raadio Kuku
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_high.mp3
+#EXTINF:-1 tvg-name="Raadio Kuku 100.7 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1162q.png" group-title="Estonia" tvg-country="EE",Raadio Kuku 100.7 (Adult Hits)
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku.aac
+#EXTINF:-1 tvg-name="Raadio Kuku 100.7 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1162q.png" group-title="Estonia" tvg-country="EE",Raadio Kuku 100.7 (Adult Hits)
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku.mp3
+#EXTINF:-1 tvg-name="Raadio Kuku 100.7 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1162q.png" group-title="Estonia" tvg-country="EE",Raadio Kuku 100.7 (Adult Hits)
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_low.mp3
+#EXTINF:-1 tvg-name="Raadio Tallinn" tvg-logo="https://s.err.ee/photo/crop/2018/10/23/558567h9916t62.jpg" group-title="Estonia" tvg-country="EE",Raadio Tallinn
+http://icecast.err.ee/raadiotallinn.mp3
+#EXTINF:-1 tvg-name="Raadio Tallinn" tvg-logo="" group-title="Estonia" tvg-country="EE",Raadio Tallinn
+http://icecast.err.ee/raadiotallinn.mp3?type=.mp3/;stream.mp3
+#EXTINF:-1 tvg-name="Raadio Tallinn (128 kbps Ogg Opus) | Eesti Rahvusringhääling | raadiotallinn.err.ee" tvg-logo="https://s.err.ee/www/images/favicon/R-TLN_Favicon@2x.png?2740" group-title="Estonia" tvg-country="EE",Raadio Tallinn (128 kbps Ogg Opus) | Eesti Rahvusringhääling | raadiotallinn.err.ee
+http://icecast.err.ee/raadiotallinn.opus
+#EXTINF:-1 tvg-name="Raadio Tallinn (320 kbps)" tvg-logo="https://s.err.ee/www/images/favicon/R-TLN_Favicon@2x.png" group-title="Estonia" tvg-country="EE",Raadio Tallinn (320 kbps)
+https://icecast.err.ee/raadiotallinnkorge.mp3
+#EXTINF:-1 tvg-name="Raadio Tallinn 103.5 (World Talk)" tvg-logo="http://cdn-profiles.tunein.com/s6482/images/logoq.jpg?t=1" group-title="Estonia" tvg-country="EE",Raadio Tallinn 103.5 (World Talk)
+https://icecast.err.ee/raadiotallinn.mp3
+#EXTINF:-1 tvg-name="Raadio Tallinn 103.5 (World Talk)" tvg-logo="http://cdn-profiles.tunein.com/s6482/images/logoq.jpg?t=1" group-title="Estonia" tvg-country="EE",Raadio Tallinn 103.5 (World Talk)
+https://icecast.err.ee/raadiotallinnmadal.mp3
+#EXTINF:-1 tvg-name="Radio Azathoth Revival" tvg-logo="" group-title="Estonia" tvg-country="EE",Radio Azathoth Revival
+https://cast4.asurahosting.com/proxy/aadu/stream
+#EXTINF:-1 tvg-name="Radio Cántico de Victoria (Christian Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s289978q.png" group-title="Estonia" tvg-country="EE",Radio Cántico de Victoria (Christian Talk)
+http://stream.zeno.fm/7ekgahkepxhvv
+#EXTINF:-1 tvg-name="Radio DRUZI" tvg-logo="https://druzi.media/wp-content/uploads/2026/09/druzi-site-icon-300x300.png" group-title="Estonia" tvg-country="EE",Radio DRUZI
+https://stream.druzi.media/192mp3
+#EXTINF:-1 tvg-name="Radio Eli" tvg-logo="" group-title="Estonia" tvg-country="EE",Radio Eli
+http://icecast.pereraadio.ee:8000/RadioEli
+#EXTINF:-1 tvg-name="Radio Europe Network" tvg-logo="https://radioeurope.net/wp-content/uploads/2026/12/ren-square-1000.png" group-title="Estonia" tvg-country="EE",Radio Europe Network
+https://listen.teekonda.media/europeradio.mp3
+#EXTINF:-1 tvg-name="Radio Maximum" tvg-logo="" group-title="Estonia" tvg-country="EE",Radio Maximum
+https://stream.radiomaximum.ee/stream
+#EXTINF:-1 tvg-name="Radio MyHits 97.2 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s9381q.png" group-title="Estonia" tvg-country="EE",Radio MyHits 97.2 (Top 40 & Pop Music)
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits.mp3
+#EXTINF:-1 tvg-name="Radio MyHits 97.2 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s9381q.png" group-title="Estonia" tvg-country="EE",Radio MyHits 97.2 (Top 40 & Pop Music)
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits_low.mp3
+#EXTINF:-1 tvg-name="Radio Nostalgia Estonia" tvg-logo="" group-title="Estonia" tvg-country="EE",Radio Nostalgia Estonia
+https://c16.radioboss.fm:8327/stream
+#EXTINF:-1 tvg-name="Radio Pangea" tvg-logo="" group-title="Estonia" tvg-country="EE",Radio Pangea
+https://eu4.fastcast4u.com/proxy/r123312/stream
+#EXTINF:-1 tvg-name="Rahvaraadio" tvg-logo="" group-title="Estonia" tvg-country="EE",Rahvaraadio
+http://streamer.tt.ee:8000/rahvaraadio
+#EXTINF:-1 tvg-name="Relax cafe" tvg-logo="" group-title="Estonia" tvg-country="EE",Relax cafe
+https://stream.relaxfm.ee/cafe
+#EXTINF:-1 tvg-name="Relax FM Eesti" tvg-logo="https://site.prelive.sky.ee/sites/default/files/2023-11/relax_fm.svg" group-title="Estonia" tvg-country="EE",Relax FM Eesti
+https://stream.relaxfm.ee/relax
+#EXTINF:-1 tvg-name="Relax FM Eesti (320 kbps)" tvg-logo="https://sky.ee/storage/radio-stations/2025/12/Relax-FM-1.png" group-title="Estonia" tvg-country="EE",Relax FM Eesti (320 kbps)
+https://stream.relaxfm.ee/relax_HD
+#EXTINF:-1 tvg-name="Relax Instrumental" tvg-logo="" group-title="Estonia" tvg-country="EE",Relax Instrumental
+https://stream.relaxfm.ee/instrumental
+#EXTINF:-1 tvg-name="Relax Spa" tvg-logo="https://sky.ee/storage/radio-stations/2025/12/Relax-Spa.png" group-title="Estonia" tvg-country="EE",Relax Spa
+https://stream.relaxfm.ee/spa
+#EXTINF:-1 tvg-name="Retro '00 (Estonia)" tvg-logo="https://sky.ee/storage/radio-stations/2026/09/Frame-1000005620-2.png" group-title="Estonia" tvg-country="EE",Retro '00 (Estonia)
+https://stream.skymedia.ee/live/retronul
+#EXTINF:-1 tvg-name="Retro FM" tvg-logo="http://cdn-profiles.tunein.com/s74441/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",Retro FM
+https://stream.skymedia.ee/live/RETRO
+#EXTINF:-1 tvg-name="Retro FM - Jõulud" tvg-logo="http://cdn-profiles.tunein.com/s335995/images/logoq.png?t=2" group-title="Estonia" tvg-country="EE",Retro FM - Jõulud
+https://stream.skymedia.ee/live/RetroJ6ulud
+#EXTINF:-1 tvg-name="Retro FM Disco (Estonia)" tvg-logo="https://sky.ee/storage/radio-stations/2026/03/Default-track-image-1024x1024--3.png" group-title="Estonia" tvg-country="EE",Retro FM Disco (Estonia)
+https://stream.skymedia.ee/live/retro1.mp3
+#EXTINF:-1 tvg-name="Retro FM Eestikas" tvg-logo="http://cdn-profiles.tunein.com/s335994/images/logoq.png?t=2" group-title="Estonia" tvg-country="EE",Retro FM Eestikas
+https://stream.skymedia.ee/live/retro2.mp3
+#EXTINF:-1 tvg-name="Retro FM Estonia" tvg-logo="https://sky.ee/favicon.ico" group-title="Estonia" tvg-country="EE",Retro FM Estonia
+https://stream.skymedia.ee/live/RETRO_AAC
+#EXTINF:-1 tvg-name="Ring FM" tvg-logo="https://ui-avatars.com/api/?name=Ring+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Estonia" tvg-country="EE",Ring FM
+https://sc2.treraadio.ee/ringfm
+#EXTINF:-1 tvg-name="Ring FM (320 kbps)" tvg-logo="https://ringfm.xlradio.ee/wp-content/uploads/2026/11/ringfm-site-icon.png" group-title="Estonia" tvg-country="EE",Ring FM (320 kbps)
+https://sc2.treraadio.ee/ring-fm
+#EXTINF:-1 tvg-name="Rock Classics (Estonia)" tvg-logo="https://sky.ee/storage/radio-stations/2026/08/Rock-Classics.png" group-title="Estonia" tvg-country="EE",Rock Classics (Estonia)
+https://stream.skymedia.ee/live/rckclassic
+#EXTINF:-1 tvg-name="Rock FM (Estonia)" tvg-logo="https://sky.ee/storage/radio-stations/2025/12/Rock-FM.png" group-title="Estonia" tvg-country="EE",Rock FM (Estonia)
+https://stream.skymedia.ee/live/rck
+#EXTINF:-1 tvg-name="Rock FM Metal (Estonia)" tvg-logo="https://sky.ee/storage/radio-stations/2025/12/Rock-FM-Metal.png" group-title="Estonia" tvg-country="EE",Rock FM Metal (Estonia)
+https://stream.skymedia.ee/live/rckmetal
+#EXTINF:-1 tvg-name="RUUT FM" tvg-logo="https://ruutfm.treraadio.ee/img/logo_valga.svg" group-title="Estonia" tvg-country="EE",RUUT FM
+https://a1.asurahosting.com/listen/ruut_fm/radio.mp3
+#EXTINF:-1 tvg-name="Semeinoje Radio" tvg-logo="" group-title="Estonia" tvg-country="EE",Semeinoje Radio
+http://icecast.pereraadio.ee:8000/Semeinoje
+#EXTINF:-1 tvg-name="Sky Plus" tvg-logo="https://sky.ee/favicon.ico" group-title="Estonia" tvg-country="EE",Sky Plus
+https://skymedia-live.bitflip.ee/SKYPLUS
+#EXTINF:-1 tvg-name="Sky Plus" tvg-logo="http://cdn-profiles.tunein.com/s17045/images/logoq.png?t=151073" group-title="Estonia" tvg-country="EE",Sky Plus
+https://stream.skymedia.ee/live/SKYPLUS
+#EXTINF:-1 tvg-name="Sky-Radio" tvg-logo="http://cdn-profiles.tunein.com/s8585/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",Sky-Radio
+https://stream.skymedia.ee/live/SKY
+#EXTINF:-1 tvg-name="Sooviraadio" tvg-logo="https://ui-avatars.com/api/?name=Sooviraadio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Estonia" tvg-country="EE",Sooviraadio
+https://play.sooviraadio.net/stream.mp3
+#EXTINF:-1 tvg-name="SSS-Radio" tvg-logo="" group-title="Estonia" tvg-country="EE",SSS-Radio
+https://uvn-67-97.tll01.zonevs.eu/sss-radio
+#EXTINF:-1 tvg-name="Star FM" tvg-logo="https://cdn.instant.audio/images/logos/raadiod-com/star-fm.png" group-title="Estonia" tvg-country="EE",Star FM
+https://ice.leviracloud.eu/star320-mp3
+#EXTINF:-1 tvg-name="Star Fm" tvg-logo="https://www.tv3.ee/wp-content/themes/amb/assets/favicons/favicon-128.png" group-title="Estonia" tvg-country="EE",Star Fm
+https://ice.leviracloud.eu/star96-aac
+#EXTINF:-1 tvg-name="Star FM 80s (Estonia)" tvg-logo="https://tv3cdn.ee/tv3_raadiod/2026/10/starfm_logo_80s-600x600.png" group-title="Estonia" tvg-country="EE",Star FM 80s (Estonia)
+https://ice.leviracloud.eu/StarFM80s
+#EXTINF:-1 tvg-name="Star FM 90s (Estonia)" tvg-logo="https://tv3cdn.ee/tv3_raadiod/2026/10/starfm_logo_90s-600x600.png" group-title="Estonia" tvg-country="EE",Star FM 90s (Estonia)
+https://ice.leviracloud.eu/StarFM90s
+#EXTINF:-1 tvg-name="Star FM Eesti" tvg-logo="" group-title="Estonia" tvg-country="EE",Star FM Eesti
+https://ice.leviracloud.eu/starFMEesti96-aac
+#EXTINF:-1 tvg-name="Star FM Eesti (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/star-fm-eesti.png" group-title="Estonia" tvg-country="EE",Star FM Eesti (320 kbps)
+https://ice.leviracloud.eu/starFMEesti320-mp3
+#EXTINF:-1 tvg-name="Super Radio (Estonia)" tvg-logo="https://sky.ee/storage/general/2025/12/Super-Raadio.png" group-title="Estonia" tvg-country="EE",Super Radio (Estonia)
+https://stream.skymedia.ee/live/RR
+#EXTINF:-1 tvg-name="Super Ретро" tvg-logo="http://cdn-profiles.tunein.com/s335999/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",Super Ретро
+https://stream.skymedia.ee/live/rrretro
+#EXTINF:-1 tvg-name="Super Рок" tvg-logo="http://cdn-profiles.tunein.com/s335998/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",Super Рок
+https://stream.skymedia.ee/live/rrock
+#EXTINF:-1 tvg-name="Tagatuba FM" tvg-logo="" group-title="Estonia" tvg-country="EE",Tagatuba FM
+https://mcr.streams.gr:10416/stream
+#EXTINF:-1 tvg-name="Taifuun FM" tvg-logo="https://taifuun.eu/favicon.ico" group-title="Estonia" tvg-country="EE",Taifuun FM
+https://eagle.streemlion.com/proxy/taifuunfm?mp=/stream
+#EXTINF:-1 tvg-name="Tre Raadio Põhja-Eesti" tvg-logo="" group-title="Estonia" tvg-country="EE",Tre Raadio Põhja-Eesti
+http://cdn.treraadio.ee/pohja-tre
+#EXTINF:-1 tvg-name="Tre Raadio Ring FM" tvg-logo="https://ringfm.treraadio.ee/apple-touch-icon.png" group-title="Estonia" tvg-country="EE",Tre Raadio Ring FM
+https://cdn.treraadio.ee/ringfm
+#EXTINF:-1 tvg-name="Tunitemusic" tvg-logo="" group-title="Estonia" tvg-country="EE",Tunitemusic
+https://stream.radiojar.com/6x51bmzpfy3vv
+#EXTINF:-1 tvg-name="Vikerraadio" tvg-logo="https://i.ibb.co/tmy5mXw/Vikerraadio.png" group-title="Estonia" tvg-country="EE",Vikerraadio
+http://icecast.err.ee/vikerraadio.mp3
+#EXTINF:-1 tvg-name="VIKERRAADIO" tvg-logo="" group-title="Estonia" tvg-country="EE",VIKERRAADIO
+http://icecast.err.ee/vikerraadiokorge.mp3
+#EXTINF:-1 tvg-name="Vikerraadio" tvg-logo="" group-title="Estonia" tvg-country="EE",Vikerraadio
+https://icecast.err.ee/vikerraadiokorge.mp3
+#EXTINF:-1 tvg-name="Vikerraadio (128 kbps Ogg Opus) | Eesti Rahvusringhääling | vikerraadio.err.ee" tvg-logo="https://s.err.ee/www/images/favicon/Vikr_favicon@2x.png?2740" group-title="Estonia" tvg-country="EE",Vikerraadio (128 kbps Ogg Opus) | Eesti Rahvusringhääling | vikerraadio.err.ee
+http://icecast.err.ee/vikerraadio.opus
+#EXTINF:-1 tvg-name="Vikerraadio 104.1 (News)" tvg-logo="http://cdn-profiles.tunein.com/s25480/images/logoq.jpg?t=1" group-title="Estonia" tvg-country="EE",Vikerraadio 104.1 (News)
+http://icecast.err.ee:80/vikerraadiomadal.mp3
+#EXTINF:-1 tvg-name="Võmba FM" tvg-logo="" group-title="Estonia" tvg-country="EE",Võmba FM
+https://c4.radioboss.fm:18123/stream
+#EXTINF:-1 tvg-name="XFM Eesti" tvg-logo="" group-title="Estonia" tvg-country="EE",XFM Eesti
+https://sc2.treraadio.ee/xfm-tallinn
+#EXTINF:-1 tvg-name="XFM ESTONIA 104.9 (40's Music)" tvg-logo="http://cdn-profiles.tunein.com/s366493/images/logoq.png?t=1" group-title="Estonia" tvg-country="EE",XFM ESTONIA 104.9 (40's Music)
+https://stream1.rcast.net/73328
+#EXTINF:-1 tvg-name="XL Radio Estonia" tvg-logo="http://cdn-profiles.tunein.com/s96898/images/logoq.jpg?t=1680394076000" group-title="Estonia" tvg-country="EE",XL Radio Estonia
+https://stream.rcast.net/69794
+#EXTINF:-1 tvg-name="XL Radio Estonia (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s96898/images/logoq.jpg?t=1680394076000" group-title="Estonia" tvg-country="EE",XL Radio Estonia (Dance & Electronic)
+http://live.rcast.net:9172/
+#EXTINF:-1 tvg-name="Äripäeva Raadio" tvg-logo="https://www.aripaev.ee/favicons/aripaev/favicon.ico" group-title="Estonia" tvg-country="EE",Äripäeva Raadio
+https://www.aripaev.ee/raadio/stream.mp3
+#EXTINF:-1 tvg-name="Пирамида FM" tvg-logo="" group-title="Estonia" tvg-country="EE",Пирамида FM
+https://myradio24.org/93928
+#EXTINF:-1 tvg-name="Радио 4 / Raadio 4 (128 kbps Ogg Opus) | Eesti Rahvusringhääling | r4.err.ee" tvg-logo="https://s.err.ee/www/images/favicon/R4_favicon@2x.png?2740" group-title="Estonia" tvg-country="EE",Радио 4 / Raadio 4 (128 kbps Ogg Opus) | Eesti Rahvusringhääling | r4.err.ee
+http://icecast.err.ee/raadio4.opus
+#EXTINF:-1 tvg-name="Радіо DrUzi" tvg-logo="" group-title="Estonia" tvg-country="EE",Радіо DrUzi
+https://druzi.fm:8443/192mp3

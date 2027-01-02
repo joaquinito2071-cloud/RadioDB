@@ -1,0 +1,123 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="105.5 THE HIITZ" tvg-logo="https://ui-avatars.com/api/?name=105.5+THE+HIITZ&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",105.5 THE HIITZ
+https://stream.zeno.fm/a9ydz10hsxltv
+#EXTINF:-1 tvg-name="80's Bylgjan" tvg-logo="http://vefutvarp.visir.is/favicons/apple-touch-icon.png" group-title="Iceland" tvg-country="IS",80's Bylgjan
+http://icecast.365net.is:8000/orb80s.aac
+#EXTINF:-1 tvg-name="80s BYLGJAN" tvg-logo="https://ui-avatars.com/api/?name=80s+BYLGJAN&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",80s BYLGJAN
+https://icecast.visir.is/orb80s.aac
+#EXTINF:-1 tvg-name="80s Bylgjan" tvg-logo="https://www.celsoazevedo.com/files/2026/80s-bylgjan.png" group-title="Iceland" tvg-country="IS",80s Bylgjan
+https://live.visir.is/hls-radio/80s/playlist.m3u8
+#EXTINF:-1 tvg-name="80´s Flash Back" tvg-logo="" group-title="Iceland" tvg-country="IS",80´s Flash Back
+http://ice-11.spilarinn.is/80flashback
+#EXTINF:-1 tvg-name="Antenna Web Akureyri" tvg-logo="https://ui-avatars.com/api/?name=Antenna+Web+Akureyri&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",Antenna Web Akureyri
+https://islanda.radioantennaweb.com/Akureyri
+#EXTINF:-1 tvg-name="Apparatid" tvg-logo="" group-title="Iceland" tvg-country="IS",Apparatid
+http://icecast.365net.is:8000/orbApparatid.aac
+#EXTINF:-1 tvg-name="Apparatið" tvg-logo="https://www.celsoazevedo.com/files/2026/apparatid.png" group-title="Iceland" tvg-country="IS",Apparatið
+https://icecast.visir.is/orbApparatid.aac
+#EXTINF:-1 tvg-name="Bylgjan" tvg-logo="https://www.celsoazevedo.com/files/2026/bylgjan.png" group-title="Iceland" tvg-country="IS",Bylgjan
+https://icecast.visir.is/orbbylgjan.aac
+#EXTINF:-1 tvg-name="Bylgjan 98.9 Reykjavik" tvg-logo="" group-title="Iceland" tvg-country="IS",Bylgjan 98.9 Reykjavik
+http://icecast.365net.is:8000/orbbylgjan.aac
+#EXTINF:-1 tvg-name="Country Bylgjan" tvg-logo="https://www.visir.is/mi/cio/ad84742b-46c3-44e2-8ba5-9b1755e65677.png" group-title="Iceland" tvg-country="IS",Country Bylgjan
+http://icecast.365net.is:8000/orbFmExtra.aac
+#EXTINF:-1 tvg-name="Country Bylgjan" tvg-logo="https://www.celsoazevedo.com/files/2026/country-bylgjan.png" group-title="Iceland" tvg-country="IS",Country Bylgjan
+https://icecast.visir.is/orbFmExtra.aac
+#EXTINF:-1 tvg-name="Flashback 60s" tvg-logo="https://www.radio.net/300/flashback60s.png" group-title="Iceland" tvg-country="IS",Flashback 60s
+https://ice-11.spilarinn.is/60flashback
+#EXTINF:-1 tvg-name="Flashback 70's" tvg-logo="https://ui-avatars.com/api/?name=Flashback+70%27s&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",Flashback 70's
+https://ice-11.spilarinn.is/70flashback
+#EXTINF:-1 tvg-name="Flashback 80's" tvg-logo="https://ui-avatars.com/api/?name=Flashback+80%27s&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",Flashback 80's
+https://ice-11.spilarinn.is/80flashback
+#EXTINF:-1 tvg-name="Flashback 90's" tvg-logo="https://ui-avatars.com/api/?name=Flashback+90%27s&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",Flashback 90's
+https://ice-11.spilarinn.is/90flashback
+#EXTINF:-1 tvg-name="FlashBack 91.9 FM" tvg-logo="https://ui-avatars.com/api/?name=FlashBack+91.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",FlashBack 91.9 FM
+https://ice-11.spilarinn.is/flashback
+#EXTINF:-1 tvg-name="FM Trölli" tvg-logo="http://cdn-profiles.tunein.com/s203903/images/logoq.png?t=159646" group-title="Iceland" tvg-country="IS",FM Trölli
+https://hb.fmtrolli.is/stream
+#EXTINF:-1 tvg-name="FM Trölli" tvg-logo="https://www.celsoazevedo.com/files/2026/fm-trolli.png" group-title="Iceland" tvg-country="IS",FM Trölli
+https://hb.trolli.is/;
+#EXTINF:-1 tvg-name="FM Trölli" tvg-logo="http://cdn-profiles.tunein.com/s203903/images/logoq.png?t=159646" group-title="Iceland" tvg-country="IS",FM Trölli
+https://lb.fmtrolli.is/stream
+#EXTINF:-1 tvg-name="FM Xtra" tvg-logo="https://ui-avatars.com/api/?name=FM+Xtra&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",FM Xtra
+https://ice-11.spilarinn.is/zfmextra
+#EXTINF:-1 tvg-name="FM957" tvg-logo="https://www.celsoazevedo.com/files/2026/fm957.png" group-title="Iceland" tvg-country="IS",FM957
+https://icecast.visir.is/orbFm957.aac
+#EXTINF:-1 tvg-name="FM957" tvg-logo="https://ui-avatars.com/api/?name=FM957&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",FM957
+https://live.visir.is/hls-radio/fm957/playlist.m3u8
+#EXTINF:-1 tvg-name="Fred Film Radio-26 Íslenska" tvg-logo="https://www.fred.fm/wp-content/uploads/2014/12/Fred-Logo_trasp_-copia.png" group-title="Iceland" tvg-country="IS",Fred Film Radio-26 Íslenska
+https://s10.webradio-hosting.com/proxy/fredradiois/stream
+#EXTINF:-1 tvg-name="Gull Bylgjan" tvg-logo="https://www.celsoazevedo.com/files/2026/gull-bylgjan.png" group-title="Iceland" tvg-country="IS",Gull Bylgjan
+https://icecast.visir.is/orbGullBylgjan.aac
+#EXTINF:-1 tvg-name="Gull Bylgjan 90.9 Reykjavik" tvg-logo="http://vefutvarp.visir.is/favicons/apple-touch-icon.png" group-title="Iceland" tvg-country="IS",Gull Bylgjan 90.9 Reykjavik
+http://icecast.365net.is:8000/orbGullBylgjan.aac
+#EXTINF:-1 tvg-name="K 100" tvg-logo="http://cdn-profiles.tunein.com/s118732/images/logoq.png?t=2" group-title="Iceland" tvg-country="IS",K 100
+https://ice-11.spilarinn.is/kaninnmobile
+#EXTINF:-1 tvg-name="KissFM 104.5" tvg-logo="https://ui-avatars.com/api/?name=KissFM+104.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",KissFM 104.5
+https://ice-11.spilarinn.is/kissfm
+#EXTINF:-1 tvg-name="KissFM Xtra" tvg-logo="https://www.celsoazevedo.com/files/2026/kissfm-xtra.png" group-title="Iceland" tvg-country="IS",KissFM Xtra
+https://ice-11.spilarinn.is/fmxtra
+#EXTINF:-1 tvg-name="Lindin" tvg-logo="https://www.celsoazevedo.com/files/2026/lindin.png" group-title="Iceland" tvg-country="IS",Lindin
+https://ice-11.spilarinn.is/zlindin
+#EXTINF:-1 tvg-name="Létt Bylgjan" tvg-logo="" group-title="Iceland" tvg-country="IS",Létt Bylgjan
+http://icecast.365net.is:8000/orbLettBylgjan.aac
+#EXTINF:-1 tvg-name="Létt Bylgjan" tvg-logo="https://www.celsoazevedo.com/files/2026/lett-bylgjan.png" group-title="Iceland" tvg-country="IS",Létt Bylgjan
+https://live.visir.is/hls-radio/lettbylgjan/playlist.m3u8
+#EXTINF:-1 tvg-name="Létt Bylgjan 96.7 FM" tvg-logo="https://ui-avatars.com/api/?name=L%C3%A9tt+Bylgjan+96.7+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",Létt Bylgjan 96.7 FM
+https://icecast.visir.is/orbLettBylgjan.aac
+#EXTINF:-1 tvg-name="RADIO AKI ASGEIRSSON : Tonlist / Music by Aki Asgeirsson" tvg-logo="" group-title="Iceland" tvg-country="IS",RADIO AKI ASGEIRSSON : Tonlist / Music by Aki Asgeirsson
+https://kast.aki.is/radio
+#EXTINF:-1 tvg-name="Radio Blu Cloud" tvg-logo="http://cdn-profiles.tunein.com/s353637/images/logoq.jpg?t=2" group-title="Iceland" tvg-country="IS",Radio Blu Cloud
+https://radiobluecloud.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Blu Cloud" tvg-logo="http://cdn-profiles.tunein.com/s353637/images/logoq.jpg?t=2" group-title="Iceland" tvg-country="IS",Radio Blu Cloud
+https://stream.radioblu.cloud/stream
+#EXTINF:-1 tvg-name="Radio Bodun 105.5 Reykjavik" tvg-logo="http://cdn-radiotime-logos.tunein.com/s102576q.png" group-title="Iceland" tvg-country="IS",Radio Bodun 105.5 Reykjavik
+http://radio.bodun.is:8000/stream
+#EXTINF:-1 tvg-name="Radio Klumpaland" tvg-logo="" group-title="Iceland" tvg-country="IS",Radio Klumpaland
+https://utvarp.klumpaland.de/hls/live.m3u8
+#EXTINF:-1 tvg-name="Restro 89,5" tvg-logo="" group-title="Iceland" tvg-country="IS",Restro 89,5
+http://ice-11.spilarinn.is/retromobile
+#EXTINF:-1 tvg-name="Retro" tvg-logo="https://k100.mbl.is/a/k100/retro/retro-logo-2-108x59.png" group-title="Iceland" tvg-country="IS",Retro
+https://ice-11.spilarinn.is/retromobile
+#EXTINF:-1 tvg-name="Rondó" tvg-logo="https://www.ruv.is/apple-touch-icon.png" group-title="Iceland" tvg-country="IS",Rondó
+https://ruv-radio-live.akamaized.net/streymi/rondo/rondo.m3u8
+#EXTINF:-1 tvg-name="Rás 1" tvg-logo="" group-title="Iceland" tvg-country="IS",Rás 1
+http://netradio.ruv.is/ras1.aac
+#EXTINF:-1 tvg-name="Rás2" tvg-logo="https://www.ruv.is/apple-touch-icon.png" group-title="Iceland" tvg-country="IS",Rás2
+http://netradio.ruv.is/ras2.aac
+#EXTINF:-1 tvg-name="RÚV Rondó" tvg-logo="https://ui-avatars.com/api/?name=R%C3%9AV+Rond%C3%B3&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",RÚV Rondó
+http://netradio.ruv.is/rondo.mp3
+#EXTINF:-1 tvg-name="RÚV Rondó" tvg-logo="https://www.celsoazevedo.com/files/2026/ruv-rondo.png" group-title="Iceland" tvg-country="IS",RÚV Rondó
+https://ice-11.spilarinn.is/xrondo
+#EXTINF:-1 tvg-name="Rúv Rás 1" tvg-logo="http://cdn-profiles.tunein.com/s2541/images/logoq.jpg?t=153873" group-title="Iceland" tvg-country="IS",Rúv Rás 1
+http://netradio.ruv.is/ras1.mp3
+#EXTINF:-1 tvg-name="RÚV Rás 1" tvg-logo="https://www.celsoazevedo.com/files/2026/ruv-ras-1.png" group-title="Iceland" tvg-country="IS",RÚV Rás 1
+https://ice-11.spilarinn.is/truv1
+#EXTINF:-1 tvg-name="RÚV Rás 2" tvg-logo="https://ruv.is/favicon-32x32.png" group-title="Iceland" tvg-country="IS",RÚV Rás 2
+http://netradio.ruv.is/ras2.mp3
+#EXTINF:-1 tvg-name="RÚV Rás 2" tvg-logo="https://www.celsoazevedo.com/files/2026/ruv-ras-2.png" group-title="Iceland" tvg-country="IS",RÚV Rás 2
+https://ice-11.spilarinn.is/truv2
+#EXTINF:-1 tvg-name="Samstöðin" tvg-logo="https://www.celsoazevedo.com/files/2026/samstodin.png" group-title="Iceland" tvg-country="IS",Samstöðin
+https://ice-11.spilarinn.is/samstodin
+#EXTINF:-1 tvg-name="Seyðisfjörður Community Radio" tvg-logo="https://www.seydisfjordurcommunityradio.net/favicon.png" group-title="Iceland" tvg-country="IS",Seyðisfjörður Community Radio
+https://seyisfjorur-community-radio.radiocult.fm/stream
+#EXTINF:-1 tvg-name="Suðurland FM" tvg-logo="https://www.celsoazevedo.com/files/2026/sudurland-fm.png" group-title="Iceland" tvg-country="IS",Suðurland FM
+https://ice-11.spilarinn.is/tsudurlandfm
+#EXTINF:-1 tvg-name="Trolli FM 103.7 Siglufjordu" tvg-logo="" group-title="Iceland" tvg-country="IS",Trolli FM 103.7 Siglufjordu
+http://live.trolli.is:8200/;
+#EXTINF:-1 tvg-name="Utvarp Saga" tvg-logo="http://cdn-radiotime-logos.tunein.com/s16499q.png" group-title="Iceland" tvg-country="IS",Utvarp Saga
+http://stream.utvarpsaga.is/Hljodver
+#EXTINF:-1 tvg-name="Visir 'FM957' 95.7 Reykjavik" tvg-logo="" group-title="Iceland" tvg-country="IS",Visir 'FM957' 95.7 Reykjavik
+http://icecast.365net.is:8000/orbFm957.aac
+#EXTINF:-1 tvg-name="X977" tvg-logo="" group-title="Iceland" tvg-country="IS",X977
+http://icecast.365net.is:8000/orbXid.aac
+#EXTINF:-1 tvg-name="X977" tvg-logo="https://www.celsoazevedo.com/files/2026/x977.png" group-title="Iceland" tvg-country="IS",X977
+https://icecast.visir.is/orbXid.aac
+#EXTINF:-1 tvg-name="Íslenska Bylgjan" tvg-logo="https://ui-avatars.com/api/?name=%C3%8Dslenska+Bylgjan&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Iceland" tvg-country="IS",Íslenska Bylgjan
+https://live.visir.is/hls-radio/fmx/playlist.m3u8
+#EXTINF:-1 tvg-name="Íslenska Bylgjan" tvg-logo="https://www.celsoazevedo.com/files/2026/islenska-bylgjan.png" group-title="Iceland" tvg-country="IS",Íslenska Bylgjan
+https://live.visir.is/hls-radio/islenska/playlist.m3u8
+#EXTINF:-1 tvg-name="Útvarp Boðun" tvg-logo="https://www.celsoazevedo.com/files/2026/utvarp-bodun.png" group-title="Iceland" tvg-country="IS",Útvarp Boðun
+https://ice-11.spilarinn.is/tbodun
+#EXTINF:-1 tvg-name="Útvarp Saga" tvg-logo="https://utvarpsaga.is/wp-content/uploads/2016/05/merki-toppur.png" group-title="Iceland" tvg-country="IS",Útvarp Saga
+https://stream.utvarpsaga.is/Hljodver

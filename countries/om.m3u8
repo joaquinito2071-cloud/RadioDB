@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="90.4 FM الإذاعة-الإنجليزية" tvg-logo="https://ayn.om/images/fav.ico?v=112" group-title="Oman" tvg-country="OM",90.4 FM الإذاعة-الإنجليزية
+https://partwota.cdn.mgmlcdn.com/omengrdoorg/omengrdo.stream_aac/chunklist.m3u8
+#EXTINF:-1 tvg-name="Al Shabab Radio إذاعة الشباب" tvg-logo="" group-title="Oman" tvg-country="OM",Al Shabab Radio إذاعة الشباب
+https://partwota.cdn.mgmlcdn.com/shababrdoorg/shababrdo.stream_aac/master.m3u8
+#EXTINF:-1 tvg-name="Al Sumood FM 95.1" tvg-logo="" group-title="Oman" tvg-country="OM",Al Sumood FM 95.1
+https://us3.internet-radio.com/proxy/alsumoodfm2020?mp=/stream
+#EXTINF:-1 tvg-name="Al Wisal" tvg-logo="" group-title="Oman" tvg-country="OM",Al Wisal
+http://uk7.internet-radio.com:8067/;
+#EXTINF:-1 tvg-name="Al Wisal 96.5 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s87938/images/logoq.jpg?t=1752442458000" group-title="Oman" tvg-country="OM",Al Wisal 96.5 (Variety)
+https://stream.streamgenial.stream/577v5g7meg8uv?source=TuneIn&gdpr=0
+#EXTINF:-1 tvg-name="Hala FM" tvg-logo="" group-title="Oman" tvg-country="OM",Hala FM
+https://listen-halafm.sharp-stream.com/halafmlow.mp3
+#EXTINF:-1 tvg-name="Hala FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s87937q.png" group-title="Oman" tvg-country="OM",Hala FM
+https://listen-halafm.sharp-stream.com/halafmmid.mp3
+#EXTINF:-1 tvg-name="Hi FM Oman" tvg-logo="http://cdn-profiles.tunein.com/s87936/images/logoq.jpg?t=1752442504000" group-title="Oman" tvg-country="OM",Hi FM Oman
+http://listen-hifmtemp.sharp-stream.com/hifmmid.mp3
+#EXTINF:-1 tvg-name="Hi FM Oman 95.9 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s87936/images/logoq.jpg?t=1752442504000" group-title="Oman" tvg-country="OM",Hi FM Oman 95.9 (Top 40 & Pop Music)
+https://listen-hifmtemp.sharp-stream.com/hifmmid.mp3
+#EXTINF:-1 tvg-name="JazzWave Radio" tvg-logo="https://platform-upload.cdn-brlogic.com/246202/logo/2110a5264b0e40cecc62a70b644715be.png" group-title="Oman" tvg-country="OM",JazzWave Radio
+https://servidor19.brlogic.com:7126/live
+#EXTINF:-1 tvg-name="Merge 104.8" tvg-logo="" group-title="Oman" tvg-country="OM",Merge 104.8
+http://uk7.internet-radio.com:8040/
+#EXTINF:-1 tvg-name="Merge 104.8 | (80's)" tvg-logo="http://cdn-profiles.tunein.com/s139430/images/logoq.jpg?t=1" group-title="Oman" tvg-country="OM",Merge 104.8 | (80's)
+https://uk7.internet-radio.com/proxy/radiomerge/stream
+#EXTINF:-1 tvg-name="Muscat FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faiir.com&size=128" group-title="Oman" tvg-country="OM",Muscat FM
+https://stream.aiir.com/r9fyk1khuywtv
+#EXTINF:-1 tvg-name="Quran Program Oman إذاعة-القرآن-الكريم" tvg-logo="" group-title="Oman" tvg-country="OM",Quran Program Oman إذاعة-القرآن-الكريم
+https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8
+#EXTINF:-1 tvg-name="Quran Radio Oman 93.2 (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s210277/images/logoq.png?t=636408" group-title="Oman" tvg-country="OM",Quran Radio Oman 93.2 (Religious Music)
+http://partrdo.mangomolo.com/omanrdo.mp3
+#EXTINF:-1 tvg-name="So Radio Oman" tvg-logo="" group-title="Oman" tvg-country="OM",So Radio Oman
+https://listen-soradio.sharp-stream.com/soradio_high.mp3
+#EXTINF:-1 tvg-name="So! Radio Oman 100 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s345332/images/logoq.jpg?t=1" group-title="Oman" tvg-country="OM",So! Radio Oman 100 (Rock)
+https://listen-soradio.sharp-stream.com/soradio_high.mp3?_=3826
+#EXTINF:-1 tvg-name="SpiritFlow Sounds (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s365222/images/logoq.jpg?t=2" group-title="Oman" tvg-country="OM",SpiritFlow Sounds (Christian Contemporary)
+https://radio.spiritflowsounds.com/listen/spiritflow-sounds-radio/radio.mp3
+#EXTINF:-1 tvg-name="SpiritFlow Sounds Radio" tvg-logo="" group-title="Oman" tvg-country="OM",SpiritFlow Sounds Radio
+https://radio.spiritflowsounds.com/listen/spiritflow-sounds-radio/radio.mp3?utm_source=chatgpt.com
+#EXTINF:-1 tvg-name="Virgin Radio (Oman)" tvg-logo="" group-title="Oman" tvg-country="OM",Virgin Radio (Oman)
+http://uk5.internet-radio.com:8115/stream

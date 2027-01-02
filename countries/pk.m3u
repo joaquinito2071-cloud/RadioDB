@@ -1,0 +1,225 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="101peshawar" tvg-logo="" group-title="Pakistan" tvg-country="PK",101peshawar
+https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9
+#EXTINF:-1 tvg-name="AAN FM Radio 91.60 Khanewal" tvg-logo="https://avatars.githubusercontent.com/u/310042517?v=4" group-title="Pakistan" tvg-country="PK",AAN FM Radio 91.60 Khanewal
+http://fusion.shoutca.st:8266/stream
+#EXTINF:-1 tvg-name="AK radio Trarkhal" tvg-logo="" group-title="Pakistan" tvg-country="PK",AK radio Trarkhal
+https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9
+#EXTINF:-1 tvg-name="All4Masti" tvg-logo="https://listenonlineradio.com/wp-content/uploads/All4Masti.jpg" group-title="Pakistan" tvg-country="PK",All4Masti
+http://stream.zeno.fm/bahhkuge5zhvv
+#EXTINF:-1 tvg-name="All4Masti" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/all4masti.png" group-title="Pakistan" tvg-country="PK",All4Masti
+https://stream.zeno.fm/bc1xq9y8u68uv
+#EXTINF:-1 tvg-name="All4Masti (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s288962/images/logoq.jpg?t=1" group-title="Pakistan" tvg-country="PK",All4Masti (World Music)
+http://stream.zeno.fm/bc1xq9y8u68uv
+#EXTINF:-1 tvg-name="AllForMasti" tvg-logo="" group-title="Pakistan" tvg-country="PK",AllForMasti
+https://stream.zeno.fm/bahhkuge5zhvv
+#EXTINF:-1 tvg-name="Apna Karachi 107" tvg-logo="" group-title="Pakistan" tvg-country="PK",Apna Karachi 107
+http://72.255.62.220:7070/live107
+#EXTINF:-1 tvg-name="Ash FM" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/ash-fm.png" group-title="Pakistan" tvg-country="PK",Ash FM
+https://ashfm.radioca.st/stream
+#EXTINF:-1 tvg-name="Awam Fm 94 Khushab" tvg-logo="https://ui-avatars.com/api/?name=Awam+Fm+94+Khushab&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",Awam Fm 94 Khushab
+https://server.mediacast4u.stream/8010/stream
+#EXTINF:-1 tvg-name="BAHAWAL PUR MW STATION" tvg-logo="" group-title="Pakistan" tvg-country="PK",BAHAWAL PUR MW STATION
+https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4
+#EXTINF:-1 tvg-name="Bol FM 88" tvg-logo="" group-title="Pakistan" tvg-country="PK",Bol FM 88
+https://stream.zeno.fm/c65hrxz3llbuv
+#EXTINF:-1 tvg-name="City FM 89" tvg-logo="" group-title="Pakistan" tvg-country="PK",City FM 89
+https://radio.cityfm89.com/stream
+#EXTINF:-1 tvg-name="Djlive" tvg-logo="https://ui-avatars.com/api/?name=Djlive&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",Djlive
+https://stream.rcast.net/71089
+#EXTINF:-1 tvg-name="Dostii4ever FM" tvg-logo="https://ui-avatars.com/api/?name=Dostii4ever+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",Dostii4ever FM
+https://stream.zeno.fm/srioe7d4q8uuv
+#EXTINF:-1 tvg-name="Dunya News" tvg-logo="https://ui-avatars.com/api/?name=Dunya+News&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",Dunya News
+https://imob.dunyanews.tv/live/rddaudrgn.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="External Services" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fwhmsonic.radio.gov.pk&size=128" group-title="Pakistan" tvg-country="PK",External Services
+https://whmsonic.radio.gov.pk:7006/stream
+#EXTINF:-1 tvg-name="fm" tvg-logo="" group-title="Pakistan" tvg-country="PK",fm
+http://canada1.reliastream.com:8191/stream
+#EXTINF:-1 tvg-name="FM 100 Pakistan" tvg-logo="http://fm100pakistan.com/favicon.ico" group-title="Pakistan" tvg-country="PK",FM 100 Pakistan
+http://162.244.80.118:4900/;stream.mp3
+#EXTINF:-1 tvg-name="FM 100 Pakistan Gujrat" tvg-logo="http://fm100pakistan.com/favicon.ico" group-title="Pakistan" tvg-country="PK",FM 100 Pakistan Gujrat
+http://162.244.80.118:4900/stream.mp3?ver=682776
+#EXTINF:-1 tvg-name="FM 100 Pakistan Hyderabad" tvg-logo="http://fm100pakistan.com/favicon.ico" group-title="Pakistan" tvg-country="PK",FM 100 Pakistan Hyderabad
+http://162.244.80.118:3024/stream.mp3?ver=517748
+#EXTINF:-1 tvg-name="FM 100 Pakistan Islamabad" tvg-logo="http://fm100pakistan.com/favicon.ico" group-title="Pakistan" tvg-country="PK",FM 100 Pakistan Islamabad
+http://162.244.80.118:4900/stream.mp3?ver=604498
+#EXTINF:-1 tvg-name="FM 100 Pakistan Jhelum" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 100 Pakistan Jhelum
+http://162.244.80.118:4900/stream.mp3
+#EXTINF:-1 tvg-name="FM 100 Pakistan Karachi" tvg-logo="http://fm100pakistan.com/favicon.ico" group-title="Pakistan" tvg-country="PK",FM 100 Pakistan Karachi
+http://162.244.80.118:3024/stream.mp3?ver=349829
+#EXTINF:-1 tvg-name="FM 101" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fwhmsonic.radio.gov.pk&size=128" group-title="Pakistan" tvg-country="PK",FM 101
+https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12
+#EXTINF:-1 tvg-name="FM 101 Faisalabad" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/fm-101-faisalabad.png" group-title="Pakistan" tvg-country="PK",FM 101 Faisalabad
+https://whmsonic.radio.gov.pk:8024/relay
+#EXTINF:-1 tvg-name="FM 101 Islamabad" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 101 Islamabad
+https://whmsonic.radio.gov.pk:7008/stream
+#EXTINF:-1 tvg-name="FM 101 Karachi" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 101 Karachi
+https://whmsonic.radio.gov.pk:8048/stream
+#EXTINF:-1 tvg-name="FM 101 Khairpur" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 101 Khairpur
+https://whmsonic.radio.gov.pk:8054/stream
+#EXTINF:-1 tvg-name="FM 101 Lahore" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/fm-101-lahore.png" group-title="Pakistan" tvg-country="PK",FM 101 Lahore
+https://whmsonic.radio.gov.pk:7000/101lahore
+#EXTINF:-1 tvg-name="FM 101 Larkana" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 101 Larkana
+https://whmsonic.radio.gov.pk:8050/stream
+#EXTINF:-1 tvg-name="FM 101 Mithi" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 101 Mithi
+https://whmsonic.radio.gov.pk:8052/stream
+#EXTINF:-1 tvg-name="FM 101 Sargodha" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 101 Sargodha
+https://whmsonic.radio.gov.pk:8040/relay
+#EXTINF:-1 tvg-name="FM 101 Sialkot" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/fm-101-sialkot.png" group-title="Pakistan" tvg-country="PK",FM 101 Sialkot
+https://whmsonic.radio.gov.pk:8038/relay
+#EXTINF:-1 tvg-name="FM 93 Chitral" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 93 Chitral
+https://whmsonic.radio.gov.pk:8066/relay
+#EXTINF:-1 tvg-name="FM 93 Faisalabad" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 93 Faisalabad
+https://whmsonic.radio.gov.pk:8022/relay
+#EXTINF:-1 tvg-name="FM 93 Karachi" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 93 Karachi
+https://whmsonic.radio.gov.pk:7022/stream
+#EXTINF:-1 tvg-name="FM 93 Lahore" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 93 Lahore
+https://whmsonic.radio.gov.pk:8088/stream
+#EXTINF:-1 tvg-name="FM 93 Mianwali" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 93 Mianwali
+https://whmsonic.radio.gov.pk:8028/relay
+#EXTINF:-1 tvg-name="FM 93 Multan" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 93 Multan
+https://whmsonic.radio.gov.pk:8032/stream
+#EXTINF:-1 tvg-name="FM 93 Rawalpindi" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM 93 Rawalpindi
+https://whmsonic.radio.gov.pk:8036/relay
+#EXTINF:-1 tvg-name="fm..." tvg-logo="" group-title="Pakistan" tvg-country="PK",fm...
+http://n0a.radiojar.com/htnudfgugm8uv?rj-ttl=5&rj-tok=AAABjGvN8wYArmabhGP5SLHW1A
+#EXTINF:-1 tvg-name="fm.92" tvg-logo="" group-title="Pakistan" tvg-country="PK",fm.92
+http://s33.myradiostream.com:13872/listen.m4a
+#EXTINF:-1 tvg-name="FM91 Pakistan" tvg-logo="" group-title="Pakistan" tvg-country="PK",FM91 Pakistan
+https://cc.vmakerhost.com/proxy/karachi?mp=/stream
+#EXTINF:-1 tvg-name="Forgotten Echoes" tvg-logo="https://syntropy-systems.com/assets/fge1.png" group-title="Pakistan" tvg-country="PK",Forgotten Echoes
+https://usa14.fastcast4u.com/proxy/forgottenechoes?mp=/1
+#EXTINF:-1 tvg-name="FriendChatZone Radio" tvg-logo="https://www.friendchatzone.com/default_images/icon.png" group-title="Pakistan" tvg-country="PK",FriendChatZone Radio
+https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3
+#EXTINF:-1 tvg-name="FunCafe" tvg-logo="https://ui-avatars.com/api/?name=FunCafe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",FunCafe
+https://radio.fun.cafe/radio/8800/radio.mp3?FunCafe=
+#EXTINF:-1 tvg-name="FunCafe (Bollywood)" tvg-logo="http://cdn-profiles.tunein.com/s348223/images/logoq.png?t=1" group-title="Pakistan" tvg-country="PK",FunCafe (Bollywood)
+https://radio.fun.cafe/listen/funcafe/stream
+#EXTINF:-1 tvg-name="FunChatCorner Radio" tvg-logo="https://funchatcorner.com/default_images/pwa/icon_512.png" group-title="Pakistan" tvg-country="PK",FunChatCorner Radio
+https://panel.radiochatcorner.com/listen/funchatcorner/radio.mp3
+#EXTINF:-1 tvg-name="God Stands TV Radio" tvg-logo="http://cdn-profiles.tunein.com/s346434/images/logoq.png?t=1" group-title="Pakistan" tvg-country="PK",God Stands TV Radio
+https://radio.godstands.tv:8443/stream
+#EXTINF:-1 tvg-name="Highrise 24/7 Radio - PAKISTAN" tvg-logo="" group-title="Pakistan" tvg-country="PK",Highrise 24/7 Radio - PAKISTAN
+http://78.154.103.2:9326/stream
+#EXTINF:-1 tvg-name="Hot FM 105" tvg-logo="http://www.hotfm.com.pk/favicon.ico" group-title="Pakistan" tvg-country="PK",Hot FM 105
+http://172.93.237.106:8000/listen.mp3
+#EXTINF:-1 tvg-name="HOT FM Karachi" tvg-logo="http://www.hotfm.com.pk/favicon.ico" group-title="Pakistan" tvg-country="PK",HOT FM Karachi
+http://172.93.237.106:8000/
+#EXTINF:-1 tvg-name="Hot fm Nawabshah" tvg-logo="http://cdn-profiles.tunein.com/s358035/images/logoq.png?t=2" group-title="Pakistan" tvg-country="PK",Hot fm Nawabshah
+https://stream.zeno.fm/t961q1d0vp6vv/
+#EXTINF:-1 tvg-name="Hot FM Quran" tvg-logo="" group-title="Pakistan" tvg-country="PK",Hot FM Quran
+https://cc.vmakerhost.com/proxy/hotback2?mp=/stream
+#EXTINF:-1 tvg-name="Hum FM 106.2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyfsXeLHe8pcIRbGUSr7KczIjjpiMiGNh101nywFkEQkHmz1yKAftWRL06&s=10" group-title="Pakistan" tvg-country="PK",Hum FM 106.2
+https://server.mediacast4u.stream/8002/stream
+#EXTINF:-1 tvg-name="Jeay FM Larkana" tvg-logo="https://ui-avatars.com/api/?name=Jeay+FM+Larkana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",Jeay FM Larkana
+https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream
+#EXTINF:-1 tvg-name="Kompis FM" tvg-logo="https://ui-avatars.com/api/?name=Kompis+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",Kompis FM
+https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1
+#EXTINF:-1 tvg-name="Liberty Beats Radio" tvg-logo="https://ui-avatars.com/api/?name=Liberty+Beats+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",Liberty Beats Radio
+https://cast5.my-control-panel.com/proxy/libertybeats/stream
+#EXTINF:-1 tvg-name="Liberty Lo-fi Beats (Folk Music)" tvg-logo="http://cdn-profiles.tunein.com/s350566/images/logoq.jpg?t=1" group-title="Pakistan" tvg-country="PK",Liberty Lo-fi Beats (Folk Music)
+https://cast5.my-control-panel.com/proxy/libertylofibeats/stream
+#EXTINF:-1 tvg-name="Life Style Radio" tvg-logo="https://ui-avatars.com/api/?name=Life+Style+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",Life Style Radio
+https://cast6.asurahosting.com/proxy/lifestyleradio/stream
+#EXTINF:-1 tvg-name="live" tvg-logo="" group-title="Pakistan" tvg-country="PK",live
+http://live.mp3quran.net:9752/
+#EXTINF:-1 tvg-name="Love-Islam-Radio" tvg-logo="" group-title="Pakistan" tvg-country="PK",Love-Islam-Radio
+https://stream-52.zeno.fm/f9h69cgbu68uv
+#EXTINF:-1 tvg-name="Madani Channel Urdu" tvg-logo="" group-title="Pakistan" tvg-country="PK",Madani Channel Urdu
+https://audio.madanichannel.tv/listen/urdu_live/radio.mp3
+#EXTINF:-1 tvg-name="Mast FM 103 Faisalabad" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/mast-fm-103-faisalabad.jpg" group-title="Pakistan" tvg-country="PK",Mast FM 103 Faisalabad
+https://stream.mastfm103.net/faisalabad
+#EXTINF:-1 tvg-name="Mast FM 103 Karachi" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/mast-fm-103-karachi.jpg" group-title="Pakistan" tvg-country="PK",Mast FM 103 Karachi
+https://stream.mastfm103.net/karachi
+#EXTINF:-1 tvg-name="Mast FM 103 Lahore" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/mast-fm-103-lahore.jpg" group-title="Pakistan" tvg-country="PK",Mast FM 103 Lahore
+https://stream.mastfm103.net/lahore
+#EXTINF:-1 tvg-name="Mast FM 103 Multan" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/mast-fm-103-multan.jpg" group-title="Pakistan" tvg-country="PK",Mast FM 103 Multan
+https://stream.mastfm103.net/multan
+#EXTINF:-1 tvg-name="Mera FM 107.4" tvg-logo="" group-title="Pakistan" tvg-country="PK",Mera FM 107.4
+https://samaakhi107-itelservices.radioca.st/stream
+#EXTINF:-1 tvg-name="Mera FM 107.4 Bahawalpur" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/mera-fm-107-4-bahawalpur.jpg" group-title="Pakistan" tvg-country="PK",Mera FM 107.4 Bahawalpur
+https://samaabwp107-itelservices.radioca.st/stream
+#EXTINF:-1 tvg-name="Mera FM 107.4 Islamabad" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/mera-fm-107-4-islamabad.jpg" group-title="Pakistan" tvg-country="PK",Mera FM 107.4 Islamabad
+https://samaaisb107-itelservices.radioca.st/stream
+#EXTINF:-1 tvg-name="Mera FM 107.4 Lahore" tvg-logo="http://cdn-profiles.tunein.com/s182923/images/logoq.png" group-title="Pakistan" tvg-country="PK",Mera FM 107.4 Lahore
+https://samaalhr107-itelservices.radioca.st/stream
+#EXTINF:-1 tvg-name="mychatcafe" tvg-logo="https://ui-avatars.com/api/?name=mychatcafe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",mychatcafe
+https://stream.zeno.fm/8na18w2mcq8uv
+#EXTINF:-1 tvg-name="NCAC" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fwhmsonic.radio.gov.pk&size=128" group-title="Pakistan" tvg-country="PK",NCAC
+https://whmsonic.radio.gov.pk:7004/stream
+#EXTINF:-1 tvg-name="Pakistan fm 100" tvg-logo="" group-title="Pakistan" tvg-country="PK",Pakistan fm 100
+http://167.114.131.90:4238/
+#EXTINF:-1 tvg-name="PakistaniRoom" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/pakistaniroom.png" group-title="Pakistan" tvg-country="PK",PakistaniRoom
+https://radio.pakistaniroom.com/listen/pakistaniroom/radio.mp3
+#EXTINF:-1 tvg-name="Papa John's Pizza Pakistan" tvg-logo="https://media.licdn.com/dms/image/C4D0BAQEI7mldY8HjDQ/company-logo_200_200/0/1646142095845/papajohnspk_logo?e=2147483647&v=beta&t=RFodNsVeiGcT4jU520HdsgjnHcfRiyJMk0WoLbBQ4XY" group-title="Pakistan" tvg-country="PK",Papa John's Pizza Pakistan
+http://162.252.85.85:7086/
+#EXTINF:-1 tvg-name="PBC FM 101 101.0 (Entertainment)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s14358q.png" group-title="Pakistan" tvg-country="PK",PBC FM 101 101.0 (Entertainment)
+https://whmsonic.radio.gov.pk:7008/
+#EXTINF:-1 tvg-name="Power99 FM Abbottabad" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/power99-fm-abbottabad.png" group-title="Pakistan" tvg-country="PK",Power99 FM Abbottabad
+https://abt.power99.live/stream
+#EXTINF:-1 tvg-name="Power99 FM Islamabad" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/power99-fm-islamabad.png" group-title="Pakistan" tvg-country="PK",Power99 FM Islamabad
+https://isb.power99.live/stream
+#EXTINF:-1 tvg-name="Power99 FM Vehari" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/power99-fm-vehari.png" group-title="Pakistan" tvg-country="PK",Power99 FM Vehari
+https://vehari.power99.live/stream
+#EXTINF:-1 tvg-name="Radio Bakwas" tvg-logo="https://ui-avatars.com/api/?name=Radio+Bakwas&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Pakistan" tvg-country="PK",Radio Bakwas
+https://stream.zeno.fm/9htu0k0vsuquv
+#EXTINF:-1 tvg-name="Radio FM World Pakistan" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio FM World Pakistan
+https://stream.zeno.fm/tty4gmu30ehvv
+#EXTINF:-1 tvg-name="Radio Kinnaird" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/radio-kinnaird.png" group-title="Pakistan" tvg-country="PK",Radio Kinnaird
+https://radio.kinnaird.edu.pk/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Radio Mirpur" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Mirpur
+https://whmsonic.radio.gov.pk:8074/?type=http&nocache=9
+#EXTINF:-1 tvg-name="Radio Pakistan Hyderabad MW 1008 KHz" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan Hyderabad MW 1008 KHz
+https://whmsonic.radio.gov.pk:8042/stream
+#EXTINF:-1 tvg-name="Radio Pakistan Islamabad" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan Islamabad
+https://whmsonic.radio.gov.pk:7003/stream
+#EXTINF:-1 tvg-name="Radio Pakistan Lahore" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan Lahore
+https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9
+#EXTINF:-1 tvg-name="Radio Pakistan Lahore News and Current Affair AM 1332 KHZ" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan Lahore News and Current Affair AM 1332 KHZ
+https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
+#EXTINF:-1 tvg-name="Radio Pakistan Multan" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan Multan
+https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
+#EXTINF:-1 tvg-name="Radio Pakistan Multan MW" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan Multan MW
+https://whmsonic.radio.gov.pk:8034/stream
+#EXTINF:-1 tvg-name="Radio Pakistan Peshawar" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan Peshawar
+https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9](https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9
+#EXTINF:-1 tvg-name="Radio Pakistan Peshawar MW" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan Peshawar MW
+https://whmsonic.radio.gov.pk:8072/relay
+#EXTINF:-1 tvg-name="Radio Pakistan Quetta MW" tvg-logo="https://radio.gov.pk/site_logo.png" group-title="Pakistan" tvg-country="PK",Radio Pakistan Quetta MW
+https://whmsonic.radio.gov.pk:8060/relay
+#EXTINF:-1 tvg-name="Radio Pakistan World Service" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan World Service
+https://whmsonic.radio.gov.pk:7005/stream
+#EXTINF:-1 tvg-name="Radio Pakistan WS" tvg-logo="" group-title="Pakistan" tvg-country="PK",Radio Pakistan WS
+https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12
+#EXTINF:-1 tvg-name="Radio Zirgwaat - Balochi and Brahui Station (Music)" tvg-logo="http://cdn-profiles.tunein.com/s350904/images/logoq.png?t=1" group-title="Pakistan" tvg-country="PK",Radio Zirgwaat - Balochi and Brahui Station (Music)
+https://stream.radiozirgwaat.com/listen/radio_zirgwaat/radio-high.mp3
+#EXTINF:-1 tvg-name="Radio Zirgwaat - Balochi and Brahui Station (Music)" tvg-logo="http://cdn-profiles.tunein.com/s350904/images/logoq.png?t=1" group-title="Pakistan" tvg-country="PK",Radio Zirgwaat - Balochi and Brahui Station (Music)
+https://stream.radiozirgwaat.com/listen/radio_zirgwaat/radio-low.aac
+#EXTINF:-1 tvg-name="Radio Zirgwaat - Balochi and Brahui Station (Music)" tvg-logo="http://cdn-profiles.tunein.com/s350904/images/logoq.png?t=1" group-title="Pakistan" tvg-country="PK",Radio Zirgwaat - Balochi and Brahui Station (Music)
+https://stream.radiozirgwaat.com/listen/radio_zirgwaat/radio.mp3
+#EXTINF:-1 tvg-name="Road Safety FM 95" tvg-logo="https://archive.org/download/radiostationlogos/Pakistan/road-safety-fm-95.jpg" group-title="Pakistan" tvg-country="PK",Road Safety FM 95
+http://37.157.242.104:22002/;
+#EXTINF:-1 tvg-name="SACHAL sport live" tvg-logo="" group-title="Pakistan" tvg-country="PK",SACHAL sport live
+http://167.114.131.90:2758/stream2
+#EXTINF:-1 tvg-name="SAMAA FM 107.4 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s182923/images/logoq.png" group-title="Pakistan" tvg-country="PK",SAMAA FM 107.4 (Variety)
+https://samaapew107-itelservices.radioca.st/stream
+#EXTINF:-1 tvg-name="Shopen Anime Radio" tvg-logo="https://myecomshop.imgix.net/store_16799/b542879182d332fe6628d9504fc1f66d.png?fit=clip&h=30&ixlib=php-1.2.1&q=75&auto=format" group-title="Pakistan" tvg-country="PK",Shopen Anime Radio
+https://s97.radiolize.com:8040/radio.mp3
+#EXTINF:-1 tvg-name="Shopen Pop Studio (Music)" tvg-logo="http://cdn-profiles.tunein.com/s341296/images/logoq.jpg?t=1" group-title="Pakistan" tvg-country="PK",Shopen Pop Studio (Music)
+https://cast5.my-control-panel.com/proxy/shopen_pop_studio/stream
+#EXTINF:-1 tvg-name="Sindh fm" tvg-logo="" group-title="Pakistan" tvg-country="PK",Sindh fm
+http://167.114.131.90:2758/
+#EXTINF:-1 tvg-name="SOUTUL QURAN PBC FM 93.4 ISLAMABAD" tvg-logo="" group-title="Pakistan" tvg-country="PK",SOUTUL QURAN PBC FM 93.4 ISLAMABAD
+https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
+#EXTINF:-1 tvg-name="SPICE FM 107 107.0 (Pakistani Pop)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s185890q.png" group-title="Pakistan" tvg-country="PK",SPICE FM 107 107.0 (Pakistani Pop)
+https://stream.streamgenial.stream/b75nfp077f8uv
+#EXTINF:-1 tvg-name="Suno FM" tvg-logo="" group-title="Pakistan" tvg-country="PK",Suno FM
+https://stream.sunofmradio.com:8443/URDURECORD
+#EXTINF:-1 tvg-name="The Musical Echoes – Ambient Radio (Ambient Music)" tvg-logo="http://cdn-profiles.tunein.com/s350914/images/logoq.png?t=1" group-title="Pakistan" tvg-country="PK",The Musical Echoes – Ambient Radio (Ambient Music)
+https://usa16.fastcast4u.com/proxy/farrukh?mp=/1
+#EXTINF:-1 tvg-name="The Mysticism Podcast (History Podcasts)" tvg-logo="http://cdn-profiles.tunein.com/s360667/images/logoq.jpg?t=1" group-title="Pakistan" tvg-country="PK",The Mysticism Podcast (History Podcasts)
+https://cast5.my-control-panel.com/proxy/unknownrealms/stream
+#EXTINF:-1 tvg-name="Universal Health Radio (اردو)" tvg-logo="" group-title="Pakistan" tvg-country="PK",Universal Health Radio (اردو)
+https://radio.universalhealthradio.org/uhr-ur.mp3
+#EXTINF:-1 tvg-name="Universal Sound Radio (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s340598/images/logoq.jpg?t=1" group-title="Pakistan" tvg-country="PK",Universal Sound Radio (Rock)
+https://cast5.my-control-panel.com/proxy/wrenwest/stream

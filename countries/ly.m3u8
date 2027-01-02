@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Almunir Radio – Benghazi" tvg-logo="https://munir.ly/wp-content/uploads/2023/08/munir-favicon-svg.svg" group-title="Libya" tvg-country="LY",Almunir Radio – Benghazi
+https://live.munir.ly/proxy/almunir/stream
+#EXTINF:-1 tvg-name="Almunir Radio – Tripoli" tvg-logo="https://munir.ly/wp-content/uploads/2023/08/munir-favicon-svg.svg" group-title="Libya" tvg-country="LY",Almunir Radio – Tripoli
+https://live.munir.ly/proxy/almunirtip/stream
+#EXTINF:-1 tvg-name="DO FM 100.7" tvg-logo="" group-title="Libya" tvg-country="LY",DO FM 100.7
+http://135.181.36.154:8000/stream.mp3
+#EXTINF:-1 tvg-name="Hala Sabratha" tvg-logo="https://zeno.fm/static/icons/apple-icon-120x120.png" group-title="Libya" tvg-country="LY",Hala Sabratha
+http://stream.zeno.fm/1dy2395z3k8uv
+#EXTINF:-1 tvg-name="Libya Tamazight 95.1 FM" tvg-logo="" group-title="Libya" tvg-country="LY",Libya Tamazight 95.1 FM
+https://eu10.fastcast4u.com:15060/;
+#EXTINF:-1 tvg-name="Libyana Hits FM" tvg-logo="http://libyanahits.fm/fav.png" group-title="Libya" tvg-country="LY",Libyana Hits FM
+http://proxima.shoutca.st:8946/stream
+#EXTINF:-1 tvg-name="Radio Alwasat" tvg-logo="" group-title="Libya" tvg-country="LY",Radio Alwasat
+https://streams.radio.co/sd0daa78c9/listen
+#EXTINF:-1 tvg-name="Sahab 88.9 FM" tvg-logo="" group-title="Libya" tvg-country="LY",Sahab 88.9 FM
+https://stream.zeno.fm/szbokjt2r9ouv
+#EXTINF:-1 tvg-name="The Salaf Way FM 100.3" tvg-logo="https://archive.org/download/radiostationlogos/Libya/the-salaf-way-fm-100-3.png" group-title="Libya" tvg-country="LY",The Salaf Way FM 100.3
+https://c14.radioboss.fm:8384/stream
+#EXTINF:-1 tvg-name="أوّاب زمان طرابلس - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Tripoli" tvg-logo="https://awwabradio.com/icon-zaman.png" group-title="Libya" tvg-country="LY",أوّاب زمان طرابلس - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Tripoli
+https://awwabradio.com/tripoli-z
+#EXTINF:-1 tvg-name="إذاعة نور الإيمان المسموعة 105.7 FM" tvg-logo="" group-title="Libya" tvg-country="LY",إذاعة نور الإيمان المسموعة 105.7 FM
+https://stream.zeno.fm/r6eprdta6nhvv
+#EXTINF:-1 tvg-name="راديو فنون طرابلس - Radio Arts Tripoli" tvg-logo="https://abs.twimg.com/favicons/twitter.2.ico" group-title="Libya" tvg-country="LY",راديو فنون طرابلس - Radio Arts Tripoli
+https://stream.zeno.fm/z9wfrdpmgg0uv

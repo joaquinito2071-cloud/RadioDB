@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="101.1 BIG HEART FM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqDYrujwxE2yBwEKh2u8RjH7tmi6LGsImmWeCugDjLUQ&s" group-title="Macao" tvg-country="MO",101.1 BIG HEART FM
+http://162.220.162.10:8011/stream
+#EXTINF:-1 tvg-name="101.1 Smooth FM" tvg-logo="" group-title="Macao" tvg-country="MO",101.1 Smooth FM
+https://stream-icy.bauermedia.pt/smooth.aac
+#EXTINF:-1 tvg-name="CityFM Macau - 90.5 FM（HLS）" tvg-logo="https://pic.qtfm.cn/2022/0703/20220703121159.jpeg" group-title="Macao" tvg-country="MO",CityFM Macau - 90.5 FM（HLS）
+https://ls-hw.qtfm.cn/live/20500153/64k.m3u8
+#EXTINF:-1 tvg-name="CityFM Macau - 90.5 FM（HLS）" tvg-logo="https://pic.qtfm.cn/2022/0703/20220703121159.jpeg" group-title="Macao" tvg-country="MO",CityFM Macau - 90.5 FM（HLS）
+https://ls-hw.qtfm.cn/live/20500153/64k.m3u8?format=aac
+#EXTINF:-1 tvg-name="CNR-7 粵港澳大灣區之聲" tvg-logo="https://wx4.sinaimg.cn/mw2000/0081HCo7ly8g9uvqyy67nj30dw0dw756.jpg" group-title="Macao" tvg-country="MO",CNR-7 粵港澳大灣區之聲
+https://satellitepull.cnr.cn/live/wxhxzs/playlist.m3u8?wsSession=a919bd0baf31a1a6f3966f08-174761752612586&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5
+#EXTINF:-1 tvg-name="M80 Radio Macau - 107.1 FM" tvg-logo="https://m80.pt/favicon.ico" group-title="Macao" tvg-country="MO",M80 Radio Macau - 107.1 FM
+https://stream-icy.bauermedia.pt/m80.mp3
+#EXTINF:-1 tvg-name="M80 Radio Macau - 80s" tvg-logo="" group-title="Macao" tvg-country="MO",M80 Radio Macau - 80s
+https://stream-icy.bauermedia.pt/m8080.aac
+#EXTINF:-1 tvg-name="M80 Radio Macau - 90s" tvg-logo="" group-title="Macao" tvg-country="MO",M80 Radio Macau - 90s
+https://stream-icy.bauermedia.pt/m8090.aac
+#EXTINF:-1 tvg-name="M80 Radio Macau - Rock" tvg-logo="" group-title="Macao" tvg-country="MO",M80 Radio Macau - Rock
+https://stream-icy.bauermedia.pt/m80rock.aac
+#EXTINF:-1 tvg-name="RADIO MARIA MACAU" tvg-logo="" group-title="Macao" tvg-country="MO",RADIO MARIA MACAU
+http://dreamsiteradiocp2.com:8038/stream
+#EXTINF:-1 tvg-name="Radio Top 80 Macau 強電台 - 89.9 FM" tvg-logo="https://img.radios.com.br/radio/xl/radio232214_1699645003.jpg" group-title="Macao" tvg-country="MO",Radio Top 80 Macau 強電台 - 89.9 FM
+http://live.top80.fm:8086/;
+#EXTINF:-1 tvg-name="RTP Macau - 97.1 FM" tvg-logo="https://madeira.rtp.pt/favicon.ico" group-title="Macao" tvg-country="MO",RTP Macau - 97.1 FM
+https://radiocast.rtp.pt/antena1madeira80a.mp3
+#EXTINF:-1 tvg-name="SZR 城市 FM 97.1 Macau - HD2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/95/Szr.jpg?20060826171746" group-title="Macao" tvg-country="MO",SZR 城市 FM 97.1 Macau - HD2
+https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8
+#EXTINF:-1 tvg-name="VOA Macau" tvg-logo="" group-title="Macao" tvg-country="MO",VOA Macau
+http://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8
+#EXTINF:-1 tvg-name="VOA Macau" tvg-logo="" group-title="Macao" tvg-country="MO",VOA Macau
+https://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8
+#EXTINF:-1 tvg-name="YW City Radio - Macau 954 AM（HLS）" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAloACLs4j25afKVh2uzyJX3NGhCBaZTLSo_Ud6VcuDiP358zYKXSPuw&s=10" group-title="Macao" tvg-country="MO",YW City Radio - Macau 954 AM（HLS）
+https://ls-hw.qtfm.cn/live/1259.m3u8
+#EXTINF:-1 tvg-name="澳門電台 FM100.7" tvg-logo="https://cdn2.tdm.com.mo/uploads/attachment/2021-06/55e035ae8e46ed9a38ae9245ca84c8e1.png?x-image-process=style/w250" group-title="Macao" tvg-country="MO",澳門電台 FM100.7
+https://globallive.tdm.com.mo/live/rch2a.live/chunklist_w603131197.m3u8

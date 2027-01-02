@@ -1,0 +1,51 @@
+#EXTM3U
+#EXTINF:-1 tvg-name=".beautiful recitation" tvg-logo="" group-title="Bahrain" tvg-country="BH",.beautiful recitation
+https://qurango.net/radio/salma
+#EXTINF:-1 tvg-name="96.5 Radio Bahrain" tvg-logo="http://cdn-profiles.tunein.com/s14118/images/logoq.jpg?t=1752360429000" group-title="Bahrain" tvg-country="BH",96.5 Radio Bahrain
+https://stream.aiir.com/uejfkn0dchcuv
+#EXTINF:-1 tvg-name="AFN 360 Bahrain" tvg-logo="" group-title="Bahrain" tvg-country="BH",AFN 360 Bahrain
+http://25603.live.streamtheworld.com/AFNE_BHN_SC
+#EXTINF:-1 tvg-name="AFN Bahrain" tvg-logo="http://cdn-radiotime-logos.tunein.com/s287005q.png" group-title="Bahrain" tvg-country="BH",AFN Bahrain
+http://27753.live.streamtheworld.com:80/AFNE_BHN_SC?TGT=TuneIn&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNzk4MzEyMDMxLCJ0ZC1yZWciOmZhbHNlfQ.dTXbs7Qd6YnHHSyQarPZPZIJwcbQX4tk7hriOEpWEbs&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxMjAzMSwiaXNzIjoidGlzcnYifQ.SlSz750lqBlfdDxKpD3_3UxgT7g0GS5bpugM_cGZ_aI&gdpr=0
+#EXTINF:-1 tvg-name="AFN Bahrain" tvg-logo="http://cdn-radiotime-logos.tunein.com/s287005q.png" group-title="Bahrain" tvg-country="BH",AFN Bahrain
+https://25553.live.streamtheworld.com:443/AFNE_BHN_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxMjAzMSwiaXNzIjoidGlzcnYifQ.SlSz750lqBlfdDxKpD3_3UxgT7g0GS5bpugM_cGZ_aI&gdpr=0
+#EXTINF:-1 tvg-name="AFN Bahrain (Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s287005q.png" group-title="Bahrain" tvg-country="BH",AFN Bahrain (Music)
+http://27753.live.streamtheworld.com:80/AFNE_BHN_SC?TGT=TuneIn&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNzk4Mjk5MjgwLCJ0ZC1yZWciOmZhbHNlfQ.s60sbG30TGZ8cb5QkSsUx5WYjEmmvNCk7Ut_kbHUfks&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODI5OTI4MCwiaXNzIjoidGlzcnYifQ.hXk3f3_7AzhJ_on5S3wFLAwan2ODsnQ67IyWiV9yYGA&gdpr=0
+#EXTINF:-1 tvg-name="AFN Bahrain (Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s287005q.png" group-title="Bahrain" tvg-country="BH",AFN Bahrain (Music)
+https://25553.live.streamtheworld.com:443/AFNE_BHN_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODI5OTI4MCwiaXNzIjoidGlzcnYifQ.hXk3f3_7AzhJ_on5S3wFLAwan2ODsnQ67IyWiV9yYGA&gdpr=0
+#EXTINF:-1 tvg-name="AFN GO BAHRAIN" tvg-logo="" group-title="Bahrain" tvg-country="BH",AFN GO BAHRAIN
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_BHNAAC.aac
+#EXTINF:-1 tvg-name="Bahrain 106.1 FM" tvg-logo="https://www.mia.gov.bh/wp-content/uploads/2023/02/cropped-Royal-Emblem-192x192.png" group-title="Bahrain" tvg-country="BH",Bahrain 106.1 FM
+https://5c7b683162943.streamlock.net/live/ngrp:radio-106-1_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Bahrain FM 93.3" tvg-logo="" group-title="Bahrain" tvg-country="BH",Bahrain FM 93.3
+https://5c7b683162943.streamlock.net/live/ngrp:radio-93-3_all/playlist.m3u8
+#EXTINF:-1 tvg-name="BFBS Bahrain" tvg-logo="" group-title="Bahrain" tvg-country="BH",BFBS Bahrain
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs9.aac
+#EXTINF:-1 tvg-name="BFBS Bahrain" tvg-logo="" group-title="Bahrain" tvg-country="BH",BFBS Bahrain
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs9.mp3
+#EXTINF:-1 tvg-name="ccc" tvg-logo="" group-title="Bahrain" tvg-country="BH",ccc
+https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Live FM" tvg-logo="" group-title="Bahrain" tvg-country="BH",Live FM
+https://stream.aiir.com/dbv0rxpwp6ytv
+#EXTINF:-1 tvg-name="Manama onlayn" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream1.svrdedicado.org&size=128" group-title="Bahrain" tvg-country="BH",Manama onlayn
+https://stream1.svrdedicado.org/8370/stream
+#EXTINF:-1 tvg-name="Plus FM 89.2" tvg-logo="http://cdn-profiles.tunein.com/s345314/images/logoq.jpg?t=1" group-title="Bahrain" tvg-country="BH",Plus FM 89.2
+https://l3.itworkscdn.net/itwaudio/9026/stream.mp3
+#EXTINF:-1 tvg-name="Radio Bahrain 102.3 FM" tvg-logo="http://cdn-profiles.tunein.com/s345312/images/logoq.jpg?t=1" group-title="Bahrain" tvg-country="BH",Radio Bahrain 102.3 FM
+https://5c7b683162943.streamlock.net/live/ngrp:radio-102-3_all/chunklist_w760578999_b280576.m3u8
+#EXTINF:-1 tvg-name="Radio Bahrain 102.3 FM" tvg-logo="" group-title="Bahrain" tvg-country="BH",Radio Bahrain 102.3 FM
+https://5c7b683162943.streamlock.net/live/ngrp:radio-102-3_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Manna" tvg-logo="https://archive.org/download/radiostationlogos/Bahrain/radio-manna.png" group-title="Bahrain" tvg-country="BH",Radio Manna
+https://gains.reviveradio.net/proxy/radiomanna/;
+#EXTINF:-1 tvg-name="Radio Mirchi Bahrain" tvg-logo="" group-title="Bahrain" tvg-country="BH",Radio Mirchi Bahrain
+https://playerservices.streamtheworld.com/api/livestream-redirect/BAH_HIN_GSTAAC.aac
+#EXTINF:-1 tvg-name="Radio Suno 87.6 FM ( Added By Hari Krishnan )" tvg-logo="https://suno.bh/wp-content/uploads/2024/11/RADIO-SUNO-87.6-logo-01-1.png" group-title="Bahrain" tvg-country="BH",Radio Suno 87.6 FM ( Added By Hari Krishnan )
+https://osrnstream.olivesuno.com/suno876.mp3
+#EXTINF:-1 tvg-name="Radio The Voice of Ummah" tvg-logo="" group-title="Bahrain" tvg-country="BH",Radio The Voice of Ummah
+https://mediati.me/radio/8010/radio.mp3?1608014536=
+#EXTINF:-1 tvg-name="The Voice of Ummah" tvg-logo="http://cdn-radiotime-logos.tunein.com/s141538q.png" group-title="Bahrain" tvg-country="BH",The Voice of Ummah
+https://mediati.me/radio/8010/radio.mp3?1624175483
+#EXTINF:-1 tvg-name="Traditional Radio 95.0" tvg-logo="" group-title="Bahrain" tvg-country="BH",Traditional Radio 95.0
+https://5c7b683162943.streamlock.net/live/ngrp:radio-95-0_all/chunklist_w1641860732_b981072.m3u8
+#EXTINF:-1 tvg-name="Voice of Ummah" tvg-logo="" group-title="Bahrain" tvg-country="BH",Voice of Ummah
+http://mediati.me/radio/8010/radio.mp3

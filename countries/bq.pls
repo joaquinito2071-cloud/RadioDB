@@ -1,0 +1,33 @@
+[playlist]
+File1=http://kadushi.westream.cloud:8100/xstream
+Title1=Alpha 93.1 FM Riscado
+Length1=-1
+File2=http://bonfm5.primcast.com:6482/;
+Title2=Bon FM 102.7 Riscado
+Length2=-1
+File3=https://proxy1.audiostreamen.nl/clubdedaltons.mp3
+Title3=Club De Daltons
+Length3=-1
+File4=https://stream.kissfm.nl/kissfm
+Title4=KISS FM Nederland
+Length4=-1
+File5=https://megahitfm.krioyohosting.com:1012/stream
+Title5=Mega Hit FM
+Length5=-1
+File6=https://caster.hosting078.nl:1650/stream
+Title6=Radio Atletico Stream
+Length6=-1
+File7=https://stream.zeno.fm/fpc440mz3tzuv
+Title7=Radio Karpata
+Length7=-1
+File8=http://stream.zxp.nl:8000/radiopurmerend_bb
+Title8=RTV Purmerend
+Length8=-1
+File9=https://caribspy.com/proxy/solidfm/stream/;?type=http&amp;nocache=107036
+Title9=Solid FM 93.1
+Length9=-1
+File10=https://auds1.intacs.com/tropicalspiceradio
+Title10=TROPICAL SPICE RADIO
+Length10=-1
+NumberOfEntries=10
+Version=2

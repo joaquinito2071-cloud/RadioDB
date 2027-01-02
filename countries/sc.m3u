@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Inside Seychelles" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.co&size=128" group-title="Seychelles" tvg-country="SC",Inside Seychelles
+https://stream.radio.co/sb947e1883/listen
+#EXTINF:-1 tvg-name="ISKC Radio Active" tvg-logo="http://cdn-profiles.tunein.com/s148262/images/logoq.jpg?t=158048" group-title="Seychelles" tvg-country="SC",ISKC Radio Active
+https://443-1.autopo.st/79/RadioActive
+#EXTINF:-1 tvg-name="ISKC Rock Radio XXL" tvg-logo="http://cdn-profiles.tunein.com/s272729/images/logoq.jpg?t=156526" group-title="Seychelles" tvg-country="SC",ISKC Rock Radio XXL
+https://443-1.autopo.st/79/XXL
+#EXTINF:-1 tvg-name="Offshore Radio" tvg-logo="" group-title="Seychelles" tvg-country="SC",Offshore Radio
+https://live.offshoreradio.net/listen/offshore_radio/radio.mp3
+#EXTINF:-1 tvg-name="Radio 078" tvg-logo="http://cdn-profiles.tunein.com/s209513/images/logoq.jpg" group-title="Seychelles" tvg-country="SC",Radio 078
+http://radio078.shoutcaststream.com:8244/stream
+#EXTINF:-1 tvg-name="Radio 078" tvg-logo="https://ui-avatars.com/api/?name=Radio+078&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Seychelles" tvg-country="SC",Radio 078
+https://cc6.beheerstream.com/proxy/radio078?mp=%2Fstream
+#EXTINF:-1 tvg-name="SBC Paradise FM - Seychelles Best Mix" tvg-logo="" group-title="Seychelles" tvg-country="SC",SBC Paradise FM - Seychelles Best Mix
+https://streaming.fabrik.fm/paradise-fm/echocast/audio/index.m3u8
+#EXTINF:-1 tvg-name="SBC Radyo Sesel" tvg-logo="" group-title="Seychelles" tvg-country="SC",SBC Radyo Sesel
+https://streaming.fabrik.fm/radyo-sesel/echocast/audio/index.m3u8
+#EXTINF:-1 tvg-name="Studio 26 Radio" tvg-logo="http://cdn-profiles.tunein.com/s114765/images/logoq.png?t=2" group-title="Seychelles" tvg-country="SC",Studio 26 Radio
+https://studio26radio.beheerstream.nl/8044/stream

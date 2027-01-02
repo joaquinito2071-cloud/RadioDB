@@ -1,0 +1,921 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="..:: CLUB MUSIC RADIO ::....:: 70s 80s 90s ::.." tvg-logo="" group-title="Croatia" tvg-country="HR",..:: CLUB MUSIC RADIO ::....:: 70s 80s 90s ::..
+http://cmr-hosting.com:8030/stream?type=http&nocache=773949
+#EXTINF:-1 tvg-name="..:: CLUB MUSIC RADIO ::....:: CRO HITS ::.." tvg-logo="https://clubmusic-1.com/favicon.ico" group-title="Croatia" tvg-country="HR",..:: CLUB MUSIC RADIO ::....:: CRO HITS ::..
+http://cmr-hosting.com:8060/stream?type=http&nocache=823456
+#EXTINF:-1 tvg-name="..:: CLUB MUSIC RADIO ::....:: ExYU POP-ROCK ::.." tvg-logo="" group-title="Croatia" tvg-country="HR",..:: CLUB MUSIC RADIO ::....:: ExYU POP-ROCK ::..
+http://cmr-hosting.com:8080/stream?type=http&nocache=13098
+#EXTINF:-1 tvg-name="..:: CLUB MUSIC RADIO ::....:: Folk ::.." tvg-logo="" group-title="Croatia" tvg-country="HR",..:: CLUB MUSIC RADIO ::....:: Folk ::..
+http://cmr-hosting.com:8010/stream?type=http&nocache=401572
+#EXTINF:-1 tvg-name="..:: CLUB MUSIC RADIO ::....:: LOVE SONG ::.." tvg-logo="" group-title="Croatia" tvg-country="HR",..:: CLUB MUSIC RADIO ::....:: LOVE SONG ::..
+http://cmr-hosting.com:8040/stream?type=http&nocache=869535
+#EXTINF:-1 tvg-name="..:: CLUB MUSIC RADIO ::....:: TAMBURA ::.." tvg-logo="https://clubmusic-1.com/favicon.ico" group-title="Croatia" tvg-country="HR",..:: CLUB MUSIC RADIO ::....:: TAMBURA ::..
+http://cmr-hosting.com:8070/stream?type=http&nocache=646624
+#EXTINF:-1 tvg-name="AI-ESR Kneginec" tvg-logo="" group-title="Croatia" tvg-country="HR",AI-ESR Kneginec
+https://stream.zeno.fm/e6us5vjzqwuvv
+#EXTINF:-1 tvg-name="Alfa BBR" tvg-logo="http://cdn-profiles.tunein.com/s131869/images/logoq.jpg?t=159560" group-title="Croatia" tvg-country="HR",Alfa BBR
+https://ec2s.crolive.com.hr:2535/stream
+#EXTINF:-1 tvg-name="Antena Club" tvg-logo="" group-title="Croatia" tvg-country="HR",Antena Club
+https://audio.social3.hr/listen/antena_hit/radio.mp3
+#EXTINF:-1 tvg-name="Antena Fit" tvg-logo="" group-title="Croatia" tvg-country="HR",Antena Fit
+https://audio.social3.hr/listen/antena_dance/radio.mp3
+#EXTINF:-1 tvg-name="Antena Istra i Primorje" tvg-logo="" group-title="Croatia" tvg-country="HR",Antena Istra i Primorje
+https://audio.social3.hr/listen/antena_istraprimorje/radio.mp3
+#EXTINF:-1 tvg-name="Antena Love" tvg-logo="" group-title="Croatia" tvg-country="HR",Antena Love
+https://audio.social3.hr/listen/antena_love/radio.mp3
+#EXTINF:-1 tvg-name="Antena Osijek" tvg-logo="" group-title="Croatia" tvg-country="HR",Antena Osijek
+https://audio.social3.hr/listen/antena_osijek/radio.mp3
+#EXTINF:-1 tvg-name="Antena Split" tvg-logo="" group-title="Croatia" tvg-country="HR",Antena Split
+https://streaming.antenazagreb.hr/sources/antena-split/audio
+#EXTINF:-1 tvg-name="antena Split 93.6 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s365964/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",antena Split 93.6 (Music)
+https://audio.social3.hr/listen/antena_split/radio.mp3
+#EXTINF:-1 tvg-name="Antena Xmas" tvg-logo="" group-title="Croatia" tvg-country="HR",Antena Xmas
+https://audio.social3.hr/listen/antena_rock/radio.mp3
+#EXTINF:-1 tvg-name="Antena Zagreb" tvg-logo="" group-title="Croatia" tvg-country="HR",Antena Zagreb
+https://audio.social3.hr/listen/antena_aac/radio
+#EXTINF:-1 tvg-name="Antena ZG" tvg-logo="https://cdn-profiles.tunein.com/s83931/images/bannerx.jpg?t=636748543016900000" group-title="Croatia" tvg-country="HR",Antena ZG
+http://live.antenazagreb.hr:8000/;
+#EXTINF:-1 tvg-name="Balkanbeatz" tvg-logo="" group-title="Croatia" tvg-country="HR",Balkanbeatz
+https://listen.radioking.com/radio/719480/stream/785282
+#EXTINF:-1 tvg-name="Banovina Light" tvg-logo="" group-title="Croatia" tvg-country="HR",Banovina Light
+https://audio.radio-banovina.hr:7008/stream
+#EXTINF:-1 tvg-name="Banovina Turbo" tvg-logo="https://www.radio-banovina.hr/turbo/tmp/images/logo.1642614175.png" group-title="Croatia" tvg-country="HR",Banovina Turbo
+https://audio.radio-banovina.hr:7010/stream
+#EXTINF:-1 tvg-name="Bijelo Plavi radio" tvg-logo="http://www.bijeloplaviradio.hr/data/source/logo/logo.png" group-title="Croatia" tvg-country="HR",Bijelo Plavi radio
+http://s8.iqstreaming.com:8028/stream
+#EXTINF:-1 tvg-name="Božić na Banovini (Christmas Music)" tvg-logo="http://cdn-profiles.tunein.com/s365651/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Božić na Banovini (Christmas Music)
+https://audio.alter-media.hr/8036/stream
+#EXTINF:-1 tvg-name="Braniteljski radio 'Nepokoreni grad' - Osijek" tvg-logo="https://www.braniteljski.eu/wp-content/uploads/2020/11/cropped-brng.png" group-title="Croatia" tvg-country="HR",Braniteljski radio 'Nepokoreni grad' - Osijek
+http://s3.radio.co/se83499ee0/listen
+#EXTINF:-1 tvg-name="Braniteljski radio - Nepokoreni grad (Osijek)" tvg-logo="https://www.braniteljski.eu/wp-content/uploads/2020/11/cropped-brng.png" group-title="Croatia" tvg-country="HR",Braniteljski radio - Nepokoreni grad (Osijek)
+https://s3.radio.co/se83499ee0/listen
+#EXTINF:-1 tvg-name="Bravo" tvg-logo="" group-title="Croatia" tvg-country="HR",Bravo
+http://c5.hostingcentar.com:8059/;
+#EXTINF:-1 tvg-name="Bravo" tvg-logo="" group-title="Croatia" tvg-country="HR",Bravo
+http://c5.hostingcentar.com:8059/stream
+#EXTINF:-1 tvg-name="Bravo Icons (Christmas)" tvg-logo="" group-title="Croatia" tvg-country="HR",Bravo Icons (Christmas)
+https://relay1.social3.hr/radio/8330/radio.mp3
+#EXTINF:-1 tvg-name="bravo!" tvg-logo="https://play-lh.googleusercontent.com/k2ngsQQBViSRECHD9P4jvH48hwjpGut6t7YWzfoVZSGBrqFHeJGwkTaW9_VYHVc2EQ" group-title="Croatia" tvg-country="HR",bravo!
+http://c5.hostingcentar.com:8059/stream?4960
+#EXTINF:-1 tvg-name="bravo! balade" tvg-logo="https://play-lh.googleusercontent.com/k2ngsQQBViSRECHD9P4jvH48hwjpGut6t7YWzfoVZSGBrqFHeJGwkTaW9_VYHVc2EQ" group-title="Croatia" tvg-country="HR",bravo! balade
+http://c5.hostingcentar.com:8360/stream?1510
+#EXTINF:-1 tvg-name="bravo! Gym" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-bravo.png" group-title="Croatia" tvg-country="HR",bravo! Gym
+https://relay1.social3.hr/radio/8320/radio.mp3
+#EXTINF:-1 tvg-name="bravo! kids" tvg-logo="https://play-lh.googleusercontent.com/k2ngsQQBViSRECHD9P4jvH48hwjpGut6t7YWzfoVZSGBrqFHeJGwkTaW9_VYHVc2EQ" group-title="Croatia" tvg-country="HR",bravo! kids
+https://audio.social3.hr/listen/bravo_kids/stream?3367
+#EXTINF:-1 tvg-name="bravo! Lounge" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-bravo.png" group-title="Croatia" tvg-country="HR",bravo! Lounge
+https://relay1.social3.hr/radio/8340/radio.mp3
+#EXTINF:-1 tvg-name="bravo! pop" tvg-logo="https://play-lh.googleusercontent.com/k2ngsQQBViSRECHD9P4jvH48hwjpGut6t7YWzfoVZSGBrqFHeJGwkTaW9_VYHVc2EQ" group-title="Croatia" tvg-country="HR",bravo! pop
+http://c5.hostingcentar.com:8354/stream?2340
+#EXTINF:-1 tvg-name="bravo! rock" tvg-logo="https://play-lh.googleusercontent.com/k2ngsQQBViSRECHD9P4jvH48hwjpGut6t7YWzfoVZSGBrqFHeJGwkTaW9_VYHVc2EQ" group-title="Croatia" tvg-country="HR",bravo! rock
+http://c5.hostingcentar.com:8348/stream?1996
+#EXTINF:-1 tvg-name="BTB Radio" tvg-logo="" group-title="Croatia" tvg-country="HR",BTB Radio
+https://stream.zeno.fm/u3zka7gtyhhvv
+#EXTINF:-1 tvg-name="CITY RADIO" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/sc9q8tdgn64n.jpg" group-title="Croatia" tvg-country="HR",CITY RADIO
+http://s8.iqstreaming.com:8058/stream
+#EXTINF:-1 tvg-name="City-radio 88.6" tvg-logo="http://city-radio.hr/wp-content/uploads/2017/01/city-logo2.png" group-title="Croatia" tvg-country="HR",City-radio 88.6
+http://s8.iqstreaming.com:8058/stream;
+#EXTINF:-1 tvg-name="Club Music Radio (Folk Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s142638q.png" group-title="Croatia" tvg-country="HR",Club Music Radio (Folk Music)
+http://cmr-hosting.com:8010
+#EXTINF:-1 tvg-name="Club Music Radio - 70's 80's 90's" tvg-logo="" group-title="Croatia" tvg-country="HR",Club Music Radio - 70's 80's 90's
+https://cmr-hosting.com:7003/;stream/1
+#EXTINF:-1 tvg-name="Club Music Radio - CRO HITS" tvg-logo="" group-title="Croatia" tvg-country="HR",Club Music Radio - CRO HITS
+https://cmr-hosting.com:7006/;stream/1
+#EXTINF:-1 tvg-name="Club Music Radio - Dance" tvg-logo="" group-title="Croatia" tvg-country="HR",Club Music Radio - Dance
+https://cmr-hosting.com:7002/;stream/1
+#EXTINF:-1 tvg-name="Club Music Radio - FOLK" tvg-logo="" group-title="Croatia" tvg-country="HR",Club Music Radio - FOLK
+https://cmr-hosting.com:7001/;stream/1
+#EXTINF:-1 tvg-name="Club Music Radio - ITALO DISCO" tvg-logo="" group-title="Croatia" tvg-country="HR",Club Music Radio - ITALO DISCO
+https://cmr-hosting.com:7005/;stream/1
+#EXTINF:-1 tvg-name="Club Music Radio - LOVE SONG" tvg-logo="https://clubmusic-1.com/wp-content/uploads/2017/12/Logo-za-header-e1515976776641.png" group-title="Croatia" tvg-country="HR",Club Music Radio - LOVE SONG
+https://cmr-hosting.com:7004/;stream/1
+#EXTINF:-1 tvg-name="Club Music Radio - TAMBURA" tvg-logo="" group-title="Croatia" tvg-country="HR",Club Music Radio - TAMBURA
+https://cmr-hosting.com:7007/;stream/1
+#EXTINF:-1 tvg-name="Club Music Radio 70's, 80's, 90's (Classic Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s199566q.png" group-title="Croatia" tvg-country="HR",Club Music Radio 70's, 80's, 90's (Classic Hits)
+http://cmr-hosting.com:8030
+#EXTINF:-1 tvg-name="Club Music Radio Dance (Dance & Electronic)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s170691q.png" group-title="Croatia" tvg-country="HR",Club Music Radio Dance (Dance & Electronic)
+http://cmr-hosting.com:8020/
+#EXTINF:-1 tvg-name="Club Music Radio Love Song (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s142638q.png" group-title="Croatia" tvg-country="HR",Club Music Radio Love Song (Adult Hits)
+http://cmr-hosting.com:8040/
+#EXTINF:-1 tvg-name="Club Music Radio Tambura" tvg-logo="" group-title="Croatia" tvg-country="HR",Club Music Radio Tambura
+http://cmr-hosting.com:8070/
+#EXTINF:-1 tvg-name="CMC Classic" tvg-logo="" group-title="Croatia" tvg-country="HR",CMC Classic
+http://radio-stream.cmc.com.hr:8100/autodj
+#EXTINF:-1 tvg-name="CMC Classic" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-cmc-radio.png" group-title="Croatia" tvg-country="HR",CMC Classic
+https://radio-stream.cmc.com.hr:9020/stream
+#EXTINF:-1 tvg-name="CMC Dalmatina" tvg-logo="" group-title="Croatia" tvg-country="HR",CMC Dalmatina
+http://radio-stream.cmc.com.hr:8040/autodj
+#EXTINF:-1 tvg-name="CMC Dalmatina" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-cmc-radio.png" group-title="Croatia" tvg-country="HR",CMC Dalmatina
+https://radio-stream.cmc.com.hr:9014/stream
+#EXTINF:-1 tvg-name="CMC Festival" tvg-logo="" group-title="Croatia" tvg-country="HR",CMC Festival
+http://radio-stream.cmc.com.hr:8070/autodj
+#EXTINF:-1 tvg-name="CMC Festival" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-cmc-radio.png" group-title="Croatia" tvg-country="HR",CMC Festival
+https://radio-stream.cmc.com.hr:9017/stream
+#EXTINF:-1 tvg-name="CMC Jugoton" tvg-logo="" group-title="Croatia" tvg-country="HR",CMC Jugoton
+http://radio-stream.cmc.com.hr:8020/autodj
+#EXTINF:-1 tvg-name="CMC Kids" tvg-logo="" group-title="Croatia" tvg-country="HR",CMC Kids
+http://radio-stream.cmc.com.hr:8090/autodj
+#EXTINF:-1 tvg-name="CMC Kids" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-cmc-radio.png" group-title="Croatia" tvg-country="HR",CMC Kids
+https://radio-stream.cmc.com.hr:9019/stream
+#EXTINF:-1 tvg-name="CMC Lagano" tvg-logo="" group-title="Croatia" tvg-country="HR",CMC Lagano
+http://radio-stream.cmc.com.hr:8030/autodj
+#EXTINF:-1 tvg-name="CMC Lagano" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-cmc-radio.png" group-title="Croatia" tvg-country="HR",CMC Lagano
+https://radio-stream.cmc.com.hr:9013/stream
+#EXTINF:-1 tvg-name="CMC Radio" tvg-logo="https://radio.cmc.com.hr/favicon.ico" group-title="Croatia" tvg-country="HR",CMC Radio
+https://radio-stream.cmc.com.hr:9011/live
+#EXTINF:-1 tvg-name="CMC Rock" tvg-logo="https://radio.cmc.com.hr/favicon.ico" group-title="Croatia" tvg-country="HR",CMC Rock
+http://radio-stream.cmc.com.hr:8060/autodj
+#EXTINF:-1 tvg-name="CMC Rock" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-cmc-radio.png" group-title="Croatia" tvg-country="HR",CMC Rock
+https://radio-stream.cmc.com.hr:9016/stream
+#EXTINF:-1 tvg-name="CMC Tambure" tvg-logo="https://radio.cmc.com.hr/favicon.ico" group-title="Croatia" tvg-country="HR",CMC Tambure
+http://radio-stream.cmc.com.hr:8050/autodj
+#EXTINF:-1 tvg-name="CMC Tambure" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-cmc-radio.png" group-title="Croatia" tvg-country="HR",CMC Tambure
+https://radio-stream.cmc.com.hr:9015/stream
+#EXTINF:-1 tvg-name="CMC Zabavni" tvg-logo="" group-title="Croatia" tvg-country="HR",CMC Zabavni
+http://radio-stream.cmc.com.hr:8085/autodj
+#EXTINF:-1 tvg-name="CMC Zabavni" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-cmc-radio.png" group-title="Croatia" tvg-country="HR",CMC Zabavni
+https://radio-stream.cmc.com.hr:9018/stream
+#EXTINF:-1 tvg-name="CRASH" tvg-logo="" group-title="Croatia" tvg-country="HR",CRASH
+http://live.radiocrash.net/
+#EXTINF:-1 tvg-name="Cro International DJ Radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Cro International DJ Radio
+http://stream.zeno.fm/t47dykadrchvv
+#EXTINF:-1 tvg-name="Domaći radio Kneginec" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-domaci-radio-kneginec.png" group-title="Croatia" tvg-country="HR",Domaći radio Kneginec
+https://stream.zeno.fm/ygb5x04e268uv
+#EXTINF:-1 tvg-name="Domoljubne pjesme" tvg-logo="" group-title="Croatia" tvg-country="HR",Domoljubne pjesme
+http://radiostream.optiklink.com:8200/live.mp3
+#EXTINF:-1 tvg-name="Drama Radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Drama Radio
+https://listen.radioking.com/radio/626884/stream/689212
+#EXTINF:-1 tvg-name="DRAMA RADIO (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s366924/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",DRAMA RADIO (Adult Hits)
+https://listen.radioking.com/radio/626884/stream/689503
+#EXTINF:-1 tvg-name="DRAMA RADIO (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s366924/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",DRAMA RADIO (Adult Hits)
+https://play.radioking.io/drama-radio
+#EXTINF:-1 tvg-name="Drama radio Dubrovnik" tvg-logo="https://images.keepone.net/1725392485-2024-09-03.png" group-title="Croatia" tvg-country="HR",Drama radio Dubrovnik
+https://listen.radioking.com/radio/626884/stream/689500
+#EXTINF:-1 tvg-name="dvb.digital" tvg-logo="https://dvb.digital/favicon_io/apple-touch-icon.png" group-title="Croatia" tvg-country="HR",dvb.digital
+https://radio.dvb.digital/listen/dvb.digital/hq.mp3
+#EXTINF:-1 tvg-name="dvb.digital (Music)" tvg-logo="http://cdn-profiles.tunein.com/s348089/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",dvb.digital (Music)
+https://radio.dvb.digital/listen/dvb.digital/radio.mp3
+#EXTINF:-1 tvg-name="Enter Club" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-enter-club.png" group-title="Croatia" tvg-country="HR",Enter Club
+https://audio.social3.hr/listen/enter_club/stream
+#EXTINF:-1 tvg-name="ENTER Zagreb" tvg-logo="" group-title="Croatia" tvg-country="HR",ENTER Zagreb
+http://live.enterzagreb.hr:8023/
+#EXTINF:-1 tvg-name="Enter Zagreb 97 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s225240/images/logoq.png?t=2" group-title="Croatia" tvg-country="HR",Enter Zagreb 97 (World Music)
+https://audio.social3.hr/listen/enter_mp3_256/radio.mp3
+#EXTINF:-1 tvg-name="Euforija" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-euforija.png" group-title="Croatia" tvg-country="HR",Euforija
+https://ec6.yesstreaming.net:1280/stream
+#EXTINF:-1 tvg-name="Extra FM" tvg-logo="https://extrafm.hr/apple-touch-icon.png" group-title="Croatia" tvg-country="HR",Extra FM
+http://streams.extrafm.hr:8110/;
+#EXTINF:-1 tvg-name="EXTRA FM" tvg-logo="https://extrafm.hr/sw-content/themes/sw/img/extrafm-2.png" group-title="Croatia" tvg-country="HR",EXTRA FM
+http://streams.extrafm.hr:8110/stream?2701
+#EXTINF:-1 tvg-name="Extra FM" tvg-logo="https://extrafm.hr/sw-content/themes/sw/img/extrafm-2.png" group-title="Croatia" tvg-country="HR",Extra FM
+https://relay2.social3.hr/radio/8190/radio.mp3?&_ic2=1?8707
+#EXTINF:-1 tvg-name="Extra FM - Fresh" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-extra-fm.png" group-title="Croatia" tvg-country="HR",Extra FM - Fresh
+https://relay1.social3.hr/radio/8360/radio.mp3
+#EXTINF:-1 tvg-name="Extra FM - Throwback" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-extra-fm.png" group-title="Croatia" tvg-country="HR",Extra FM - Throwback
+https://relay2.social3.hr/radio/8170/radio.mp3
+#EXTINF:-1 tvg-name="Extra FM 93.6 (Folk Music)" tvg-logo="http://cdn-profiles.tunein.com/s180573/images/logoq.jpg?t=161048" group-title="Croatia" tvg-country="HR",Extra FM 93.6 (Folk Music)
+https://relay2.social3.hr/radio/8190/radio.mp3
+#EXTINF:-1 tvg-name="Folk Radio Kneginec" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/KEAX5uaryr.png" group-title="Croatia" tvg-country="HR",Folk Radio Kneginec
+https://stream.zeno.fm/yetzdv442k8uv
+#EXTINF:-1 tvg-name="FolkyTon Radio" tvg-logo="https://www.folkyton.com/index_htm_files/292@2x.png" group-title="Croatia" tvg-country="HR",FolkyTon Radio
+https://ec2s.crolive.com.hr:6035/stream
+#EXTINF:-1 tvg-name="Fontana 13 Kneginec" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-fontana-13-kneginec.jpg" group-title="Croatia" tvg-country="HR",Fontana 13 Kneginec
+https://stream.zeno.fm/mdzqj4dcpiauv
+#EXTINF:-1 tvg-name="FRED Film Radio Croatian" tvg-logo="https://fredfmstatic.s3.eu-central-1.amazonaws.com/wp-content/uploads/2025/04/Fred600x600.png" group-title="Croatia" tvg-country="HR",FRED Film Radio Croatian
+https://s10.webradio-hosting.com/proxy/fredradiohr/stream/
+#EXTINF:-1 tvg-name="Gold - Velika Gorica" tvg-logo="" group-title="Croatia" tvg-country="HR",Gold - Velika Gorica
+http://live.goldfm.hr:8068/stream
+#EXTINF:-1 tvg-name="Gold FM" tvg-logo="" group-title="Croatia" tvg-country="HR",Gold FM
+http://live.goldfm.hr:8068/
+#EXTINF:-1 tvg-name="Gradski radio Virovitica" tvg-logo="" group-title="Croatia" tvg-country="HR",Gradski radio Virovitica
+http://85.17.172.242:8040/live.mp3
+#EXTINF:-1 tvg-name="Happy Fest" tvg-logo="" group-title="Croatia" tvg-country="HR",Happy Fest
+https://audio.social3.hr/listen/happy_fest/stream?9763
+#EXTINF:-1 tvg-name="Happy FM" tvg-logo="" group-title="Croatia" tvg-country="HR",Happy FM
+http://c5.hostingcentar.com:8072/
+#EXTINF:-1 tvg-name="Happy FM" tvg-logo="https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg" group-title="Croatia" tvg-country="HR",Happy FM
+http://c5.hostingcentar.com:9543/stream?4923
+#EXTINF:-1 tvg-name="Happy FM - Fest" tvg-logo="" group-title="Croatia" tvg-country="HR",Happy FM - Fest
+http://c5.hostingcentar.com:8372/
+#EXTINF:-1 tvg-name="Happy FM - Klape" tvg-logo="https://happyfm.hr/apple-touch-icon.png" group-title="Croatia" tvg-country="HR",Happy FM - Klape
+http://c5.hostingcentar.com:8384/
+#EXTINF:-1 tvg-name="Happy FM - Klape" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-happy-fm.png" group-title="Croatia" tvg-country="HR",Happy FM - Klape
+https://audio.social3.hr/listen/happy_klape/stream
+#EXTINF:-1 tvg-name="Happy FM - Legenda" tvg-logo="https://happyfm.hr/apple-touch-icon.png" group-title="Croatia" tvg-country="HR",Happy FM - Legenda
+http://c5.hostingcentar.com:8396/
+#EXTINF:-1 tvg-name="Happy FM - Legenda" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-happy-fm.png" group-title="Croatia" tvg-country="HR",Happy FM - Legenda
+https://audio.social3.hr/listen/happy_legenda/stream
+#EXTINF:-1 tvg-name="Happy FM - Live" tvg-logo="" group-title="Croatia" tvg-country="HR",Happy FM - Live
+http://c5.hostingcentar.com:9543/
+#EXTINF:-1 tvg-name="Happy FM - Party" tvg-logo="" group-title="Croatia" tvg-country="HR",Happy FM - Party
+http://c5.hostingcentar.com:8390/
+#EXTINF:-1 tvg-name="Happy FM - Party" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-happy-fm.png" group-title="Croatia" tvg-country="HR",Happy FM - Party
+https://audio.social3.hr/listen/happy_party/stream
+#EXTINF:-1 tvg-name="Happy FM - Tambura" tvg-logo="" group-title="Croatia" tvg-country="HR",Happy FM - Tambura
+http://c5.hostingcentar.com:8378/
+#EXTINF:-1 tvg-name="Happy FM - Tambura" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-happy-fm.png" group-title="Croatia" tvg-country="HR",Happy FM - Tambura
+https://audio.social3.hr/listen/happy_tambure/stream
+#EXTINF:-1 tvg-name="Happy FM Croatia" tvg-logo="" group-title="Croatia" tvg-country="HR",Happy FM Croatia
+http://c5.hostingcentar.com:9543/stream?1820
+#EXTINF:-1 tvg-name="Happy FM Fest" tvg-logo="https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg" group-title="Croatia" tvg-country="HR",Happy FM Fest
+http://c5.hostingcentar.com:8372/stream?4956
+#EXTINF:-1 tvg-name="Happy FM Klape" tvg-logo="https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg" group-title="Croatia" tvg-country="HR",Happy FM Klape
+http://c5.hostingcentar.com:8384/stream?8802
+#EXTINF:-1 tvg-name="Happy FM Legenda" tvg-logo="https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg" group-title="Croatia" tvg-country="HR",Happy FM Legenda
+http://c5.hostingcentar.com:8396/stream?8550
+#EXTINF:-1 tvg-name="Happy FM Party" tvg-logo="https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg" group-title="Croatia" tvg-country="HR",Happy FM Party
+http://c5.hostingcentar.com:8390/stream?4606
+#EXTINF:-1 tvg-name="Happy FM Tambura" tvg-logo="https://www.zgportal.com/wp-content/uploads/2022/11/happy-fm-radio-sa-srcem-i-tijelom-2022.jpg" group-title="Croatia" tvg-country="HR",Happy FM Tambura
+http://c5.hostingcentar.com:8378/stream?3238
+#EXTINF:-1 tvg-name="Hit Radio" tvg-logo="https://cdn.onlineradiobox.com/img/apple-touch-icon-120x120.png" group-title="Croatia" tvg-country="HR",Hit Radio
+http://s8.iqstreaming.com:8012/;stream.mp3
+#EXTINF:-1 tvg-name="HIT RADIO" tvg-logo="https://www.hitradio.hr/wp-content/uploads/2013/11/hit-logo-mobile.png" group-title="Croatia" tvg-country="HR",HIT RADIO
+http://s8.iqstreaming.com:8012/stream
+#EXTINF:-1 tvg-name="HIT Radio (Sinj)" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-hit-radio-sinj.png" group-title="Croatia" tvg-country="HR",HIT Radio (Sinj)
+https://s8.iqstreaming.com:2020/stream/hitradio
+#EXTINF:-1 tvg-name="HKR" tvg-logo="" group-title="Croatia" tvg-country="HR",HKR
+http://stream.hkr.hr:8000/hkr.mp3
+#EXTINF:-1 tvg-name="HR Hrvatski radio - Božić" tvg-logo="" group-title="Croatia" tvg-country="HR",HR Hrvatski radio - Božić
+https://29053.live.streamtheworld.com/HR_CHRISTMASAAC.aac?dist=bozic-program&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&gdpr=0&burst-time=15&sbmid=4b5fd00b-9cbc-4d84-9a18-520e9212fd47
+#EXTINF:-1 tvg-name="HR Hrvatski radio - Tambure" tvg-logo="" group-title="Croatia" tvg-country="HR",HR Hrvatski radio - Tambure
+https://playerservices.streamtheworld.com/api/livestream-redirect/HR_ETNOAAC.m3u8?rp_source=1
+#EXTINF:-1 tvg-name="HRT - HR1" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT - HR1
+https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1.mp3
+#EXTINF:-1 tvg-name="HRT - HR3" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT - HR3
+https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3
+#EXTINF:-1 tvg-name="HRT Drugi program" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Drugi program
+https://25453.live.streamtheworld.com/PROGRAM2AAC.aac
+#EXTINF:-1 tvg-name="HRT Glas Hrvatske" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Glas Hrvatske
+http://22653.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
+#EXTINF:-1 tvg-name="HRT Glas Hrvatske" tvg-logo="https://www.hrt.hr/static/hrt-image.png" group-title="Croatia" tvg-country="HR",HRT Glas Hrvatske
+https://playerservices.streamtheworld.com/api/livestream-redirect/VOICEOFCROATIAAAC.aac
+#EXTINF:-1 tvg-name="HRT HR 1 - Prvi program" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT HR 1 - Prvi program
+http://27753.live.streamtheworld.com/PROGRAM1_SC
+#EXTINF:-1 tvg-name="HRT HR 1 - Prvi program" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT HR 1 - Prvi program
+http://27943.live.streamtheworld.com/PROGRAM1AAC_SC
+#EXTINF:-1 tvg-name="HRT HR 2" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT HR 2
+https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2.mp3
+#EXTINF:-1 tvg-name="HRT HR 2 - Drugi program" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT HR 2 - Drugi program
+http://27913.live.streamtheworld.com/PROGRAM2AAC_SC
+#EXTINF:-1 tvg-name="HRT HR 3 - Treći program" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT HR 3 - Treći program
+http://20133.live.streamtheworld.com/PROGRAM3AAC_SC
+#EXTINF:-1 tvg-name="HRT Prvi program 92.1 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s15643/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",HRT Prvi program 92.1 (Rock)
+https://21633.live.streamtheworld.com:443/PROGRAM1_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODM2OTMyNiwiaXNzIjoidGlzcnYifQ.yO9C-B_9YybY-kOXi1e_uOjqPkEppOVBfCtvONCXPAI&gdpr=0
+#EXTINF:-1 tvg-name="HRT Prvi program 92.1 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s15643/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",HRT Prvi program 92.1 (Rock)
+https://25703.live.streamtheworld.com:443/PROGRAM1_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODM2OTM3MiwiaXNzIjoidGlzcnYifQ.iFG6JRh4LjeOnyPGge4rGPZ9Z9GEOf7bZXCUk0-bx9M&gdpr=0
+#EXTINF:-1 tvg-name="HRT Radio Dubrovnik" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Radio Dubrovnik
+http://22653.live.streamtheworld.com/DUBROVNIKAAC_SC
+#EXTINF:-1 tvg-name="HRT Radio Dubrovnik" tvg-logo="https://www.hrt.hr/static/hrt-image.png" group-title="Croatia" tvg-country="HR",HRT Radio Dubrovnik
+https://playerservices.streamtheworld.com/api/livestream-redirect/DUBROVNIKAAC.aac
+#EXTINF:-1 tvg-name="HRT Radio Knin" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Radio Knin
+http://23613.live.streamtheworld.com/KNINAAC_SC
+#EXTINF:-1 tvg-name="HRT Radio Knin" tvg-logo="https://www.hrt.hr/static/hrt-image.png" group-title="Croatia" tvg-country="HR",HRT Radio Knin
+https://playerservices.streamtheworld.com/api/livestream-redirect/KNINAAC.aac
+#EXTINF:-1 tvg-name="HRT Radio Osijek" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Radio Osijek
+http://22193.live.streamtheworld.com/OSIJEKAAC_SC
+#EXTINF:-1 tvg-name="HRT Radio Osijek" tvg-logo="https://www.hrt.hr/static/hrt-image.png" group-title="Croatia" tvg-country="HR",HRT Radio Osijek
+https://playerservices.streamtheworld.com/api/livestream-redirect/OSIJEKAAC.aac
+#EXTINF:-1 tvg-name="HRT Radio Pula" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Radio Pula
+http://22193.live.streamtheworld.com/PULAAAC_SC
+#EXTINF:-1 tvg-name="HRT Radio Pula" tvg-logo="https://www.hrt.hr/static/hrt-image.png" group-title="Croatia" tvg-country="HR",HRT Radio Pula
+https://playerservices.streamtheworld.com/api/livestream-redirect/PULAAAC.aac
+#EXTINF:-1 tvg-name="HRT Radio Rijeka" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Radio Rijeka
+http://22733.live.streamtheworld.com/RIJEKAAAC_SC
+#EXTINF:-1 tvg-name="HRT Radio Rijeka" tvg-logo="https://www.hrt.hr/static/hrt-image.png" group-title="Croatia" tvg-country="HR",HRT Radio Rijeka
+https://playerservices.streamtheworld.com/api/livestream-redirect/RIJEKAAAC.aac
+#EXTINF:-1 tvg-name="HRT Radio Sljeme" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Radio Sljeme
+http://25703.live.streamtheworld.com/SLJEMEAAC_SC
+#EXTINF:-1 tvg-name="HRT Radio Sljeme (mp3)" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Radio Sljeme (mp3)
+https://playerservices.streamtheworld.com/api/livestream-redirect/SLJEME.mp3
+#EXTINF:-1 tvg-name="HRT Radio Split" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Radio Split
+http://25643.live.streamtheworld.com/SPLITAAC_SC
+#EXTINF:-1 tvg-name="HRT Radio Split" tvg-logo="https://www.hrt.hr/static/hrt-image.png" group-title="Croatia" tvg-country="HR",HRT Radio Split
+https://playerservices.streamtheworld.com/api/livestream-redirect/SPLITAAC.aac
+#EXTINF:-1 tvg-name="HRT Radio Zadar" tvg-logo="" group-title="Croatia" tvg-country="HR",HRT Radio Zadar
+http://27913.live.streamtheworld.com/ZADARAAC_SC
+#EXTINF:-1 tvg-name="HRT Radio Zadar" tvg-logo="https://www.hrt.hr/static/hrt-image.png" group-title="Croatia" tvg-country="HR",HRT Radio Zadar
+https://playerservices.streamtheworld.com/api/livestream-redirect/ZADARAAC.aac
+#EXTINF:-1 tvg-name="Hrvatska 1" tvg-logo="https://assets.laut.fm/e9bcd6df89c9a2e813af2a4077580e4d?t=_120x120" group-title="Croatia" tvg-country="HR",Hrvatska 1
+https://hrvatska-1.stream.laut.fm/hrvatska-1
+#EXTINF:-1 tvg-name="Hrvatska 2 (Biograd) (Music)" tvg-logo="http://cdn-profiles.tunein.com/s348868/images/logoq.jpg?t=2" group-title="Croatia" tvg-country="HR",Hrvatska 2 (Biograd) (Music)
+https://stream.laut.fm/hrvatska-2
+#EXTINF:-1 tvg-name="Hrvatski katolicki radio" tvg-logo="https://hkr.hkm.hr/wp-content/themes/ika-theme/assets/images/favicons/apple-touch-icon.png" group-title="Croatia" tvg-country="HR",Hrvatski katolicki radio
+https://stream.hkr.hr/hkr.mp3
+#EXTINF:-1 tvg-name="Hrvatski radio - Klasik" tvg-logo="https://radio.hrt.hr/static/klasik.jpg" group-title="Croatia" tvg-country="HR",Hrvatski radio - Klasik
+http://27793.live.streamtheworld.com/HR_CLASSICS_SC
+#EXTINF:-1 tvg-name="Hrvatski radio - Klasik (HRT)" tvg-logo="https://radio.hrt.hr/hrt-180x180.png" group-title="Croatia" tvg-country="HR",Hrvatski radio - Klasik (HRT)
+http://28933.live.streamtheworld.com/HR_CLASSICSAAC_SC
+#EXTINF:-1 tvg-name="Hrvatski radio - Pop glazba" tvg-logo="https://radio.hrt.hr/static/pop.jpg" group-title="Croatia" tvg-country="HR",Hrvatski radio - Pop glazba
+http://25633.live.streamtheworld.com/HR_POP_SC
+#EXTINF:-1 tvg-name="Hrvatski radio - Rock" tvg-logo="https://aviion-frontcdn.aviion.tv/epg/Rockradio.jpg" group-title="Croatia" tvg-country="HR",Hrvatski radio - Rock
+http://27943.live.streamtheworld.com/HR_ROCK_SC
+#EXTINF:-1 tvg-name="Hrvatski radio Karlovac" tvg-logo="https://karlovacki.hr/wp-content/uploads/2022/11/cropped-favicon-180x180.png" group-title="Croatia" tvg-country="HR",Hrvatski radio Karlovac
+http://s8.iqstreaming.com:8002/
+#EXTINF:-1 tvg-name="Hrvatski Radio New York (Music)" tvg-logo="http://cdn-profiles.tunein.com/s346773/images/logoq.jpg?t=7" group-title="Croatia" tvg-country="HR",Hrvatski Radio New York (Music)
+https://hrvatskiradiony.com/radio/8000/radio.mp3?
+#EXTINF:-1 tvg-name="Hrvatski radio Otočac" tvg-logo="" group-title="Croatia" tvg-country="HR",Hrvatski radio Otočac
+http://s8.iqstreaming.com:8024/stream
+#EXTINF:-1 tvg-name="Hrvatski radio Otočac" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-otocac.png" group-title="Croatia" tvg-country="HR",Hrvatski radio Otočac
+https://s8.iqstreaming.com:2020/stream/otocac
+#EXTINF:-1 tvg-name="HRVATSKI RADIO VALPOVŠTINA" tvg-logo="https://www.hrv89.hr/images/logo.png" group-title="Croatia" tvg-country="HR",HRVATSKI RADIO VALPOVŠTINA
+http://s8.iqstreaming.com:8068/stream
+#EXTINF:-1 tvg-name="Hrvatski radio Valpovština" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-valpovstina.png" group-title="Croatia" tvg-country="HR",Hrvatski radio Valpovština
+https://s8.iqstreaming.com:2020/stream/radio-valpovstina1
+#EXTINF:-1 tvg-name="Hrvatski Radio Vukovar" tvg-logo="http://cdn-radiotime-logos.tunein.com/s6509q.png" group-title="Croatia" tvg-country="HR",Hrvatski Radio Vukovar
+http://live.hrv.hr:8000/hrv
+#EXTINF:-1 tvg-name="Hrvatski Radio Vukovar" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-vukovar.png" group-title="Croatia" tvg-country="HR",Hrvatski Radio Vukovar
+https://live.hrv.hr:8000/hrv
+#EXTINF:-1 tvg-name="Hrvatski radio Zupanja 97.5 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s340352/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",Hrvatski radio Zupanja 97.5 (Music)
+https://audio.alter-media.hr:7019
+#EXTINF:-1 tvg-name="Hrvatski radio Čakovec" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-cakovec.png" group-title="Croatia" tvg-country="HR",Hrvatski radio Čakovec
+https://c8.hostingcentar.com/streams/radiocakovec/
+#EXTINF:-1 tvg-name="Hrvatski radio Čakovec d.o.o. Stream" tvg-logo="" group-title="Croatia" tvg-country="HR",Hrvatski radio Čakovec d.o.o. Stream
+http://live.radio-cakovec.hr:7020/stream
+#EXTINF:-1 tvg-name="https://clubmusic-1.com/" tvg-logo="" group-title="Croatia" tvg-country="HR",https://clubmusic-1.com/
+http://cmr-hosting.com:8050/stream?type=http&nocache=5796
+#EXTINF:-1 tvg-name="ICV Radio" tvg-logo="https://www.icv.hr/radio/img/icvradio_logic.png" group-title="Croatia" tvg-country="HR",ICV Radio
+https://streaming.icv.hr/8002/stream
+#EXTINF:-1 tvg-name="JR Radio" tvg-logo="https://primary.jwwb.nl/public/y/e/b/temp-vkgnexntjcwymrvyserv/touch-icon-iphone-retina.png?bust=1646524843" group-title="Croatia" tvg-country="HR",JR Radio
+http://stream.zeno.fm/pdkt234k698uv.mp3
+#EXTINF:-1 tvg-name="JR Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-jr-radio.jpg" group-title="Croatia" tvg-country="HR",JR Radio
+https://stream.zeno.fm/pdkt234k698uv
+#EXTINF:-1 tvg-name="Karlovac Grill Mix radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Karlovac Grill Mix radio
+http://s8.iqstreaming.com:8006/stream
+#EXTINF:-1 tvg-name="Karlovac NOW Dance 90's radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Karlovac NOW Dance 90's radio
+http://s8.iqstreaming.com:8010/stream
+#EXTINF:-1 tvg-name="Karlovac WOW Hits Radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Karlovac WOW Hits Radio
+http://s8.iqstreaming.com:8030/stream
+#EXTINF:-1 tvg-name="KLFM" tvg-logo="" group-title="Croatia" tvg-country="HR",KLFM
+http://klfm.streamradio.com.hr:8300/
+#EXTINF:-1 tvg-name="KLFM.org" tvg-logo="" group-title="Croatia" tvg-country="HR",KLFM.org
+https://klfmorgborg.radioca.st/stream?type=http&nocache=1089
+#EXTINF:-1 tvg-name="KLFM.org (Indie Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s166960q.png" group-title="Croatia" tvg-country="HR",KLFM.org (Indie Music)
+https://klfmorgborg.radioca.st/;
+#EXTINF:-1 tvg-name="Kneginec" tvg-logo="" group-title="Croatia" tvg-country="HR",Kneginec
+http://stream.zeno.fm/yetzdv442k8uv
+#EXTINF:-1 tvg-name="Kristov Radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Kristov Radio
+https://stream.zeno.fm/1e9hdff8yy7uv
+#EXTINF:-1 tvg-name="Laganini FM Osijek" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-laganini-fm.png" group-title="Croatia" tvg-country="HR",Laganini FM Osijek
+https://cast5.asurahosting.com/proxy/soundsetosijek/stream
+#EXTINF:-1 tvg-name="Laganini FM Rijeka" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-laganini-fm.png" group-title="Croatia" tvg-country="HR",Laganini FM Rijeka
+https://cast5.asurahosting.com/proxy/soundsetrijeka/stream
+#EXTINF:-1 tvg-name="Laganini FM Zagreb" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-laganini-fm.png" group-title="Croatia" tvg-country="HR",Laganini FM Zagreb
+https://cast5.asurahosting.com/proxy/soundset/stream
+#EXTINF:-1 tvg-name="Laganini FM Zagreb NEW" tvg-logo="" group-title="Croatia" tvg-country="HR",Laganini FM Zagreb NEW
+http://sky.doscast.com:8331/stream?
+#EXTINF:-1 tvg-name="Live Radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Live Radio
+https://cast3.asurahosting.com/proxy/igor/stream
+#EXTINF:-1 tvg-name="luriaxfm" tvg-logo="" group-title="Croatia" tvg-country="HR",luriaxfm
+https://luriaxfm.stream.laut.fm/luriaxfm
+#EXTINF:-1 tvg-name="Medulin FM" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-medulin-fm.png" group-title="Croatia" tvg-country="HR",Medulin FM
+https://de1.streamingpulse.com/ssl/MedulinFM
+#EXTINF:-1 tvg-name="mojRADIO" tvg-logo="" group-title="Croatia" tvg-country="HR",mojRADIO
+http://live.mojradio.hr:8194/
+#EXTINF:-1 tvg-name="narodni" tvg-logo="" group-title="Croatia" tvg-country="HR",narodni
+http://live.narodni.hr:8059/
+#EXTINF:-1 tvg-name="Narodni - AAAAAAA!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/Narodni_Logo_2.png" group-title="Croatia" tvg-country="HR",Narodni - AAAAAAA!
+http://c5.hostingcentar.com:8360/;
+#EXTINF:-1 tvg-name="Narodni - Ljubav je u zraku" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/Narodni_Logo_2.png" group-title="Croatia" tvg-country="HR",Narodni - Ljubav je u zraku
+http://c5.hostingcentar.com:8354/;
+#EXTINF:-1 tvg-name="Narodni - Ne pitaj, samo sviraj!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/Narodni_Logo_2.png" group-title="Croatia" tvg-country="HR",Narodni - Ne pitaj, samo sviraj!
+http://c5.hostingcentar.com:8348/;
+#EXTINF:-1 tvg-name="Narodni Radio Goga" tvg-logo="" group-title="Croatia" tvg-country="HR",Narodni Radio Goga
+https://cmr-hosting.com:7013/;
+#EXTINF:-1 tvg-name="Naxi House" tvg-logo="" group-title="Croatia" tvg-country="HR",Naxi House
+http://naxidigital-house128.streaming.rs:8000/
+#EXTINF:-1 tvg-name="Novi radio Zadar" tvg-logo="https://www.noviradio.hr/wp-content/uploads/2020/05/novi-radio-logo2.png" group-title="Croatia" tvg-country="HR",Novi radio Zadar
+http://s8.iqstreaming.com:8022/stream
+#EXTINF:-1 tvg-name="Novi radio Zadar" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-novi-radio-zadar.png" group-title="Croatia" tvg-country="HR",Novi radio Zadar
+https://s8.iqstreaming.com:2020/stream/novi_radio/stream
+#EXTINF:-1 tvg-name="Novi Radio Đakovo" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-novi-radio-djakovo.png" group-title="Croatia" tvg-country="HR",Novi Radio Đakovo
+https://ec2s.crolive.com.hr:2385/stream
+#EXTINF:-1 tvg-name="Obiteljski Radio Ivanić" tvg-logo="http://cdn-radiotime-logos.tunein.com/s15656q.png" group-title="Croatia" tvg-country="HR",Obiteljski Radio Ivanić
+http://s8.iqstreaming.com:8080/stream
+#EXTINF:-1 tvg-name="Obiteljski radio Ivanić" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-ivanic.png" group-title="Croatia" tvg-country="HR",Obiteljski radio Ivanić
+https://s8.iqstreaming.com:2020/stream/1radio_ivanic
+#EXTINF:-1 tvg-name="Otvoreni Fitness" tvg-logo="" group-title="Croatia" tvg-country="HR",Otvoreni Fitness
+http://stream2.otvoreni.hr/fitness
+#EXTINF:-1 tvg-name="Otvoreni LIVE" tvg-logo="" group-title="Croatia" tvg-country="HR",Otvoreni LIVE
+https://stream.otvoreni.hr/stream48
+#EXTINF:-1 tvg-name="Otvoreni Love" tvg-logo="https://play-lh.googleusercontent.com/7GF9uqVfOXStFXPZPuTBbYvD-HGk4TOgXw_xnbqOIDk13Ai_mQhUubMX1swofaNBkh8" group-title="Croatia" tvg-country="HR",Otvoreni Love
+https://stream2.otvoreni.hr/love
+#EXTINF:-1 tvg-name="Otvoreni Radio" tvg-logo="https://play-lh.googleusercontent.com/7GF9uqVfOXStFXPZPuTBbYvD-HGk4TOgXw_xnbqOIDk13Ai_mQhUubMX1swofaNBkh8=w240-h480-rw" group-title="Croatia" tvg-country="HR",Otvoreni Radio
+http://stream2.otvoreni.hr/otvoreni
+#EXTINF:-1 tvg-name="Otvoreni radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Otvoreni radio
+https://stream.otvoreni.hr/otvoreni
+#EXTINF:-1 tvg-name="Otvoreni Radio - Chill" tvg-logo="" group-title="Croatia" tvg-country="HR",Otvoreni Radio - Chill
+https://stream.otvoreni.hr/chill
+#EXTINF:-1 tvg-name="Otvoreni Radio - Fitness" tvg-logo="" group-title="Croatia" tvg-country="HR",Otvoreni Radio - Fitness
+https://stream.otvoreni.hr/fitness
+#EXTINF:-1 tvg-name="Otvoreni Radio - Hot" tvg-logo="" group-title="Croatia" tvg-country="HR",Otvoreni Radio - Hot
+https://stream.otvoreni.hr/hot
+#EXTINF:-1 tvg-name="Otvoreni Radio - Love" tvg-logo="" group-title="Croatia" tvg-country="HR",Otvoreni Radio - Love
+https://stream.otvoreni.hr/love
+#EXTINF:-1 tvg-name="Otvoreni radio - Uživo" tvg-logo="https://www.phonostar.de/images/auto_created/Otvoreni_Radio2184x184.png" group-title="Croatia" tvg-country="HR",Otvoreni radio - Uživo
+http://stream.otvoreni.hr/otvoreni
+#EXTINF:-1 tvg-name="Otvoreni Radio Chill" tvg-logo="" group-title="Croatia" tvg-country="HR",Otvoreni Radio Chill
+http://stream.otvoreni.hr/chill
+#EXTINF:-1 tvg-name="Otvoreni Radio Fitness" tvg-logo="" group-title="Croatia" tvg-country="HR",Otvoreni Radio Fitness
+http://stream.otvoreni.hr/fitness
+#EXTINF:-1 tvg-name="Petrinjski radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Petrinjski radio
+http://s8.iqstreaming.com:8062/
+#EXTINF:-1 tvg-name="Petrinjski radio" tvg-logo="https://petrinjskiradio.hr/wp-content/uploads/2018/04/Petrinjski-Radio-Logo5.png" group-title="Croatia" tvg-country="HR",Petrinjski radio
+http://s8.iqstreaming.com:8062/stream
+#EXTINF:-1 tvg-name="Petrinjski radio" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-petrinjski-radio.png" group-title="Croatia" tvg-country="HR",Petrinjski radio
+https://s8.iqstreaming.com:2020/stream/petrinjski_radio
+#EXTINF:-1 tvg-name="Podravski Radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Podravski Radio
+https://streaming.podravskiradio.hr/live
+#EXTINF:-1 tvg-name="Pomorski" tvg-logo="http://cdn-radiotime-logos.tunein.com/s152658q.png" group-title="Croatia" tvg-country="HR",Pomorski
+http://85.17.172.242:8010/live.mp3
+#EXTINF:-1 tvg-name="Pomorski Radio Bakar" tvg-logo="https://www.pomorskiradio.hr/wp-content/uploads/2021/12/prb_novi_logo_horiz-1-scaled-e1639421254142-1024x243.jpg" group-title="Croatia" tvg-country="HR",Pomorski Radio Bakar
+http://matrix-server.hr:8010/live.mp3
+#EXTINF:-1 tvg-name="Poslovni FM" tvg-logo="https://www.poslovnifm.com/favicon.ico" group-title="Croatia" tvg-country="HR",Poslovni FM
+https://ec2s.crolive.com.hr:2665/stream
+#EXTINF:-1 tvg-name="Prigorski radio" tvg-logo="https://prigorskiradio.hr/wp-content/uploads/2023/01/prigorskiradio_web_logo.png.webp" group-title="Croatia" tvg-country="HR",Prigorski radio
+http://s8.iqstreaming.com:8048/stream
+#EXTINF:-1 tvg-name="Prolaznik Evergreen Lepoglava" tvg-logo="https://prolaznik.com/radio/wp-content/uploads/2026/01/cropped-Ploca-515-32x32.png'" group-title="Croatia" tvg-country="HR",Prolaznik Evergreen Lepoglava
+https://s8.ssl-stream.com/prolaznik
+#EXTINF:-1 tvg-name="PRVI KARLOVACKI" tvg-logo="" group-title="Croatia" tvg-country="HR",PRVI KARLOVACKI
+http://s8.iqstreaming.com:8002/stream
+#EXTINF:-1 tvg-name="Prvi karlovački" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-prvi-karlovacki.png" group-title="Croatia" tvg-country="HR",Prvi karlovački
+https://s8.iqstreaming.com:2020/stream/karlovacki_v1
+#EXTINF:-1 tvg-name="Prvi karlovački - 90' Hits" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-prvi-karlovacki.png" group-title="Croatia" tvg-country="HR",Prvi karlovački - 90' Hits
+https://s8.iqstreaming.com:2020/stream/karlovacki_v3
+#EXTINF:-1 tvg-name="Prvi karlovački - Grill Mix" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-prvi-karlovacki.png" group-title="Croatia" tvg-country="HR",Prvi karlovački - Grill Mix
+https://s8.iqstreaming.com:2020/stream/karlovacki_v5
+#EXTINF:-1 tvg-name="Prvi karlovački - Sweet Memories" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-prvi-karlovacki.png" group-title="Croatia" tvg-country="HR",Prvi karlovački - Sweet Memories
+https://s8.iqstreaming.com:2020/stream/karlovacki_v2
+#EXTINF:-1 tvg-name="Prvi karlovački - WOW Hits" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-prvi-karlovacki.png" group-title="Croatia" tvg-country="HR",Prvi karlovački - WOW Hits
+https://s8.iqstreaming.com:2020/stream/karlovacki_v4
+#EXTINF:-1 tvg-name="R. Dalmacija" tvg-logo="" group-title="Croatia" tvg-country="HR",R. Dalmacija
+http://shoutcast.pondi.hr:8000/;
+#EXTINF:-1 tvg-name="Radio 1" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio 1
+https://azuracast.novi-net.net/radio/8020/radio1.aac
+#EXTINF:-1 tvg-name="Radio 101" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio 101
+http://live.radio101.hr:9531/stream.mp3
+#EXTINF:-1 tvg-name="Radio 101" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-101.png" group-title="Croatia" tvg-country="HR",Radio 101
+https://live.radio101.hr:9531/stream
+#EXTINF:-1 tvg-name="Radio 101 Rock" tvg-logo="https://radio101.hr/favicon.ico" group-title="Croatia" tvg-country="HR",Radio 101 Rock
+https://live.radio101.hr:8010/
+#EXTINF:-1 tvg-name="Radio 101 ROCK" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio 101 ROCK
+https://live.radio101.hr:8010/;
+#EXTINF:-1 tvg-name="Radio 101 Soft Sound" tvg-logo="https://radio101.hr/favicon.ico" group-title="Croatia" tvg-country="HR",Radio 101 Soft Sound
+https://live.radio101.hr:8020/
+#EXTINF:-1 tvg-name="Radio 105 FM 105.0 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s73239/images/logoq.png?t=161608" group-title="Croatia" tvg-country="HR",Radio 105 FM 105.0 (World Music)
+https://azuracast.novi-net.net/radio/8050/radio105.mp3
+#EXTINF:-1 tvg-name="Radio 105 Selnica (HR)" tvg-logo="https://www.radio105.hr/favicon.ico" group-title="Croatia" tvg-country="HR",Radio 105 Selnica (HR)
+https://azuracast.novi-net.net/radio/8050/radio105.aac
+#EXTINF:-1 tvg-name="Radio 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlK-8aTHvPbp6FfftKfbaHNfK2-NOtAZLhFw&s" group-title="Croatia" tvg-country="HR",Radio 2
+http://listen.mitchfm.com/
+#EXTINF:-1 tvg-name="Radio 4 You" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio 4 You
+http://84.16.232.202:7154/stream
+#EXTINF:-1 tvg-name="Radio 808" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-808.png" group-title="Croatia" tvg-country="HR",Radio 808
+http://stream.radio808.info/;
+#EXTINF:-1 tvg-name="Radio 92 FM" tvg-logo="https://cdn.onlineradiobox.com/img/logo/7/47297.v2.png" group-title="Croatia" tvg-country="HR",Radio 92 FM
+https://onlineradiobox.com/json/hr/92fm/play?platform=web
+#EXTINF:-1 tvg-name="Radio 92 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-92-fm.png" group-title="Croatia" tvg-country="HR",Radio 92 FM
+https://stream.radio92.eu/
+#EXTINF:-1 tvg-name="Radio Banovina" tvg-logo="https://www.radio-banovina.hr/wp-content/uploads/2015/01/logo-120_00000.png" group-title="Croatia" tvg-country="HR",Radio Banovina
+http://stream1.radio-banovina.hr:8008/;
+#EXTINF:-1 tvg-name="Radio Banovina" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-banovina.png" group-title="Croatia" tvg-country="HR",Radio Banovina
+https://audio.radio-banovina.hr:9998/stream
+#EXTINF:-1 tvg-name="Radio Banovina 96.8 (Folk Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s73240q.png" group-title="Croatia" tvg-country="HR",Radio Banovina 96.8 (Folk Music)
+http://stream1.radio-banovina.hr:9998/
+#EXTINF:-1 tvg-name="Radio Baranja" tvg-logo="https://www.radio-baranja.hr/wp-content/uploads/2021/01/logo-2.png" group-title="Croatia" tvg-country="HR",Radio Baranja
+http://s8.iqstreaming.com:8036/stream
+#EXTINF:-1 tvg-name="Radio Baranja" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Baranja
+https://s8.iqstreaming.com:2020/stream/radio_baranja/stream
+#EXTINF:-1 tvg-name="Radio Belišće" tvg-logo="https://radio-belisce.net/wp-content/uploads/2019/05/GRBlogobijeliobrub.png" group-title="Croatia" tvg-country="HR",Radio Belišće
+https://mcp1.mydataknox.com:8006/stream
+#EXTINF:-1 tvg-name="Radio Benkovac" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-benkovac.png" group-title="Croatia" tvg-country="HR",Radio Benkovac
+https://a10.asurahosting.com:9410/radio.mp3
+#EXTINF:-1 tvg-name="Radio Biograd na Moru" tvg-logo="https://radio-bnm.hr/wp-content/uploads/2024/04/cropped-logo_radio_bnm_fav-180x180.png" group-title="Croatia" tvg-country="HR",Radio Biograd na Moru
+https://onlineradiobox.com/json/hr/bnm/play?platform=web
+#EXTINF:-1 tvg-name="Radio Blue Adria Vrsar" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-blue-adria.jpg" group-title="Croatia" tvg-country="HR",Radio Blue Adria Vrsar
+https://s2.radio.co/s5c0d6942f/listen
+#EXTINF:-1 tvg-name="Radio BNM (Biograd na Moru)" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-bnm.png" group-title="Croatia" tvg-country="HR",Radio BNM (Biograd na Moru)
+https://c8.hostingcentar.com/streams/bnm_eter/
+#EXTINF:-1 tvg-name="Radio BNM - Chill" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-bnm.png" group-title="Croatia" tvg-country="HR",Radio BNM - Chill
+https://c8.hostingcentar.com/streams/bnm_chill/
+#EXTINF:-1 tvg-name="Radio BNM - Off Air" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-bnm.png" group-title="Croatia" tvg-country="HR",Radio BNM - Off Air
+https://c8.hostingcentar.com/streams/bnm_offair/
+#EXTINF:-1 tvg-name="Radio BNM - Pop" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-bnm.png" group-title="Croatia" tvg-country="HR",Radio BNM - Pop
+https://c8.hostingcentar.com/streams/bnm_pop/
+#EXTINF:-1 tvg-name="Radio BNM - Rock" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-bnm.png" group-title="Croatia" tvg-country="HR",Radio BNM - Rock
+https://c8.hostingcentar.com/streams/bnm_rock/
+#EXTINF:-1 tvg-name="Radio Boom Hits" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Boom Hits
+https://stream.zeno.fm/7n7hwy8s9k0uv
+#EXTINF:-1 tvg-name="Radio Borovo" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Borovo
+https://audio.radio-banovina.hr/9018/stream
+#EXTINF:-1 tvg-name="Radio Brac" tvg-logo="http://cdn-radiotime-logos.tunein.com/s111749q.png" group-title="Croatia" tvg-country="HR",Radio Brac
+http://s8.iqstreaming.com:8066/stream
+#EXTINF:-1 tvg-name="Radio Brač" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-brac.png" group-title="Croatia" tvg-country="HR",Radio Brač
+https://s8.iqstreaming.com:2020/stream/radio_brac
+#EXTINF:-1 tvg-name="Radio Centar - Studio Poreč" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Centar - Studio Poreč
+http://radiocentar.hr:8282/stream.aac
+#EXTINF:-1 tvg-name="Radio Centar Studio Porec 89.6 (Euro Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s55638q.png" group-title="Croatia" tvg-country="HR",Radio Centar Studio Porec 89.6 (Euro Hits)
+https://radiocentar.hr:8282/mp3
+#EXTINF:-1 tvg-name="Radio Centar Studio Poreč" tvg-logo="http://cdn-radiotime-logos.tunein.com/s55638q.png" group-title="Croatia" tvg-country="HR",Radio Centar Studio Poreč
+http://radiocentar.hr:8282/mp3
+#EXTINF:-1 tvg-name="Radio Centar Studio Poreč" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-centar-porec.jpg" group-title="Croatia" tvg-country="HR",Radio Centar Studio Poreč
+https://www.radiocentar.hr:8282/stream.aac
+#EXTINF:-1 tvg-name="Radio Chicchirichì (Music)" tvg-logo="http://cdn-profiles.tunein.com/s365355/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Radio Chicchirichì (Music)
+https://a11.asurahosting.com:8030/radio.mp3
+#EXTINF:-1 tvg-name="Radio Crash" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Crash
+http://185.155.227.16:8000/
+#EXTINF:-1 tvg-name="Radio Crash" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fradioinc.net%2Fwp-content%2Fuploads%2F2026%2F04%2FRadio-Crash.jpg&f=1&nofb=1&ipt=959658b9be3c9f67a48c450f4473d084bdd054c971b9bb535c242515035878bf&ipo=images" group-title="Croatia" tvg-country="HR",Radio Crash
+https://live.radiocrash.net/;
+#EXTINF:-1 tvg-name="Radio Crkvica" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Crkvica
+http://178.218.163.171:8016/stream
+#EXTINF:-1 tvg-name="Radio Crkvica" tvg-logo="https://www.zemljani.com/radiocrkvica/slike/Radio_Crkvica_logo.jpg" group-title="Croatia" tvg-country="HR",Radio Crkvica
+https://stream.plusvps.com:8116/stream
+#EXTINF:-1 tvg-name="Radio Cvoksi" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Cvoksi
+https://stream.zeno.fm/k5a6yoyw6eltv
+#EXTINF:-1 tvg-name="Radio Dalmacija" tvg-logo="https://radiodalmacija.hr/wp-content/uploads/2023/10/cropped-favicon-32x32.png" group-title="Croatia" tvg-country="HR",Radio Dalmacija
+https://shoutcast.pondi.hr:9000/;stream/1
+#EXTINF:-1 tvg-name="Radio Dalmacija - Furešta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Radio_Dalmacija_logo.jpg/300px-Radio_Dalmacija_logo.jpg" group-title="Croatia" tvg-country="HR",Radio Dalmacija - Furešta
+http://c5.hostingcentar.com:8215/stream
+#EXTINF:-1 tvg-name="Radio Dalmacija - Hajdučke" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Dalmacija - Hajdučke
+http://c5.hostingcentar.com:8221/stream
+#EXTINF:-1 tvg-name="Radio Dalmacija - Mix" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-dalmacija.png" group-title="Croatia" tvg-country="HR",Radio Dalmacija - Mix
+http://c5.hostingcentar.com:8281/stream
+#EXTINF:-1 tvg-name="Radio Dalmacija - Oliver" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Dalmacija - Oliver
+http://c5.hostingcentar.com:8275/stream
+#EXTINF:-1 tvg-name="Radio Dalmacija - Rokija" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Radio_Dalmacija_logo.jpg/300px-Radio_Dalmacija_logo.jpg" group-title="Croatia" tvg-country="HR",Radio Dalmacija - Rokija
+http://c5.hostingcentar.com:8209/stream
+#EXTINF:-1 tvg-name="Radio Daruvar" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Daruvar
+https://mcp1.mydataknox.com:8020/live.mp3
+#EXTINF:-1 tvg-name="Radio Deejay" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Deejay
+https://c2.hostingcentar.com/streams/radiodj/
+#EXTINF:-1 tvg-name="Radio Deejay HR" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Deejay HR
+http://live.deejay.hr:7002/;
+#EXTINF:-1 tvg-name="Radio DeeJay HR (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s2831/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Radio DeeJay HR (Dance & Electronic)
+https://stream.deejay.hr/
+#EXTINF:-1 tvg-name="Radio Delta 97.0" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-delta.png" group-title="Croatia" tvg-country="HR",Radio Delta 97.0
+https://ec2s.crolive.com.hr:1815/stream
+#EXTINF:-1 tvg-name="Radio DJ Grga" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio DJ Grga
+http://cmr-hosting.com:8430/stream?type=http&nocache=343
+#EXTINF:-1 tvg-name="Radio Donji Miholjac" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Donji Miholjac
+https://s8.iqstreaming.com:8032/stream
+#EXTINF:-1 tvg-name="Radio Drava" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-drava.png" group-title="Croatia" tvg-country="HR",Radio Drava
+https://streaming.radio-drava.hr/live
+#EXTINF:-1 tvg-name="Radio Drniš 89,0 MHz" tvg-logo="https://radiodrnis.hr/wp-content/uploads/2023/03/LOGO11.png" group-title="Croatia" tvg-country="HR",Radio Drniš 89,0 MHz
+https://ec2s.crolive.com.hr:2415/stream
+#EXTINF:-1 tvg-name="Radio Dunav (Vukovar)" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-dunav.png" group-title="Croatia" tvg-country="HR",Radio Dunav (Vukovar)
+https://radio.shoutcheap.com/proxy/nernjako/stream
+#EXTINF:-1 tvg-name="Radio Eurostar Umag" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Eurostar Umag
+http://mcp1.mydataknox.com:8012/stream
+#EXTINF:-1 tvg-name="Radio Gorski kotar" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-gorski-kotar.png" group-title="Croatia" tvg-country="HR",Radio Gorski kotar
+http://rgk.hc.hr:9500/stream
+#EXTINF:-1 tvg-name="Radio Gospić" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Gospić
+https://sonic.brzioblak.eu/8002/stream
+#EXTINF:-1 tvg-name="Radio Grubišno Polje" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Grubišno Polje
+https://ec2s.crolive.com.hr:8215/stream
+#EXTINF:-1 tvg-name="Radio Hrvatsko Zagorje - Krapina 104.9 (Talk)" tvg-logo="http://cdn-profiles.tunein.com/s50230/images/logoq.jpg?t=164835" group-title="Croatia" tvg-country="HR",Radio Hrvatsko Zagorje - Krapina 104.9 (Talk)
+https://s8.iqstreaming.com:2020/stream/rhzk1
+#EXTINF:-1 tvg-name="RADIO HRVATSKO ZAGORJE KRAPINA" tvg-logo="https://rhzk.hr/wp-content/uploads/2017/10/header-2-copy1-585x80.jpg" group-title="Croatia" tvg-country="HR",RADIO HRVATSKO ZAGORJE KRAPINA
+http://s8.iqstreaming.com:8072/stream
+#EXTINF:-1 tvg-name="Radio Hrvatsko zagorje Krapina" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-hrvatsko-zagorje.png" group-title="Croatia" tvg-country="HR",Radio Hrvatsko zagorje Krapina
+https://s8.iqstreaming.com:2020/stream/rhzk1/stream
+#EXTINF:-1 tvg-name="Radio I Love 80s! (80's)" tvg-logo="http://cdn-profiles.tunein.com/s339125/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Radio I Love 80s! (80's)
+http://65.108.98.93:7187/stream
+#EXTINF:-1 tvg-name="Radio I Love 80s! (80's)" tvg-logo="http://cdn-profiles.tunein.com/s339125/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Radio I Love 80s! (80's)
+https://cast5.asurahosting.com/proxy/alen1234/stream
+#EXTINF:-1 tvg-name="Radio Ilok" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-ilok.png" group-title="Croatia" tvg-country="HR",Radio Ilok
+https://eu8.fastcast4u.com/proxy/radioilok/stream
+#EXTINF:-1 tvg-name="Radio Iskrica" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Iskrica
+https://server4p.com/8010/stream/
+#EXTINF:-1 tvg-name="Radio Istra" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Istra
+http://de4.streamingpulse.com:7117/stream
+#EXTINF:-1 tvg-name="Radio Istra" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Istra
+http://uk1.streamingpulse.com:7117/stream
+#EXTINF:-1 tvg-name="Radio Istra" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-istra.png" group-title="Croatia" tvg-country="HR",Radio Istra
+https://uk1.streamingpulse.com/ssl/RadioIstra
+#EXTINF:-1 tvg-name="Radio Italo Disco Net" tvg-logo="https://www.italo-disco.net/Pictures/JPG/Hearticon.jpg" group-title="Croatia" tvg-country="HR",Radio Italo Disco Net
+http://65.21.202.84:8356/stream
+#EXTINF:-1 tvg-name="Radio Italo Disco Net (Italian Music)" tvg-logo="http://cdn-profiles.tunein.com/s339124/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Radio Italo Disco Net (Italian Music)
+https://cast2.asurahosting.com/proxy/alen/stream
+#EXTINF:-1 tvg-name="Radio Jaska" tvg-logo="https://www.radio-jaska.hr/wp-content/uploads/2021/02/logo-Untitled-16-3-19-2.png" group-title="Croatia" tvg-country="HR",Radio Jaska
+http://uk1.streamingpulse.com:7041/stream
+#EXTINF:-1 tvg-name="Radio Jaska" tvg-logo="http://cdn-profiles.tunein.com/s101750/images/logoq.jpg?t=155143" group-title="Croatia" tvg-country="HR",Radio Jaska
+https://uk1.streamingpulse.com/ssl/RadioJaska
+#EXTINF:-1 tvg-name="Radio Jaska 93.8 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s101750/images/logoq.jpg?t=155143" group-title="Croatia" tvg-country="HR",Radio Jaska 93.8 (Variety)
+http://168.119.0.180:7041/mount
+#EXTINF:-1 tvg-name="Radio Kaj" tvg-logo="https://kaj.hr/wp-content/uploads/2024/01/logoradiokaj-2.png" group-title="Croatia" tvg-country="HR",Radio Kaj
+http://s8.iqstreaming.com:8050/stream
+#EXTINF:-1 tvg-name="Radio Kaj" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Kaj
+https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream
+#EXTINF:-1 tvg-name="Radio Kampus" tvg-logo="https://www.unist.hr/img/favicon/favicon-16x16.png" group-title="Croatia" tvg-country="HR",Radio Kampus
+https://audio.alter-media.hr:7016/stream
+#EXTINF:-1 tvg-name="RADIO KASTAV" tvg-logo="" group-title="Croatia" tvg-country="HR",RADIO KASTAV
+http://proxima.shoutca.st:8559/stream
+#EXTINF:-1 tvg-name="Radio Kastav" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-kastav.png" group-title="Croatia" tvg-country="HR",Radio Kastav
+https://radiokastav.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Kaštel" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-kastel.png" group-title="Croatia" tvg-country="HR",Radio Kaštel
+https://kastel2020.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Kaštela" tvg-logo="http://cdn-profiles.tunein.com/s348443/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",Radio Kaštela
+https://streams.radio.co/s1b59a32d7/listen
+#EXTINF:-1 tvg-name="RADIO KOPRIVNICA" tvg-logo="https://rkc.hr/assets/rkc-logo-square-CDdIEa_y.png" group-title="Croatia" tvg-country="HR",RADIO KOPRIVNICA
+https://ec2s.crolive.com.hr/RadioKoprivnica?t=1793293979587
+#EXTINF:-1 tvg-name="Radio Korcula" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Korcula
+http://shoutcast.pondi.hr:8005/Title1=Radio
+#EXTINF:-1 tvg-name="Radio Korzo" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Korzo
+https://c8.hostingcentar.com/streams/radiokorzo/
+#EXTINF:-1 tvg-name="Radio Korzo 98 (Young Adult)" tvg-logo="http://cdn-profiles.tunein.com/s98829/images/logoq.jpg?t=161168" group-title="Croatia" tvg-country="HR",Radio Korzo 98 (Young Adult)
+https://stream1.radiokorzo.hr:8000/radio.mp3
+#EXTINF:-1 tvg-name="Radio Korčula 107,5FM" tvg-logo="http://www.radio-korcula.hr/assets/images/rklogo-01-506x128-14.png" group-title="Croatia" tvg-country="HR",Radio Korčula 107,5FM
+http://shoutcast.pondi.hr:8005/;
+#EXTINF:-1 tvg-name="Radio Križevci" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Križevci
+https://s8.iqstreaming.com:8048/stream
+#EXTINF:-1 tvg-name="Radio Krka" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Krka
+http://cmr-hosting.com/9700/stream
+#EXTINF:-1 tvg-name="Radio Labin" tvg-logo="https://radiolabin.hr/images/favicon.ico" group-title="Croatia" tvg-country="HR",Radio Labin
+http://radiolabin.streamradio.com.hr:9100/
+#EXTINF:-1 tvg-name="Radio Lucky (Osijek)" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-lucky.jpg" group-title="Croatia" tvg-country="HR",Radio Lucky (Osijek)
+https://cmr-hosting.com:8470/;
+#EXTINF:-1 tvg-name="Radio Ludbreg" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-ludbreg.png" group-title="Croatia" tvg-country="HR",Radio Ludbreg
+https://a1.asurahosting.com/listen/radioludbreg/radio.mp3
+#EXTINF:-1 tvg-name="Radio Ludnica" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Ludnica
+http://patmos.cdnstream.com:8222/stream
+#EXTINF:-1 tvg-name="Radio M 90.1" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio M 90.1
+http://radiomvelaluka.ddns.net:8000/stream
+#EXTINF:-1 tvg-name="Radio Maestral" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Maestral
+http://ec2s.crolive.com.hr:1630/stream
+#EXTINF:-1 tvg-name="Radio Maestral" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-maestral.png" group-title="Croatia" tvg-country="HR",Radio Maestral
+https://ec2s.crolive.com.hr:1635/stream
+#EXTINF:-1 tvg-name="Radio Makarska Rivijera" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-makarska-rivijera.jpg" group-title="Croatia" tvg-country="HR",Radio Makarska Rivijera
+https://radio.pa-hosting.de:1080/;
+#EXTINF:-1 tvg-name="Radio Mali Lošinj - Radio Jadranka" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-mali-losinj.png" group-title="Croatia" tvg-country="HR",Radio Mali Lošinj - Radio Jadranka
+https://stream.radiojar.com/ppdr62bnmrhvv
+#EXTINF:-1 tvg-name="RADIO MARIA" tvg-logo="" group-title="Croatia" tvg-country="HR",RADIO MARIA
+http://dreamsiteradiocp.com:8026/stream?type=http&nocache=215
+#EXTINF:-1 tvg-name="RADIO MARIA CROATIA" tvg-logo="" group-title="Croatia" tvg-country="HR",RADIO MARIA CROATIA
+http://dreamsiteradiocp4.com:8080/stream
+#EXTINF:-1 tvg-name="Radio Marija" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Marija
+http://dreamsiteradiocp4.com:8080/
+#EXTINF:-1 tvg-name="Radio Marija Bistrica" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Marija Bistrica
+http://178.218.163.171:8024/stream
+#EXTINF:-1 tvg-name="Radio Marija Hrvatska" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Marija Hrvatska
+https://dreamsiteradiocp2.com/proxy/rmcroatia?mp=/stream
+#EXTINF:-1 tvg-name="Radio Max" tvg-logo="https://radiomax.hr/wp-content/uploads/2025/02/cropped-logo350x100-protizrni-768x256.png" group-title="Croatia" tvg-country="HR",Radio Max
+https://azuracast.novi-net.net/listen/radiomax/radiomax.mp3
+#EXTINF:-1 tvg-name="Radio Max" tvg-logo="https://radiomax.hr/wp-content/uploads/2025/02/cropped-logo350x100-protizrni-768x256.png" group-title="Croatia" tvg-country="HR",Radio Max
+https://azuracast.novi-net.net/radio/8010/radiomax.aac
+#EXTINF:-1 tvg-name="Radio Max 99.3 (Cerje Nebojse, Maruševec)" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Max 99.3 (Cerje Nebojse, Maruševec)
+https://azuracast.novi-net.net/listen/radiomax/radiomax.aac?refresh=1676766574706
+#EXTINF:-1 tvg-name="Radio Max 99.3 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110482q.png" group-title="Croatia" tvg-country="HR",Radio Max 99.3 (Top 40 & Pop Music)
+https://azuracast.novi-net.net/radio/8010/radiomax.mp3
+#EXTINF:-1 tvg-name="Radio Media Servis" tvg-logo="https://cdn.onlineradiobox.com/img/ios_favicon.png" group-title="Croatia" tvg-country="HR",Radio Media Servis
+http://live.mediaservis.hr:8084/stream?type=http&nocache=557757
+#EXTINF:-1 tvg-name="Radio Megaton" tvg-logo="https://radiomegaton.hr/wp-content/uploads/2021/03/megaton-logo-rm-256.png" group-title="Croatia" tvg-country="HR",Radio Megaton
+https://chopin.bizmusic.net/radio/8030/radio.mp3
+#EXTINF:-1 tvg-name="Radio More" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-more.png" group-title="Croatia" tvg-country="HR",Radio More
+https://s5.radio.co/s8cf5effc6/listen
+#EXTINF:-1 tvg-name="Radio Moslavina" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-moslavina.png" group-title="Croatia" tvg-country="HR",Radio Moslavina
+https://s8.iqstreaming.com:2020/stream/rmoslavina/stream
+#EXTINF:-1 tvg-name="Radio Mreznica" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Mreznica
+https://stream3.dns69it.com/*.mp3
+#EXTINF:-1 tvg-name="Radio Mreznica 95.4 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s73324/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",Radio Mreznica 95.4 (World Music)
+http://stream3.dns69it.com:8000/stream
+#EXTINF:-1 tvg-name="Radio Nasice" tvg-logo="https://www.radionasice.hr/wp-content/uploads/2026/03/logo-RNa-03-1.jpeg" group-title="Croatia" tvg-country="HR",Radio Nasice
+https://s8.iqstreaming.com:8038/stream
+#EXTINF:-1 tvg-name="Radio Nova Gradiška" tvg-logo="https://radiong.hr/wp-content/uploads/2015/10/cropped-logo-180x180.png" group-title="Croatia" tvg-country="HR",Radio Nova Gradiška
+http://comet.shoutca.st:8050/
+#EXTINF:-1 tvg-name="Radio Nova Gradiška" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-nova-gradiska.png" group-title="Croatia" tvg-country="HR",Radio Nova Gradiška
+https://radiong.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Novi Marof" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Novi Marof
+https://ec2s.crolive.com.hr:1295/stream
+#EXTINF:-1 tvg-name="Radio Novi Val (Varaždin)" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-novi-val.jpg" group-title="Croatia" tvg-country="HR",Radio Novi Val (Varaždin)
+https://live.novi-val.com/listen/radio_novi_val/radio.mp3
+#EXTINF:-1 tvg-name="Radio Novska" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-novska.png" group-title="Croatia" tvg-country="HR",Radio Novska
+http://strim.duckdns.org:8686/;
+#EXTINF:-1 tvg-name="Radio Ogulin" tvg-logo="https://www.radio-ogulin.hr/wp-content/uploads/2014/07/radio_ogulin_logotip2-300x143.png" group-title="Croatia" tvg-country="HR",Radio Ogulin
+http://144.76.172.23:8002/stream.mp3
+#EXTINF:-1 tvg-name="Radio Ogulin 96.6 (Rock)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s73326q.png" group-title="Croatia" tvg-country="HR",Radio Ogulin 96.6 (Rock)
+http://144.76.172.23:8002/
+#EXTINF:-1 tvg-name="RADIO ONZN (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s363298/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",RADIO ONZN (00's Music)
+https://c8.hostingcentar.com/streams/odnarodazanarod/
+#EXTINF:-1 tvg-name="Radio Orahovica" tvg-logo="https://takenupload.com/faviconjutawan" group-title="Croatia" tvg-country="HR",Radio Orahovica
+https://ec2s.crolive.com.hr:2595/stream
+#EXTINF:-1 tvg-name="Radio Otok Krk" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Otok Krk
+https://s8.iqstreaming.com:8014/stream
+#EXTINF:-1 tvg-name="Radio Pag" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-pag.png" group-title="Croatia" tvg-country="HR",Radio Pag
+https://s8.iqstreaming.com:2020/stream/radio-pag1/stream
+#EXTINF:-1 tvg-name="Radio Ploče 94.5 FM" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Ploče 94.5 FM
+http://178.218.163.171:8010/ploce
+#EXTINF:-1 tvg-name="Radio Ploče 94.5 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-ploce.png" group-title="Croatia" tvg-country="HR",Radio Ploče 94.5 FM
+https://stream2.plusvps.com:8110/ploce
+#EXTINF:-1 tvg-name="Radio Posavina" tvg-logo="http://cdn-radiotime-logos.tunein.com/s123950q.png" group-title="Croatia" tvg-country="HR",Radio Posavina
+http://cmr-hosting.com:8500/
+#EXTINF:-1 tvg-name="Radio Posavina" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-posavina.png" group-title="Croatia" tvg-country="HR",Radio Posavina
+https://cmr-hosting.com/8500/stream
+#EXTINF:-1 tvg-name="Radio Postaja Novska 88.3 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1460q.png" group-title="Croatia" tvg-country="HR",Radio Postaja Novska 88.3 (Local Music)
+http://radiocentar.hr:8686/
+#EXTINF:-1 tvg-name="Radio Privrednik" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-privrednik.png" group-title="Croatia" tvg-country="HR",Radio Privrednik
+https://radio.privrednik.hr/radio.mp3
+#EXTINF:-1 tvg-name="Radio Prkos" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Prkos
+http://eu7.fastcast4u.com:6124/stream
+#EXTINF:-1 tvg-name="Radio Prkos" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-prkos.png" group-title="Croatia" tvg-country="HR",Radio Prkos
+https://eu7.fastcast4u.com/proxy/radioprk?mp=/stream
+#EXTINF:-1 tvg-name="Radio Prolaznik Evergreen Lepoglava" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-prolaznik.jpg" group-title="Croatia" tvg-country="HR",Radio Prolaznik Evergreen Lepoglava
+https://s8.ssl-stream.com:1195/stream
+#EXTINF:-1 tvg-name="Radio Quirinus - RSM" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-quirinus.png" group-title="Croatia" tvg-country="HR",Radio Quirinus - RSM
+https://s8.iqstreaming.com:2020/stream/radio_quirinus/stream
+#EXTINF:-1 tvg-name="Radio Quirinus 91.7" tvg-logo="http://cdn-radiotime-logos.tunein.com/s116199q.png" group-title="Croatia" tvg-country="HR",Radio Quirinus 91.7
+http://s8.iqstreaming.com:8064/stream
+#EXTINF:-1 tvg-name="Radio Ritam" tvg-logo="https://radioritam.hr/wp-content/uploads/elementor/thumbs/Radio-Ritam-SQUARE-LOGO-RED-PNG-FINAL-pzj6jx2x1xqqsmjhwrtijmkext8d5d8dtec4vbbzb0.png" group-title="Croatia" tvg-country="HR",Radio Ritam
+https://ec2s.crolive.com.hr:8455/stream
+#EXTINF:-1 tvg-name="Radio Ritam Klanjec" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-ritam-klanjec.jpg" group-title="Croatia" tvg-country="HR",Radio Ritam Klanjec
+https://a11.asurahosting.com:7730/radio.mp3
+#EXTINF:-1 tvg-name="Radio Ritam Šibenik - Zabavni" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-ritam-sibenik.png" group-title="Croatia" tvg-country="HR",Radio Ritam Šibenik - Zabavni
+https://ec2s.crolive.com.hr:1095/stream
+#EXTINF:-1 tvg-name="Radio Rojc" tvg-logo="https://i0.wp.com/radio.rojc.eu/wp-content/uploads/2023/08/radio-rojc-frekvencija-logo-4-1-3.png" group-title="Croatia" tvg-country="HR",Radio Rojc
+https://cf.widecastcdn.live/Z07ww1NUNl/live.m3u8
+#EXTINF:-1 tvg-name="Radio Rojc Pula 87.7 (Talk)" tvg-logo="http://cdn-profiles.tunein.com/s342094/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",Radio Rojc Pula 87.7 (Talk)
+https://cf.widecastcdn.live/Z07ww1NUNl/live.mp3
+#EXTINF:-1 tvg-name="Radio Roža" tvg-logo="https://radio-roza.netlify.app/apple-touch-icon.png" group-title="Croatia" tvg-country="HR",Radio Roža
+https://radio.radio-roza.org/listen/radioroza/live.mp3
+#EXTINF:-1 tvg-name="Radio Salona (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s360819/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Radio Salona (00's Music)
+https://stream.servergm.eu/8002/stream
+#EXTINF:-1 tvg-name="Radio Samobor" tvg-logo="https://www.radiosamobor.hr/cms/wp-content/uploads/2014/04/cropped-apple-touch-icon-144x144-1-180x180.png" group-title="Croatia" tvg-country="HR",Radio Samobor
+http://185.150.235.162/
+#EXTINF:-1 tvg-name="Radio Sisak" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Sisak
+http://c5.hostingcentar.com:8092/stream
+#EXTINF:-1 tvg-name="Radio Sjeverni FM" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Sjeverni FM
+https://live.sjeverni.fm/radio/8000/radio.mp3?utm_source=chatgpt.com
+#EXTINF:-1 tvg-name="Radio Sjeverozapad" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-sjeverozapad.png" group-title="Croatia" tvg-country="HR",Radio Sjeverozapad
+https://a4.asurahosting.com:7840/radio.mp3
+#EXTINF:-1 tvg-name="Radio Slavonija" tvg-logo="http://radioslavonija.hr/data/source/logo/logo.png" group-title="Croatia" tvg-country="HR",Radio Slavonija
+http://s8.iqstreaming.com:8026/;
+#EXTINF:-1 tvg-name="Radio Slavonija" tvg-logo="http://cdn-radiotime-logos.tunein.com/s99678q.png" group-title="Croatia" tvg-country="HR",Radio Slavonija
+http://s8.iqstreaming.com:8026/stream
+#EXTINF:-1 tvg-name="Radio Slavonija" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-slavonija.png" group-title="Croatia" tvg-country="HR",Radio Slavonija
+https://s8.iqstreaming.com:2020/stream/1radio_slavonija
+#EXTINF:-1 tvg-name="Radio Slunj" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Slunj
+http://s8.iqstreaming.com:8070/
+#EXTINF:-1 tvg-name="Radio Slunj" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-slunj.png" group-title="Croatia" tvg-country="HR",Radio Slunj
+https://s8.iqstreaming.com:2020/stream/radio-slunj1/stream
+#EXTINF:-1 tvg-name="Radio Sova" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Sova
+http://evcast.mediacp.eu:1960/stream
+#EXTINF:-1 tvg-name="Radio Srce Posavine" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Srce Posavine
+http://s2.free-shoutcast.com:18246/
+#EXTINF:-1 tvg-name="Radio Stream 37" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-stream-37.png" group-title="Croatia" tvg-country="HR",Radio Stream 37
+https://s28.myradiostream.com/23774/listen.mp3
+#EXTINF:-1 tvg-name="Radio stubica" tvg-logo="https://radio-stubica.hr/favicon.ico" group-title="Croatia" tvg-country="HR",Radio stubica
+http://radiostubica.hc.hr:7006/stream
+#EXTINF:-1 tvg-name="Radio Stubica" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-stubica.png" group-title="Croatia" tvg-country="HR",Radio Stubica
+https://c8.hostingcentar.com/streams/radiostubica/
+#EXTINF:-1 tvg-name="Radio Student" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Student
+http://stream.radiostudent.hr/audio
+#EXTINF:-1 tvg-name="Radio Student 100.5" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Student 100.5
+http://161.53.122.184:8000/AAC128.aac
+#EXTINF:-1 tvg-name="Radio Student 100.5" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-student.png" group-title="Croatia" tvg-country="HR",Radio Student 100.5
+https://stream.radiostudent.hr/audio
+#EXTINF:-1 tvg-name="Radio Studio M 98.8 (Folk Music)" tvg-logo="http://cdn-profiles.tunein.com/s10635/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Radio Studio M 98.8 (Folk Music)
+https://a4.asurahosting.com:7090/studiom.mp3
+#EXTINF:-1 tvg-name="Radio Sunce" tvg-logo="http://www.uzivoradio.com/thumbnails/fb-thumb.gif" group-title="Croatia" tvg-country="HR",Radio Sunce
+http://shoutcast.pondi.hr:8002/;*.mp3
+#EXTINF:-1 tvg-name="Radio Sunce" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-sunce.png" group-title="Croatia" tvg-country="HR",Radio Sunce
+https://shoutcast.pondi.hr:8002/;
+#EXTINF:-1 tvg-name="Radio Svirajka" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Svirajka
+https://stream.zeno.fm/29c91ysennruv
+#EXTINF:-1 tvg-name="Radio SVN (Sveta Nedelja)" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-svn.png" group-title="Croatia" tvg-country="HR",Radio SVN (Sveta Nedelja)
+https://ec2s.crolive.com.hr:2205/stream
+#EXTINF:-1 tvg-name="Radio Techno Dance Kneginec" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Techno Dance Kneginec
+http://stream.zeno.fm/8d2pyzm5wp8uv
+#EXTINF:-1 tvg-name="Radio Techno Dance Kneginec" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-techno-dance-kneginec.jpg" group-title="Croatia" tvg-country="HR",Radio Techno Dance Kneginec
+https://stream.zeno.fm/apz7qzm5wp8uv
+#EXTINF:-1 tvg-name="Radio Techno Zagreb" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Techno Zagreb
+http://mercury.reliastream.com:8085/stream.mp3
+#EXTINF:-1 tvg-name="Radio Terezija" tvg-logo="http://cdn-profiles.tunein.com/s111885/images/logoq.jpg?t=636328" group-title="Croatia" tvg-country="HR",Radio Terezija
+https://ec2s.crolive.com.hr:2315/stream
+#EXTINF:-1 tvg-name="Radio Tvornica Zagreb" tvg-logo="https://www.radiotvornica.hr/images/_theme/RT-logo.svg" group-title="Croatia" tvg-country="HR",Radio Tvornica Zagreb
+https://cast5.asurahosting.com/proxy/tvornica_main/stream
+#EXTINF:-1 tvg-name="Radio Vallis Aurea" tvg-logo="http://cdn-profiles.tunein.com/s1294/images/logoq.jpg?t=1674780633000" group-title="Croatia" tvg-country="HR",Radio Vallis Aurea
+https://ec2s.crolive.com.hr:2265/stream
+#EXTINF:-1 tvg-name="Radio Velika Gorica" tvg-logo="http://cdn-profiles.tunein.com/s359181/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Radio Velika Gorica
+https://s8.iqstreaming.com:2020/stream/rvg
+#EXTINF:-1 tvg-name="Radio Veseljak Ivanec" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-veseljak.png" group-title="Croatia" tvg-country="HR",Radio Veseljak Ivanec
+https://solid55.streamupsolutions.com/proxy/evugvmri/stream
+#EXTINF:-1 tvg-name="Radio Vinkovci" tvg-logo="https://www.facebook.com/favicon.ico" group-title="Croatia" tvg-country="HR",Radio Vinkovci
+https://onlineradiobox.com/json/hr/vinkovci/play?platform=web
+#EXTINF:-1 tvg-name="Radio Vinkovci" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-vinkovci.jpg" group-title="Croatia" tvg-country="HR",Radio Vinkovci
+https://radio.orbis.hr/8006/stream
+#EXTINF:-1 tvg-name="Radio Vrbovec" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-radio-vrbovec.png" group-title="Croatia" tvg-country="HR",Radio Vrbovec
+https://c8.hostingcentar.com/proxy/vrbovec1/stream
+#EXTINF:-1 tvg-name="Radio Zagora" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/409/radio-zagora.91f56cd1.png" group-title="Croatia" tvg-country="HR",Radio Zagora
+https://azuracast.myautodj.com/listen/radio_zagora/radio.mp3
+#EXTINF:-1 tvg-name="Radio Zelina" tvg-logo="http://cdn-profiles.tunein.com/s350257/images/logoq.png?t=2" group-title="Croatia" tvg-country="HR",Radio Zelina
+https://ec2s.crolive.com.hr:1690/stream
+#EXTINF:-1 tvg-name="Radio Zelina 92 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s350257/images/logoq.png?t=2" group-title="Croatia" tvg-country="HR",Radio Zelina 92 (Music)
+https://ec2s.crolive.com.hr/zelinabozicni
+#EXTINF:-1 tvg-name="Radio Zlatar" tvg-logo="https://www.radio-zlatar.hr/images/radio-zlatar-logo.png" group-title="Croatia" tvg-country="HR",Radio Zlatar
+https://audio.alter-media.hr:7025/stream
+#EXTINF:-1 tvg-name="Radio Đakovo" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/XxwX7VSzXB.jpg" group-title="Croatia" tvg-country="HR",Radio Đakovo
+https://ec2s.crolive.com.hr:8305/stream
+#EXTINF:-1 tvg-name="Radio Šibenik" tvg-logo="https://radiosibenik.hr/wp-content/uploads/2019/08/radio_sibenik_logo_2a-mali.png" group-title="Croatia" tvg-country="HR",Radio Šibenik
+http://144.76.219.22:8215/stream.mp3?ver=421911
+#EXTINF:-1 tvg-name="Radio Šibenik 88.6 (Rock)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s6518q.png" group-title="Croatia" tvg-country="HR",Radio Šibenik 88.6 (Rock)
+http://proxima.shoutca.st:8215/stream
+#EXTINF:-1 tvg-name="Radio Županja" tvg-logo="" group-title="Croatia" tvg-country="HR",Radio Županja
+https://audio.alter-media.hr:7019/stream
+#EXTINF:-1 tvg-name="Radio101" tvg-logo="http://radio101.hr/favicon.ico" group-title="Croatia" tvg-country="HR",Radio101
+http://live.radio101.hr:9531/
+#EXTINF:-1 tvg-name="Raido Slatina" tvg-logo="" group-title="Croatia" tvg-country="HR",Raido Slatina
+https://a1.asurahosting.com/listen/radio_slatina/radio.mp3
+#EXTINF:-1 tvg-name="REPLAY NEWS - Hrvatski Radio informacija svakih 5 minuta" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-HR.png" group-title="Croatia" tvg-country="HR",REPLAY NEWS - Hrvatski Radio informacija svakih 5 minuta
+https://replaynewshr.ice.infomaniak.ch/replaynewshr-128.mp3
+#EXTINF:-1 tvg-name="Rock Kneginec" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-rock-kneginec.png" group-title="Croatia" tvg-country="HR",Rock Kneginec
+https://stream.zeno.fm/mgdzyz8nc18uv
+#EXTINF:-1 tvg-name="Room FM" tvg-logo="https://cdn.onlineradiobox.com/img/l/4/75514.v18.png" group-title="Croatia" tvg-country="HR",Room FM
+http://65.108.198.245:8856/;
+#EXTINF:-1 tvg-name="Rovinj FM" tvg-logo="" group-title="Croatia" tvg-country="HR",Rovinj FM
+https://rovinj.fm:9000/
+#EXTINF:-1 tvg-name="Sjeverni FM (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s295968/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",Sjeverni FM (World Music)
+https://live.sjeverni.fm/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Slavonski Radio" tvg-logo="http://cdn-profiles.tunein.com/s6516/images/logoq.jpg?t=636360" group-title="Croatia" tvg-country="HR",Slavonski Radio
+https://ec2s.crolive.com.hr:8035/stream
+#EXTINF:-1 tvg-name="Soundset Ragusa" tvg-logo="" group-title="Croatia" tvg-country="HR",Soundset Ragusa
+http://178.218.163.171:8012/stream
+#EXTINF:-1 tvg-name="Soundset Ragusa" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-soundset-ragusa.png" group-title="Croatia" tvg-country="HR",Soundset Ragusa
+https://stream2.plusvps.com:8112/stream
+#EXTINF:-1 tvg-name="Studentski radio UNIOS" tvg-logo="" group-title="Croatia" tvg-country="HR",Studentski radio UNIOS
+http://radio.unios.hr:8000/stream.mp3
+#EXTINF:-1 tvg-name="Studio M (Prelog)" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-studio-m-prelog.png" group-title="Croatia" tvg-country="HR",Studio M (Prelog)
+https://a4.asurahosting.com:7090/studiom.aac
+#EXTINF:-1 tvg-name="Super Narodni Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-super-radio.png" group-title="Croatia" tvg-country="HR",Super Narodni Radio
+https://mcp1.mydataknox.com:8014/stream
+#EXTINF:-1 tvg-name="Super Radio" tvg-logo="http://cdn-profiles.tunein.com/s175960/images/logoq.png?t=163433" group-title="Croatia" tvg-country="HR",Super Radio
+http://mcp1.mydataknox.com:8010/stream
+#EXTINF:-1 tvg-name="Super Radio 89.0 (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s175960/images/logoq.png?t=163433" group-title="Croatia" tvg-country="HR",Super Radio 89.0 (00's Music)
+https://mcp1.mydataknox.com:8010/stream
+#EXTINF:-1 tvg-name="The Room FM" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-the-room-fm.png" group-title="Croatia" tvg-country="HR",The Room FM
+https://cast6.asurahosting.com/proxy/theroomfm/stream
+#EXTINF:-1 tvg-name="TheRoom FM" tvg-logo="http://cdn-profiles.tunein.com/s327738/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",TheRoom FM
+http://65.108.198.245:8856/
+#EXTINF:-1 tvg-name="Thompson 24/7 - Radio NU" tvg-logo="https://nu.net.hr/wp-content/uploads/2023/03/Logo-radio-nu.png" group-title="Croatia" tvg-country="HR",Thompson 24/7 - Radio NU
+https://slusaj.hr:10446/stream?type=http&nocache=9
+#EXTINF:-1 tvg-name="TOP GOLD" tvg-logo="" group-title="Croatia" tvg-country="HR",TOP GOLD
+http://116.202.235.114:8414/
+#EXTINF:-1 tvg-name="Top Hits Radio Kneginec" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-top-hits-kneginec.jpg" group-title="Croatia" tvg-country="HR",Top Hits Radio Kneginec
+https://stream.zeno.fm/dqhzner9bm8uv
+#EXTINF:-1 tvg-name="TOP POP" tvg-logo="" group-title="Croatia" tvg-country="HR",TOP POP
+http://116.202.235.114:8420/
+#EXTINF:-1 tvg-name="Top Radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Top Radio
+http://c5.hostingcentar.com:8000/streams/topradio/
+#EXTINF:-1 tvg-name="Top Radio" tvg-logo="https://topradio.hr/favicon.ico" group-title="Croatia" tvg-country="HR",Top Radio
+https://c5.hostingcentar.com/streams/topradio/
+#EXTINF:-1 tvg-name="Top Radio 101 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s339031/images/logoq.jpg?t=1" group-title="Croatia" tvg-country="HR",Top Radio 101 (Music)
+https://audio.social3.hr/listen/top_radio_256_mp3/
+#EXTINF:-1 tvg-name="Top Radio Gold" tvg-logo="" group-title="Croatia" tvg-country="HR",Top Radio Gold
+https://audio.social3.hr/listen/top_radio_gold/stream?7802
+#EXTINF:-1 tvg-name="Top Radio Pop" tvg-logo="https://topradio.hr/favicon.ico" group-title="Croatia" tvg-country="HR",Top Radio Pop
+https://audio.social3.hr/listen/top_radio_pop/stream?5483
+#EXTINF:-1 tvg-name="Top Radio Rock" tvg-logo="" group-title="Croatia" tvg-country="HR",Top Radio Rock
+https://audio.social3.hr/listen/top_radio_rock/stream?7435
+#EXTINF:-1 tvg-name="Top Radio Yugo" tvg-logo="https://topradio.hr/favicon.ico" group-title="Croatia" tvg-country="HR",Top Radio Yugo
+https://audio.social3.hr/listen/top_exyu/stream?8298
+#EXTINF:-1 tvg-name="TOP ROCK" tvg-logo="" group-title="Croatia" tvg-country="HR",TOP ROCK
+http://116.202.235.114:8408/
+#EXTINF:-1 tvg-name="TOP YOU" tvg-logo="" group-title="Croatia" tvg-country="HR",TOP YOU
+http://116.202.235.114:8402/
+#EXTINF:-1 tvg-name="Tranzistor" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/6dddvp8f7qcb.png" group-title="Croatia" tvg-country="HR",Tranzistor
+https://ec2s.crolive.com.hr/tranzistor
+#EXTINF:-1 tvg-name="Trend" tvg-logo="" group-title="Croatia" tvg-country="HR",Trend
+https://stream1.dns69it.com/stream.mp3
+#EXTINF:-1 tvg-name="True Life in God Radio Croatian" tvg-logo="https://i0.wp.com/tligradio.org/wp-content/uploads/2017/11/cropped-cropped-Jesus-Christ.jpg?fit=192%2C192&ssl=1" group-title="Croatia" tvg-country="HR",True Life in God Radio Croatian
+https://stream.tligradio.org/listen/croatian/radio.mp3
+#EXTINF:-1 tvg-name="Tvoj Feel Good radio ! Otvoreni" tvg-logo="" group-title="Croatia" tvg-country="HR",Tvoj Feel Good radio ! Otvoreni
+https://stream2.otvoreni.hr/otvoreni
+#EXTINF:-1 tvg-name="Ultra Split" tvg-logo="" group-title="Croatia" tvg-country="HR",Ultra Split
+http://c5.hostingcentar.com:8061/;stream/1
+#EXTINF:-1 tvg-name="ULTRA Split" tvg-logo="" group-title="Croatia" tvg-country="HR",ULTRA Split
+http://c5.hostingcentar.com:8061/stream
+#EXTINF:-1 tvg-name="UNIDU radio" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-unidu-radio.png" group-title="Croatia" tvg-country="HR",UNIDU radio
+https://radio.unios.hr:8443/unidu
+#EXTINF:-1 tvg-name="Visper" tvg-logo="" group-title="Croatia" tvg-country="HR",Visper
+http://radiostream.optiklink.com:8100/live.mp3
+#EXTINF:-1 tvg-name="Vrbovečki narodni radio" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-vrbovecki-narodni-radio.png" group-title="Croatia" tvg-country="HR",Vrbovečki narodni radio
+https://beethoven.streamwarp.com/listen/vrbovecki_narodni_radio/radio.mp3
+#EXTINF:-1 tvg-name="Yammat FM" tvg-logo="https://www.yammat.fm/wp-content/themes/yammat/src/img/favicon/1024x1024.png" group-title="Croatia" tvg-country="HR",Yammat FM
+https://stream.yammat.fm/radio/8000/yammat.mp3
+#EXTINF:-1 tvg-name="Yammat FM Romantic Rebels & Pop Waves" tvg-logo="" group-title="Croatia" tvg-country="HR",Yammat FM Romantic Rebels & Pop Waves
+https://stream.yammat.fm/listen/romantic_rebels__pop_waves/radio.mp3
+#EXTINF:-1 tvg-name="Yammat FM Soul Sayer" tvg-logo="" group-title="Croatia" tvg-country="HR",Yammat FM Soul Sayer
+https://stream.yammat.fm/listen/soul_sayer/radio.mp3
+#EXTINF:-1 tvg-name="Yammat FM Street Spitta" tvg-logo="" group-title="Croatia" tvg-country="HR",Yammat FM Street Spitta
+https://stream.yammat.fm/listen/street_spitta/radio.mp3
+#EXTINF:-1 tvg-name="Zabavni Radio" tvg-logo="https://www.zabavni.hr/wp-content/uploads/2019/07/favicon.png" group-title="Croatia" tvg-country="HR",Zabavni Radio
+http://radiocentar.hr:8585/stream.aac
+#EXTINF:-1 tvg-name="Zabavni Radio 90.3 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s15640/images/logoq.jpg" group-title="Croatia" tvg-country="HR",Zabavni Radio 90.3 (Top 40 & Pop Music)
+https://radiocentar.hr:8585/
+#EXTINF:-1 tvg-name="Zabrij Radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Zabrij Radio
+https://zabrij-radio.radiocult.fm/stream
+#EXTINF:-1 tvg-name="Zagorski radio" tvg-logo="http://www.zagorski-radio.hr/wp-content/uploads/2025/04/cropped-2.png" group-title="Croatia" tvg-country="HR",Zagorski radio
+http://s8.iqstreaming.com:8054/stream
+#EXTINF:-1 tvg-name="Zagorski radio" tvg-logo="" group-title="Croatia" tvg-country="HR",Zagorski radio
+https://s8.iqstreaming.com:2020/stream/zagorski/stream
+#EXTINF:-1 tvg-name="ZFM" tvg-logo="http://cdn-profiles.tunein.com/s73331/images/logoq.png?t=1" group-title="Croatia" tvg-country="HR",ZFM
+https://ec2s.crolive.com.hr:7015/stream
+#EXTINF:-1 tvg-name="Županijski Radio Šibenik" tvg-logo="https://radiosibenik.hr/wp-content/uploads/2019/08/radio_sibenik_logo_2a-mali.png" group-title="Croatia" tvg-country="HR",Županijski Radio Šibenik
+http://144.76.219.22:8215/stream.mp3

@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Campus Radio" tvg-logo="https://ui-avatars.com/api/?name=Campus+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Liechtenstein" tvg-country="LI",Campus Radio
+https://campusradioli.out.airtime.pro/campusradioli_a
+#EXTINF:-1 tvg-name="FirstHits" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Liechtenstein" tvg-country="LI",FirstHits
+https://stream.laut.fm/firsthits
+#EXTINF:-1 tvg-name="Klonoa" tvg-logo="https://assets.laut.fm/5633817e7dea1b28ea66db31b94139b0?t=_120x120" group-title="Liechtenstein" tvg-country="LI",Klonoa
+https://klonoa.stream.laut.fm/klonoa
+#EXTINF:-1 tvg-name="Radio 2Go" tvg-logo="" group-title="Liechtenstein" tvg-country="LI",Radio 2Go
+https://stream.radio2go.li/
+#EXTINF:-1 tvg-name="Radio FM1 87.8 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s25077/images/logoq.jpg?t=1667850080000" group-title="Liechtenstein" tvg-country="LI",Radio FM1 87.8 (Top 40 & Pop Music)
+https://stream.streambase.ch/radiofm1/mp3-128/tunein/
+#EXTINF:-1 tvg-name="Radio FM1 87.8 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s25077/images/logoq.jpg?t=1667850080000" group-title="Liechtenstein" tvg-country="LI",Radio FM1 87.8 (Top 40 & Pop Music)
+https://stream.streambase.ch/radiofm1/mp3-192/tunein/
+#EXTINF:-1 tvg-name="Radio Vaterland" tvg-logo="http://cdn-profiles.tunein.com/s339504/images/logoq.png?t=1" group-title="Liechtenstein" tvg-country="LI",Radio Vaterland
+https://radiostream.radiobutler.com/7e9d5eb6-9249-4c7a-9f1c-6d4b9c7a48a8
+#EXTINF:-1 tvg-name="RSI Rete Uno 94.1 (News)" tvg-logo="http://cdn-profiles.tunein.com/s15461/images/logoq.png?t=1658489965000" group-title="Liechtenstein" tvg-country="LI",RSI Rete Uno 94.1 (News)
+https://stream.srg-ssr.ch/m/reteuno/mp3_128
+#EXTINF:-1 tvg-name="SRF 1 Ostschweiz 88.2 (US News)" tvg-logo="http://cdn-profiles.tunein.com/s69100/images/logoq.png?t=1" group-title="Liechtenstein" tvg-country="LI",SRF 1 Ostschweiz 88.2 (US News)
+http://stream.srg-ssr.ch/srgssr/regi_ost/mp3/128
+#EXTINF:-1 tvg-name="SRF 3 98.6 (Euro Hits)" tvg-logo="http://cdn-profiles.tunein.com/s24862/images/logoq.png?t=1744826853000" group-title="Liechtenstein" tvg-country="LI",SRF 3 98.6 (Euro Hits)
+http://stream.srg-ssr.ch/srgssr/srf3/mp3/128

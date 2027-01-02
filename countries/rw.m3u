@@ -1,0 +1,59 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="90.7 Magic FM" tvg-logo="" group-title="Rwanda" tvg-country="RW",90.7 Magic FM
+http://listen.rba.co.rw:8080/;
+#EXTINF:-1 tvg-name="92.8 Radio O" tvg-logo="https://ui-avatars.com/api/?name=92.8+Radio+O&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda" tvg-country="RW",92.8 Radio O
+https://stream.zeno.fm/wek79fxvy7zuv
+#EXTINF:-1 tvg-name="Ahupa Visual Radio" tvg-logo="https://ui-avatars.com/api/?name=Ahupa+Visual+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda" tvg-country="RW",Ahupa Visual Radio
+https://stream.zeno.fm/mptnyfvb7ehvv
+#EXTINF:-1 tvg-name="Bois d'Ebene" tvg-logo="https://ui-avatars.com/api/?name=Bois+d%27Ebene&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda" tvg-country="RW",Bois d'Ebene
+https://stream.zeno.fm/utunwpbaptzuv
+#EXTINF:-1 tvg-name="CNM Station" tvg-logo="https://ui-avatars.com/api/?name=CNM+Station&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda" tvg-country="RW",CNM Station
+https://stream.zeno.fm/ewcnhntrbq8uv
+#EXTINF:-1 tvg-name="Energy Radio" tvg-logo="https://ui-avatars.com/api/?name=Energy+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda" tvg-country="RW",Energy Radio
+https://eu7.fastcast4u.com/proxy/energy?mp=%2F1
+#EXTINF:-1 tvg-name="FARMERS VOICE" tvg-logo="http://cdn-profiles.tunein.com/s364838/images/logoq.jpg?t=1" group-title="Rwanda" tvg-country="RW",FARMERS VOICE
+https://stream.zeno.fm/dmp9t6uyyuhvv
+#EXTINF:-1 tvg-name="HEALING WORD" tvg-logo="http://cdn-profiles.tunein.com/s359131/images/logoq.png?t=1" group-title="Rwanda" tvg-country="RW",HEALING WORD
+https://stream.zeno.fm/jspimoyh51pvv
+#EXTINF:-1 tvg-name="Isano Radio 92.0 FM" tvg-logo="http://cdn-profiles.tunein.com/s354720/images/logoq.png?t=1" group-title="Rwanda" tvg-country="RW",Isano Radio 92.0 FM
+https://fire.doscast.com:8036/stream
+#EXTINF:-1 tvg-name="KC RADIO - Kigali" tvg-logo="" group-title="Rwanda" tvg-country="RW",KC RADIO - Kigali
+https://a1.asurahosting.com/listen/kc_radio/radio.mp3
+#EXTINF:-1 tvg-name="KISS FM 102.3" tvg-logo="" group-title="Rwanda" tvg-country="RW",KISS FM 102.3
+https://kissfm-atunwadigital.streamguys1.com/kissfm
+#EXTINF:-1 tvg-name="KT Radio 96.7" tvg-logo="" group-title="Rwanda" tvg-country="RW",KT Radio 96.7
+http://197.243.1.130:8006/k2dlivemp3
+#EXTINF:-1 tvg-name="M Live Radio" tvg-logo="http://cdn-profiles.tunein.com/s359149/images/logoq.png?t=1" group-title="Rwanda" tvg-country="RW",M Live Radio
+https://stream.zeno.fm/0m3xxmekwtotv
+#EXTINF:-1 tvg-name="Magic FM" tvg-logo="" group-title="Rwanda" tvg-country="RW",Magic FM
+http://listen.rba.co.rw:8080/
+#EXTINF:-1 tvg-name="Magic FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s231686q.png" group-title="Rwanda" tvg-country="RW",Magic FM
+https://listen.rba.co.rw:8085/mgcfmwe
+#EXTINF:-1 tvg-name="MENYA FM" tvg-logo="https://images.zeno.fm/uOG0m4DEoqAlAohkUfT4sTOslg0TsvxX66pvr3lQbYU/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2IwNzExOTU4LWE0YTMtNGJkMC05MjZmLWE4MTJhZTU5MzMyZC9pbWFnZS8_dT0xNzg0NzI5NjE4MzEx.webp" group-title="Rwanda" tvg-country="RW",MENYA FM
+https://stream.zeno.fm/k5rq7qwkggauv
+#EXTINF:-1 tvg-name="Radio Isangano" tvg-logo="http://cdn-profiles.tunein.com/s350005/images/logoq.jpg?t=1" group-title="Rwanda" tvg-country="RW",Radio Isangano
+https://stream.zeno.fm/iwfiuyt8ia2vv
+#EXTINF:-1 tvg-name="RADIO MARIA RWANDA" tvg-logo="" group-title="Rwanda" tvg-country="RW",RADIO MARIA RWANDA
+http://dreamsiteradiocp.com:8044/stream
+#EXTINF:-1 tvg-name="Radio Maria Rwanda" tvg-logo="http://cdn-profiles.tunein.com/s183752/images/logoq.jpg?t=158454" group-title="Rwanda" tvg-country="RW",Radio Maria Rwanda
+https://dreamsiteradiocp2.com/proxy/rmrwanda2?mp=/stream
+#EXTINF:-1 tvg-name="Radio Mariam Arabic" tvg-logo="http://cdn-profiles.tunein.com/s183754/images/logoq.jpg?t=158212" group-title="Rwanda" tvg-country="RW",Radio Mariam Arabic
+https://dreamsiteradiocp4.com/proxy/rmariam?mp=/stream
+#EXTINF:-1 tvg-name="Radio Rwanda" tvg-logo="https://rba.co.rw/icon/icr_home_rwanda.png" group-title="Rwanda" tvg-country="RW",Radio Rwanda
+https://listen.rba.co.rw:8008/rwanda/
+#EXTINF:-1 tvg-name="Radio Rwanda" tvg-logo="http://cdn-radiotime-logos.tunein.com/s16340q.png" group-title="Rwanda" tvg-country="RW",Radio Rwanda
+https://listen.rba.co.rw:8008/rwanda2.
+#EXTINF:-1 tvg-name="Radio10" tvg-logo="http://cdn-radiotime-logos.tunein.com/s177322q.png" group-title="Rwanda" tvg-country="RW",Radio10
+http://radio10rwanda-atunwadigital.streamguys1.com/Radio10Rwanda
+#EXTINF:-1 tvg-name="Radio10" tvg-logo="https://ui-avatars.com/api/?name=Radio10&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda" tvg-country="RW",Radio10
+https://radio10rwanda-atunwadigital.streamguys1.com/Radio10Rwanda
+#EXTINF:-1 tvg-name="SDA Radio station" tvg-logo="https://ui-avatars.com/api/?name=SDA+Radio+station&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda" tvg-country="RW",SDA Radio station
+https://stream.zeno.fm/tx5ktvnp4ehvv
+#EXTINF:-1 tvg-name="Urban Radio 106.7 fm" tvg-logo="http://cdn-profiles.tunein.com/s348113/images/logoq.png?t=2" group-title="Rwanda" tvg-country="RW",Urban Radio 106.7 fm
+https://fire.doscast.com/8116/stream
+#EXTINF:-1 tvg-name="VOICE FM 94.5" tvg-logo="http://cdn-profiles.tunein.com/s352962/images/logoq.png?t=1" group-title="Rwanda" tvg-country="RW",VOICE FM 94.5
+https://stream3.rcast.net/73995
+#EXTINF:-1 tvg-name="VOICE FM 94.5" tvg-logo="http://cdn-profiles.tunein.com/s352962/images/logoq.png?t=1" group-title="Rwanda" tvg-country="RW",VOICE FM 94.5
+https://stream4.rcast.net/73995
+#EXTINF:-1 tvg-name="YAP Radio" tvg-logo="http://cdn-profiles.tunein.com/s359148/images/logoq.png?t=1" group-title="Rwanda" tvg-country="RW",YAP Radio
+https://stream.zeno.fm/puujk7tb0z1tv

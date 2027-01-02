@@ -1,0 +1,1285 @@
+{
+  "total": 99833,
+  "part_bytes": 100000000,
+  "countries": {
+    "AD": {
+      "name": "Andorra",
+      "count": 27,
+      "path": "countries/ad"
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "count": 768,
+      "path": "countries/ae"
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "count": 94,
+      "path": "countries/af"
+    },
+    "AG": {
+      "name": "Antigua and Barbuda",
+      "count": 7,
+      "path": "countries/ag"
+    },
+    "AI": {
+      "name": "Anguilla",
+      "count": 6,
+      "path": "countries/ai"
+    },
+    "AL": {
+      "name": "Albania",
+      "count": 125,
+      "path": "countries/al"
+    },
+    "AM": {
+      "name": "Armenia",
+      "count": 19,
+      "path": "countries/am"
+    },
+    "AO": {
+      "name": "Angola",
+      "count": 82,
+      "path": "countries/ao"
+    },
+    "AQ": {
+      "name": "Antarctica",
+      "count": 7,
+      "path": "countries/aq"
+    },
+    "AR": {
+      "name": "Argentina",
+      "count": 1501,
+      "path": "countries/ar"
+    },
+    "AS": {
+      "name": "American Samoa",
+      "count": 12,
+      "path": "countries/as"
+    },
+    "AT": {
+      "name": "Austria",
+      "count": 823,
+      "path": "countries/at"
+    },
+    "AU": {
+      "name": "Australia",
+      "count": 1454,
+      "path": "countries/au"
+    },
+    "AW": {
+      "name": "Aruba",
+      "count": 26,
+      "path": "countries/aw"
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "count": 62,
+      "path": "countries/az"
+    },
+    "BA": {
+      "name": "Bosnia and Herzegovina",
+      "count": 243,
+      "path": "countries/ba"
+    },
+    "BB": {
+      "name": "Barbados",
+      "count": 19,
+      "path": "countries/bb"
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "count": 44,
+      "path": "countries/bd"
+    },
+    "BE": {
+      "name": "Belgium",
+      "count": 817,
+      "path": "countries/be"
+    },
+    "BF": {
+      "name": "Burkina Faso",
+      "count": 9,
+      "path": "countries/bf"
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "count": 378,
+      "path": "countries/bg"
+    },
+    "BH": {
+      "name": "Bahrain",
+      "count": 25,
+      "path": "countries/bh"
+    },
+    "BI": {
+      "name": "Burundi",
+      "count": 14,
+      "path": "countries/bi"
+    },
+    "BJ": {
+      "name": "Benin",
+      "count": 21,
+      "path": "countries/bj"
+    },
+    "BM": {
+      "name": "Bermuda",
+      "count": 18,
+      "path": "countries/bm"
+    },
+    "BN": {
+      "name": "Brunei Darussalam",
+      "count": 3,
+      "path": "countries/bn"
+    },
+    "BO": {
+      "name": "Bolivia",
+      "count": 235,
+      "path": "countries/bo"
+    },
+    "BQ": {
+      "name": "Bonaire, Sint Eustatius and Saba",
+      "count": 10,
+      "path": "countries/bq"
+    },
+    "BR": {
+      "name": "Brazil",
+      "count": 5235,
+      "path": "countries/br"
+    },
+    "BS": {
+      "name": "Bahamas",
+      "count": 17,
+      "path": "countries/bs"
+    },
+    "BT": {
+      "name": "Bhutan",
+      "count": 2,
+      "path": "countries/bt"
+    },
+    "BW": {
+      "name": "Botswana",
+      "count": 9,
+      "path": "countries/bw"
+    },
+    "BY": {
+      "name": "Belarus",
+      "count": 75,
+      "path": "countries/by"
+    },
+    "BZ": {
+      "name": "Belize",
+      "count": 13,
+      "path": "countries/bz"
+    },
+    "CA": {
+      "name": "Canada",
+      "count": 1702,
+      "path": "countries/ca"
+    },
+    "CC": {
+      "name": "Cocos (Keeling) Islands",
+      "count": 1,
+      "path": "countries/cc"
+    },
+    "CD": {
+      "name": "Democratic Republic of the Congo",
+      "count": 38,
+      "path": "countries/cd"
+    },
+    "CF": {
+      "name": "Central African Republic",
+      "count": 5,
+      "path": "countries/cf"
+    },
+    "CG": {
+      "name": "Republic of the Congo",
+      "count": 6,
+      "path": "countries/cg"
+    },
+    "CH": {
+      "name": "Switzerland",
+      "count": 880,
+      "path": "countries/ch"
+    },
+    "CI": {
+      "name": "Côte d'Ivoire",
+      "count": 63,
+      "path": "countries/ci"
+    },
+    "CK": {
+      "name": "Cook Islands",
+      "count": 1,
+      "path": "countries/ck"
+    },
+    "CL": {
+      "name": "Chile",
+      "count": 1184,
+      "path": "countries/cl"
+    },
+    "CM": {
+      "name": "Cameroon",
+      "count": 56,
+      "path": "countries/cm"
+    },
+    "CN": {
+      "name": "China",
+      "count": 925,
+      "path": "countries/cn"
+    },
+    "CO": {
+      "name": "Colombia",
+      "count": 2326,
+      "path": "countries/co"
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "count": 232,
+      "path": "countries/cr"
+    },
+    "CU": {
+      "name": "Cuba",
+      "count": 25,
+      "path": "countries/cu"
+    },
+    "CV": {
+      "name": "Cabo Verde",
+      "count": 19,
+      "path": "countries/cv"
+    },
+    "CW": {
+      "name": "Curaçao",
+      "count": 32,
+      "path": "countries/cw"
+    },
+    "CX": {
+      "name": "Christmas Island",
+      "count": 2,
+      "path": "countries/cx"
+    },
+    "CY": {
+      "name": "Cyprus",
+      "count": 122,
+      "path": "countries/cy"
+    },
+    "CZ": {
+      "name": "Czechia",
+      "count": 475,
+      "path": "countries/cz"
+    },
+    "DE": {
+      "name": "Germany",
+      "count": 16887,
+      "path": "countries/de"
+    },
+    "DK": {
+      "name": "Denmark",
+      "count": 412,
+      "path": "countries/dk"
+    },
+    "DM": {
+      "name": "Dominica",
+      "count": 16,
+      "path": "countries/dm"
+    },
+    "DO": {
+      "name": "Dominican Republic",
+      "count": 351,
+      "path": "countries/do"
+    },
+    "DZ": {
+      "name": "Algeria",
+      "count": 99,
+      "path": "countries/dz"
+    },
+    "EC": {
+      "name": "Ecuador",
+      "count": 464,
+      "path": "countries/ec"
+    },
+    "EE": {
+      "name": "Estonia",
+      "count": 174,
+      "path": "countries/ee"
+    },
+    "EG": {
+      "name": "Egypt",
+      "count": 103,
+      "path": "countries/eg"
+    },
+    "ER": {
+      "name": "Eritrea",
+      "count": 4,
+      "path": "countries/er"
+    },
+    "ES": {
+      "name": "Spain",
+      "count": 2629,
+      "path": "countries/es"
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "count": 31,
+      "path": "countries/et"
+    },
+    "FI": {
+      "name": "Finland",
+      "count": 203,
+      "path": "countries/fi"
+    },
+    "FJ": {
+      "name": "Fiji",
+      "count": 17,
+      "path": "countries/fj"
+    },
+    "FK": {
+      "name": "Falkland Islands (Malvinas)",
+      "count": 4,
+      "path": "countries/fk"
+    },
+    "FM": {
+      "name": "Micronesia, Federated States of",
+      "count": 1,
+      "path": "countries/fm"
+    },
+    "FO": {
+      "name": "Faroe Islands",
+      "count": 15,
+      "path": "countries/fo"
+    },
+    "FR": {
+      "name": "France",
+      "count": 3854,
+      "path": "countries/fr"
+    },
+    "GA": {
+      "name": "Gabon",
+      "count": 5,
+      "path": "countries/ga"
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "count": 2458,
+      "path": "countries/gb"
+    },
+    "GD": {
+      "name": "Grenada",
+      "count": 13,
+      "path": "countries/gd"
+    },
+    "GE": {
+      "name": "Georgia",
+      "count": 45,
+      "path": "countries/ge"
+    },
+    "GF": {
+      "name": "French Guiana",
+      "count": 13,
+      "path": "countries/gf"
+    },
+    "GG": {
+      "name": "Guernsey",
+      "count": 3,
+      "path": "countries/gg"
+    },
+    "GH": {
+      "name": "Ghana",
+      "count": 394,
+      "path": "countries/gh"
+    },
+    "GI": {
+      "name": "Gibraltar",
+      "count": 4,
+      "path": "countries/gi"
+    },
+    "GL": {
+      "name": "Greenland",
+      "count": 5,
+      "path": "countries/gl"
+    },
+    "GM": {
+      "name": "Gambia",
+      "count": 3,
+      "path": "countries/gm"
+    },
+    "GN": {
+      "name": "Guinea",
+      "count": 13,
+      "path": "countries/gn"
+    },
+    "GP": {
+      "name": "Guadeloupe",
+      "count": 27,
+      "path": "countries/gp"
+    },
+    "GQ": {
+      "name": "Equatorial Guinea",
+      "count": 2,
+      "path": "countries/gq"
+    },
+    "GR": {
+      "name": "Greece",
+      "count": 2361,
+      "path": "countries/gr"
+    },
+    "GT": {
+      "name": "Guatemala",
+      "count": 619,
+      "path": "countries/gt"
+    },
+    "GU": {
+      "name": "Guam",
+      "count": 13,
+      "path": "countries/gu"
+    },
+    "GW": {
+      "name": "Guinea-Bissau",
+      "count": 6,
+      "path": "countries/gw"
+    },
+    "GY": {
+      "name": "Guyana",
+      "count": 24,
+      "path": "countries/gy"
+    },
+    "HK": {
+      "name": "Hong Kong",
+      "count": 41,
+      "path": "countries/hk"
+    },
+    "HN": {
+      "name": "Honduras",
+      "count": 271,
+      "path": "countries/hn"
+    },
+    "HR": {
+      "name": "Croatia",
+      "count": 460,
+      "path": "countries/hr"
+    },
+    "HT": {
+      "name": "Haiti",
+      "count": 57,
+      "path": "countries/ht"
+    },
+    "HU": {
+      "name": "Hungary",
+      "count": 482,
+      "path": "countries/hu"
+    },
+    "ID": {
+      "name": "Indonesia",
+      "count": 821,
+      "path": "countries/id"
+    },
+    "IE": {
+      "name": "Ireland",
+      "count": 382,
+      "path": "countries/ie"
+    },
+    "IL": {
+      "name": "Israel",
+      "count": 194,
+      "path": "countries/il"
+    },
+    "IM": {
+      "name": "Isle of Man",
+      "count": 9,
+      "path": "countries/im"
+    },
+    "IN": {
+      "name": "India",
+      "count": 1132,
+      "path": "countries/in"
+    },
+    "IO": {
+      "name": "British Indian Ocean Territory",
+      "count": 2,
+      "path": "countries/io"
+    },
+    "IQ": {
+      "name": "Iraq",
+      "count": 41,
+      "path": "countries/iq"
+    },
+    "IR": {
+      "name": "Iran",
+      "count": 25,
+      "path": "countries/ir"
+    },
+    "IS": {
+      "name": "Iceland",
+      "count": 61,
+      "path": "countries/is"
+    },
+    "IT": {
+      "name": "Italy",
+      "count": 2538,
+      "path": "countries/it"
+    },
+    "JE": {
+      "name": "Jersey",
+      "count": 3,
+      "path": "countries/je"
+    },
+    "JM": {
+      "name": "Jamaica",
+      "count": 76,
+      "path": "countries/jm"
+    },
+    "JO": {
+      "name": "Jordan",
+      "count": 35,
+      "path": "countries/jo"
+    },
+    "JP": {
+      "name": "Japan",
+      "count": 176,
+      "path": "countries/jp"
+    },
+    "KE": {
+      "name": "Kenya",
+      "count": 219,
+      "path": "countries/ke"
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "count": 14,
+      "path": "countries/kg"
+    },
+    "KH": {
+      "name": "Cambodia",
+      "count": 18,
+      "path": "countries/kh"
+    },
+    "KI": {
+      "name": "Kiribati",
+      "count": 1,
+      "path": "countries/ki"
+    },
+    "KM": {
+      "name": "Comoros",
+      "count": 7,
+      "path": "countries/km"
+    },
+    "KN": {
+      "name": "Saint Kitts and Nevis",
+      "count": 4,
+      "path": "countries/kn"
+    },
+    "KP": {
+      "name": "North Korea",
+      "count": 7,
+      "path": "countries/kp"
+    },
+    "KR": {
+      "name": "South Korea",
+      "count": 83,
+      "path": "countries/kr"
+    },
+    "KW": {
+      "name": "Kuwait",
+      "count": 208,
+      "path": "countries/kw"
+    },
+    "KY": {
+      "name": "Cayman Islands",
+      "count": 11,
+      "path": "countries/ky"
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "count": 76,
+      "path": "countries/kz"
+    },
+    "LA": {
+      "name": "Laos",
+      "count": 4,
+      "path": "countries/la"
+    },
+    "LB": {
+      "name": "Lebanon",
+      "count": 152,
+      "path": "countries/lb"
+    },
+    "LC": {
+      "name": "Saint Lucia",
+      "count": 12,
+      "path": "countries/lc"
+    },
+    "LI": {
+      "name": "Liechtenstein",
+      "count": 10,
+      "path": "countries/li"
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "count": 133,
+      "path": "countries/lk"
+    },
+    "LR": {
+      "name": "Liberia",
+      "count": 10,
+      "path": "countries/lr"
+    },
+    "LS": {
+      "name": "Lesotho",
+      "count": 3,
+      "path": "countries/ls"
+    },
+    "LT": {
+      "name": "Lithuania",
+      "count": 146,
+      "path": "countries/lt"
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "count": 94,
+      "path": "countries/lu"
+    },
+    "LV": {
+      "name": "Latvia",
+      "count": 151,
+      "path": "countries/lv"
+    },
+    "LY": {
+      "name": "Libya",
+      "count": 12,
+      "path": "countries/ly"
+    },
+    "MA": {
+      "name": "Morocco",
+      "count": 120,
+      "path": "countries/ma"
+    },
+    "MC": {
+      "name": "Monaco",
+      "count": 31,
+      "path": "countries/mc"
+    },
+    "MD": {
+      "name": "Moldova",
+      "count": 168,
+      "path": "countries/md"
+    },
+    "ME": {
+      "name": "Montenegro",
+      "count": 58,
+      "path": "countries/me"
+    },
+    "MF": {
+      "name": "Saint Martin (French part)",
+      "count": 1,
+      "path": "countries/mf"
+    },
+    "MG": {
+      "name": "Madagascar",
+      "count": 70,
+      "path": "countries/mg"
+    },
+    "MH": {
+      "name": "Marshall Islands",
+      "count": 1,
+      "path": "countries/mh"
+    },
+    "MK": {
+      "name": "North Macedonia",
+      "count": 87,
+      "path": "countries/mk"
+    },
+    "ML": {
+      "name": "Mali",
+      "count": 20,
+      "path": "countries/ml"
+    },
+    "MM": {
+      "name": "Myanmar",
+      "count": 16,
+      "path": "countries/mm"
+    },
+    "MN": {
+      "name": "Mongolia",
+      "count": 15,
+      "path": "countries/mn"
+    },
+    "MO": {
+      "name": "Macao",
+      "count": 17,
+      "path": "countries/mo"
+    },
+    "MP": {
+      "name": "Northern Mariana Islands",
+      "count": 1,
+      "path": "countries/mp"
+    },
+    "MQ": {
+      "name": "Martinique",
+      "count": 27,
+      "path": "countries/mq"
+    },
+    "MR": {
+      "name": "Mauritania",
+      "count": 1,
+      "path": "countries/mr"
+    },
+    "MS": {
+      "name": "Montserrat",
+      "count": 1,
+      "path": "countries/ms"
+    },
+    "MT": {
+      "name": "Malta",
+      "count": 58,
+      "path": "countries/mt"
+    },
+    "MU": {
+      "name": "Mauritius",
+      "count": 21,
+      "path": "countries/mu"
+    },
+    "MV": {
+      "name": "Maldives",
+      "count": 1,
+      "path": "countries/mv"
+    },
+    "MW": {
+      "name": "Malawi",
+      "count": 63,
+      "path": "countries/mw"
+    },
+    "MX": {
+      "name": "Mexico",
+      "count": 2187,
+      "path": "countries/mx"
+    },
+    "MY": {
+      "name": "Malaysia",
+      "count": 127,
+      "path": "countries/my"
+    },
+    "MZ": {
+      "name": "Mozambique",
+      "count": 31,
+      "path": "countries/mz"
+    },
+    "NA": {
+      "name": "Namibia",
+      "count": 30,
+      "path": "countries/na"
+    },
+    "NC": {
+      "name": "New Caledonia",
+      "count": 14,
+      "path": "countries/nc"
+    },
+    "NE": {
+      "name": "Niger",
+      "count": 3,
+      "path": "countries/ne"
+    },
+    "NG": {
+      "name": "Nigeria",
+      "count": 423,
+      "path": "countries/ng"
+    },
+    "NI": {
+      "name": "Nicaragua",
+      "count": 142,
+      "path": "countries/ni"
+    },
+    "NL": {
+      "name": "Netherlands",
+      "count": 2267,
+      "path": "countries/nl"
+    },
+    "NO": {
+      "name": "Norway",
+      "count": 291,
+      "path": "countries/no"
+    },
+    "NP": {
+      "name": "Nepal",
+      "count": 74,
+      "path": "countries/np"
+    },
+    "NU": {
+      "name": "Niue",
+      "count": 1,
+      "path": "countries/nu"
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "count": 420,
+      "path": "countries/nz"
+    },
+    "OM": {
+      "name": "Oman",
+      "count": 20,
+      "path": "countries/om"
+    },
+    "PA": {
+      "name": "Panama",
+      "count": 171,
+      "path": "countries/pa"
+    },
+    "PE": {
+      "name": "Peru",
+      "count": 621,
+      "path": "countries/pe"
+    },
+    "PF": {
+      "name": "French Polynesia",
+      "count": 7,
+      "path": "countries/pf"
+    },
+    "PG": {
+      "name": "Papua New Guinea",
+      "count": 2,
+      "path": "countries/pg"
+    },
+    "PH": {
+      "name": "Philippines",
+      "count": 737,
+      "path": "countries/ph"
+    },
+    "PK": {
+      "name": "Pakistan",
+      "count": 112,
+      "path": "countries/pk"
+    },
+    "PL": {
+      "name": "Poland",
+      "count": 1254,
+      "path": "countries/pl"
+    },
+    "PM": {
+      "name": "Saint Pierre and Miquelon",
+      "count": 1,
+      "path": "countries/pm"
+    },
+    "PR": {
+      "name": "Puerto Rico",
+      "count": 94,
+      "path": "countries/pr"
+    },
+    "PS": {
+      "name": "Palestine",
+      "count": 15,
+      "path": "countries/ps"
+    },
+    "PT": {
+      "name": "Portugal",
+      "count": 761,
+      "path": "countries/pt"
+    },
+    "PW": {
+      "name": "Palau",
+      "count": 1,
+      "path": "countries/pw"
+    },
+    "PY": {
+      "name": "Paraguay",
+      "count": 187,
+      "path": "countries/py"
+    },
+    "QA": {
+      "name": "Qatar",
+      "count": 28,
+      "path": "countries/qa"
+    },
+    "RE": {
+      "name": "Réunion",
+      "count": 63,
+      "path": "countries/re"
+    },
+    "RO": {
+      "name": "Romania",
+      "count": 1072,
+      "path": "countries/ro"
+    },
+    "RS": {
+      "name": "Serbia",
+      "count": 632,
+      "path": "countries/rs"
+    },
+    "RU": {
+      "name": "Russia",
+      "count": 2177,
+      "path": "countries/ru"
+    },
+    "RW": {
+      "name": "Rwanda",
+      "count": 29,
+      "path": "countries/rw"
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "count": 59,
+      "path": "countries/sa"
+    },
+    "SB": {
+      "name": "Solomon Islands",
+      "count": 1,
+      "path": "countries/sb"
+    },
+    "SC": {
+      "name": "Seychelles",
+      "count": 9,
+      "path": "countries/sc"
+    },
+    "SD": {
+      "name": "Sudan",
+      "count": 18,
+      "path": "countries/sd"
+    },
+    "SE": {
+      "name": "Sweden",
+      "count": 240,
+      "path": "countries/se"
+    },
+    "SG": {
+      "name": "Singapore",
+      "count": 64,
+      "path": "countries/sg"
+    },
+    "SH": {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "count": 2,
+      "path": "countries/sh"
+    },
+    "SI": {
+      "name": "Slovenia",
+      "count": 195,
+      "path": "countries/si"
+    },
+    "SK": {
+      "name": "Slovakia",
+      "count": 200,
+      "path": "countries/sk"
+    },
+    "SL": {
+      "name": "Sierra Leone",
+      "count": 6,
+      "path": "countries/sl"
+    },
+    "SM": {
+      "name": "San Marino",
+      "count": 6,
+      "path": "countries/sm"
+    },
+    "SN": {
+      "name": "Senegal",
+      "count": 85,
+      "path": "countries/sn"
+    },
+    "SO": {
+      "name": "Somalia",
+      "count": 4,
+      "path": "countries/so"
+    },
+    "SR": {
+      "name": "Suriname",
+      "count": 47,
+      "path": "countries/sr"
+    },
+    "SS": {
+      "name": "South Sudan",
+      "count": 2,
+      "path": "countries/ss"
+    },
+    "ST": {
+      "name": "Sao Tome and Principe",
+      "count": 1,
+      "path": "countries/st"
+    },
+    "SV": {
+      "name": "El Salvador",
+      "count": 283,
+      "path": "countries/sv"
+    },
+    "SX": {
+      "name": "Sint Maarten (Dutch part)",
+      "count": 3,
+      "path": "countries/sx"
+    },
+    "SY": {
+      "name": "Syria",
+      "count": 37,
+      "path": "countries/sy"
+    },
+    "TC": {
+      "name": "Turks and Caicos Islands",
+      "count": 1,
+      "path": "countries/tc"
+    },
+    "TD": {
+      "name": "Chad",
+      "count": 3,
+      "path": "countries/td"
+    },
+    "TF": {
+      "name": "French Southern Territories",
+      "count": 2,
+      "path": "countries/tf"
+    },
+    "TG": {
+      "name": "Togo",
+      "count": 23,
+      "path": "countries/tg"
+    },
+    "TH": {
+      "name": "Thailand",
+      "count": 192,
+      "path": "countries/th"
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "count": 5,
+      "path": "countries/tj"
+    },
+    "TK": {
+      "name": "Tokelau",
+      "count": 1,
+      "path": "countries/tk"
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "count": 9,
+      "path": "countries/tl"
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "count": 3,
+      "path": "countries/tm"
+    },
+    "TN": {
+      "name": "Tunisia",
+      "count": 84,
+      "path": "countries/tn"
+    },
+    "TO": {
+      "name": "Tonga",
+      "count": 2,
+      "path": "countries/to"
+    },
+    "TR": {
+      "name": "Türkiye",
+      "count": 924,
+      "path": "countries/tr"
+    },
+    "TT": {
+      "name": "Trinidad and Tobago",
+      "count": 40,
+      "path": "countries/tt"
+    },
+    "TW": {
+      "name": "Taiwan",
+      "count": 124,
+      "path": "countries/tw"
+    },
+    "TZ": {
+      "name": "Tanzania",
+      "count": 90,
+      "path": "countries/tz"
+    },
+    "UA": {
+      "name": "Ukraine",
+      "count": 479,
+      "path": "countries/ua"
+    },
+    "UG": {
+      "name": "Uganda",
+      "count": 264,
+      "path": "countries/ug"
+    },
+    "UM": {
+      "name": "United States Minor Outlying Islands",
+      "count": 16,
+      "path": "countries/um"
+    },
+    "US": {
+      "name": "United States",
+      "count": 14072,
+      "path": "countries/us"
+    },
+    "UY": {
+      "name": "Uruguay",
+      "count": 449,
+      "path": "countries/uy"
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "count": 11,
+      "path": "countries/uz"
+    },
+    "VA": {
+      "name": "Holy See (Vatican City State)",
+      "count": 13,
+      "path": "countries/va"
+    },
+    "VC": {
+      "name": "Saint Vincent and the Grenadines",
+      "count": 10,
+      "path": "countries/vc"
+    },
+    "VE": {
+      "name": "Venezuela",
+      "count": 712,
+      "path": "countries/ve"
+    },
+    "VG": {
+      "name": "Virgin Islands, British",
+      "count": 4,
+      "path": "countries/vg"
+    },
+    "VI": {
+      "name": "Virgin Islands, U.S.",
+      "count": 8,
+      "path": "countries/vi"
+    },
+    "VN": {
+      "name": "Vietnam",
+      "count": 42,
+      "path": "countries/vn"
+    },
+    "VU": {
+      "name": "Vanuatu",
+      "count": 3,
+      "path": "countries/vu"
+    },
+    "WF": {
+      "name": "Wallis and Futuna",
+      "count": 1,
+      "path": "countries/wf"
+    },
+    "WS": {
+      "name": "Samoa",
+      "count": 1,
+      "path": "countries/ws"
+    },
+    "XK": {
+      "name": "Kosovo",
+      "count": 61,
+      "path": "countries/xk"
+    },
+    "YE": {
+      "name": "Yemen",
+      "count": 15,
+      "path": "countries/ye"
+    },
+    "YT": {
+      "name": "Mayotte",
+      "count": 5,
+      "path": "countries/yt"
+    },
+    "ZA": {
+      "name": "South Africa",
+      "count": 366,
+      "path": "countries/za"
+    },
+    "ZM": {
+      "name": "Zambia",
+      "count": 85,
+      "path": "countries/zm"
+    },
+    "ZW": {
+      "name": "Zimbabwe",
+      "count": 32,
+      "path": "countries/zw"
+    },
+    "ZZ": {
+      "name": "Unknown",
+      "count": 5901,
+      "path": "countries/zz"
+    }
+  },
+  "categories": {
+    "Ambient & Chill": {
+      "count": 1486,
+      "path": "categories/ambient-chill"
+    },
+    "Children & Family": {
+      "count": 204,
+      "path": "categories/children-family"
+    },
+    "Classical": {
+      "count": 1341,
+      "path": "categories/classical"
+    },
+    "Community": {
+      "count": 5289,
+      "path": "categories/community"
+    },
+    "Country & Folk": {
+      "count": 3155,
+      "path": "categories/country-folk"
+    },
+    "Electronic": {
+      "count": 6047,
+      "path": "categories/electronic"
+    },
+    "Hip Hop & R&B": {
+      "count": 3018,
+      "path": "categories/hip-hop-r-b"
+    },
+    "Jazz & Blues": {
+      "count": 2964,
+      "path": "categories/jazz-blues"
+    },
+    "Latin": {
+      "count": 2183,
+      "path": "categories/latin"
+    },
+    "News": {
+      "count": 5558,
+      "path": "categories/news"
+    },
+    "Oldies": {
+      "count": 3040,
+      "path": "categories/oldies"
+    },
+    "Other": {
+      "count": 56090,
+      "path": "categories/other"
+    },
+    "Pop": {
+      "count": 16812,
+      "path": "categories/pop"
+    },
+    "Religious": {
+      "count": 4014,
+      "path": "categories/religious"
+    },
+    "Rock": {
+      "count": 9444,
+      "path": "categories/rock"
+    },
+    "Sports": {
+      "count": 212,
+      "path": "categories/sports"
+    },
+    "Talk": {
+      "count": 3700,
+      "path": "categories/talk"
+    },
+    "World": {
+      "count": 1229,
+      "path": "categories/world"
+    }
+  },
+  "sources": {
+    "Manual": {
+      "count": 1,
+      "path": "sources/manual"
+    },
+    "Radio Browser": {
+      "count": 91536,
+      "path": "sources/radio-browser"
+    },
+    "TuneIn": {
+      "count": 11426,
+      "path": "sources/tunein"
+    }
+  },
+  "split_files": {}
+}

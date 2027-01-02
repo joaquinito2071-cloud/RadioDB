@@ -1,0 +1,24 @@
+[playlist]
+File1=https://live.koryocdn.org/kcbs/index.m3u8
+Title1=KCBS
+Length1=-1
+File2=https://stream.intchoson.com/kcbs/main_stream.m3u8
+Title2=KCBS 조선중앙방송
+Length2=-1
+File3=https://listen7.myradio24.com/69366
+Title3=Pyongyang
+Length3=-1
+File4=http://myradio24.org/69366
+Title4=Pyongyang FM Radio
+Length4=-1
+File5=https://stream.zeno.fm/oldwnjuma3duv
+Title5=Voice of Chongro
+Length5=-1
+File6=https://stream.intchoson.com/vok/main_stream.m3u8
+Title6=Voice of Korea 조선의 소리 방송
+Length6=-1
+File7=https://listen4.myradio24.com/60315
+Title7=Голос Корей
+Length7=-1
+NumberOfEntries=7
+Version=2

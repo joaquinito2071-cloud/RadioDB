@@ -1,0 +1,63 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Antenna Web Monaco" tvg-logo="https://ui-avatars.com/api/?name=Antenna+Web+Monaco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Monaco" tvg-country="MC",Antenna Web Monaco
+https://principautedemonaco.radioantennaweb.com/Monaco
+#EXTINF:-1 tvg-name="AW Monaco" tvg-logo="https://ui-avatars.com/api/?name=AW+Monaco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Monaco" tvg-country="MC",AW Monaco
+https://principautedemonaco.radioantennaweb.com/awMonaco
+#EXTINF:-1 tvg-name="Extra Fun FM" tvg-logo="https://ui-avatars.com/api/?name=Extra+Fun+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Monaco" tvg-country="MC",Extra Fun FM
+https://listen.openstream.co/2864/audio
+#EXTINF:-1 tvg-name="Fréquence Jazz" tvg-logo="http://cdn-profiles.tunein.com/s25926/images/logoq.jpg?t=157002" group-title="Monaco" tvg-country="MC",Fréquence Jazz
+https://jazzradio.ice.infomaniak.ch/frequencejazz-high.mp3
+#EXTINF:-1 tvg-name="Funk2Disco" tvg-logo="https://ui-avatars.com/api/?name=Funk2Disco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Monaco" tvg-country="MC",Funk2Disco
+https://funk2disco.stream.laut.fm/funk2disco
+#EXTINF:-1 tvg-name="Hits 1 Monaco" tvg-logo="https://ui-avatars.com/api/?name=Hits+1+Monaco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Monaco" tvg-country="MC",Hits 1 Monaco
+https://player.mc.hits1radio.com/
+#EXTINF:-1 tvg-name="MCR - Music Club Radio" tvg-logo="https://ui-avatars.com/api/?name=MCR+-+Music+Club+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Monaco" tvg-country="MC",MCR - Music Club Radio
+https://gs5028.streamingmedia.it/stream
+#EXTINF:-1 tvg-name="Music 100.9 FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fice04.fluidstream.net&size=128" group-title="Monaco" tvg-country="MC",Music 100.9 FM
+https://ice04.fluidstream.net/music1009.mp3
+#EXTINF:-1 tvg-name="Nostalgie Radio" tvg-logo="http://cdn-profiles.tunein.com/s2960/images/logoq.png?t=851" group-title="Monaco" tvg-country="MC",Nostalgie Radio
+https://streaming.nrjaudio.fm/oug7girb92oc?origine=tuneinradio
+#EXTINF:-1 tvg-name="Premium Radio (Monaco)" tvg-logo="https://premiumradio.net/marque/logo.png" group-title="Monaco" tvg-country="MC",Premium Radio (Monaco)
+https://premium.ice.infomaniak.ch/premium-192.aac
+#EXTINF:-1 tvg-name="Radio Classique" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25732q.png" group-title="Monaco" tvg-country="MC",Radio Classique
+http://ice.creacast.com/classique1
+#EXTINF:-1 tvg-name="Radio Classique" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25732q.png" group-title="Monaco" tvg-country="MC",Radio Classique
+http://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3
+#EXTINF:-1 tvg-name="Radio Ethic" tvg-logo="https://www.radioethic.com/assets/img/logo.png" group-title="Monaco" tvg-country="MC",Radio Ethic
+https://ethic.ice.infomaniak.ch/ethic-128.mp3
+#EXTINF:-1 tvg-name="Radio Ethic (MP3 320)" tvg-logo="https://www.radioethic.com/assets/img/logo.png" group-title="Monaco" tvg-country="MC",Radio Ethic (MP3 320)
+http://163.172.37.18:8000/radioethic.mp3
+#EXTINF:-1 tvg-name="Radio Monaco" tvg-logo="https://ui-avatars.com/api/?name=Radio+Monaco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Monaco" tvg-country="MC",Radio Monaco
+https://radiomonaco.ice.infomaniak.ch/radiomonaco-128.mp3
+#EXTINF:-1 tvg-name="Radio Monaco (AAC)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-monaco-monte-carlo.png" group-title="Monaco" tvg-country="MC",Radio Monaco (AAC)
+https://radiomonaco.ice.infomaniak.ch/radiomonaco-96.aac
+#EXTINF:-1 tvg-name="Radio Monaco 100% Mix DJ" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-monaco-100-mix-dj.png" group-title="Monaco" tvg-country="MC",Radio Monaco 100% Mix DJ
+https://mixdj.ice.infomaniak.ch/mixdj-128.aac
+#EXTINF:-1 tvg-name="Radio Monaco 98.2" tvg-logo="" group-title="Monaco" tvg-country="MC",Radio Monaco 98.2
+http://radiomonaco.ice.infomaniak.ch/radiomonaco-128.mp3
+#EXTINF:-1 tvg-name="Radio Monaco Night Mood" tvg-logo="https://radio-monaco.com/wp-content/uploads/2023/07/Logo-NIGHT-MOOD.webp" group-title="Monaco" tvg-country="MC",Radio Monaco Night Mood
+https://nightmood.ice.infomaniak.ch/nightmood-128.aac
+#EXTINF:-1 tvg-name="Radio Monaco Paris (AAC 320)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-monaco-paris.png" group-title="Monaco" tvg-country="MC",Radio Monaco Paris (AAC 320)
+https://radiomonacoparis.ice.infomaniak.ch/radiomonacoparis-320.aac
+#EXTINF:-1 tvg-name="Radio Monte Carlo Italia" tvg-logo="" group-title="Monaco" tvg-country="MC",Radio Monte Carlo Italia
+https://icy.unitedradio.it/rmcweb005
+#EXTINF:-1 tvg-name="Riviera Radio" tvg-logo="https://www.rivieraradio.mc/favicon-96x96.png" group-title="Monaco" tvg-country="MC",Riviera Radio
+https://media-ice.musicradio.com/RivieraRadio
+#EXTINF:-1 tvg-name="Riviera Radio" tvg-logo="https://www.globalplayer.com/assets/track-placeholders/rivieraradio.png" group-title="Monaco" tvg-country="MC",Riviera Radio
+https://media-ssl.musicradio.com/RivieraRadioMP3
+#EXTINF:-1 tvg-name="Riviera Relax" tvg-logo="https://www.globalplayer.com/assets/track-placeholders/rivierarelax.png" group-title="Monaco" tvg-country="MC",Riviera Relax
+https://media-ssl.musicradio.com/RivieraRelaxMP3
+#EXTINF:-1 tvg-name="RMC Info" tvg-logo="http://cdn-profiles.tunein.com/s14896/images/logoq.png?t=163191" group-title="Monaco" tvg-country="MC",RMC Info
+https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=tunein&aw_0_1st.aggregator=tunein
+#EXTINF:-1 tvg-name="RTL 2 102.1 (Pop Country)" tvg-logo="http://cdn-profiles.tunein.com/s50486/images/logoq.png?t=1" group-title="Monaco" tvg-country="MC",RTL 2 102.1 (Pop Country)
+https://icecast.rtl2.fr/rtl2-1-44-128?aw_0_1st.playerId=external_tunein
+#EXTINF:-1 tvg-name="The Lounge Channel" tvg-logo="https://ui-avatars.com/api/?name=The+Lounge+Channel&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Monaco" tvg-country="MC",The Lounge Channel
+https://stream.zeno.fm/h6mzt7ccvsbuv
+#EXTINF:-1 tvg-name="The Sound of Monaco" tvg-logo="https://www.celsoazevedo.com/files/2026/the-sound-of-monaco.jpg" group-title="Monaco" tvg-country="MC",The Sound of Monaco
+https://s4.radio.co/s5dc9ad21c/listen
+#EXTINF:-1 tvg-name="Virgin Radio 101.1 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s10464/images/logoq.jpg?t=3" group-title="Monaco" tvg-country="MC",Virgin Radio 101.1 (Adult Hits)
+https://europe2.lmn.fm/europe2.mp3?aw_0_1st.playerid=lgrdnwsTuneIn
+#EXTINF:-1 tvg-name="Yellow Party" tvg-logo="" group-title="Monaco" tvg-country="MC",Yellow Party
+https://yellowradio.ice.infomaniak.ch/yellow02.aac
+#EXTINF:-1 tvg-name="Yellow Riviera" tvg-logo="http://cdn-profiles.tunein.com/s342858/images/logoq.png?t=1" group-title="Monaco" tvg-country="MC",Yellow Riviera
+https://yellowradio.ice.infomaniak.ch/yellow01.mp3

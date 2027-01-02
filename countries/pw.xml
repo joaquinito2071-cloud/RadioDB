@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<stations count="1"><station><name>UpBeat Radio</name><url>https://live.upbeat.pw/</url><country_code>PW</country_code><country>Palau</country><categories><item>Other</item></categories><tags /><source>Radio Browser</source><language /><homepage>https://upbeatradio.net/v3/UpBeat.Home</homepage><logo>https://cdn.upbeat.pw/avatar/default?3</logo><codec>MP3</codec><bitrate>192</bitrate><source_id>51fa8080-c95e-4560-b1ce-5271a63cbaeb</source_id><sources><item>Radio Browser</item></sources></station></stations>

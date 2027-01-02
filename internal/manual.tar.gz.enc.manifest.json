@@ -1,0 +1,10 @@
+{
+  "format": "tar.gz+RadioDB v1 AES-256-GCM/scrypt",
+  "parts": [
+    {
+      "file": "manual.tar.gz.enc",
+      "bytes": 349,
+      "sha256": "92c4949416d7ee0685408b339d115798729477e77eed94ac76601668cca96bfd"
+    }
+  ]
+}

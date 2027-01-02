@@ -1,0 +1,303 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="AIS RADIO (Music)" tvg-logo="http://cdn-profiles.tunein.com/s347321/images/logoq.jpg?t=1" group-title="Latvia" tvg-country="LV",AIS RADIO (Music)
+https://radio.fmmaria.com:8090/radio.mp3
+#EXTINF:-1 tvg-name="Alise Plus" tvg-logo="https://ui-avatars.com/api/?name=Alise+Plus&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Latvia" tvg-country="LV",Alise Plus
+http://fm2inet.aliseplus.lv:8000/
+#EXTINF:-1 tvg-name="Alise Plus" tvg-logo="https://aliseplus.lv/media/alise/images/site_favicon.png" group-title="Latvia" tvg-country="LV",Alise Plus
+https://fm2inet.aliseplus.lv/
+#EXTINF:-1 tvg-name="ALISE PLUS - КАЧАЕМ" tvg-logo="" group-title="Latvia" tvg-country="LV",ALISE PLUS - КАЧАЕМ
+https://a1.asurahosting.com/listen/alise_plus_shake/radio.mp3
+#EXTINF:-1 tvg-name="ALISE PLUS - РЕТРО" tvg-logo="" group-title="Latvia" tvg-country="LV",ALISE PLUS - РЕТРО
+https://a9.asurahosting.com/listen/alise_plus_retro/radio.mp3
+#EXTINF:-1 tvg-name="ALISE PLUS - СВЕЖЕЕ" tvg-logo="" group-title="Latvia" tvg-country="LV",ALISE PLUS - СВЕЖЕЕ
+https://a7.asurahosting.com/listen/alise_plus_drive/radio.mp3
+#EXTINF:-1 tvg-name="ALISE PLUS - ШАНСОН" tvg-logo="" group-title="Latvia" tvg-country="LV",ALISE PLUS - ШАНСОН
+https://a7.asurahosting.com/listen/alise_plus_rock_wave/radio.mp3
+#EXTINF:-1 tvg-name="AlisePlus" tvg-logo="" group-title="Latvia" tvg-country="LV",AlisePlus
+http://fm2inet.aliseplus.lv:8080/
+#EXTINF:-1 tvg-name="AWEI (24/7 Podcast Streams)" tvg-logo="http://cdn-profiles.tunein.com/s360400/images/logoq.jpg?t=1" group-title="Latvia" tvg-country="LV",AWEI (24/7 Podcast Streams)
+https://awei.lv/radio/stream.mp3
+#EXTINF:-1 tvg-name="beigtapel3 radio 24/7 (House x Techno x Ambient) (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s352599/images/logoq.jpg?t=1" group-title="Latvia" tvg-country="LV",beigtapel3 radio 24/7 (House x Techno x Ambient) (Dance & Electronic)
+https://radio.zvinis.pro/listen/listen/hifi.mp3
+#EXTINF:-1 tvg-name="beigtapel3 radio 24/7 (House x Techno x Ambient) (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s352599/images/logoq.jpg?t=1" group-title="Latvia" tvg-country="LV",beigtapel3 radio 24/7 (House x Techno x Ambient) (Dance & Electronic)
+https://radio.zvinis.pro/listen/listen/lofi.mp3
+#EXTINF:-1 tvg-name="Cave Lounge" tvg-logo="" group-title="Latvia" tvg-country="LV",Cave Lounge
+https://stream.zeno.fm/geuwghjjyjjtv
+#EXTINF:-1 tvg-name="Chillax" tvg-logo="https://skontotev.lv/uploads/LOGO/128x83/128x128%20px%20Chillax_labots.png" group-title="Latvia" tvg-country="LV",Chillax
+https://streams.chillaxfm.lv/chillax
+#EXTINF:-1 tvg-name="Chillax FM" tvg-logo="https://skontotev.lv/uploads/LOGO/Saraksta%20skata%20kart%C4%ABte/straumes_1a_kartite_chillax%20FM.png" group-title="Latvia" tvg-country="LV",Chillax FM
+https://streams.chillaxfm.lv/chillaxfm
+#EXTINF:-1 tvg-name="Dance Station Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",Dance Station Radio
+https://myradio24.org/97045
+#EXTINF:-1 tvg-name="Divu Krastu Radio" tvg-logo="https://www.dkradio.lv/userfiles/theme/logo.svg" group-title="Latvia" tvg-country="LV",Divu Krastu Radio
+https://live.dkradio.lv/01
+#EXTINF:-1 tvg-name="Dunaburg FM" tvg-logo="" group-title="Latvia" tvg-country="LV",Dunaburg FM
+https://dunaburgfm.s02.radio-tochka.com:1345/stream
+#EXTINF:-1 tvg-name="EHR iDeal Music" tvg-logo="" group-title="Latvia" tvg-country="LV",EHR iDeal Music
+http://stream.ehrhiti.lv:8000/Stream_78.mp3
+#EXTINF:-1 tvg-name="EHR Party Service" tvg-logo="" group-title="Latvia" tvg-country="LV",EHR Party Service
+http://stream.ehrhiti.lv:8000/Stream_12.mp3
+#EXTINF:-1 tvg-name="EHR Party Service" tvg-logo="https://www.celsoazevedo.com/files/2026/ehr-party-service.png" group-title="Latvia" tvg-country="LV",EHR Party Service
+https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_PARTY_SERVICEAAC.aac
+#EXTINF:-1 tvg-name="EHR Pie Stūres" tvg-logo="https://www.celsoazevedo.com/files/2026/ehr-pie-stures.png" group-title="Latvia" tvg-country="LV",EHR Pie Stūres
+https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_PIE_STURESAAC.aac
+#EXTINF:-1 tvg-name="EHR Remixes" tvg-logo="" group-title="Latvia" tvg-country="LV",EHR Remixes
+http://stream.ehrhiti.lv:8000/Stream_32.mp3
+#EXTINF:-1 tvg-name="eNJOY Radio Latvia" tvg-logo="" group-title="Latvia" tvg-country="LV",eNJOY Radio Latvia
+https://live.njoyradio.lv/01
+#EXTINF:-1 tvg-name="European Hit Radio - C&C Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",European Hit Radio - C&C Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_IDEAL_MUSICAAC.aac
+#EXTINF:-1 tvg-name="European Hit Radio - KOOL hits" tvg-logo="" group-title="Latvia" tvg-country="LV",European Hit Radio - KOOL hits
+https://25583.live.streamtheworld.com/EHR_KOOLAAC.aac
+#EXTINF:-1 tvg-name="European Hit Radio - LMT Straume" tvg-logo="" group-title="Latvia" tvg-country="LV",European Hit Radio - LMT Straume
+https://28993.live.streamtheworld.com/EHR_LMT_STRAUMEAAC.aac
+#EXTINF:-1 tvg-name="European Hit Radio - Party Service" tvg-logo="" group-title="Latvia" tvg-country="LV",European Hit Radio - Party Service
+http://stream.europeanhitradio.com:8000/Stream_12.aac
+#EXTINF:-1 tvg-name="European Hit Radio - SuperHits Chillout Hits" tvg-logo="" group-title="Latvia" tvg-country="LV",European Hit Radio - SuperHits Chillout Hits
+https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_SUPER_HITS_CHILLOUTAAC.aac
+#EXTINF:-1 tvg-name="Flash Sound radio (LV)" tvg-logo="" group-title="Latvia" tvg-country="LV",Flash Sound radio (LV)
+https://myradio24.org/65462
+#EXTINF:-1 tvg-name="FRED FILM RADIO" tvg-logo="https://ui-avatars.com/api/?name=FRED+FILM+RADIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Latvia" tvg-country="LV",FRED FILM RADIO
+https://s10.webradio-hosting.com/proxy/fredradiolv/stream/
+#EXTINF:-1 tvg-name="Fresh FM (Latvia)" tvg-logo="https://www.celsoazevedo.com/files/2026/fresh-fm-latvia.png" group-title="Latvia" tvg-country="LV",Fresh FM (Latvia)
+https://radio.freshfm.lv/listen/fresh/radio
+#EXTINF:-1 tvg-name="FUTURE BASS MIX (Dubstep)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s297867q.png" group-title="Latvia" tvg-country="LV",FUTURE BASS MIX (Dubstep)
+https://listen.openstream.co/2941
+#EXTINF:-1 tvg-name="gradio.lv MIX" tvg-logo="https://gradio.lv/logo/only-g-without-gloss-web-200.png" group-title="Latvia" tvg-country="LV",gradio.lv MIX
+https://stream.gradio.lv/gradio-mix.mp4a
+#EXTINF:-1 tvg-name="gradio.lv MIX (320k)" tvg-logo="https://gradio.lv/logo/only-g-without-gloss-web-200.png" group-title="Latvia" tvg-country="LV",gradio.lv MIX (320k)
+https://stream.gradio.lv/gradio-mix.mp3
+#EXTINF:-1 tvg-name="gradio.lv ONE" tvg-logo="https://gradio.lv/logo/only-g-without-gloss-web-200.png" group-title="Latvia" tvg-country="LV",gradio.lv ONE
+https://stream.gradio.lv/gradio-one.mp4a
+#EXTINF:-1 tvg-name="gradio.lv ONE (320k)" tvg-logo="https://gradio.lv/logo/only-g-without-gloss-web-200.png" group-title="Latvia" tvg-country="LV",gradio.lv ONE (320k)
+https://stream.gradio.lv/gradio-one.mp3
+#EXTINF:-1 tvg-name="Hip Hop Strāva" tvg-logo="" group-title="Latvia" tvg-country="LV",Hip Hop Strāva
+https://muste.latvijasradio.lv/pieci/smil:k1.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="HMR Deluxe" tvg-logo="https://ui-avatars.com/api/?name=HMR+Deluxe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Latvia" tvg-country="LV",HMR Deluxe
+https://stream.zeno.fm/rw1qqkuoxidvv
+#EXTINF:-1 tvg-name="HMR In Motion" tvg-logo="https://ui-avatars.com/api/?name=HMR+In+Motion&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Latvia" tvg-country="LV",HMR In Motion
+https://stream.zeno.fm/gaqllg8gkftuv
+#EXTINF:-1 tvg-name="IvoFm" tvg-logo="" group-title="Latvia" tvg-country="LV",IvoFm
+https://ivofm.lv/radio
+#EXTINF:-1 tvg-name="KurmisLV" tvg-logo="https://www.kurmislv.info/templates/kubrik/images/logo.png" group-title="Latvia" tvg-country="LV",KurmisLV
+http://www.kurmislv.info:8000/live-kurmislv-hq.mp3
+#EXTINF:-1 tvg-name="Kurzemes Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",Kurzemes Radio
+http://31.170.16.6:8000/
+#EXTINF:-1 tvg-name="Kurzemes Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/kurzemes-radio.png" group-title="Latvia" tvg-country="LV",Kurzemes Radio
+https://kurzemesradio.lv:8443/
+#EXTINF:-1 tvg-name="Kurzemes Radio 106.4 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s10480/images/logoq.png" group-title="Latvia" tvg-country="LV",Kurzemes Radio 106.4 (Adult Hits)
+http://31.170.16.6:8000/;
+#EXTINF:-1 tvg-name="Kurzemes Radio 106.4 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s10480/images/logoq.png" group-title="Latvia" tvg-country="LV",Kurzemes Radio 106.4 (Adult Hits)
+http://kurzemesradio.lv:8000/;
+#EXTINF:-1 tvg-name="Latgales Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",Latgales Radio
+http://www.radiolg.lv:8000/128_aac
+#EXTINF:-1 tvg-name="Latvia Rock Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",Latvia Rock Radio
+https://latvia-rock-radio.stream.laut.fm/latvia-rock-radio
+#EXTINF:-1 tvg-name="Latviešu Hiti - LIDO Garšu Hiti" tvg-logo="" group-title="Latvia" tvg-country="LV",Latviešu Hiti - LIDO Garšu Hiti
+https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_LIDO_GARSU_HITIAAC.aac
+#EXTINF:-1 tvg-name="Latviešu Hiti Deju Hiti" tvg-logo="" group-title="Latvia" tvg-country="LV",Latviešu Hiti Deju Hiti
+https://28933.live.streamtheworld.com/LATVIESU_HITI_DEJU_HITIAAC.aac
+#EXTINF:-1 tvg-name="Latviešu hiti Prāta Vētra" tvg-logo="" group-title="Latvia" tvg-country="LV",Latviešu hiti Prāta Vētra
+https://playerservices.streamtheworld.com/api/livestream-redirect/LATVIESU_HITI_ZELTA_HITIAAC.aac
+#EXTINF:-1 tvg-name="Latvijas Kristigais Radio" tvg-logo="https://ui-avatars.com/api/?name=Latvijas+Kristigais+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Latvia" tvg-country="LV",Latvijas Kristigais Radio
+https://radio.lkr.lv/
+#EXTINF:-1 tvg-name="Latvijas Kristigais Radio 101.8 (World Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1725q.png" group-title="Latvia" tvg-country="LV",Latvijas Kristigais Radio 101.8 (World Talk)
+http://shoutcast.lkr.lv:7007/
+#EXTINF:-1 tvg-name="Latvijas Kristīgais Radio" tvg-logo="https://lkr.lv/icon-128x128.png" group-title="Latvia" tvg-country="LV",Latvijas Kristīgais Radio
+https://radio.lkr.lv/;?type=http&nocache=40
+#EXTINF:-1 tvg-name="Latvijas Radio - LR6 Naba" tvg-logo="" group-title="Latvia" tvg-country="LV",Latvijas Radio - LR6 Naba
+https://muste.latvijasradio.lv/shoutcast/mp4:naba.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Latvijas Radio - Vecās Plates" tvg-logo="https://www.celsoazevedo.com/files/2026/latvijas-radio-vecas-plates.jpg" group-title="Latvia" tvg-country="LV",Latvijas Radio - Vecās Plates
+https://muste.latvijasradio.lv/pieci/smil:k4.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Latvijas Radio 1" tvg-logo="" group-title="Latvia" tvg-country="LV",Latvijas Radio 1
+https://muste.latvijasradio.lv/shoutcast/mp4:lr1a.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Latvijas Radio 2" tvg-logo="" group-title="Latvia" tvg-country="LV",Latvijas Radio 2
+https://muste.latvijasradio.lv/shoutcast/mp4:lr2a.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Latvijas Radio 3 - Klasika" tvg-logo="https://www.celsoazevedo.com/files/2026/latvijas-radio-3-klasika.png" group-title="Latvia" tvg-country="LV",Latvijas Radio 3 - Klasika
+https://muste.latvijasradio.lv/shoutcast/mp4:lr3a.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Latvijas Radio 5 - Pieci.lv" tvg-logo="" group-title="Latvia" tvg-country="LV",Latvijas Radio 5 - Pieci.lv
+https://muste.latvijasradio.lv/pieci/smil:k2.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="LOUNGE FM" tvg-logo="" group-title="Latvia" tvg-country="LV",LOUNGE FM
+https://stream.loungefm.lv:8443/lounge
+#EXTINF:-1 tvg-name="LOUNGE PRIVATE" tvg-logo="" group-title="Latvia" tvg-country="LV",LOUNGE PRIVATE
+https://streams.radioskonto.lv:8443/lounge-private
+#EXTINF:-1 tvg-name="LRADIO BALTIJA" tvg-logo="https://m.lradiostation.com/en/favicon.ico" group-title="Latvia" tvg-country="LV",LRADIO BALTIJA
+http://balticom-238-238.balticom.lv/live.aac
+#EXTINF:-1 tvg-name="LRMAROCKRADIO" tvg-logo="" group-title="Latvia" tvg-country="LV",LRMAROCKRADIO
+https://c22.radioboss.fm:18318/stream
+#EXTINF:-1 tvg-name="Lustīgs Radio" tvg-logo="https://lustigsradio.lv/stream/img/fons.jpg" group-title="Latvia" tvg-country="LV",Lustīgs Radio
+http://stream.lustigsradio.lv/live
+#EXTINF:-1 tvg-name="Mix FM 102,7" tvg-logo="https://mixfm.lv/upload/players/6564bef731b954.54432755.png" group-title="Latvia" tvg-country="LV",Mix FM 102,7
+https://live.relaxfm.lv/07
+#EXTINF:-1 tvg-name="New Dance Radio (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s345206/images/logoq.png?t=2" group-title="Latvia" tvg-country="LV",New Dance Radio (Dance & Electronic)
+http://stream.newdanceradio.lv:8000/mp3_192
+#EXTINF:-1 tvg-name="NewDanceRadio" tvg-logo="" group-title="Latvia" tvg-country="LV",NewDanceRadio
+https://stream.newdanceradio.lv/mp3_192
+#EXTINF:-1 tvg-name="Njoyradio" tvg-logo="" group-title="Latvia" tvg-country="LV",Njoyradio
+https://live.njoyradio.lv/02
+#EXTINF:-1 tvg-name="Nordic Chillout Indie" tvg-logo="https://cdn.onlineradiobox.com/img/l/9/151549.v6.png" group-title="Latvia" tvg-country="LV",Nordic Chillout Indie
+https://play.radioking.io/nordic-chillout-indie/835766
+#EXTINF:-1 tvg-name="Nordic Chillout Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",Nordic Chillout Radio
+https://play.radioking.io/nordic-chillout-radio/736489
+#EXTINF:-1 tvg-name="Nordic Chillout Radio (Chill)" tvg-logo="http://cdn-profiles.tunein.com/s337747/images/logoq.jpg?t=2" group-title="Latvia" tvg-country="LV",Nordic Chillout Radio (Chill)
+https://play.radioking.io/nordic-chillout-radio/736492
+#EXTINF:-1 tvg-name="Norma Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/norma-radio.png" group-title="Latvia" tvg-country="LV",Norma Radio
+http://normaradio.lv/norma
+#EXTINF:-1 tvg-name="OMH (Our Music History)" tvg-logo="http://cdn-profiles.tunein.com/s279107/images/logoq.png?t=1" group-title="Latvia" tvg-country="LV",OMH (Our Music History)
+http://omh.sytes.net:8000/;
+#EXTINF:-1 tvg-name="OMH - Our Music History Since 1980" tvg-logo="https://ui-avatars.com/api/?name=OMH+-+Our+Music+History+Since+1980&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Latvia" tvg-country="LV",OMH - Our Music History Since 1980
+https://stream.rcast.net/63684
+#EXTINF:-1 tvg-name="Pieci - Latvieši" tvg-logo="" group-title="Latvia" tvg-country="LV",Pieci - Latvieši
+https://muste.latvijasradio.lv/pieci/smil:k6.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Pieci - Ukraiņu mūzika" tvg-logo="" group-title="Latvia" tvg-country="LV",Pieci - Ukraiņu mūzika
+https://muste.latvijasradio.lv/pieci/smil:k9.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Pieci Hiti" tvg-logo="" group-title="Latvia" tvg-country="LV",Pieci Hiti
+https://muste.latvijasradio.lv/pieci/smil:k3.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Pieci Latgalieši" tvg-logo="" group-title="Latvia" tvg-country="LV",Pieci Latgalieši
+https://muste.latvijasradio.lv/pieci/smil:k5.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Power FM" tvg-logo="" group-title="Latvia" tvg-country="LV",Power FM
+https://radio.powerfm.lv:1095/stream
+#EXTINF:-1 tvg-name="Power FM (DJ)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s124049q.png" group-title="Latvia" tvg-country="LV",Power FM (DJ)
+http://radio.powerfm.lv:8000/
+#EXTINF:-1 tvg-name="Radio 1 (Jēkabpils)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-1-jekabpils.png" group-title="Latvia" tvg-country="LV",Radio 1 (Jēkabpils)
+https://www.radio1.lv:8000/stream.aac
+#EXTINF:-1 tvg-name="Radio 7" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio 7
+https://listen.radio7.lv:2053/Radio7
+#EXTINF:-1 tvg-name="Radio 9 (Latvia)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-9.png" group-title="Latvia" tvg-country="LV",Radio 9 (Latvia)
+https://streams.radioskonto.lv:8443/radio9
+#EXTINF:-1 tvg-name="Radio Ef-Ei 91.4" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-ef-ei.jpg" group-title="Latvia" tvg-country="LV",Radio Ef-Ei 91.4
+https://live.efei.lv/02
+#EXTINF:-1 tvg-name="Radio Energy - Hit Music" tvg-logo="https://www.radioenergy.lv/favicon-512.png" group-title="Latvia" tvg-country="LV",Radio Energy - Hit Music
+https://radioenergy.lv:8000/;stream.mp3
+#EXTINF:-1 tvg-name="Radio Energy - Hit Music Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio Energy - Hit Music Radio
+http://radioenergy.lv:8000/;stream.mp3
+#EXTINF:-1 tvg-name="Radio Energy - Russian" tvg-logo="https://www.radioenergy.lv/favicon-512.png" group-title="Latvia" tvg-country="LV",Radio Energy - Russian
+https://radioenergy.lv:9000/;stream.mp3
+#EXTINF:-1 tvg-name="Radio Energy - Russian Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio Energy - Russian Radio
+http://radioenergy.lv:9000/;stream.mp3
+#EXTINF:-1 tvg-name="Radio ENERGY.LV" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio ENERGY.LV
+http://radio1.radioenergy.lv:8000/
+#EXTINF:-1 tvg-name="Radio Liepāja" tvg-logo="https://radioliepaja.lv/favicon.svg" group-title="Latvia" tvg-country="LV",Radio Liepāja
+https://stream.radioliepaja.lv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="RADIO MARIA LATVIA" tvg-logo="" group-title="Latvia" tvg-country="LV",RADIO MARIA LATVIA
+http://dreamsiteradiocp2.com:8046/stream
+#EXTINF:-1 tvg-name="Radio Marija Latvija" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio Marija Latvija
+https://dreamsiteradiocp2.com/proxy/rmlatvia?mp=/stream
+#EXTINF:-1 tvg-name="Radio Melodija" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio Melodija
+https://live.relaxfm.lv/08
+#EXTINF:-1 tvg-name="Radio Nemiers" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio Nemiers
+https://stream.radionemiers.com/nmrs/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Roks" tvg-logo="https://radioroks.lv/upload/design/63891096d7cfc0.23308165.png" group-title="Latvia" tvg-country="LV",Radio Roks
+https://live.relaxfm.lv/06
+#EXTINF:-1 tvg-name="Radio Rēzekne 105.1" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-rezekne.png" group-title="Latvia" tvg-country="LV",Radio Rēzekne 105.1
+http://live.radio-rezekne.lv:8000/live.mp3
+#EXTINF:-1 tvg-name="Radio Skonto 70's, 80's, 90's" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio Skonto 70's, 80's, 90's
+https://streams.radioskonto.lv:8443/skonto-70-80-90
+#EXTINF:-1 tvg-name="Radio Skonto Chill" tvg-logo="https://www.celsoazevedo.com/files/2026/skonto-chill.png" group-title="Latvia" tvg-country="LV",Radio Skonto Chill
+https://streams.radioskonto.lv:8443/skonto-chill
+#EXTINF:-1 tvg-name="Radio Skonto LV" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-skonto-lv.png" group-title="Latvia" tvg-country="LV",Radio Skonto LV
+https://streams.radioskonto.lv:8443/radioskontolv
+#EXTINF:-1 tvg-name="Radio Skonto Plus" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio Skonto Plus
+https://stream.radioskontoplus.lv:8443/st128
+#EXTINF:-1 tvg-name="Radio SWH" tvg-logo="http://www.radioswh.lv/favicon.ico" group-title="Latvia" tvg-country="LV",Radio SWH
+http://80.232.162.149:8000/swh96mp3
+#EXTINF:-1 tvg-name="Radio SWH" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-swh.png" group-title="Latvia" tvg-country="LV",Radio SWH
+https://live.radioswh.lv:8443/swhmp3
+#EXTINF:-1 tvg-name="Radio SWH - Spin FM" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio SWH - Spin FM
+http://80.232.162.149:8000/spin96mp3
+#EXTINF:-1 tvg-name="Radio SWH Gold" tvg-logo="http://www.radioswh.lv/favicon.ico" group-title="Latvia" tvg-country="LV",Radio SWH Gold
+http://80.232.162.149:8000/gold96mp3
+#EXTINF:-1 tvg-name="Radio SWH Gold" tvg-logo="https://play.radioswh.lv/imgs/radio-logo/logo-4.png" group-title="Latvia" tvg-country="LV",Radio SWH Gold
+https://live.radioswh.lv:8443/goldmp3
+#EXTINF:-1 tvg-name="Radio SWH LV" tvg-logo="http://cdn-profiles.tunein.com/s341660/images/logoq.jpg?t=1" group-title="Latvia" tvg-country="LV",Radio SWH LV
+https://live.radioswh.lv:8443/swh_lv
+#EXTINF:-1 tvg-name="Radio SWH Rock" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio SWH Rock
+http://80.232.162.149:8000/rock96mp3
+#EXTINF:-1 tvg-name="Radio SWH Rock" tvg-logo="https://play.radioswh.lv/imgs/radio-logo/logo-3.png" group-title="Latvia" tvg-country="LV",Radio SWH Rock
+https://live.radioswh.lv:8443/rockmp3
+#EXTINF:-1 tvg-name="Radio SWH Rock (256k)" tvg-logo="https://play.radioswh.lv/imgs/radio-logo/logo-3.png" group-title="Latvia" tvg-country="LV",Radio SWH Rock (256k)
+https://live2.radioswh.lv:8443/rockHD
+#EXTINF:-1 tvg-name="Radio SWH Spin" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio SWH Spin
+https://live.radioswh.lv:8443/spinmp3
+#EXTINF:-1 tvg-name="Radio SWH+" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio SWH+
+http://80.232.162.149:8000/plus96mp3
+#EXTINF:-1 tvg-name="Radio SWH+" tvg-logo="http://cdn-profiles.tunein.com/s6689/images/logoq.png?t=1" group-title="Latvia" tvg-country="LV",Radio SWH+
+https://live.radioswh.lv:8443/plusmp3
+#EXTINF:-1 tvg-name="Radio Talsi .:: Electronic ::." tvg-logo="http://radio.kuums.lv/images/banner.jpg" group-title="Latvia" tvg-country="LV",Radio Talsi .:: Electronic ::.
+http://kuums.lv:6555/;
+#EXTINF:-1 tvg-name="Radio Talsi .:: Future ::." tvg-logo="http://radio.kuums.lv/images/banner.jpg" group-title="Latvia" tvg-country="LV",Radio Talsi .:: Future ::.
+http://kuums.lv:7555/;
+#EXTINF:-1 tvg-name="Radio Talsi .:: Lounge ::." tvg-logo="http://radio.kuums.lv/images/banner.jpg" group-title="Latvia" tvg-country="LV",Radio Talsi .:: Lounge ::.
+http://kuums.lv:5555/;
+#EXTINF:-1 tvg-name="Radio Talsi .:: Misc ::." tvg-logo="http://radio.kuums.lv/images/banner.jpg" group-title="Latvia" tvg-country="LV",Radio Talsi .:: Misc ::.
+http://radio.kuums.lv:4555/;
+#EXTINF:-1 tvg-name="Radio TEV" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio TEV
+http://stream.radiotev.lv:8002/radiov
+#EXTINF:-1 tvg-name="Radio TEV" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio TEV
+https://stream.radiotev.lv:8443/radiov
+#EXTINF:-1 tvg-name="Radio TEV Dance" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio TEV Dance
+https://streams.radiotev.lv:8443/dance
+#EXTINF:-1 tvg-name="Radio TEV LV" tvg-logo="" group-title="Latvia" tvg-country="LV",Radio TEV LV
+https://streams.radiotev.lv:8443/lv
+#EXTINF:-1 tvg-name="Radio Viens" tvg-logo="https://radioviens.lv/avatar.png" group-title="Latvia" tvg-country="LV",Radio Viens
+https://radioviens.lv/live
+#EXTINF:-1 tvg-name="Relax" tvg-logo="" group-title="Latvia" tvg-country="LV",Relax
+https://live.relaxfm.lv/02
+#EXTINF:-1 tvg-name="Relax FM Latvija" tvg-logo="" group-title="Latvia" tvg-country="LV",Relax FM Latvija
+https://live.relaxfm.lv/01
+#EXTINF:-1 tvg-name="Schlager Time Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",Schlager Time Radio
+http://schlagers.org:8760/
+#EXTINF:-1 tvg-name="Schlager time radio (Schlager)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s99090q.png" group-title="Latvia" tvg-country="LV",Schlager time radio (Schlager)
+http://schlagers.org:8760/;
+#EXTINF:-1 tvg-name="Skonto" tvg-logo="" group-title="Latvia" tvg-country="LV",Skonto
+https://stream.radioskonto.lv:8443/stereo
+#EXTINF:-1 tvg-name="SKONTO hiti" tvg-logo="https://radioskonto.lv/uploads/LOGO/Saraksta%20skata%20kart%C4%ABte/saraksta%20skata%20kartite_250x250_SMG.png" group-title="Latvia" tvg-country="LV",SKONTO hiti
+https://streams.radioskonto.lv:8443/skonto-hiti
+#EXTINF:-1 tvg-name="Skontons" tvg-logo="https://www.celsoazevedo.com/files/2026/skontons.png" group-title="Latvia" tvg-country="LV",Skontons
+https://streams.radioskonto.lv:8443/skontons
+#EXTINF:-1 tvg-name="Star Fm" tvg-logo="" group-title="Latvia" tvg-country="LV",Star Fm
+http://starfm.live.advailo.com/audio/mp3/icecast.audio
+#EXTINF:-1 tvg-name="Star FM 98 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s8040/images/logoq.png?t=1" group-title="Latvia" tvg-country="LV",Star FM 98 (Top 40 & Pop Music)
+https://live.advailo.com/starfm/icecast/mp3
+#EXTINF:-1 tvg-name="Star FM Latvia" tvg-logo="https://tv3cdn.lv/skaties/images/starfm/apple-touch-icon-precomposed.png" group-title="Latvia" tvg-country="LV",Star FM Latvia
+https://live.advailo.com/audio/live/playlist.m3u8
+#EXTINF:-1 tvg-name="StarFM" tvg-logo="https://tv3cdn.lv/tv3/images/logos/tv3-starfm.svg?ver=3" group-title="Latvia" tvg-country="LV",StarFM
+https://live.advailo.com/audio/mp3/icecast.audio
+#EXTINF:-1 tvg-name="Talsi Lounge" tvg-logo="http://www.kuums.lv/img/kuums-draugiem.jpg" group-title="Latvia" tvg-country="LV",Talsi Lounge
+http://radio.kuums.lv:5555/;
+#EXTINF:-1 tvg-name="Talsi Lounge Radio" tvg-logo="" group-title="Latvia" tvg-country="LV",Talsi Lounge Radio
+http://radio.kuums.lv:5555/;stream.mp3
+#EXTINF:-1 tvg-name="Talsi Remix" tvg-logo="http://www.kuums.lv/favicon.ico" group-title="Latvia" tvg-country="LV",Talsi Remix
+http://radio.kuums.lv:5555/
+#EXTINF:-1 tvg-name="TOP radio" tvg-logo="" group-title="Latvia" tvg-country="LV",TOP radio
+https://topradio.live.advailo.com/topradio/mp3/icecast.audio
+#EXTINF:-1 tvg-name="TOP radio 91 (Dance)" tvg-logo="http://cdn-profiles.tunein.com/s80808/images/logoq.png?t=1726089435000" group-title="Latvia" tvg-country="LV",TOP radio 91 (Dance)
+https://live.advailo.com/topradio/icecast/mp3
+#EXTINF:-1 tvg-name="TOP radio lv" tvg-logo="" group-title="Latvia" tvg-country="LV",TOP radio lv
+https://live.advailo.com/topradio/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Tīrkultūra" tvg-logo="https://tirkultura.lv/favicon-32x32.png" group-title="Latvia" tvg-country="LV",Tīrkultūra
+https://s3.radio.co/s216811754/listen
+#EXTINF:-1 tvg-name="XO.FM" tvg-logo="" group-title="Latvia" tvg-country="LV",XO.FM
+https://live.xo.fm/xofm128
+#EXTINF:-1 tvg-name="XO.FM" tvg-logo="https://xo.fm/files/xo_fm.jpg" group-title="Latvia" tvg-country="LV",XO.FM
+https://live.xo.fm/xofm256
+#EXTINF:-1 tvg-name="Xradio" tvg-logo="" group-title="Latvia" tvg-country="LV",Xradio
+https://radio.xradio.vip/stream
+#EXTINF:-1 tvg-name="Your City Padio" tvg-logo="" group-title="Latvia" tvg-country="LV",Your City Padio
+https://c28.radioboss.fm:18234/stream
+#EXTINF:-1 tvg-name="Your City Radio" tvg-logo="https://c28.radioboss.fm/stationlogo/234.jpg?9299" group-title="Latvia" tvg-country="LV",Your City Radio
+https://c34.radioboss.fm:8234/stream
+#EXTINF:-1 tvg-name="Авторадио Дискотека 80-х" tvg-logo="" group-title="Latvia" tvg-country="LV",Авторадио Дискотека 80-х
+https://my.radioprocessor.com:8100/avtoradiolv-disco80s-48.aac
+#EXTINF:-1 tvg-name="Авторадио для тех, кто в пути" tvg-logo="" group-title="Latvia" tvg-country="LV",Авторадио для тех, кто в пути
+https://my.radioprocessor.com:8100/avtoradiolv-forthoseonthego-48.aac
+#EXTINF:-1 tvg-name="Авторадио КиноМузыка" tvg-logo="" group-title="Latvia" tvg-country="LV",Авторадио КиноМузыка
+https://my.radioprocessor.com:8100/avtoradiolv-cinemaussr-48.aacp
+#EXTINF:-1 tvg-name="Авторадио Латвия" tvg-logo="https://avtoradio.lv/upload/design/64df68073caa85.35482071.png" group-title="Latvia" tvg-country="LV",Авторадио Латвия
+https://live.relaxfm.lv/03
+#EXTINF:-1 tvg-name="Авторадио на Бис" tvg-logo="" group-title="Latvia" tvg-country="LV",Авторадио на Бис
+https://my.radioprocessor.com:8100/avtoradiolv-encore-48.aac
+#EXTINF:-1 tvg-name="Авторадио Ностальгия" tvg-logo="" group-title="Latvia" tvg-country="LV",Авторадио Ностальгия
+http://my.radioprocessor.com:8100/avtoradiolv-nostalgia-48.aac
+#EXTINF:-1 tvg-name="Авторадио Романтика" tvg-logo="" group-title="Latvia" tvg-country="LV",Авторадио Романтика
+https://my.radioprocessor.com:8100/avtoradiolv-48.aac

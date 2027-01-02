@@ -1,0 +1,245 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="90beat" tvg-logo="http://cdn-profiles.tunein.com/s345915/images/logoq.png?t=1" group-title="Cyprus" tvg-country="CY",90beat
+https://stream.90beat.com/listen/90beat/live.mp3
+#EXTINF:-1 tvg-name="90beat" tvg-logo="" group-title="Cyprus" tvg-country="CY",90beat
+https://stream.fancymg.com/listen/90beat/live.mp3
+#EXTINF:-1 tvg-name="Active 107.4" tvg-logo="" group-title="Cyprus" tvg-country="CY",Active 107.4
+https://securestreams3.autopo.st:1417/active
+#EXTINF:-1 tvg-name="Alpha Radio Cy 101.4" tvg-logo="http://cdn-profiles.tunein.com/s335286/images/logoq.png?t=1" group-title="Cyprus" tvg-country="CY",Alpha Radio Cy 101.4
+https://stream.radiojar.com/91zzzhrsf72vv
+#EXTINF:-1 tvg-name="ANT1 Cyprus" tvg-logo="" group-title="Cyprus" tvg-country="CY",ANT1 Cyprus
+https://r1.cloudskep.com/radio2/ant1fm/icecast.audio
+#EXTINF:-1 tvg-name="Astra FM" tvg-logo="https://ui-avatars.com/api/?name=Astra+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Astra FM
+http://radio.dialogos.com.cy:8000/stream
+#EXTINF:-1 tvg-name="Astra FM" tvg-logo="https://ui-avatars.com/api/?name=Astra+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Astra FM
+https://securestreams2.autopo.st:1106/stream
+#EXTINF:-1 tvg-name="AW Radio Larnaca" tvg-logo="https://ui-avatars.com/api/?name=AW+Radio+Larnaca&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",AW Radio Larnaca
+https://cyprus.radioantennaweb.com/Larnaca
+#EXTINF:-1 tvg-name="BFBS Cyprus" tvg-logo="https://ui-avatars.com/api/?name=BFBS+Cyprus&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",BFBS Cyprus
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs8.aac
+#EXTINF:-1 tvg-name="BFBS Cyprus" tvg-logo="" group-title="Cyprus" tvg-country="CY",BFBS Cyprus
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs8.mp3
+#EXTINF:-1 tvg-name="BitrRcord" tvg-logo="https://bitrecord.one/favicon.ico" group-title="Cyprus" tvg-country="CY",BitrRcord
+https://c10.radioboss.fm:18095/stream
+#EXTINF:-1 tvg-name="Butterfly Radio Cyprus" tvg-logo="https://ui-avatars.com/api/?name=Butterfly+Radio+Cyprus&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Butterfly Radio Cyprus
+https://stream.zeno.fm/5a5phs9qkkhvv
+#EXTINF:-1 tvg-name="Butterfy Radio Greek" tvg-logo="https://ui-avatars.com/api/?name=Butterfy+Radio+Greek&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Butterfy Radio Greek
+https://stream.zeno.fm/qq324f8k3uhvv
+#EXTINF:-1 tvg-name="Capital Radio" tvg-logo="https://api.enerjiplay.com/uploads/images/file-1779347508013-389877087.jpg" group-title="Cyprus" tvg-country="CY",Capital Radio
+https://radyo1.radyo-dinle.tc/8256/stream
+#EXTINF:-1 tvg-name="Capital Turk" tvg-logo="https://api.enerjiplay.com/uploads/images/file-1779347661585-346247390.jpg" group-title="Cyprus" tvg-country="CY",Capital Turk
+https://radyo1.radyo-dinle.tc/8210/stream
+#EXTINF:-1 tvg-name="Chill FM" tvg-logo="http://cdn-profiles.tunein.com/s358923/images/logoq.png?t=2" group-title="Cyprus" tvg-country="CY",Chill FM
+https://stream.fancymg.com/listen/chill/radio.mp3
+#EXTINF:-1 tvg-name="Club FM" tvg-logo="http://cdn-profiles.tunein.com/s358900/images/logoq.jpg?t=1" group-title="Cyprus" tvg-country="CY",Club FM
+https://stream.fancymg.com/listen/club_fm/radio.mp3
+#EXTINF:-1 tvg-name="Cool Radio 91.6" tvg-logo="" group-title="Cyprus" tvg-country="CY",Cool Radio 91.6
+http://live3.istoikona.net/proxy/cooleradio/stream
+#EXTINF:-1 tvg-name="CYBC 1" tvg-logo="" group-title="Cyprus" tvg-country="CY",CYBC 1
+https://r1.cloudskep.com/cybcr/cybc1/playlist.m3u8
+#EXTINF:-1 tvg-name="CYBC 3" tvg-logo="" group-title="Cyprus" tvg-country="CY",CYBC 3
+https://r1.cloudskep.com/cybcr/cybc3/playlist.m3u8
+#EXTINF:-1 tvg-name="CyprusFunkStation" tvg-logo="https://ui-avatars.com/api/?name=CyprusFunkStation&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",CyprusFunkStation
+http://philae.shoutca.st:8201/stream
+#EXTINF:-1 tvg-name="Dance FM" tvg-logo="" group-title="Cyprus" tvg-country="CY",Dance FM
+https://live.enerjiplay.com/stream/dancefm
+#EXTINF:-1 tvg-name="Dance FM" tvg-logo="http://cdn-profiles.tunein.com/s8160/images/logoq.png" group-title="Cyprus" tvg-country="CY",Dance FM
+https://live.nrgplay.com/stream/1/;
+#EXTINF:-1 tvg-name="Diesi Cyprus 101.1" tvg-logo="https://tpc.googlesyndication.com/simgad/9820055778066934470" group-title="Cyprus" tvg-country="CY",Diesi Cyprus 101.1
+http://r1.cloudskep.com/radio/diesi/icecast.audio
+#EXTINF:-1 tvg-name="Enerji" tvg-logo="" group-title="Cyprus" tvg-country="CY",Enerji
+https://live.enerjiplay.com/stream/enerji
+#EXTINF:-1 tvg-name="Fancy Euro" tvg-logo="https://fancymg.com/wp-content/themes/fmg-underground-v3/assets/pwa/icon-180.png?v=150" group-title="Cyprus" tvg-country="CY",Fancy Euro
+https://stream.fancymg.com/listen/euro/radio.mp3
+#EXTINF:-1 tvg-name="Fancy Lounge" tvg-logo="https://fancymg.com/wp-content/themes/fmg-underground-v3/assets/pwa/icon-180.png?v=150" group-title="Cyprus" tvg-country="CY",Fancy Lounge
+https://stream.fancymg.com/listen/lounge/radio.mp3
+#EXTINF:-1 tvg-name="Fancy Radio" tvg-logo="https://fancymg.com/wp-content/themes/fmg-underground-v3/assets/pwa/icon-180.png?v=150" group-title="Cyprus" tvg-country="CY",Fancy Radio
+https://stream.fancymg.com/listen/fancy_radio/radio.mp3
+#EXTINF:-1 tvg-name="FEELGOOD.FM" tvg-logo="https://feelgood.fm/wp-content/uploads/2025/01/Logo-600x600-1.png" group-title="Cyprus" tvg-country="CY",FEELGOOD.FM
+https://radio.feelgood.fm/mp3
+#EXTINF:-1 tvg-name="FunkURadio" tvg-logo="http://cdn-radiotime-logos.tunein.com/s108768q.png" group-title="Cyprus" tvg-country="CY",FunkURadio
+http://centauri.shoutca.st:9049/stream
+#EXTINF:-1 tvg-name="FunkURadio" tvg-logo="http://cdn-radiotime-logos.tunein.com/s108768q.png" group-title="Cyprus" tvg-country="CY",FunkURadio
+http://centauri.shoutca.st:9049/stream2
+#EXTINF:-1 tvg-name="FunkURadio" tvg-logo="http://cdn-radiotime-logos.tunein.com/s108768q.png" group-title="Cyprus" tvg-country="CY",FunkURadio
+http://centauri.shoutca.st:9049/stream3
+#EXTINF:-1 tvg-name="Greek Laika Nonstop Radio" tvg-logo="https://i.ibb.co/PvF4MK0D/20260919-231600.jpg" group-title="Cyprus" tvg-country="CY",Greek Laika Nonstop Radio
+https://radio.greeklaika.com/listen/greek_laika_nonstop_radio/radio.mp3
+#EXTINF:-1 tvg-name="Groovin' CY" tvg-logo="http://cdn-profiles.tunein.com/s363281/images/logoq.png?t=1" group-title="Cyprus" tvg-country="CY",Groovin' CY
+https://custom-azura1.asurahosting.com/listen/groovin_cy/radio.mp3
+#EXTINF:-1 tvg-name="Guaba Radio" tvg-logo="https://ui-avatars.com/api/?name=Guaba+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Guaba Radio
+https://eco.onestreaming.com/proxy/guaba/stream
+#EXTINF:-1 tvg-name="Guaba radio" tvg-logo="http://cdn-profiles.tunein.com/s297649/images/logoq.jpg?t=154400" group-title="Cyprus" tvg-country="CY",Guaba radio
+https://live3.istoikona.net/proxy/guaba/stream
+#EXTINF:-1 tvg-name="Habibi FM" tvg-logo="https://ui-avatars.com/api/?name=Habibi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Habibi FM
+https://stream.zeno.fm/3mpx1mjmusctv
+#EXTINF:-1 tvg-name="Habits Radio" tvg-logo="https://habitsradio.b-cdn.net/wp-content/uploads/2024/06/cropped-HABITS-RADIO-1-180x180.png" group-title="Cyprus" tvg-country="CY",Habits Radio
+https://live.vblcast.com/proxy/habitsradio/stream
+#EXTINF:-1 tvg-name="Harmonia Radio" tvg-logo="http://cdn-profiles.tunein.com/s343839/images/logoq.png?t=3" group-title="Cyprus" tvg-country="CY",Harmonia Radio
+https://a7.asurahosting.com/listen/harmonia_radio/radio.mp3
+#EXTINF:-1 tvg-name="Jujube Radio Chinese Classics" tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" tvg-country="CY",Jujube Radio Chinese Classics
+https://jujuberadio.com/chinese
+#EXTINF:-1 tvg-name="Jujube Radio Classic Rock" tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" tvg-country="CY",Jujube Radio Classic Rock
+https://jujuberadio.com/classicrock
+#EXTINF:-1 tvg-name="Jujube Radio Dance Hits" tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" tvg-country="CY",Jujube Radio Dance Hits
+https://jujuberadio.com/dance
+#EXTINF:-1 tvg-name="Jujube Radio Hits" tvg-logo="http://cdn-profiles.tunein.com/s363643/images/logoq.png?t=1" group-title="Cyprus" tvg-country="CY",Jujube Radio Hits
+https://jujuberadio.com/live
+#EXTINF:-1 tvg-name="Jujube Radio Love Songs" tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" tvg-country="CY",Jujube Radio Love Songs
+https://jujuberadio.com/love
+#EXTINF:-1 tvg-name="Jujube Radio Party Classics" tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" tvg-country="CY",Jujube Radio Party Classics
+https://jujuberadio.com/partyclassics
+#EXTINF:-1 tvg-name="Kanali 7" tvg-logo="https://ui-avatars.com/api/?name=Kanali+7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Kanali 7
+http://live.kanali7.com:4012/stream.mp3
+#EXTINF:-1 tvg-name="Kanali6 (106.00 | 98.6 | 107.00 | 106.9) Lemesos Cyprus Alternative Stream" tvg-logo="" group-title="Cyprus" tvg-country="CY",Kanali6 (106.00 | 98.6 | 107.00 | 106.9) Lemesos Cyprus Alternative Stream
+http://live3.istoikona.net:8372/stream/2/Title1=Kanali
+#EXTINF:-1 tvg-name="Kanali7 98.4" tvg-logo="http://cdn-radiotime-logos.tunein.com/s116904q.png" group-title="Cyprus" tvg-country="CY",Kanali7 98.4
+http://live.kanali7.com:4012/
+#EXTINF:-1 tvg-name="Kanali7 98.4 FM" tvg-logo="http://new.kanali7.com/wp-content/uploads/2016/03/kanali-7-logo-low.png" group-title="Cyprus" tvg-country="CY",Kanali7 98.4 FM
+http://live.kanali7.com:4010/;
+#EXTINF:-1 tvg-name="KISS FM 89.0 - 88.5" tvg-logo="https://kissfm.com.cy/wp-content/uploads/2016/04/Untitled-5.png" group-title="Cyprus" tvg-country="CY",KISS FM 89.0 - 88.5
+https://securestreams3.autopo.st:1417/89FM
+#EXTINF:-1 tvg-name="Kiss fm Cyprus 89.0" tvg-logo="http://kissfm.com.cy/wp-content/uploads/2016/02/fav.png" group-title="Cyprus" tvg-country="CY",Kiss fm Cyprus 89.0
+http://r1.phileradio.com:8193/89FM
+#EXTINF:-1 tvg-name="Klik FM" tvg-logo="http://cdn-profiles.tunein.com/s73578/images/logoq.jpg?t=152649" group-title="Cyprus" tvg-country="CY",Klik FM
+http://live3.istoikona.net:8310/stream
+#EXTINF:-1 tvg-name="Klik FM - Paphos" tvg-logo="" group-title="Cyprus" tvg-country="CY",Klik FM - Paphos
+http://eco.onestreaming.com:8310/;
+#EXTINF:-1 tvg-name="Kıbrıs FM" tvg-logo="" group-title="Cyprus" tvg-country="CY",Kıbrıs FM
+https://play.kibrisfm.com/stream
+#EXTINF:-1 tvg-name="Kıbrıs Sim Radyo" tvg-logo="https://ui-avatars.com/api/?name=K%C4%B1br%C4%B1s+Sim+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Kıbrıs Sim Radyo
+http://88.255.211.12:8000/stream.mp3
+#EXTINF:-1 tvg-name="Lugaradio" tvg-logo="" group-title="Cyprus" tvg-country="CY",Lugaradio
+http://91.200.41.23:8000/192.mp3
+#EXTINF:-1 tvg-name="Lugaradio" tvg-logo="https://lradio.in/img/lugaradio_logo.jpg" group-title="Cyprus" tvg-country="CY",Lugaradio
+https://91.200.41.23:8443/192/stream
+#EXTINF:-1 tvg-name="Mfradio De" tvg-logo="https://assets.laut.fm/619b98928e2226aa314ccd4ee1498ffa?t=_120x120" group-title="Cyprus" tvg-country="CY",Mfradio De
+https://mfradio-de.stream.laut.fm/mfradio-de
+#EXTINF:-1 tvg-name="Mix FM Cyprus" tvg-logo="http://cdn-radiotime-logos.tunein.com/s14163q.png" group-title="Cyprus" tvg-country="CY",Mix FM Cyprus
+http://live3.istoikona.com:8127
+#EXTINF:-1 tvg-name="MIX FM Cyprus" tvg-logo="" group-title="Cyprus" tvg-country="CY",MIX FM Cyprus
+https://strm.mixlive.eu/mixfm/index.m3u8
+#EXTINF:-1 tvg-name="mix4me" tvg-logo="https://www.mix4.me/logo_mix4.me.png" group-title="Cyprus" tvg-country="CY",mix4me
+https://s10.webradio-hosting.com/proxy/mix4me/stream
+#EXTINF:-1 tvg-name="MixFM Cyprus" tvg-logo="" group-title="Cyprus" tvg-country="CY",MixFM Cyprus
+https://link.radiojar.com/c27wx6pdh8vtv
+#EXTINF:-1 tvg-name="Moondog's Radio" tvg-logo="http://cdn-profiles.tunein.com/s356114/images/logoq.png?t=1" group-title="Cyprus" tvg-country="CY",Moondog's Radio
+https://stream.radiojar.com/gz6uqvnzanuvv
+#EXTINF:-1 tvg-name="NJOY Radio" tvg-logo="https://www.njoyradio.com.cy/wp-content/uploads/2021/11/njoy_logo.png" group-title="Cyprus" tvg-country="CY",NJOY Radio
+https://stream.radiojar.com/mg7kftnzka3vv
+#EXTINF:-1 tvg-name="NRG Türkçe Rap" tvg-logo="https://ui-avatars.com/api/?name=NRG+T%C3%BCrk%C3%A7e+Rap&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",NRG Türkçe Rap
+https://live.nrgplay.com/stream/turkcerap
+#EXTINF:-1 tvg-name="OLA 97.0 FM" tvg-logo="" group-title="Cyprus" tvg-country="CY",OLA 97.0 FM
+https://live3.istoikona.net/proxy/ola97/stream
+#EXTINF:-1 tvg-name="Old Town Radio" tvg-logo="https://ui-avatars.com/api/?name=Old+Town+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Old Town Radio
+https://stream.radiojar.com/3emwf2xgam8uv
+#EXTINF:-1 tvg-name="OldFM Radio" tvg-logo="http://cdn-profiles.tunein.com/s363499/images/logoq.png?t=1" group-title="Cyprus" tvg-country="CY",OldFM Radio
+https://oldfmradio.live/stream
+#EXTINF:-1 tvg-name="PIK Sat TV" tvg-logo="https://control.divio.com/static/favicon.png" group-title="Cyprus" tvg-country="CY",PIK Sat TV
+http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Play FM" tvg-logo="http://cdn-profiles.tunein.com/s198455/images/logoq.png" group-title="Cyprus" tvg-country="CY",Play FM
+http://live.playfm.com.tr:9050
+#EXTINF:-1 tvg-name="Play FM" tvg-logo="https://api.enerjiplay.com/uploads/images/file-1779347545583-640839459.jpg" group-title="Cyprus" tvg-country="CY",Play FM
+https://radyo.playfm.com.tr/listen/playfm/playfm.mp3
+#EXTINF:-1 tvg-name="Proto Live" tvg-logo="https://control.divio.com/static/favicon.png" group-title="Cyprus" tvg-country="CY",Proto Live
+http://r1.cloudskep.com/cybcr/cybc1/icecast.audio
+#EXTINF:-1 tvg-name="PãpaRadio" tvg-logo="https://static.wixstatic.com/media/405413_8e36726f4d8b4ef0a29ce2997e36db5a%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/405413_8e36726f4d8b4ef0a29ce2997e36db5a%7Emv2.png" group-title="Cyprus" tvg-country="CY",PãpaRadio
+https://stream.radiojar.com/y3tgenqvtrcwv
+#EXTINF:-1 tvg-name="Radio Cosmos FM 95.2" tvg-logo="" group-title="Cyprus" tvg-country="CY",Radio Cosmos FM 95.2
+https://sonic.streamhost.gr/8018/stream
+#EXTINF:-1 tvg-name="Radio Monte Carlo Cyprus" tvg-logo="https://montecarlo.b-cdn.net/wp-content/uploads/2026/09/cropped-favicon-180x180.png" group-title="Cyprus" tvg-country="CY",Radio Monte Carlo Cyprus
+https://live.vblcast.com/proxy/montecarlo/stream
+#EXTINF:-1 tvg-name="Radio Pafos" tvg-logo="" group-title="Cyprus" tvg-country="CY",Radio Pafos
+https://stream.radiojar.com/qyhsg46zcccwv
+#EXTINF:-1 tvg-name="Radio Proto 99" tvg-logo="http://cdn-profiles.tunein.com/s25171/images/logoq.jpg?t=1695705350000" group-title="Cyprus" tvg-country="CY",Radio Proto 99
+https://live3.istoikona.net/proxy/radioproto/stream
+#EXTINF:-1 tvg-name="Radio ReyMod" tvg-logo="https://www.reymod.com/img/apple-touch-icon.png" group-title="Cyprus" tvg-country="CY",Radio ReyMod
+https://server.streamcasthd.com:7092/;
+#EXTINF:-1 tvg-name="Radio RockLineWorld" tvg-logo="https://ui-avatars.com/api/?name=Radio+RockLineWorld&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Radio RockLineWorld
+https://listen.radioking.com/radio/80332/stream/118495
+#EXTINF:-1 tvg-name="Radio Sfera" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sfera&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Radio Sfera
+https://netradio.live24.gr/sfera4132
+#EXTINF:-1 tvg-name="Radio Sfera 102.2" tvg-logo="" group-title="Cyprus" tvg-country="CY",Radio Sfera 102.2
+https://securestreams3.autopo.st:1417/sfera
+#EXTINF:-1 tvg-name="Radio T.O.A" tvg-logo="" group-title="Cyprus" tvg-country="CY",Radio T.O.A
+https://live3.istoikona.net/proxy/radiotoa/stream
+#EXTINF:-1 tvg-name="Radio Turbo21" tvg-logo="https://radioturbo21.com/favicon.ico" group-title="Cyprus" tvg-country="CY",Radio Turbo21
+https://radioturbo21.com/radio/stream
+#EXTINF:-1 tvg-name="Radio Δίεση 101.1 FM" tvg-logo="https://ui-avatars.com/api/?name=Radio+%CE%94%CE%AF%CE%B5%CF%83%CE%B7+101.1+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Radio Δίεση 101.1 FM
+https://r1.cloudskep.com/radio/diesi/icecast.audio
+#EXTINF:-1 tvg-name="Radio1live" tvg-logo="http://cdn-profiles.tunein.com/s349958/images/logoq.png?t=1" group-title="Cyprus" tvg-country="CY",Radio1live
+https://stream.bestgreekradio.com:3405/stream
+#EXTINF:-1 tvg-name="RadioSama" tvg-logo="https://ui-avatars.com/api/?name=RadioSama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",RadioSama
+https://radio.radiosama.org/sama_64
+#EXTINF:-1 tvg-name="Radyo Juke" tvg-logo="https://radyojuke.com/wp-content/uploads/2020/06/cropped-radyojuke-ico2-180x180.png" group-title="Cyprus" tvg-country="CY",Radyo Juke
+http://yayin.netradyom.com:9990/;
+#EXTINF:-1 tvg-name="Radyo Sim" tvg-logo="https://api.enerjiplay.com/uploads/images/file-1776357457113-57733641.jpg" group-title="Cyprus" tvg-country="CY",Radyo Sim
+https://live.enerjiplay.com/stream/radyosim
+#EXTINF:-1 tvg-name="Radyo Vatan Nihavent 100.4" tvg-logo="" group-title="Cyprus" tvg-country="CY",Radyo Vatan Nihavent 100.4
+http://95.0.173.195:9001/nihavent
+#EXTINF:-1 tvg-name="RIK 2 Deftero 91.1" tvg-logo="" group-title="Cyprus" tvg-country="CY",RIK 2 Deftero 91.1
+https://r1.cloudskep.com/cybcr/cybc2/playlist.m3u8
+#EXTINF:-1 tvg-name="Rock FM CYPRUS" tvg-logo="http://cdn-profiles.tunein.com/s83946/images/logoq.jpg?t=158679" group-title="Cyprus" tvg-country="CY",Rock FM CYPRUS
+http://live3.istoikona.net:8278
+#EXTINF:-1 tvg-name="Rock FM Cyprus" tvg-logo="http://img1.wsimg.com/isteam/ip/23e625b3-9829-4f54-a786-73978949b161/rock%20fm%20logo%20clean%20b.png/:/rs=w:114,h:114,m" group-title="Cyprus" tvg-country="CY",Rock FM Cyprus
+http://live3.istoikona.net:8278/;
+#EXTINF:-1 tvg-name="Rock FM Cyprus" tvg-logo="https://rockfmcyprus.com/wp-content/uploads/2019/06/rock-fm-cyprus-logo-gold-retina.webp" group-title="Cyprus" tvg-country="CY",Rock FM Cyprus
+https://live3.istoikona.net/proxy/rockfm/stream
+#EXTINF:-1 tvg-name="Sapphire Radio Paphos" tvg-logo="http://cdn-profiles.tunein.com/s366648/images/logoq.jpg?t=1" group-title="Cyprus" tvg-country="CY",Sapphire Radio Paphos
+https://s4.radio.co/s83a6cfe6b/listen
+#EXTINF:-1 tvg-name="Sfera 96,8" tvg-logo="http://cdn-radiotime-logos.tunein.com/s73570q.png" group-title="Cyprus" tvg-country="CY",Sfera 96,8
+http://phileradio.com:8193/sfera
+#EXTINF:-1 tvg-name="SkyRadio Hits" tvg-logo="http://cdn-profiles.tunein.com/s365130/images/logoq.png?t=1" group-title="Cyprus" tvg-country="CY",SkyRadio Hits
+https://stream.zeno.fm/vkzrmhruumbtv
+#EXTINF:-1 tvg-name="SkyRadio Επιτυχίες Του Σήμερα" tvg-logo="http://cdn-profiles.tunein.com/s365131/images/logoq.png?t=1" group-title="Cyprus" tvg-country="CY",SkyRadio Επιτυχίες Του Σήμερα
+https://stream.zeno.fm/dgtilimucdltv
+#EXTINF:-1 tvg-name="Sport FM Cyprus" tvg-logo="http://cdn-radiotime-logos.tunein.com/s123940q.png" group-title="Cyprus" tvg-country="CY",Sport FM Cyprus
+http://sportfm-cyprus.live24.gr/sportfm-cyprus
+#EXTINF:-1 tvg-name="Star FM" tvg-logo="https://starfm937.com/wp-content/uploads/2026/03/star937-1-1-300x300.webp" group-title="Cyprus" tvg-country="CY",Star FM
+https://live3.istoikona.net/proxy/starfmcy/stream
+#EXTINF:-1 tvg-name="Studio64 Ραδιόφωνο" tvg-logo="https://ui-avatars.com/api/?name=Studio64+%CE%A1%CE%B1%CE%B4%CE%B9%CF%8C%CF%86%CF%89%CE%BD%CE%BF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Studio64 Ραδιόφωνο
+https://c16.radioboss.fm:8459/stream
+#EXTINF:-1 tvg-name="Sunnys Radio" tvg-logo="https://assets.laut.fm/c987cfaf74bd9a2a8763eb12835f338a?t=_120x120" group-title="Cyprus" tvg-country="CY",Sunnys Radio
+https://sunnys-radio.stream.laut.fm/sunnys-radio
+#EXTINF:-1 tvg-name="SUPER FM 104.8" tvg-logo="" group-title="Cyprus" tvg-country="CY",SUPER FM 104.8
+http://eco.onestreaming.com:8175/
+#EXTINF:-1 tvg-name="Super FM 104.8" tvg-logo="http://cdn-radiotime-logos.tunein.com/s73595q.png" group-title="Cyprus" tvg-country="CY",Super FM 104.8
+http://live3.istoikona.net:8175/stream
+#EXTINF:-1 tvg-name="Super Sport FM" tvg-logo="https://sport-fm.com.cy/wp-content/uploads/2024/06/cropped-cropped-cropped-logo.png" group-title="Cyprus" tvg-country="CY",Super Sport FM
+https://r1.cloudskep.com/radio3/supersportfm/icecast.audio
+#EXTINF:-1 tvg-name="Super Sport FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s123940q.png" group-title="Cyprus" tvg-country="CY",Super Sport FM
+https://sportfm-cyprus.live24.gr/sportfm-cyprus
+#EXTINF:-1 tvg-name="Tetarto Live" tvg-logo="https://control.divio.com/static/favicon.png" group-title="Cyprus" tvg-country="CY",Tetarto Live
+http://r1.cloudskep.com/cybcr/cybc4/icecast.audio
+#EXTINF:-1 tvg-name="Trito Live" tvg-logo="https://control.divio.com/static/favicon.png" group-title="Cyprus" tvg-country="CY",Trito Live
+http://r1.cloudskep.com/cybcr/cybc3/icecast.audio
+#EXTINF:-1 tvg-name="VIVA FM 104.3" tvg-logo="" group-title="Cyprus" tvg-country="CY",VIVA FM 104.3
+https://stream1.themediasite.co.uk/8060/stream
+#EXTINF:-1 tvg-name="work from home - Radio" tvg-logo="http://cdn-profiles.tunein.com/s242996/images/logoq.jpg?t=1680516358000" group-title="Cyprus" tvg-country="CY",work from home - Radio
+https://ssl.asculta.live/8004/stream
+#EXTINF:-1 tvg-name="Ydü FM" tvg-logo="https://ui-avatars.com/api/?name=Yd%C3%BC+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Ydü FM
+https://live.enerjiplay.com/stream/campusydu
+#EXTINF:-1 tvg-name="Zenith" tvg-logo="https://zenithfm.com.cy/favicon.ico" group-title="Cyprus" tvg-country="CY",Zenith
+https://live3.istoikona.net:9836/stream
+#EXTINF:-1 tvg-name="Zucca" tvg-logo="https://zuccaradio.com/wp-content/uploads/2019/11/ZUCCA_RADIO_LOGO-02a.jpg" group-title="Cyprus" tvg-country="CY",Zucca
+https://stream.zuccaradio.com/stream?
+#EXTINF:-1 tvg-name="Zucca Radio" tvg-logo="" group-title="Cyprus" tvg-country="CY",Zucca Radio
+http://95.217.120.122/
+#EXTINF:-1 tvg-name="ΔΡΟΜΟΣ 100.5" tvg-logo="https://images.squarespace-cdn.com/content/v1/63be71b7646b585dbb47261e/a26096b9-eb23-4150-97cd-2a7b1c48c4be/dromos+logo.png?format=1500w" group-title="Cyprus" tvg-country="CY",ΔΡΟΜΟΣ 100.5
+https://r1.cloudskep.com/radio3/dromosfm/icecast.audio
+#EXTINF:-1 tvg-name="Ι.Μ. Λεμεσού" tvg-logo="https://cdn.e-radio.gr/logos/cy/big/imlemesou.png" group-title="Cyprus" tvg-country="CY",Ι.Μ. Λεμεσού
+http://93.109.209.123:9080/stream.mp3
+#EXTINF:-1 tvg-name="Ι.Μ.Λεμεσού" tvg-logo="http://cdn-profiles.tunein.com/s220987/images/logoq.png?t=159261" group-title="Cyprus" tvg-country="CY",Ι.Μ.Λεμεσού
+http://194.154.128.242:9090/stream.mp3
+#EXTINF:-1 tvg-name="Ναυάγιο" tvg-logo="https://resources.live24.gr/resources/images/stations/c69cf970-f33b-4c0e-ac4e-5a5ab8d17c81.png" group-title="Cyprus" tvg-country="CY",Ναυάγιο
+https://radio-navagio.com/stream
+#EXTINF:-1 tvg-name="Ο Αληθινός Λόγος 93.3 Λευκωσία - Ιερά Αρχιεπισκοπή Κύπρου" tvg-logo="https://logosradio.com.cy/assets/images/o-alithinos-logos-1.png" group-title="Cyprus" tvg-country="CY",Ο Αληθινός Λόγος 93.3 Λευκωσία - Ιερά Αρχιεπισκοπή Κύπρου
+http://r1.cloudskep.com/radio/agiosdemetrios/icecast.audio
+#EXTINF:-1 tvg-name="ΠΡΩΤΟ LIVE" tvg-logo="https://ui-avatars.com/api/?name=%CE%A0%CE%A1%CE%A9%CE%A4%CE%9F+LIVE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",ΠΡΩΤΟ LIVE
+https://r1.cloudskep.com/cybcr/cybc1/icecast.audio
+#EXTINF:-1 tvg-name="Ράδιο Άγιος Δημήτριος Ακροπόλεως - Κύπρος 93.3" tvg-logo="" group-title="Cyprus" tvg-country="CY",Ράδιο Άγιος Δημήτριος Ακροπόλεως - Κύπρος 93.3
+http://eco.onestreaming.com:8474/
+#EXTINF:-1 tvg-name="Ράδιο Ναυάγιο" tvg-logo="https://ui-avatars.com/api/?name=%CE%A1%CE%AC%CE%B4%CE%B9%CE%BF+%CE%9D%CE%B1%CF%85%CE%AC%CE%B3%CE%B9%CE%BF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" tvg-country="CY",Ράδιο Ναυάγιο
+https://cast.loiz.org/radio/8000/stream.mp3
+#EXTINF:-1 tvg-name="РУССКОЕ РАДИО КИПР" tvg-logo="https://russianradio.cy/wp-content/uploads/2024/06/cropped-rr-favico-180x180.png" group-title="Cyprus" tvg-country="CY",РУССКОЕ РАДИО КИПР
+https://stream.veblot.net/proxy/russianradio/stream/

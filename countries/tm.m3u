@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Hayatmix" tvg-logo="https://www.hayatmix.com/png/hayatmix.png" group-title="Turkmenistan" tvg-country="TM",Hayatmix
+http://hayatmix.net/;yayin.mp3/;
+#EXTINF:-1 tvg-name="Radio Watan 102.7 FM" tvg-logo="" group-title="Turkmenistan" tvg-country="TM",Radio Watan 102.7 FM
+https://radio.telecom.tm:8010/radio.mp3
+#EXTINF:-1 tvg-name="Uğur Öztürk" tvg-logo="" group-title="Turkmenistan" tvg-country="TM",Uğur Öztürk
+https://eu8.fastcast4u.com/proxy/ugur4129?mp=/1

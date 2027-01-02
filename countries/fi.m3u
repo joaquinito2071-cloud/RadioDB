@@ -1,0 +1,407 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Aito Iskelmä" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/AitoIskelma_2560x2560.jpg?itok=hieHKR3-" group-title="Finland" tvg-country="FI",Aito Iskelmä
+https://aud-stream-aitoiskelma.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 tvg-name="Aito Iskelmä Finnhits" tvg-logo="https://www.celsoazevedo.com/files/2026/aito-iskelma-finnhits.png" group-title="Finland" tvg-country="FI",Aito Iskelmä Finnhits
+https://ext-stream-pl06.nm-elemental.nelonenmedia.fi/HEF/master.m3u8
+#EXTINF:-1 tvg-name="Aito Iskelmä Ulkomaiset Klassikot" tvg-logo="https://www.celsoazevedo.com/files/2026/aito-iskelma-ulkomaiset-klassikot.png" group-title="Finland" tvg-country="FI",Aito Iskelmä Ulkomaiset Klassikot
+https://ext-stream-pl07.nm-elemental.nelonenmedia.fi/HEU/master.m3u8
+#EXTINF:-1 tvg-name="AlfaFM" tvg-logo="https://alfafm.fi/wp-content/uploads/2025/11/AlfaFM-logo.png" group-title="Finland" tvg-country="FI",AlfaFM
+https://alfafm.radiotaajuus.fi:9052/alfafm
+#EXTINF:-1 tvg-name="Auran Aallot" tvg-logo="https://www.celsoazevedo.com/files/2026/auran-aallot.jpg" group-title="Finland" tvg-country="FI",Auran Aallot
+https://live-bauerfi.sharp-stream.com/fi_auranaallot_128.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 tvg-name="Basso" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1600857978/brand_manager/stations/urn8bckvf691ddznsnvb.png" group-title="Finland" tvg-country="FI",Basso
+https://stream-redirect.bauermedia.fi/basso/bassoradio_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Boofi (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s247381/images/logoq.png?t=3" group-title="Finland" tvg-country="FI",Boofi (World Music)
+https://radio.iranian.fi/listen/vip/radio_lo.mp3
+#EXTINF:-1 tvg-name="Christmas FM Non-stop!" tvg-logo="https://zip.wf/chfm.jpg" group-title="Finland" tvg-country="FI",Christmas FM Non-stop!
+https://xmas-node1.zip.wf/live.aac
+#EXTINF:-1 tvg-name="Classic Hits" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/ClassicHits_2560x2560.jpg?itok=GlCBWF9m" group-title="Finland" tvg-country="FI",Classic Hits
+https://aud-stream-classichits.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 tvg-name="Doubleclap Radio" tvg-logo="https://doubleclap.dance/wp-content/uploads/2020/05/logo.png" group-title="Finland" tvg-country="FI",Doubleclap Radio
+https://s3.radio.co/scfd7273b2/listen
+#EXTINF:-1 tvg-name="DOUBLECLAP RADIO" tvg-logo="https://doubleclap.dance/wp-content/uploads/2021/05/Doubleclap-Radio-logo-white.png" group-title="Finland" tvg-country="FI",DOUBLECLAP RADIO
+https://s3.radio.co/scfd7273b2/low
+#EXTINF:-1 tvg-name="Easy Hits" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/EasyHits_2560x2560.jpg?itok=k1gFgGRt" group-title="Finland" tvg-country="FI",Easy Hits
+https://aud-stream-easyhits.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 tvg-name="Fin Est FM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzuf6eIIF4NypeEU7SJICs-hmaop9RHAwuWGpFmkHXBw&s" group-title="Finland" tvg-country="FI",Fin Est FM
+https://shoutcast.finestfm.fi/;
+#EXTINF:-1 tvg-name="Finest Fm" tvg-logo="http://finestfm.fi/upload/5e10861c127007.32944399.ico" group-title="Finland" tvg-country="FI",Finest Fm
+http://212.47.220.188:8000/listen.mp3
+#EXTINF:-1 tvg-name="Finest FM (Classic Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s207333q.png" group-title="Finland" tvg-country="FI",Finest FM (Classic Hits)
+http://212.47.220.188:8000/
+#EXTINF:-1 tvg-name="FinnRadio" tvg-logo="" group-title="Finland" tvg-country="FI",FinnRadio
+https://servidor39-5.brlogic.com:7076/live
+#EXTINF:-1 tvg-name="Finnweh" tvg-logo="https://assets.laut.fm/148fbf743a89a37aa93204a5910476db?t=_120x120" group-title="Finland" tvg-country="FI",Finnweh
+https://finnweh.stream.laut.fm/finnweh
+#EXTINF:-1 tvg-name="Fresh" tvg-logo="https://www.celsoazevedo.com/files/2026/fresh-fi.png" group-title="Finland" tvg-country="FI",Fresh
+https://live-bauerfi.sharp-stream.com/fi_fresh_128.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 tvg-name="FugeFM" tvg-logo="https://fuengirola.fi/wp-content/uploads/2024/09/FugeFM-logo.jpg" group-title="Finland" tvg-country="FI",FugeFM
+https://streaming.broadcast.radio/fugefm
+#EXTINF:-1 tvg-name="Groove FM" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/Groove_2560x2560.jpg?itok=e9AhcEY0" group-title="Finland" tvg-country="FI",Groove FM
+https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 tvg-name="Groove FM" tvg-logo="" group-title="Finland" tvg-country="FI",Groove FM
+https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist.m3u8
+#EXTINF:-1 tvg-name="Groove FM Lounge" tvg-logo="https://www.celsoazevedo.com/files/2026/groove-fm-lounge.png" group-title="Finland" tvg-country="FI",Groove FM Lounge
+https://ext-stream-pl08.nm-elemental.nelonenmedia.fi/HEG/master.m3u8
+#EXTINF:-1 tvg-name="Hamsi FM" tvg-logo="https://ui-avatars.com/api/?name=Hamsi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Finland" tvg-country="FI",Hamsi FM
+http://radyo.hamsi.fm:8050/stream.nsv
+#EXTINF:-1 tvg-name="Happy Holidays! (Jouluradio)" tvg-logo="https://jouluradio-wp.production.geniem.io/uploads/2018/08/d4ce8c2a-happyholidays.svg" group-title="Finland" tvg-country="FI",Happy Holidays! (Jouluradio)
+https://aud-stream-jouluradio08.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1 tvg-name="HaulFM" tvg-logo="" group-title="Finland" tvg-country="FI",HaulFM
+https://stream.haul.fm/haulmpfm.mp3
+#EXTINF:-1 tvg-name="HitMix" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/HitMix_2560x2560.jpg?itok=0vJyAWi8" group-title="Finland" tvg-country="FI",HitMix
+https://aud-stream-hitmix.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 tvg-name="HitMix 80s" tvg-logo="https://www.celsoazevedo.com/files/2026/hitmix-80s.png" group-title="Finland" tvg-country="FI",HitMix 80s
+https://ext-stream-pl09.nm-elemental.nelonenmedia.fi/HEH/master.m3u8
+#EXTINF:-1 tvg-name="HYPR demoscene radio" tvg-logo="https://hypr.website/favicon.ico" group-title="Finland" tvg-country="FI",HYPR demoscene radio
+https://hypr.website/hypr.mp3
+#EXTINF:-1 tvg-name="Iskelmä" tvg-logo="https://www.celsoazevedo.com/files/2026/iskelma.png" group-title="Finland" tvg-country="FI",Iskelmä
+https://live-bauerfi.sharp-stream.com/fi_iskelma_128.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 tvg-name="Jouluradio" tvg-logo="https://livetaajuus.fi/media/logos/jouluradio.png" group-title="Finland" tvg-country="FI",Jouluradio
+https://aud-stream-jouluradio01.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1 tvg-name="Julradion (Jouluradio)" tvg-logo="https://jouluradio-wp.production.geniem.io/uploads/2018/08/f6ced2a4-julradion_v23.png" group-title="Finland" tvg-country="FI",Julradion (Jouluradio)
+https://aud-stream-jouluradio02.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1 tvg-name="Järviradio" tvg-logo="https://www.jarviradio.fi/wp-content/uploads/2016/11/logo.png" group-title="Finland" tvg-country="FI",Järviradio
+https://jarviradio.radiotaajuus.fi:9000/jr
+#EXTINF:-1 tvg-name="Järviradio Puhe" tvg-logo="https://www.jarviradio.fi/wp-content/uploads/2025/08/JRPUHE_LOGO_taajuus.png" group-title="Finland" tvg-country="FI",Järviradio Puhe
+https://jarviradio.radiotaajuus.fi:9000/jrpuhe
+#EXTINF:-1 tvg-name="K-Radio (Music)" tvg-logo="http://cdn-profiles.tunein.com/s337447/images/logoq.jpg?t=1" group-title="Finland" tvg-country="FI",K-Radio (Music)
+https://s4.radio.co/sb6aa6c355/listen
+#EXTINF:-1 tvg-name="Kaaos Radio 24h Chill" tvg-logo="https://kaaosradio.fi/favicon.ico" group-title="Finland" tvg-country="FI",Kaaos Radio 24h Chill
+http://stream.kaaosradio.fi:8000/chill
+#EXTINF:-1 tvg-name="Kaaos Radio Chiptune" tvg-logo="https://kaaosradio.fi/favicon.ico" group-title="Finland" tvg-country="FI",Kaaos Radio Chiptune
+http://stream.kaaosradio.fi:8000/chip
+#EXTINF:-1 tvg-name="Kaaos Radio Techno Electro" tvg-logo="https://kaaosradio.fi/favicon.ico" group-title="Finland" tvg-country="FI",Kaaos Radio Techno Electro
+http://stream.kaaosradio.fi:8000/stream2
+#EXTINF:-1 tvg-name="Kaaosradio - 24h" tvg-logo="http://www.kaaosradio.fi/favicon.ico" group-title="Finland" tvg-country="FI",Kaaosradio - 24h
+http://stream.kaaosradio.fi:8000/stream
+#EXTINF:-1 tvg-name="Kantriradio" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/Kantriradio_2560x2560.jpg?itok=HyCzbiaa" group-title="Finland" tvg-country="FI",Kantriradio
+https://aud-stream-kantriradio.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 tvg-name="Karjalainen Syke" tvg-logo="https://www.karjalainensyke.fi/wp-content/uploads/sites/5/2024/08/og-image-karjalainensyke.jpg" group-title="Finland" tvg-country="FI",Karjalainen Syke
+https://radio.diks.fi/karjalainensyke
+#EXTINF:-1 tvg-name="Kasari" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/427.png?ver=1577957742" group-title="Finland" tvg-country="FI",Kasari
+https://stream-redirect.bauermedia.fi/kasari/kasari_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Kauneimmat joululaulut" tvg-logo="https://jouluradio-wp.production.geniem.io/uploads/2026/10/77dead8f-kauneimmatjoululaulut_v26-1.png" group-title="Finland" tvg-country="FI",Kauneimmat joululaulut
+https://aud-stream-jouluradio03.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1 tvg-name="Kerhoradio" tvg-logo="https://kerhoradio.fi/wp-content/uploads/2025/08/Kerhoradio_logo_fix_pienikopio-3.png" group-title="Finland" tvg-country="FI",Kerhoradio
+https://c40.radioboss.fm:8056/stream
+#EXTINF:-1 tvg-name="Kesäseuraradio" tvg-logo="" group-title="Finland" tvg-country="FI",Kesäseuraradio
+https://kesaseuraradio.out.airtime.pro/kesaseuraradio_b
+#EXTINF:-1 tvg-name="Kiss" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1590490659/brand_manager/stations/snjlzqedegeewmjwz9pd.jpg" group-title="Finland" tvg-country="FI",Kiss
+https://stream-redirect.bauermedia.fi/kiss/kiss_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Klassinen joulu (Jouluradio)" tvg-logo="https://jouluradio-wp.production.geniem.io/uploads/2018/08/6f161d7f-klassinenjoulu.svg" group-title="Finland" tvg-country="FI",Klassinen joulu (Jouluradio)
+https://aud-stream-jouluradio07.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1 tvg-name="Kohina" tvg-logo="https://www.kohina.com/images/kohina.gif" group-title="Finland" tvg-country="FI",Kohina
+http://kohina.duckdns.org:8000/stream.ogg
+#EXTINF:-1 tvg-name="Lasten jouluradio" tvg-logo="https://jouluradio-wp.production.geniem.io/uploads/2018/08/cd5ea2f2-lastenjouluradio.svg" group-title="Finland" tvg-country="FI",Lasten jouluradio
+https://aud-stream-jouluradio04.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1 tvg-name="LBC" tvg-logo="http://ice-sov.musicradio.com/favicon.ico" group-title="Finland" tvg-country="FI",LBC
+http://ice-sov.musicradio.com/LBCLondon
+#EXTINF:-1 tvg-name="Loop" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/Loop_2560x2560.jpg?itok=4Nosr7tW" group-title="Finland" tvg-country="FI",Loop
+https://aud-stream-loop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 tvg-name="Loop EDM" tvg-logo="https://www.celsoazevedo.com/files/2026/loop-edm.png" group-title="Finland" tvg-country="FI",Loop EDM
+https://ext-stream-pl10.nm-elemental.nelonenmedia.fi/HEE/master.m3u8
+#EXTINF:-1 tvg-name="MOI Web Radio" tvg-logo="https://ui-avatars.com/api/?name=MOI+Web+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Finland" tvg-country="FI",MOI Web Radio
+https://everestcast.streams.ovh/MOIWebRadio
+#EXTINF:-1 tvg-name="Mr Monsteri" tvg-logo="https://assets.laut.fm/95863389c4a503fd589163709a365c51?t=_120x120" group-title="Finland" tvg-country="FI",Mr Monsteri
+https://mrmonsteri.stream.laut.fm/mrmonsteri
+#EXTINF:-1 tvg-name="Navahang TV" tvg-logo="https://cdn.brandfetch.io/ideBCqyBsH/w/180/h/180/theme/dark/logo.png?c=1bxid64Mup7aczewSAYMX&t=1777022510099" group-title="Finland" tvg-country="FI",Navahang TV
+https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="NinjaBox 24/7" tvg-logo="https://www.savustamo.fi/wp-content/uploads/2025/12/cropped-0_c1bc9_14464e10_L-1590724515-300x300.jpg" group-title="Finland" tvg-country="FI",NinjaBox 24/7
+https://djuplink.com/ninjabox.mp3
+#EXTINF:-1 tvg-name="Nostalgia" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/335.png" group-title="Finland" tvg-country="FI",Nostalgia
+https://stream-redirect.bauermedia.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="NRJ" tvg-logo="https://w7.pngwing.com/pngs/469/239/png-transparent-nrj-group-nrj-hits-internet-radio-nrj-international-in-maintenance-text-fm-broadcasting-logo-thumbnail.png" group-title="Finland" tvg-country="FI",NRJ
+https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="POP fm" tvg-logo="https://www.popfm.fi/uploads/stations/a12df260-69dd-4fb1-b482-8632697f79e8-w150.png" group-title="Finland" tvg-country="FI",POP fm
+http://stream.nsp.se:8000/pop
+#EXTINF:-1 tvg-name="POPfm" tvg-logo="https://www.popfm.fi/cp-cms-imgages/static/favicon/popfm/180.png" group-title="Finland" tvg-country="FI",POPfm
+https://stream.rcs.revma.com/hr92cvyzz2nwv
+#EXTINF:-1 tvg-name="PopJoulu (Jouluradio)" tvg-logo="https://www.jouluradio.fi/static/jouluradio-favicon.png" group-title="Finland" tvg-country="FI",PopJoulu (Jouluradio)
+https://aud-stream-jouluradio05.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1 tvg-name="Pride Radio" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1749542901/brand_manager/stations/ssli16wlj77nvc1qxaz3.png" group-title="Finland" tvg-country="FI",Pride Radio
+https://streaming.radioplay.fi/fi_pride_128.mp3
+#EXTINF:-1 tvg-name="Radio 316" tvg-logo="" group-title="Finland" tvg-country="FI",Radio 316
+https://live.radio316.fi/listen/radio316/radio.mp3
+#EXTINF:-1 tvg-name="Radio 957" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1590490408/brand_manager/stations/mqf6ugkjdlrsr7m1tb8x.png" group-title="Finland" tvg-country="FI",Radio 957
+https://stream-redirect.bauermedia.fi/radio957/radio957_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Radio Auran Aallot" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1757058708/brand_manager/stations/qbecm3zuewkfkdpho0na.jpg" group-title="Finland" tvg-country="FI",Radio Auran Aallot
+https://streaming.radioplay.fi/fi_auranaallot_128.mp3
+#EXTINF:-1 tvg-name="Radio Boofi" tvg-logo="https://boofi.fi/boofi/radio-boofi.png" group-title="Finland" tvg-country="FI",Radio Boofi
+https://radio.iranian.fi/listen/vip/radio.mp3
+#EXTINF:-1 tvg-name="Radio City" tvg-logo="" group-title="Finland" tvg-country="FI",Radio City
+https://stream-redirect.bauermedia.fi/radiocity/radiocity_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Radio City" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1675671002/brand_manager/stations/fmt3fagoxw3unvuxm1aj.jpg" group-title="Finland" tvg-country="FI",Radio City
+https://streaming.radioplay.fi/fi_radiocity_128.mp3
+#EXTINF:-1 tvg-name="Radio City Kiekkoradio" tvg-logo="" group-title="Finland" tvg-country="FI",Radio City Kiekkoradio
+https://wr2.downtime.fi/kiekko.mp3
+#EXTINF:-1 tvg-name="Radio Classic" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-classic-fi.png" group-title="Finland" tvg-country="FI",Radio Classic
+https://live-bauerfi.sharp-stream.com/fi_classic_128.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 tvg-name="Radio Classic" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/463.png?ver=1583241345" group-title="Finland" tvg-country="FI",Radio Classic
+https://streaming.radioplay.fi/fi_classic_128.mp3
+#EXTINF:-1 tvg-name="Radio Dei" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei
+http://isojako.radiodei.fi:8000/yleisohjelma
+#EXTINF:-1 tvg-name="Radio Dei" tvg-logo="https://deiplus.fi/icons/radiodeilogo.jpg" group-title="Finland" tvg-country="FI",Radio Dei
+https://stream.dei.fi:8443/deiplus/yleisohjelma
+#EXTINF:-1 tvg-name="Radio Dei Helsinki" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Helsinki
+http://isojako.radiodei.fi:8000/helsinki
+#EXTINF:-1 tvg-name="Radio Dei Helsinki" tvg-logo="https://deiplus.fi/icons/radiodeilogo.jpg" group-title="Finland" tvg-country="FI",Radio Dei Helsinki
+https://stream.dei.fi:8443/deiplus/helsinki
+#EXTINF:-1 tvg-name="Radio Dei Kajaani" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Kajaani
+https://stream.dei.fi:8443/kajaani
+#EXTINF:-1 tvg-name="Radio Dei Kemi" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Kemi
+http://isojako.radiodei.fi:8000/tornio
+#EXTINF:-1 tvg-name="Radio Dei Kokkola" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Kokkola
+http://isojako.radiodei.fi:8000/kruunupyy
+#EXTINF:-1 tvg-name="Radio Dei Kristiinankaupunki" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Kristiinankaupunki
+http://isojako.radiodei.fi:8000/kristiinankaupunki
+#EXTINF:-1 tvg-name="Radio Dei Lahti" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Lahti
+https://stream.dei.fi:8443/lahti
+#EXTINF:-1 tvg-name="Radio Dei Oulu" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Oulu
+http://isojako.radiodei.fi:8000/oulu
+#EXTINF:-1 tvg-name="Radio Dei Oulu" tvg-logo="https://deiplus.fi/icons/radiodeilogo.jpg" group-title="Finland" tvg-country="FI",Radio Dei Oulu
+https://stream.dei.fi:8443/deiplus/oulu
+#EXTINF:-1 tvg-name="Radio Dei Pohjanmaa" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Pohjanmaa
+http://isojako.radiodei.fi:8000/lapua
+#EXTINF:-1 tvg-name="Radio Dei Pohjanmaa" tvg-logo="https://deiplus.fi/icons/radiodeilogo.jpg" group-title="Finland" tvg-country="FI",Radio Dei Pohjanmaa
+https://stream.dei.fi:8443/deiplus/lapua
+#EXTINF:-1 tvg-name="Radio Dei Rovaniemi" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Rovaniemi
+http://isojako.radiodei.fi:8000/rovaniemi
+#EXTINF:-1 tvg-name="Radio Dei Rovaniemi" tvg-logo="https://deiplus.fi/icons/radiodeilogo.jpg" group-title="Finland" tvg-country="FI",Radio Dei Rovaniemi
+https://stream.dei.fi:8443/deiplus/rovaniemi
+#EXTINF:-1 tvg-name="Radio Dei Turku ja Eurajoki" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Dei Turku ja Eurajoki
+http://isojako.radiodei.fi:8000/turkueurajoki
+#EXTINF:-1 tvg-name="Radio Gramofoni" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Gramofoni
+https://solid9.streamupsolutions.com/proxy/kookmuod?mp=/stream
+#EXTINF:-1 tvg-name="Radio Hear" tvg-logo="https://www.hear.fi/hear-icon-114px.png" group-title="Finland" tvg-country="FI",Radio Hear
+http://hear.fi:8000/hear.mp3
+#EXTINF:-1 tvg-name="Radio Helsinki" tvg-logo="http://cdn-profiles.tunein.com/s97243/images/logoq.jpg?t=162679" group-title="Finland" tvg-country="FI",Radio Helsinki
+https://stream.radiohelsinki.fi/stream
+#EXTINF:-1 tvg-name="Radio KAAKKO" tvg-logo="" group-title="Finland" tvg-country="FI",Radio KAAKKO
+http://wr2.downtime.fi/kaakko.aac
+#EXTINF:-1 tvg-name="Radio Kaakko" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Kaakko
+https://wr2.downtime.fi/kaakko.mp3
+#EXTINF:-1 tvg-name="Radio Kaleva" tvg-logo="https://www.radiokaleva.fi/wp-content/uploads/sites/337/2022/01/Kaleva_favicon_1_512x512px-300x300.png" group-title="Finland" tvg-country="FI",Radio Kaleva
+https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8
+#EXTINF:-1 tvg-name="Radio Kempele" tvg-logo="https://ui-avatars.com/api/?name=Radio+Kempele&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Finland" tvg-country="FI",Radio Kempele
+https://listen.radioking.com/radio/283663/stream/329548
+#EXTINF:-1 tvg-name="Radio Keskisuomalainen" tvg-logo="https://www.radiokeskisuomalainen.fi/wp-content/uploads/2020/04/cropped-radio-keskisuomalainen-favicon-1-192x192.png" group-title="Finland" tvg-country="FI",Radio Keskisuomalainen
+https://cast.radiokeskisuomalainen.fi/radiokeskisuomalainen
+#EXTINF:-1 tvg-name="Radio Latina (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s338395/images/logoq.jpg?t=1" group-title="Finland" tvg-country="FI",Radio Latina (World Music)
+https://stream.zeno.fm/n9visfsxhuttv
+#EXTINF:-1 tvg-name="Radio LFF" tvg-logo="" group-title="Finland" tvg-country="FI",Radio LFF
+https://lff.radiotaajuus.fi:9042/lff
+#EXTINF:-1 tvg-name="Radio Mega" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mega-oulu.png" group-title="Finland" tvg-country="FI",Radio Mega
+https://live-bauerfi.sharp-stream.com/fi_radiomega_128.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 tvg-name="Radio Mega" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1695977442/brand_manager/stations/axgv7nukphikxkagqldx.png" group-title="Finland" tvg-country="FI",Radio Mega
+https://streaming.radioplay.fi/fi_radiomega_128.mp3
+#EXTINF:-1 tvg-name="Radio Moreeni" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGt9a82dooyJLF6ezBmg3exN_JynT88IilVYDRKESzfg&s=10" group-title="Finland" tvg-country="FI",Radio Moreeni
+https://moreenistream.tuni.fi/moreeni.mp3
+#EXTINF:-1 tvg-name="Radio Musa" tvg-logo="https://scontent.fqlf1-2.fna.fbcdn.net/v/t39.30808-1/308105715_527626122702103_6824181411014449596_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=bKYlPRptaX0Q7kNvwGugkgE&_nc_oc=AdpvOX6ebbVJt9iaIrPU8V152LyogTqTWRjXHqRw2zBq0o40ONhnk5z1fNzYrftio-c&_nc_zt=24&_nc_ht=scontent.fqlf1-2.fna&_nc_gid=6U2Yw9P6qFeeCAxvVR-Gjw&_nc_ss=7a389&oh=00_Af0tqi7_3KzV0zF5YQcQGKkOHvEMcqe63uE_81aRXz4fyA&oe=69DC3D38" group-title="Finland" tvg-country="FI",Radio Musa
+http://n09.radiojar.com/n6yg5q0z8vzuv.m4a
+#EXTINF:-1 tvg-name="Radio Nostalgia" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Nostalgia
+https://streaming.radioplay.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_ukrp&aw_0_req.userConsentV2=~TCSTRING~&rp_source=1&aw_0_1st.skey=1770708690
+#EXTINF:-1 tvg-name="Radio Nova" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/254.png?ver=1509982856" group-title="Finland" tvg-country="FI",Radio Nova
+http://live-bauerfi.sharp-stream.com/fi_radionova_64.aac?direct=true&aw_0_1st.playerid=BMUK_inpage_html5&aw_0_1st.skey=1784119314&aw_0_1st.bauer_loggedin=true
+#EXTINF:-1 tvg-name="Radio Nova" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Nova
+https://stream-redirect.bauermedia.fi/radionova/radionova_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Radio Patmos" tvg-logo="https://www.patmos.fi/wp-content/themes/patmos/dist/favicon/apple-icon-120x120.png" group-title="Finland" tvg-country="FI",Radio Patmos
+http://s3.yesstreaming.net:7011/radio
+#EXTINF:-1 tvg-name="Radio Patmos" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Patmos
+https://s3.yesstreaming.net:7011/radio
+#EXTINF:-1 tvg-name="Radio Patmos (Gospel)" tvg-logo="http://cdn-profiles.tunein.com/s286353/images/logoq.png?t=1" group-title="Finland" tvg-country="FI",Radio Patmos (Gospel)
+https://s3.yesstreaming.net:17011/radio
+#EXTINF:-1 tvg-name="Radio Pooki" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-pooki.png" group-title="Finland" tvg-country="FI",Radio Pooki
+https://live-bauerfi.sharp-stream.com/fi_radiopooki_128.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 tvg-name="Radio Pori" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1590476006/brand_manager/stations/gnxolu1alqpmvisgznda.png" group-title="Finland" tvg-country="FI",Radio Pori
+https://stream-redirect.bauermedia.fi/radiopori/radiopori_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Radio Ramona" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtjhQXAwsytAUaj7ky_nFfxmfjEhveRgXR8a78POfbAQ&s=10" group-title="Finland" tvg-country="FI",Radio Ramona
+https://stream.protonbroadcast.com:8443/ramona.mp3
+#EXTINF:-1 tvg-name="Radio Rock" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/RadioRock_2560x2560.jpg?itok=-t2L8AEt" group-title="Finland" tvg-country="FI",Radio Rock
+https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 tvg-name="Radio Rock" tvg-logo="https://i.ibb.co/QFPmXG4R/novelist.webp" group-title="Finland" tvg-country="FI",Radio Rock
+https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Rock Classics" tvg-logo="https://img.nm-ovp.nelonenmedia.fi/v1/novelist?src=%2Ffiles%2Fpromo-items%2Fsquare%2F2024%2FRadio_Rock_Classics.jpg&format=webp&width=320" group-title="Finland" tvg-country="FI",Radio Rock Classics
+https://ext-stream-pl01.nm-elemental.nelonenmedia.fi/HEC/index.m3u8
+#EXTINF:-1 tvg-name="Radio Rock Lite" tvg-logo="https://img.nm-ovp.nelonenmedia.fi/v1/novelist?src=%2Ffiles%2Fpromo-items%2Fsquare%2F2024%2FRadio_Rock_lite.jpg&format=webp&width=320" group-title="Finland" tvg-country="FI",Radio Rock Lite
+https://ext-stream-pl02.nm-elemental.nelonenmedia.fi/HEI/index.m3u8
+#EXTINF:-1 tvg-name="Radio Rock Metal" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-rock-metal.png" group-title="Finland" tvg-country="FI",Radio Rock Metal
+https://ext-stream-pl03.nm-elemental.nelonenmedia.fi/HEM/master.m3u8
+#EXTINF:-1 tvg-name="Radio Rock Metal" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Rock Metal
+https://ext-stream-pl03.nm-elemental.nelonenmedia.fi/a/v1/manifest/3d6abdb5591f08900cb040536f41dd5f29b64e7b/ext-stream-pl03/5f01c140-d4e5-497b-a0ad-18b71ff4d83d/0.m3u8
+#EXTINF:-1 tvg-name="Radio Rodeo" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-rodeo.jpg" group-title="Finland" tvg-country="FI",Radio Rodeo
+https://live-bauerfi.sharp-stream.com/fi_rodeo_128.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 tvg-name="Radio Sandels" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Sandels
+https://radiosandels.radiotaajuus.fi:9050/radio
+#EXTINF:-1 tvg-name="Radio Santa Claus" tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="Finland" tvg-country="FI",Radio Santa Claus
+https://streaming.radiostreamlive.com/radiosantaclaus_devices
+#EXTINF:-1 tvg-name="Radio Smeagol" tvg-logo="http://cdn-profiles.tunein.com/s365461/images/logoq.png?t=1" group-title="Finland" tvg-country="FI",Radio Smeagol
+https://radio-smeagol.top/live.mp3
+#EXTINF:-1 tvg-name="Radio SUN" tvg-logo="" group-title="Finland" tvg-country="FI",Radio SUN
+http://st.downtime.fi/sun.mp3
+#EXTINF:-1 tvg-name="Radio Sun" tvg-logo="https://radiosun.fi/wp-content/uploads/2023/10/Radio-SUN-LOGO-Asiallisesti-paikallinen-1-1170x599.png" group-title="Finland" tvg-country="FI",Radio Sun
+https://st.downtime.fi/sun.mp3
+#EXTINF:-1 tvg-name="Radio SuomiPop" tvg-logo="https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/Suomipop_2560x2560.jpg?itok=PbwAfqXn" group-title="Finland" tvg-country="FI",Radio SuomiPop
+https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1 tvg-name="Radio Suomipop" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Suomipop
+https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist.m3u8?rp_source=1
+#EXTINF:-1 tvg-name="Radio Suomipop Klassikot" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-suomipop-klassikot.png" group-title="Finland" tvg-country="FI",Radio Suomipop Klassikot
+https://ext-stream-pl04.nm-elemental.nelonenmedia.fi/HEK/master.m3u8
+#EXTINF:-1 tvg-name="Radio Suomipop Top 40" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-suomipop-top-40.png" group-title="Finland" tvg-country="FI",Radio Suomipop Top 40
+https://ext-stream-pl05.nm-elemental.nelonenmedia.fi/HET/master.m3u8
+#EXTINF:-1 tvg-name="Radio SuomiRock" tvg-logo="" group-title="Finland" tvg-country="FI",Radio SuomiRock
+https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true
+#EXTINF:-1 tvg-name="Radio Tempo" tvg-logo="https://www.radiotempo.fi/wp-content/themes/radiotempo/images/logo.png" group-title="Finland" tvg-country="FI",Radio Tempo
+https://cast.radiotempo.fi/radiotempo
+#EXTINF:-1 tvg-name="Radio Tuottaja1" tvg-logo="" group-title="Finland" tvg-country="FI",Radio Tuottaja1
+https://kaupunkiradio.radiotaajuus.fi:9013/radio
+#EXTINF:-1 tvg-name="Radio Vaasa" tvg-logo="https://www.radiovaasa.fi/wp-content/uploads/2020/12/cropped-radiovaasa-favicon-300x300.png" group-title="Finland" tvg-country="FI",Radio Vaasa
+https://stream.protonbroadcast.com:8443/radiovaasa.mp3
+#EXTINF:-1 tvg-name="Radio Voima" tvg-logo="https://www.radiovoima.fi/wp-content/uploads/sites/2/2020/10/cropped-radio-voima-icon-180x180.png" group-title="Finland" tvg-country="FI",Radio Voima
+https://cast2.radiovoima.fi/voima.mp3
+#EXTINF:-1 tvg-name="Radio W&M" tvg-logo="https://i0.wp.com/catskinrex.net/wp-content/uploads/2025/02/cropped-catskinrex_logo_cut_50_2-1.png" group-title="Finland" tvg-country="FI",Radio W&M
+https://stream.zeno.fm/qgeotx9vzpluv
+#EXTINF:-1 tvg-name="RadioSE.fi" tvg-logo="https://www.radiose.fi/wp-content/uploads/2024/06/RadioSE.fi-Suomen-monipuolisin-musiikkikanava-white-1024x327.png.webp" group-title="Finland" tvg-country="FI",RadioSE.fi
+https://wr2.downtime.fi/kaakko.aac
+#EXTINF:-1 tvg-name="Radioverkko" tvg-logo="" group-title="Finland" tvg-country="FI",Radioverkko
+http://kuuntele.radioverkko.fi:8000/live
+#EXTINF:-1 tvg-name="ReggaeNord" tvg-logo="https://ui-avatars.com/api/?name=ReggaeNord&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Finland" tvg-country="FI",ReggaeNord
+https://a10.asurahosting.com:7700/radio.mp3
+#EXTINF:-1 tvg-name="REPLAY NEWS - Suomi" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-FI.png" group-title="Finland" tvg-country="FI",REPLAY NEWS - Suomi
+https://replaynewsfi.ice.infomaniak.ch/replaynewsfi-128.mp3
+#EXTINF:-1 tvg-name="Roll FM" tvg-logo="https://www.rollfm.fi/favicon.ico" group-title="Finland" tvg-country="FI",Roll FM
+http://stream.rollfm.fi/
+#EXTINF:-1 tvg-name="Rondo Classic Klasu" tvg-logo="https://rondo.fi/wp-content/uploads/2022/04/Rondologo-300.jpg" group-title="Finland" tvg-country="FI",Rondo Classic Klasu
+http://iradio.fi:8000/klasu-hi.mp3
+#EXTINF:-1 tvg-name="Rondo Classic Klasu" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2015/05/Rondo-Classic-Klasu.jpg" group-title="Finland" tvg-country="FI",Rondo Classic Klasu
+https://iradio.fi/klasu.flac
+#EXTINF:-1 tvg-name="Rondo Classic Klasu (MP3 320)" tvg-logo="https://www.celsoazevedo.com/files/2026/rondo-classic-klasu.png" group-title="Finland" tvg-country="FI",Rondo Classic Klasu (MP3 320)
+https://iradio.fi/klasu-hi.mp3
+#EXTINF:-1 tvg-name="Rondo Classic Klasu Pro" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/UyZJwdEzqv.jpg" group-title="Finland" tvg-country="FI",Rondo Classic Klasu Pro
+https://iradio.fi/klasupro.flac
+#EXTINF:-1 tvg-name="Rouhea Joulu" tvg-logo="https://img.nm-ovp.nelonenmedia.fi/v1/novelist?src=%2Ffiles%2Fpromo-items%2Fsquare%2F2024%2FRouheaJoulu_neliotaustalla_tooni.jpg&format=webp&width=640" group-title="Finland" tvg-country="FI",Rouhea Joulu
+https://aud-stream-jouluradio06.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1 tvg-name="RQL" tvg-logo="https://ui-avatars.com/api/?name=RQL&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Finland" tvg-country="FI",RQL
+https://a8.asurahosting.com:8140/radio.mp3
+#EXTINF:-1 tvg-name="Savon Aallot" tvg-logo="https://www.savonaallot.fi/wp-content/uploads/sites/3/2020/10/cropped-savon-aallot-ikoni-180x180.png" group-title="Finland" tvg-country="FI",Savon Aallot
+https://cast.savonaallot.fi/savonaallot
+#EXTINF:-1 tvg-name="Sea fm" tvg-logo="http://livetaajuus.fi/media/logos/sea-fm.png" group-title="Finland" tvg-country="FI",Sea fm
+http://s3.myradiostream.com:4976/stream
+#EXTINF:-1 tvg-name="Sea FM" tvg-logo="" group-title="Finland" tvg-country="FI",Sea FM
+https://s3.myradiostream.com/4976/listen.mp3
+#EXTINF:-1 tvg-name="Sea FM Radio" tvg-logo="" group-title="Finland" tvg-country="FI",Sea FM Radio
+http://s3.myradiostream.com:4976/;
+#EXTINF:-1 tvg-name="Steel FM (Åland)" tvg-logo="https://www.celsoazevedo.com/files/2026/steel-fm-aland.png" group-title="Finland" tvg-country="FI",Steel FM (Åland)
+https://ice31.securenetsystems.net/STEELFM
+#EXTINF:-1 tvg-name="SuomiRap" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1710402023/brand_manager/stations/mdenzfihtj0m7lqv8lhb.png" group-title="Finland" tvg-country="FI",SuomiRap
+https://suomirap-redirect.vercel.app/api/suomirap
+#EXTINF:-1 tvg-name="SuomiRock" tvg-logo="https://www.celsoazevedo.com/files/2026/suomirock.png" group-title="Finland" tvg-country="FI",SuomiRock
+https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 tvg-name="Sveriges Radio - SR Sisuradio" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" group-title="Finland" tvg-country="FI",Sveriges Radio - SR Sisuradio
+https://live1.sr.se/finska-aac-320
+#EXTINF:-1 tvg-name="Tampereen Kiakkoradio: Tappara" tvg-logo="https://kiakkoradio.fi/wp-content/uploads/2023/09/masnepp.png" group-title="Finland" tvg-country="FI",Tampereen Kiakkoradio: Tappara
+https://st.downtime.fi/kiakko-tappara.aac
+#EXTINF:-1 tvg-name="Tekoälyradio" tvg-logo="https://www.celsoazevedo.com/files/2026/tekoalyradio.jpg" group-title="Finland" tvg-country="FI",Tekoälyradio
+https://live-bauerfi.sharp-stream.com/fi_tekoalyradio_128.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1 tvg-name="Tekoälyradio" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1701166742/brand_manager/stations/h71vihwdoll5yuxpwgfe.jpg" group-title="Finland" tvg-country="FI",Tekoälyradio
+https://streaming.radioplay.fi/fi_tekoalyradio_128.mp3
+#EXTINF:-1 tvg-name="TOP51" tvg-logo="" group-title="Finland" tvg-country="FI",TOP51
+https://stream-redirect.bauermedia.fi/top51/top51_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Utajärven seurakunnan Kirkkoradio" tvg-logo="https://ui-avatars.com/api/?name=Utaj%C3%A4rven+seurakunnan+Kirkkoradio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Finland" tvg-country="FI",Utajärven seurakunnan Kirkkoradio
+https://listen.radioking.com/radio/486611/stream/543311
+#EXTINF:-1 tvg-name="Vömba FM" tvg-logo="" group-title="Finland" tvg-country="FI",Vömba FM
+https://c4.radioboss.fm:18123/live
+#EXTINF:-1 tvg-name="Yle Klassinen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ylen_logo.svg/300px-Ylen_logo.svg.png" group-title="Finland" tvg-country="FI",Yle Klassinen
+https://icecast.live.yle.fi/radio/YleKlassinen/icecast.audio
+#EXTINF:-1 tvg-name="Yle Klassinen (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_scale,h_180,w_180/yle-areena-app.png" group-title="Finland" tvg-country="FI",Yle Klassinen (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000872/yleklassinen/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio 1" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-1_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio 1
+https://yleradiolive5.akamaized.net/hls/live/20000869/yleradio1/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio 1 Hifi" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Radio 1 Hifi
+http://icecast.live.yle.fi/radio/YleRadio1Hifi/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi - Pori" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Radio Suomi - Pori
+https://icecast.live.yle.fi/radio/YlePori/icecast.audio
+#EXTINF:-1 tvg-name="Yle radio Suomi Etelä-pohjanmaa" tvg-logo="https://areena.yle.fi/favicon.ico" group-title="Finland" tvg-country="FI",Yle radio Suomi Etelä-pohjanmaa
+https://icecast.live.yle.fi/radio/YleSeinajoki/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi Helsinki (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-helsinki_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Helsinki (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000871/ylers/master.m3u8
+#EXTINF:-1 tvg-name="Yle radio suomi helsinki 2026-12" tvg-logo="" group-title="Finland" tvg-country="FI",Yle radio suomi helsinki 2026-12
+https://icecast.live.yle.fi/radio/YleRS/icecast.audio
+#EXTINF:-1 tvg-name="YLE Radio Suomi Hämeenlinna" tvg-logo="https://images.cdn.yle.fi/image/upload/ar_1:1,b_auto:predominant_gradient:4,c_pad,d_yle-areena.jpg,f_auto,fl_lossy,q_auto:eco,w_720/v1607003766/13-1-1416159.jpg" group-title="Finland" tvg-country="FI",YLE Radio Suomi Hämeenlinna
+https://icecast.live.yle.fi/radio/YleHameenlinna/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi Hämeenlinna (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-hameenlinna_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Hämeenlinna (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000879/ylers-hml/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Joensuu (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-joensuu_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Joensuu (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000880/ylers-joensuu/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Jyväskylä (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-jyvaskyla_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Jyväskylä (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000881/ylers-jkl/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Kajaani" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Radio Suomi Kajaani
+https://yleradiolive5.akamaized.net/hls/live/20000882/ylers-kajaani/256/variant.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Kokkola" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-kokkola_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Kokkola
+https://yleradiolive5.akamaized.net/hls/live/20000884/ylers-kokkola/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Kotka (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-kotka_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Kotka (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000885/ylers-kotka/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Kuopio (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-kuopio_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Kuopio (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000886/ylers-kuopio/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Lahti (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-lahti_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Lahti (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000887/ylers-lahti/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Lappeenranta" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-lappeenranta_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Lappeenranta
+https://yleradiolive5.akamaized.net/hls/live/20000888/ylers-lpr/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Mikkeli (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-mikkeli_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Mikkeli (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000889/ylers-mikkeli/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi Oulu (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-oulu_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Oulu (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000890/ylers-oulu/master.m3u8
+#EXTINF:-1 tvg-name="Yle radio Suomi Pohjanmaa" tvg-logo="" group-title="Finland" tvg-country="FI",Yle radio Suomi Pohjanmaa
+https://icecast.live.yle.fi/radio/YlePohjanmaa/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi Pori (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-radio-suomi-pori_vtc.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi Pori (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000891/ylers-pori/master.m3u8
+#EXTINF:-1 tvg-name="Yle Radio Suomi, Helsinki" tvg-logo="https://images.cdn.yle.fi/image/upload/yle-radio-suomi-helsinki_vt.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi, Helsinki
+http://icecast.live.yle.fi/radio/YleRS/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi, Joensuu" tvg-logo="https://areena.yle.fi/favicon.ico" group-title="Finland" tvg-country="FI",Yle Radio Suomi, Joensuu
+https://icecast.live.yle.fi/radio/YleJoensuu/icecast.audio
+#EXTINF:-1 tvg-name="YLE radio Suomi, Jyväskylä" tvg-logo="" group-title="Finland" tvg-country="FI",YLE radio Suomi, Jyväskylä
+https://icecast.live.yle.fi/radio/YleJKL/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi, Kotka" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fill,f_auto,h_160,q_auto:eco/v0/yle-radio-suomi-kotka_vt.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi, Kotka
+https://icecast.live.yle.fi/radio/YleKotka/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi, Kuopio" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Radio Suomi, Kuopio
+https://icecast.live.yle.fi/radio/YleKuopio/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi, Mikkeli" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Radio Suomi, Mikkeli
+https://icecast.live.yle.fi/radio/YleMikkeli/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi, Oulu Radio" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Radio Suomi, Oulu Radio
+http://icecast.live.yle.fi/radio/YleOulu/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi, Rovaniemi" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Radio Suomi, Rovaniemi
+https://icecast.live.yle.fi/radio/YleRovaniemi/icecast.audio
+#EXTINF:-1 tvg-name="Yle Radio Suomi, Turku" tvg-logo="https://images.cdn.yle.fi/image/upload/yle-radio-suomi-turku_vt.png" group-title="Finland" tvg-country="FI",Yle Radio Suomi, Turku
+http://icecast.live.yle.fi/radio/YleTurku/icecast.audio
+#EXTINF:-1 tvg-name="Yle radio Vega Östnyland" tvg-logo="" group-title="Finland" tvg-country="FI",Yle radio Vega Östnyland
+https://icecast.live.yle.fi/radio/YleVegaOstnyland/icecast.audio
+#EXTINF:-1 tvg-name="Yle Sámi Radio" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Sámi Radio
+http://icecast.live.yle.fi/radio/YleSami/icecast.audio
+#EXTINF:-1 tvg-name="Yle Sámi Radio (HLS)" tvg-logo="https://images.cdn.yle.fi/image/upload/c_fit,w_680/ar_1:1,b_white,c_lpad,w_800/yle-sami-radio_vtc.png" group-title="Finland" tvg-country="FI",Yle Sámi Radio (HLS)
+https://yleradiolive5.akamaized.net/hls/live/20000899/ylesami/master.m3u8
+#EXTINF:-1 tvg-name="Yle Vega Västnyland" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Vega Västnyland
+https://icecast.live.yle.fi/radio/YleVegaVastnyland/icecast.audio
+#EXTINF:-1 tvg-name="Yle Vega Åboland" tvg-logo="https://arenan.yle.fi/favicon.ico" group-title="Finland" tvg-country="FI",Yle Vega Åboland
+http://icecast.live.yle.fi/radio/YleVegaAboland/icecast.audio
+#EXTINF:-1 tvg-name="Yle Vega Österbotten" tvg-logo="" group-title="Finland" tvg-country="FI",Yle Vega Österbotten
+https://icecast.live.yle.fi/radio/YleVegaOsterbotten/icecast.audio
+#EXTINF:-1 tvg-name="YLE X3M" tvg-logo="" group-title="Finland" tvg-country="FI",YLE X3M
+http://icecast.live.yle.fi/radio/YleX3M/icecast.audio
+#EXTINF:-1 tvg-name="YleRadioSuomiLahti" tvg-logo="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://areena.yle.fi/podcastit/ohjelmat/57-3gO4bl7J6?_c=yle-radio-suomi-lahti&size=128" group-title="Finland" tvg-country="FI",YleRadioSuomiLahti
+https://icecast.live.yle.fi/radio/YleLahti/icecast.audio
+#EXTINF:-1 tvg-name="YleRadioSuomiTampere" tvg-logo="" group-title="Finland" tvg-country="FI",YleRadioSuomiTampere
+https://icecast.live.yle.fi/radio/YleTampere/icecast.audio
+#EXTINF:-1 tvg-name="YleX" tvg-logo="" group-title="Finland" tvg-country="FI",YleX
+http://icecast.live.yle.fi/radio/YleX/icecast.audio
+#EXTINF:-1 tvg-name="YleX" tvg-logo="" group-title="Finland" tvg-country="FI",YleX
+https://icecast.live.yle.fi/radio/YleX/icecast.audio
+#EXTINF:-1 tvg-name="Ysäri" tvg-logo="https://media.bauerradio.com/image/upload/q_auto/c_crop,g_custom/v1632725925/brand_manager/stations/zjgpsi5wjubhaer63x0j.png" group-title="Finland" tvg-country="FI",Ysäri
+https://stream-redirect.bauermedia.fi/ysari/ysari_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Ysäri" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/426.png" group-title="Finland" tvg-country="FI",Ysäri
+https://stream-redirect.bauermedia.fi/ysari/ysari_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1 tvg-name="Ålands Radio" tvg-logo="https://alandsradio.ax/sites/all/themes/alandsradio/images/ar-default-60x60.png" group-title="Finland" tvg-country="FI",Ålands Radio
+https://stream.alandsradio.ax/stream.ogg
+#EXTINF:-1 tvg-name="Ålands Radio (MP3)" tvg-logo="https://alandsradio.ax/icon-4usi79.png" group-title="Finland" tvg-country="FI",Ålands Radio (MP3)
+https://stream.alandsradio.ax/stream.mp3
+#EXTINF:-1 tvg-name="Światło Dnia (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s348705/images/logoq.png?t=6" group-title="Finland" tvg-country="FI",Światło Dnia (Christian Contemporary)
+https://custom-azura1.asurahosting.com/listen/swiatlo/radio.mp3

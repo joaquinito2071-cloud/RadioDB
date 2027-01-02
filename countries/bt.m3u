@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Bhutan Broadcasting Service" tvg-logo="https://www.bbs.bt/wp-content/plugins/bbs-video-stories/assets/bbs-logo.png" group-title="Bhutan" tvg-country="BT",Bhutan Broadcasting Service
+https://radio.bbs.bt/dz-ch
+#EXTINF:-1 tvg-name="Radio Valley" tvg-logo="" group-title="Bhutan" tvg-country="BT",Radio Valley
+http://103.71.41.152:8000/radiovalley

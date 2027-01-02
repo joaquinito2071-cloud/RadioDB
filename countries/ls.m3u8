@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Harvest FM" tvg-logo="" group-title="Lesotho" tvg-country="LS",Harvest FM
+https://stream.zeno.fm/gbttqnabh3vtv
+#EXTINF:-1 tvg-name="Mapholi Fm" tvg-logo="https://ui-avatars.com/api/?name=Mapholi+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Lesotho" tvg-country="LS",Mapholi Fm
+https://a12.asurahosting.com/listen/mapholi_fm/radio.mp3?1756077409753=
+#EXTINF:-1 tvg-name="Radio Maria Lesotho" tvg-logo="https://dreamsiteradioplayer.it/wf/wflesotho/tmp/images/default.jpg" group-title="Lesotho" tvg-country="LS",Radio Maria Lesotho
+https://dreamsiteradiocp5.com/proxy/rmlesotho?mp=/stream

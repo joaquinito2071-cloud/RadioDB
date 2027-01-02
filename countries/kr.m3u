@@ -1,0 +1,167 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="101.6 VERTHI Global - Seoul English News & Indie" tvg-logo="https://radio.verthi.me/assets/brand/podcast-en-news.png" group-title="South Korea" tvg-country="KR",101.6 VERTHI Global - Seoul English News & Indie
+https://radio.verthi.me/stream/en-news.aac
+#EXTINF:-1 tvg-name="104.2 베르디 라디오 - VERTHI Indie & City-Pop Seoul" tvg-logo="https://radio.verthi.me/assets/brand/podcast-kr-music.png" group-title="South Korea" tvg-country="KR",104.2 베르디 라디오 - VERTHI Indie & City-Pop Seoul
+https://radio.verthi.me/stream/kr-music.aac
+#EXTINF:-1 tvg-name="2VZGLYAD" tvg-logo="https://listen.radioking.com/radio/971061/stream/1043736" group-title="South Korea" tvg-country="KR",2VZGLYAD
+https://listen.radioking.com/radio/971061/stream/1043736
+#EXTINF:-1 tvg-name="98.4 베르디 뉴스 - VERTHI News Seoul" tvg-logo="https://radio.verthi.me/assets/brand/podcast-kr-news.png" group-title="South Korea" tvg-country="KR",98.4 베르디 뉴스 - VERTHI News Seoul
+https://radio.verthi.me/stream/kr-news.aac
+#EXTINF:-1 tvg-name="AFN Daegu" tvg-logo="https://ui-avatars.com/api/?name=AFN+Daegu&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="South Korea" tvg-country="KR",AFN Daegu
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_DGU_SC
+#EXTINF:-1 tvg-name="AFN GO HUMPHREYS The Eagle" tvg-logo="" group-title="South Korea" tvg-country="KR",AFN GO HUMPHREYS The Eagle
+http://17643.live.streamtheworld.com/AFNP_OSNAAC_SC
+#EXTINF:-1 tvg-name="AFN Humphreys" tvg-logo="https://ui-avatars.com/api/?name=AFN+Humphreys&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="South Korea" tvg-country="KR",AFN Humphreys
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC
+#EXTINF:-1 tvg-name="AFN Kunsan" tvg-logo="https://ui-avatars.com/api/?name=AFN+Kunsan&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="South Korea" tvg-country="KR",AFN Kunsan
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_KSN_SC
+#EXTINF:-1 tvg-name="Akal Sound Sanctuary Radio (432Hz)" tvg-logo="https://api.nobexradio.com/public/stations/akalsoundsanctuary/logo" group-title="South Korea" tvg-country="KR",Akal Sound Sanctuary Radio (432Hz)
+https://listen.nobexradio.com/station_akalsoundsanctuary?ref=radiobrowser
+#EXTINF:-1 tvg-name="ARA FM" tvg-logo="" group-title="South Korea" tvg-country="KR",ARA FM
+http://141.164.38.238/listen/ara_fm/radio.mp3
+#EXTINF:-1 tvg-name="ARA FM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s359286/images/logoq.png?t=1" group-title="South Korea" tvg-country="KR",ARA FM (Dance & Electronic)
+https://arafm.duckdns.org/listen/ara_fm/radio.mp3
+#EXTINF:-1 tvg-name="Arirang Radio" tvg-logo="https://www.arirang.com/favicon.ico" group-title="South Korea" tvg-country="KR",Arirang Radio
+http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
+#EXTINF:-1 tvg-name="Arirang Radio" tvg-logo="https://www.arirang.com/favicon.ico" group-title="South Korea" tvg-country="KR",Arirang Radio
+http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1 tvg-name="Arirang Radio" tvg-logo="https://arirang.com/logo192.png" group-title="South Korea" tvg-country="KR",Arirang Radio
+http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Arirang TV" tvg-logo="" group-title="South Korea" tvg-country="KR",Arirang TV
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="BBS FM" tvg-logo="https://ui-avatars.com/api/?name=BBS+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="South Korea" tvg-country="KR",BBS FM
+https://bbstv.clouducs.com/bbstv-live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="befm" tvg-logo="" group-title="South Korea" tvg-country="KR",befm
+http://befm905.live.smilecdn.com:1935/befm905_live/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Big B Radio - Kpop" tvg-logo="" group-title="South Korea" tvg-country="KR",Big B Radio - Kpop
+https://antares.dribbcast.com/proxy/kpop?mp=/s
+#EXTINF:-1 tvg-name="Buddhist Broadcasting System TV" tvg-logo="" group-title="South Korea" tvg-country="KR",Buddhist Broadcasting System TV
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Buddhist True Network TV" tvg-logo="" group-title="South Korea" tvg-country="KR",Buddhist True Network TV
+http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8
+#EXTINF:-1 tvg-name="CBS JOY4U" tvg-logo="" group-title="South Korea" tvg-country="KR",CBS JOY4U
+https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CBS 음악 FM" tvg-logo="" group-title="South Korea" tvg-country="KR",CBS 음악 FM
+https://m-aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="CBS 파워라디오 [Music FM]" tvg-logo="https://pic.qtfm.cn/2024/0524/20240524014731.gif" group-title="South Korea" tvg-country="KR",CBS 파워라디오 [Music FM]
+https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3
+#EXTINF:-1 tvg-name="CBS 표준FM 98.1" tvg-logo="" group-title="South Korea" tvg-country="KR",CBS 표준FM 98.1
+https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Classic Odyssey" tvg-logo="" group-title="South Korea" tvg-country="KR",Classic Odyssey
+http://live07.inlive.co.kr:21110/
+#EXTINF:-1 tvg-name="CPBC TV" tvg-logo="http://www.cpbc.co.kr/favicon.ico" group-title="South Korea" tvg-country="KR",CPBC TV
+http://onair1.cpbc.co.kr:1935/tv/mp4:live720/playlist.m3u8
+#EXTINF:-1 tvg-name="EBS FM 104.5" tvg-logo="" group-title="South Korea" tvg-country="KR",EBS FM 104.5
+http://ebsonairiosaod.ebs.co.kr/fmradiobandiaod/bandiappaac/playlist.m3u8
+#EXTINF:-1 tvg-name="ebs tune in" tvg-logo="" group-title="South Korea" tvg-country="KR",ebs tune in
+https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="EBS TV-1" tvg-logo="" group-title="South Korea" tvg-country="KR",EBS TV-1
+http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="EBS TV-2" tvg-logo="" group-title="South Korea" tvg-country="KR",EBS TV-2
+http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="EBS TV-e" tvg-logo="" group-title="South Korea" tvg-country="KR",EBS TV-e
+http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="EBS TV-i" tvg-logo="" group-title="South Korea" tvg-country="KR",EBS TV-i
+http://ebsonairios.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="EBS TV-Kids" tvg-logo="" group-title="South Korea" tvg-country="KR",EBS TV-Kids
+http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="EBS TV-Plus 2" tvg-logo="" group-title="South Korea" tvg-country="KR",EBS TV-Plus 2
+http://ebsonairios.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="FEBC Seoul 106.9 FM (서울극동방송)" tvg-logo="" group-title="South Korea" tvg-country="KR",FEBC Seoul 106.9 FM (서울극동방송)
+http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
+#EXTINF:-1 tvg-name="FEBC 제주극동방송 FM 104.7" tvg-logo="" group-title="South Korea" tvg-country="KR",FEBC 제주극동방송 FM 104.7
+http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
+#EXTINF:-1 tvg-name="Fred Film Radio(한국어)" tvg-logo="" group-title="South Korea" tvg-country="KR",Fred Film Radio(한국어)
+https://s10.webradio-hosting.com/proxy/fredradiokr/stream
+#EXTINF:-1 tvg-name="freefm.lk - Korea South Sinhala Radio" tvg-logo="https://ui-avatars.com/api/?name=freefm.lk+-+Korea+South+Sinhala+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="South Korea" tvg-country="KR",freefm.lk - Korea South Sinhala Radio
+https://stream.zeno.fm/tghzpiblktzvv
+#EXTINF:-1 tvg-name="Gugak FM" tvg-logo="" group-title="South Korea" tvg-country="KR",Gugak FM
+https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="GugakFM" tvg-logo="" group-title="South Korea" tvg-country="KR",GugakFM
+https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w1653570079.m3u8
+#EXTINF:-1 tvg-name="GugakFM" tvg-logo="" group-title="South Korea" tvg-country="KR",GugakFM
+https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w253831608.m3u8
+#EXTINF:-1 tvg-name="gukak" tvg-logo="" group-title="South Korea" tvg-country="KR",gukak
+http://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Gukak TV" tvg-logo="" group-title="South Korea" tvg-country="KR",Gukak TV
+http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="JeonjuFM" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/694/gongdongceradio-jeonjufm-935mhz.70bc301e.png" group-title="South Korea" tvg-country="KR",JeonjuFM
+http://radiostream.communityradio.kr/jcfm1
+#EXTINF:-1 tvg-name="K-RADIO" tvg-logo="" group-title="South Korea" tvg-country="KR",K-RADIO
+https://s5.radio.co/s0a9796fe3/listen
+#EXTINF:-1 tvg-name="Korean city pop" tvg-logo="" group-title="South Korea" tvg-country="KR",Korean city pop
+http://65.21.61.215:8000/citypoptwo
+#EXTINF:-1 tvg-name="Listen.moe Kpop (MP3)" tvg-logo="https://listen.moe/favicon.ico" group-title="South Korea" tvg-country="KR",Listen.moe Kpop (MP3)
+https://listen.moe/kpop/fallback
+#EXTINF:-1 tvg-name="Listen.Moe KPop Vorbis" tvg-logo="" group-title="South Korea" tvg-country="KR",Listen.Moe KPop Vorbis
+https://listen.moe/kpop/stream
+#EXTINF:-1 tvg-name="MapoFM" tvg-logo="" group-title="South Korea" tvg-country="KR",MapoFM
+http://onair.mapofm.net/mapofm
+#EXTINF:-1 tvg-name="MBC Munhwa Bangsong FM 4U" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpfZhAjmDC9Q6KIOILQiRnGR7_KpXwJ_RwArzYCNVwPg&s=10" group-title="South Korea" tvg-country="KR",MBC Munhwa Bangsong FM 4U
+http://211.33.246.4:32954/radio_fm/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC충북 FM4U" tvg-logo="" group-title="South Korea" tvg-country="KR",MBC충북 FM4U
+http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8
+#EXTINF:-1 tvg-name="MBC충북 표준FM" tvg-logo="" group-title="South Korea" tvg-country="KR",MBC충북 표준FM
+http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8
+#EXTINF:-1 tvg-name="NeoKorea Radio (Korean Music)" tvg-logo="http://cdn-profiles.tunein.com/s340685/images/logoq.png?t=1" group-title="South Korea" tvg-country="KR",NeoKorea Radio (Korean Music)
+https://neokorea.live/radio/nkpop
+#EXTINF:-1 tvg-name="OBS 라디오" tvg-logo="https://play-lh.googleusercontent.com/EQd7zsUgIsdtDSAldbre7DT0V2vsW-As6J51zcMnfycMpyJRgFIO311XvDExg-g-TA=w480-h960" group-title="South Korea" tvg-country="KR",OBS 라디오
+https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Oldpop Cafe" tvg-logo="" group-title="South Korea" tvg-country="KR",Oldpop Cafe
+http://cast.oldpopcafe.net:7080/
+#EXTINF:-1 tvg-name="Radio IA Seúl" tvg-logo="https://kimkj.com/wp-content/uploads/ai-radio/cover-es.png" group-title="South Korea" tvg-country="KR",Radio IA Seúl
+https://audio.kimkj.com/radio/es.mp3
+#EXTINF:-1 tvg-name="REPLAY NEWS - 한국어 5분마다 뉴스 라디오" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-KO.png" group-title="South Korea" tvg-country="KR",REPLAY NEWS - 한국어 5분마다 뉴스 라디오
+https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
+#EXTINF:-1 tvg-name="SCN - Seongseo Community FM" tvg-logo="https://cdn-images-3.listennotes.com/podcasts/scn-%EC%84%B1%EC%84%9C%EA%B3%B5%EB%8F%99%EC%B2%B4fm-891mhz-%EC%84%B1%EC%84%9C%EA%B3%B5%EB%8F%99%EC%B2%B4fm-NrySpdFHVJk-a9nswMfkelH.1400x1400.jpg" group-title="South Korea" tvg-country="KR",SCN - Seongseo Community FM
+http://115.85.182.39/scnfm
+#EXTINF:-1 tvg-name="Seongnam FM 90.7" tvg-logo="" group-title="South Korea" tvg-country="KR",Seongnam FM 90.7
+http://115.85.182.39/seongnamfm
+#EXTINF:-1 tvg-name="Seoul AI Radio" tvg-logo="https://kimkj.com/wp-content/uploads/ai-radio/cover-en.png" group-title="South Korea" tvg-country="KR",Seoul AI Radio
+https://audio.kimkj.com/radio/en.mp3
+#EXTINF:-1 tvg-name="SoneFM (SuwonFM)" tvg-logo="https://static-media.streema.com/media/cache/04/91/049137633fcae422618f5e45e770d603.jpg" group-title="South Korea" tvg-country="KR",SoneFM (SuwonFM)
+http://115.85.182.39/sonefm
+#EXTINF:-1 tvg-name="Soshi-Subs" tvg-logo="https://092007.xyz/apple-touch-icon.png" group-title="South Korea" tvg-country="KR",Soshi-Subs
+https://092007.xyz/radio/soshisubs
+#EXTINF:-1 tvg-name="Sukhavatti Radio (Culture)" tvg-logo="http://cdn-profiles.tunein.com/s361086/images/logoq.png?t=1" group-title="South Korea" tvg-country="KR",Sukhavatti Radio (Culture)
+https://stream.radio.co/sb6c40bcee/listen
+#EXTINF:-1 tvg-name="TBN 교통방송" tvg-logo="" group-title="South Korea" tvg-country="KR",TBN 교통방송
+http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="TBN 울산교통방송" tvg-logo="" group-title="South Korea" tvg-country="KR",TBN 울산교통방송
+http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="TBS eFM" tvg-logo="https://ui-avatars.com/api/?name=TBS+eFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="South Korea" tvg-country="KR",TBS eFM
+https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TBS eFM 101.3" tvg-logo="https://zuiai.tv/zb_users/upload/2026/3/2026030564925917_mini.jpg" group-title="South Korea" tvg-country="KR",TBS eFM 101.3
+https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="TBS FM 95.1" tvg-logo="https://zuiai.tv/zb_users/upload/2026/3/2026030564925917_mini.jpg" group-title="South Korea" tvg-country="KR",TBS FM 95.1
+https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="The Maestro Radio – Korea" tvg-logo="https://themaestroradio.com/maestro-radio-logo.png" group-title="South Korea" tvg-country="KR",The Maestro Radio – Korea
+https://radio.themaestroradio.com/listen/maestro_korea/radio.mp3
+#EXTINF:-1 tvg-name="VERTHI 98.4 베르디 뉴스 · Seoul Korean News & Talk (News)" tvg-logo="http://cdn-profiles.tunein.com/s366147/images/logoq.png?t=1" group-title="South Korea" tvg-country="KR",VERTHI 98.4 베르디 뉴스 · Seoul Korean News & Talk (News)
+https://radio.verthi.me/stream/kr-news.mp3
+#EXTINF:-1 tvg-name="VERTHI Global 101.6 · Seoul English Radio (World News)" tvg-logo="http://cdn-profiles.tunein.com/s366146/images/logoq.png?t=1" group-title="South Korea" tvg-country="KR",VERTHI Global 101.6 · Seoul English Radio (World News)
+https://radio.verthi.me/stream/en-news.mp3
+#EXTINF:-1 tvg-name="VERTHI Radio · 베르디 라디오 (Seoul) (Asian Music)" tvg-logo="http://cdn-profiles.tunein.com/s366145/images/logoq.png?t=1" group-title="South Korea" tvg-country="KR",VERTHI Radio · 베르디 라디오 (Seoul) (Asian Music)
+https://radio.verthi.me/stream/kr-music.mp3
+#EXTINF:-1 tvg-name="WBS FM 89.7" tvg-logo="" group-title="South Korea" tvg-country="KR",WBS FM 89.7
+https://wbsradio.kr/wbs-seoul
+#EXTINF:-1 tvg-name="WBS 광주원음방송 107.9" tvg-logo="" group-title="South Korea" tvg-country="KR",WBS 광주원음방송 107.9
+https://wbsradio2.kr/wbs-g
+#EXTINF:-1 tvg-name="WBS 대구원음방송 98.3" tvg-logo="" group-title="South Korea" tvg-country="KR",WBS 대구원음방송 98.3
+https://wbsradio2.kr/wbs-d
+#EXTINF:-1 tvg-name="WBS 부산원음방송 104.9" tvg-logo="" group-title="South Korea" tvg-country="KR",WBS 부산원음방송 104.9
+https://wbsradio2.kr/wbs-b
+#EXTINF:-1 tvg-name="WOWCCM" tvg-logo="https://wowccm.net/img/m_logo.png" group-title="South Korea" tvg-country="KR",WOWCCM
+http://wowccm.iptime.org:8000/stream/1/
+#EXTINF:-1 tvg-name="Yahweh Radio" tvg-logo="" group-title="South Korea" tvg-country="KR",Yahweh Radio
+https://s3.radio.co/s22189b87c/listen
+#EXTINF:-1 tvg-name="yojosuknam Radio" tvg-logo="https://music.yojosuknam.com/radio/icon-512.png" group-title="South Korea" tvg-country="KR",yojosuknam Radio
+https://audio.yojosuknam.com/radio/live.m3u8
+#EXTINF:-1 tvg-name="yojosuknam Radio" tvg-logo="https://music.yojosuknam.com/radio/icon-512.png" group-title="South Korea" tvg-country="KR",yojosuknam Radio
+https://stream.yojosuknam.com/live.mp3
+#EXTINF:-1 tvg-name="YTN 라디오" tvg-logo="" group-title="South Korea" tvg-country="KR",YTN 라디오
+https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8
+#EXTINF:-1 tvg-name="ソウルAIラジオ (Seoul AI Radio Japanese)" tvg-logo="https://kimkj.com/wp-content/uploads/ai-radio/cover-ja.png" group-title="South Korea" tvg-country="KR",ソウルAIラジオ (Seoul AI Radio Japanese)
+https://audio.kimkj.com/radio/ja.mp3
+#EXTINF:-1 tvg-name="김경진 AI RADIO (Kim Kyung-jin AI Radio) (Science & Technology News)" tvg-logo="http://cdn-profiles.tunein.com/s366809/images/logoq.png?t=1" group-title="South Korea" tvg-country="KR",김경진 AI RADIO (Kim Kyung-jin AI Radio) (Science & Technology News)
+https://audio.kimkj.com/radio/live.mp3

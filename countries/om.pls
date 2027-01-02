@@ -1,0 +1,63 @@
+[playlist]
+File1=https://partwota.cdn.mgmlcdn.com/omengrdoorg/omengrdo.stream_aac/chunklist.m3u8
+Title1=90.4 FM الإذاعة-الإنجليزية
+Length1=-1
+File2=https://partwota.cdn.mgmlcdn.com/shababrdoorg/shababrdo.stream_aac/master.m3u8
+Title2=Al Shabab Radio إذاعة الشباب
+Length2=-1
+File3=https://us3.internet-radio.com/proxy/alsumoodfm2020?mp=/stream
+Title3=Al Sumood FM 95.1
+Length3=-1
+File4=http://uk7.internet-radio.com:8067/;
+Title4=Al Wisal
+Length4=-1
+File5=https://stream.streamgenial.stream/577v5g7meg8uv?source=TuneIn&gdpr=0
+Title5=Al Wisal 96.5 (Variety)
+Length5=-1
+File6=https://listen-halafm.sharp-stream.com/halafmlow.mp3
+Title6=Hala FM
+Length6=-1
+File7=https://listen-halafm.sharp-stream.com/halafmmid.mp3
+Title7=Hala FM
+Length7=-1
+File8=http://listen-hifmtemp.sharp-stream.com/hifmmid.mp3
+Title8=Hi FM Oman
+Length8=-1
+File9=https://listen-hifmtemp.sharp-stream.com/hifmmid.mp3
+Title9=Hi FM Oman 95.9 (Top 40 & Pop Music)
+Length9=-1
+File10=https://servidor19.brlogic.com:7126/live
+Title10=JazzWave Radio
+Length10=-1
+File11=http://uk7.internet-radio.com:8040/
+Title11=Merge 104.8
+Length11=-1
+File12=https://uk7.internet-radio.com/proxy/radiomerge/stream
+Title12=Merge 104.8 | (80's)
+Length12=-1
+File13=https://stream.aiir.com/r9fyk1khuywtv
+Title13=Muscat FM
+Length13=-1
+File14=https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8
+Title14=Quran Program Oman إذاعة-القرآن-الكريم
+Length14=-1
+File15=http://partrdo.mangomolo.com/omanrdo.mp3
+Title15=Quran Radio Oman 93.2 (Religious Music)
+Length15=-1
+File16=https://listen-soradio.sharp-stream.com/soradio_high.mp3
+Title16=So Radio Oman
+Length16=-1
+File17=https://listen-soradio.sharp-stream.com/soradio_high.mp3?_=3826
+Title17=So! Radio Oman 100 (Rock)
+Length17=-1
+File18=https://radio.spiritflowsounds.com/listen/spiritflow-sounds-radio/radio.mp3
+Title18=SpiritFlow Sounds (Christian Contemporary)
+Length18=-1
+File19=https://radio.spiritflowsounds.com/listen/spiritflow-sounds-radio/radio.mp3?utm_source=chatgpt.com
+Title19=SpiritFlow Sounds Radio
+Length19=-1
+File20=http://uk5.internet-radio.com:8115/stream
+Title20=Virgin Radio (Oman)
+Length20=-1
+NumberOfEntries=20
+Version=2

@@ -1,0 +1,117 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="89.7 Bay" tvg-logo="https://bay.com.mt/wp-content/uploads/2020/10/ListenToBay.png.webp" group-title="Malta" tvg-country="MT",89.7 Bay
+https://stream.v3.network/proxy/897bay/stream.mp3
+#EXTINF:-1 tvg-name="89.7 BAY | (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s15183/images/logoq.jpg?t=1679573610000" group-title="Malta" tvg-country="MT",89.7 BAY | (Top 40 & Pop Music)
+http://stream.v3.network:8022/stream?type=http&nocache=250
+#EXTINF:-1 tvg-name="African Media Association Malta Radio" tvg-logo="https://ui-avatars.com/api/?name=African+Media+Association+Malta+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",African Media Association Malta Radio
+https://stream.zeno.fm/bg2zy31banzuv
+#EXTINF:-1 tvg-name="AIR AI Radio" tvg-logo="https://listentoair.live/assets/air-official-512.jpg" group-title="Malta" tvg-country="MT",AIR AI Radio
+https://listentoair.live/stream
+#EXTINF:-1 tvg-name="Antenna Web Għajnsielem" tvg-logo="https://ui-avatars.com/api/?name=Antenna+Web+G%C4%A7ajnsielem&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",Antenna Web Għajnsielem
+https://malta.radioantennaweb.com/Ghajnsielem
+#EXTINF:-1 tvg-name="Antenna Web La Valletta" tvg-logo="https://ui-avatars.com/api/?name=Antenna+Web+La+Valletta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",Antenna Web La Valletta
+https://malta.radioantennaweb.com/LaValletta
+#EXTINF:-1 tvg-name="AW Malta" tvg-logo="https://ui-avatars.com/api/?name=AW+Malta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",AW Malta
+https://malta.radioantennaweb.com/Valletta
+#EXTINF:-1 tvg-name="Bay 89.7" tvg-logo="" group-title="Malta" tvg-country="MT",Bay 89.7
+https://stream.v3.network/proxy/897bay/stream.mp3?_=1
+#EXTINF:-1 tvg-name="Bay Easy (Chill)" tvg-logo="http://cdn-profiles.tunein.com/s143834/images/logoq.jpg?t=1678261902000" group-title="Malta" tvg-country="MT",Bay Easy (Chill)
+http://stream.v3.network:8018/stream?type=http&nocache=24
+#EXTINF:-1 tvg-name="Bay Easy 100.2" tvg-logo="https://bayeasy.mt/wp-content/uploads/2023/07/BayEasy_BLU-copy.png" group-title="Malta" tvg-country="MT",Bay Easy 100.2
+https://stream.v3.network/proxy/easy/stream.mp3
+#EXTINF:-1 tvg-name="Calypso Radio" tvg-logo="https://img1.wsimg.com/isteam/ip/cb21df74-856b-42e1-a8fe-bc24d4311d14/favicon/d3247829-803d-4f26-8709-620bb7b8109f.png/:/rs=w:120,h:120,m" group-title="Malta" tvg-country="MT",Calypso Radio
+https://s4.radio.co/sf3aa4c25a/listen
+#EXTINF:-1 tvg-name="Campus 103.7 | (College Radio)" tvg-logo="http://cdn-profiles.tunein.com/s18846/images/logoq.png?t=1694771480000" group-title="Malta" tvg-country="MT",Campus 103.7 | (College Radio)
+https://campusfm.radioca.st/campusfm_live
+#EXTINF:-1 tvg-name="Christmas Radio Malta" tvg-logo="" group-title="Malta" tvg-country="MT",Christmas Radio Malta
+http://philae.shoutca.st:8402/stream?type=http&nocache=165
+#EXTINF:-1 tvg-name="Delfin" tvg-logo="https://assets.laut.fm/6e7926d5bc49e0a5aaa132feb0050587?t=_120x120" group-title="Malta" tvg-country="MT",Delfin
+https://delfin.stream.laut.fm/delfin
+#EXTINF:-1 tvg-name="GrungIn Radio" tvg-logo="http://cdn-profiles.tunein.com/s365128/images/logoq.jpg?t=1" group-title="Malta" tvg-country="MT",GrungIn Radio
+https://stream.grunginradio.com/listen/grunginradio/robbagrezza/macina.mp3
+#EXTINF:-1 tvg-name="Kattoliċi Live" tvg-logo="" group-title="Malta" tvg-country="MT",Kattoliċi Live
+https://s5.radio.co/seab67dcca/listen
+#EXTINF:-1 tvg-name="Magic" tvg-logo="https://magic.mt/wp-content/uploads/2024/11/cropped-pwa-icon-192x192-2-192x192.png" group-title="Malta" tvg-country="MT",Magic
+https://s46.myradiostream.com:6076/stream
+#EXTINF:-1 tvg-name="Magic 91.7 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s181939/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Magic 91.7 (Music)
+http://s46.myradiostream.com:6076/
+#EXTINF:-1 tvg-name="Magic 91.7 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s181939/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Magic 91.7 (Music)
+https://s46.myradiostream.com:6076/
+#EXTINF:-1 tvg-name="Magic Christmas (Christmas Music)" tvg-logo="http://cdn-profiles.tunein.com/s365103/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Magic Christmas (Christmas Music)
+http://s40.myradiostream.com:24046/stream
+#EXTINF:-1 tvg-name="Malta Sunshine Radio" tvg-logo="https://ui-avatars.com/api/?name=Malta+Sunshine+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",Malta Sunshine Radio
+https://stream.zeno.fm/14gzk46p7yzuv
+#EXTINF:-1 tvg-name="Malta's Lite Radio" tvg-logo="" group-title="Malta" tvg-country="MT",Malta's Lite Radio
+http://s3.voscast.com:9258/default
+#EXTINF:-1 tvg-name="MALTIN BISS" tvg-logo="" group-title="Malta" tvg-country="MT",MALTIN BISS
+https://s4.voscast.com:8837/default
+#EXTINF:-1 tvg-name="Mediterranea Radio" tvg-logo="https://ui-avatars.com/api/?name=Mediterranea+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",Mediterranea Radio
+https://stream2.xdevel.com/audio6s194-49/stream/icecast.audio
+#EXTINF:-1 tvg-name="One Radio" tvg-logo="http://one.com.mt/favicon.ico" group-title="Malta" tvg-country="MT",One Radio
+http://s10.voscast.com:8202/stream
+#EXTINF:-1 tvg-name="Pure Radio" tvg-logo="https://archive.org/download/radiostationlogos/Malta/pure-radio.png" group-title="Malta" tvg-country="MT",Pure Radio
+http://65.109.97.137:8010/stream
+#EXTINF:-1 tvg-name="Radio 105" tvg-logo="https://ui-avatars.com/api/?name=Radio+105&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",Radio 105
+https://radio105-radio105network.radioca.st/
+#EXTINF:-1 tvg-name="Radio 105 Christmas (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s159164/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Christmas (Top 40 & Pop Music)
+https://xmas-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Country (Country)" tvg-logo="http://cdn-profiles.tunein.com/s363776/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Country (Country)
+https://country-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Cuore (Italian Music)" tvg-logo="http://cdn-profiles.tunein.com/s363722/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Cuore (Italian Music)
+https://cuore-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Eurovision (Euro Hits)" tvg-logo="http://cdn-profiles.tunein.com/s363860/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Eurovision (Euro Hits)
+https://eurovision-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Maltin (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s363770/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Maltin (World Music)
+https://maltin-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Mellow (Easy Listening)" tvg-logo="http://cdn-profiles.tunein.com/s363774/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Mellow (Easy Listening)
+https://mellow-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Nineties (90's)" tvg-logo="http://cdn-profiles.tunein.com/s363771/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Nineties (90's)
+https://nineties-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Retro (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s159250/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Retro (Rock)
+https://retro-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Rock (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s363769/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Rock (Rock)
+https://rock-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Sixties (60's Music)" tvg-logo="http://cdn-profiles.tunein.com/s363772/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Sixties (60's Music)
+https://sixties-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 Urban (Hip Hop Music)" tvg-logo="http://cdn-profiles.tunein.com/s363861/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 Urban (Hip Hop Music)
+https://urban-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio 105 | (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s15192/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radio 105 | (Top 40 & Pop Music)
+https://radio105-radio105network.radioca.st/;
+#EXTINF:-1 tvg-name="Radio Albatro Web (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s277173q.png" group-title="Malta" tvg-country="MT",Radio Albatro Web (World Music)
+https://radioalbatro.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Albatroxmasfly" tvg-logo="https://assets.laut.fm/dee161302445b8b1c8ef38c6933652eb?t=_120x120" group-title="Malta" tvg-country="MT",Radio Albatroxmasfly
+https://radioalbatroxmasfly.stream.laut.fm/radioalbatroxmasfly
+#EXTINF:-1 tvg-name="Radio GrooveMalta (80's)" tvg-logo="http://cdn-profiles.tunein.com/s354435/images/logoq.jpg?t=1" group-title="Malta" tvg-country="MT",Radio GrooveMalta (80's)
+https://listen.radioking.com/radio/792831/stream/861116
+#EXTINF:-1 tvg-name="RADIO Patata" tvg-logo="https://ui-avatars.com/api/?name=RADIO+Patata&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",RADIO Patata
+https://radiopatata.stream.laut.fm/radiopatata
+#EXTINF:-1 tvg-name="Radio To Live By (Christian Talk)" tvg-logo="http://cdn-profiles.tunein.com/s355626/images/logoq.jpg?t=1" group-title="Malta" tvg-country="MT",Radio To Live By (Christian Talk)
+https://onair7.xdevel.com/proxy/xautocloud_nkmr_2574?mp=/stream
+#EXTINF:-1 tvg-name="Radju Lehen il-Belt" tvg-logo="https://ui-avatars.com/api/?name=Radju+Lehen+il-Belt&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",Radju Lehen il-Belt
+https://az.wannastream.com/radio/8010/radjulehenil-beltvictoria?1585159351=
+#EXTINF:-1 tvg-name="Radju Leħen il-Belt Ġorġjana" tvg-logo="" group-title="Malta" tvg-country="MT",Radju Leħen il-Belt Ġorġjana
+https://s37.myradiostream.com/:9088/listen.mp3/;
+#EXTINF:-1 tvg-name="Radju Luminaria" tvg-logo="https://ui-avatars.com/api/?name=Radju+Luminaria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",Radju Luminaria
+https://az.wannastream.com/radio/8000/radjuluminaria
+#EXTINF:-1 tvg-name="Radju Malta" tvg-logo="https://ui-avatars.com/api/?name=Radju+Malta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",Radju Malta
+https://s38.myradiostream.com:6982/
+#EXTINF:-1 tvg-name="Radju Malta 1 93.7 (News)" tvg-logo="http://cdn-profiles.tunein.com/s8520/images/logoq.jpg?t=1" group-title="Malta" tvg-country="MT",Radju Malta 1 93.7 (News)
+http://s38.myradiostream.com/6982/listen.mp3
+#EXTINF:-1 tvg-name="Radju Malta 1 93.7 (News)" tvg-logo="http://cdn-profiles.tunein.com/s8520/images/logoq.jpg?t=1" group-title="Malta" tvg-country="MT",Radju Malta 1 93.7 (News)
+https://s38.myradiostream.com/6982/listen.mp3
+#EXTINF:-1 tvg-name="Radju Malta 2 105.9 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s218827/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radju Malta 2 105.9 (World Music)
+http://s11.myradiostream.com/4954/listen.mp3
+#EXTINF:-1 tvg-name="Radju Malta 2 105.9 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s218827/images/logoq.png?t=1" group-title="Malta" tvg-country="MT",Radju Malta 2 105.9 (World Music)
+https://s11.myradiostream.com/4954/listen.mp3
+#EXTINF:-1 tvg-name="Radju Maria Malta" tvg-logo="http://radjumarija.org/wp-content/uploads/2016/01/favicon-1.ico" group-title="Malta" tvg-country="MT",Radju Maria Malta
+http://dreamsiteradiocp.com:8102/
+#EXTINF:-1 tvg-name="Radju Marija" tvg-logo="" group-title="Malta" tvg-country="MT",Radju Marija
+https://dreamsiteradiocp2.com/proxy/rmmalta2?mp=/stream
+#EXTINF:-1 tvg-name="RADJU MARIJA MALTA" tvg-logo="https://radjumarija.org/wp-content/uploads/2016/01/favicon-1.ico" group-title="Malta" tvg-country="MT",RADJU MARIJA MALTA
+http://dreamsiteradiocp.com:8102/stream
+#EXTINF:-1 tvg-name="RTK Radio" tvg-logo="https://ui-avatars.com/api/?name=RTK+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta" tvg-country="MT",RTK Radio
+https://s2.radio.co/s955b1ced9/listen
+#EXTINF:-1 tvg-name="Smash Radio FM 104.6" tvg-logo="https://archive.org/download/radiostationlogos/Malta/smash-radio-fm-104-6.png" group-title="Malta" tvg-country="MT",Smash Radio FM 104.6
+https://headend.smashmalta.com/smashradio1046fm
+#EXTINF:-1 tvg-name="Vibe FM" tvg-logo="http://cdn-profiles.tunein.com/s132222/images/logoq.jpg?t=2" group-title="Malta" tvg-country="MT",Vibe FM
+https://vibe.mt/stream

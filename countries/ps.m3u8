@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Ajyal - Palestine" tvg-logo="http://cdn-profiles.tunein.com/s98835/images/logoq.png?t=161247" group-title="Palestine" tvg-country="PS",Ajyal - Palestine
+https://streamer.mada.ps:8208/ajyal
+#EXTINF:-1 tvg-name="Athan Radio 90.3 (Arabic Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s181974q.png" group-title="Palestine" tvg-country="PS",Athan Radio 90.3 (Arabic Music)
+http://streamer.mada.ps:8016/athan
+#EXTINF:-1 tvg-name="Awwab Quran Radio Al-Quds Jerusalem - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - القدس" tvg-logo="https://awwabradio.com/icon-512.png" group-title="Palestine" tvg-country="PS",Awwab Quran Radio Al-Quds Jerusalem - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - القدس
+https://awwabradio.com/quds
+#EXTINF:-1 tvg-name="CAMP Radio" tvg-logo="" group-title="Palestine" tvg-country="PS",CAMP Radio
+https://listen.camp:9000/campradio.ogg
+#EXTINF:-1 tvg-name="Gaza Radio 106.3 FM" tvg-logo="" group-title="Palestine" tvg-country="PS",Gaza Radio 106.3 FM
+https://c2.radioboss.fm:8961/stream
+#EXTINF:-1 tvg-name="Quran Radio Station-Nablus" tvg-logo="" group-title="Palestine" tvg-country="PS",Quran Radio Station-Nablus
+http://www.quran-radio.org:8002/
+#EXTINF:-1 tvg-name="Radio alHara" tvg-logo="https://radioalhara.net/img/radio-alhara-logo-512.png" group-title="Palestine" tvg-country="PS",Radio alHara
+https://stream.radioalhara.net/ra
+#EXTINF:-1 tvg-name="Radio Angham 92.6 (Arabic Music)" tvg-logo="http://cdn-profiles.tunein.com/s113171/images/logoq.png?t=161280" group-title="Palestine" tvg-country="PS",Radio Angham 92.6 (Arabic Music)
+https://streamer.mada.ps:8207/ANGHAM
+#EXTINF:-1 tvg-name="Raya FM" tvg-logo="https://static-roov.rctiplus.id/images/radio/raya-fm-1753330916.jpg" group-title="Palestine" tvg-country="PS",Raya FM
+https://rstream.hadara.ps/proxy/raya/stream
+#EXTINF:-1 tvg-name="Sawt El Ghad - Tarab" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7bT8sxvjzHGaSGYnFogkr7zWi0Fjubf_E-lKsH42c7g&s=10" group-title="Palestine" tvg-country="PS",Sawt El Ghad - Tarab
+https://sawtelghad.org:7007/;
+#EXTINF:-1 tvg-name="seba" tvg-logo="" group-title="Palestine" tvg-country="PS",seba
+http://213.6.93.254:8000/sebafm
+#EXTINF:-1 tvg-name="Voice of Palestine" tvg-logo="" group-title="Palestine" tvg-country="PS",Voice of Palestine
+https://pbc.furrera.ps/voiceofpalestine/tracks-a1/mono.m3u8
+#EXTINF:-1 tvg-name="إذاعة القرآن الكريم" tvg-logo="https://live.atyaf.co/api/public/stations/shabab/logo" group-title="Palestine" tvg-country="PS",إذاعة القرآن الكريم
+https://live.atyaf.co/listen/shabab/stream
+#EXTINF:-1 tvg-name="إذاعة صوت الغد 105.0 (Arabic Music)" tvg-logo="http://cdn-profiles.tunein.com/s192588/images/logoq.png?t=158835" group-title="Palestine" tvg-country="PS",إذاعة صوت الغد 105.0 (Arabic Music)
+https://sawtelghad.org/1050/stream
+#EXTINF:-1 tvg-name="راديو أجيال 103.4 (Arabic Music)" tvg-logo="http://cdn-profiles.tunein.com/s98835/images/logoq.png?t=161247" group-title="Palestine" tvg-country="PS",راديو أجيال 103.4 (Arabic Music)
+http://streamer.mada.ps:8008/ajyal

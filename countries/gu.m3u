@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="104.3 Boss FM" tvg-logo="" group-title="Guam" tvg-country="GU",104.3 Boss FM
+https://ice10.securenetsystems.net/KIJI
+#EXTINF:-1 tvg-name="Harvest Family Radio Guam" tvg-logo="https://khmg.org/wp-content/uploads/logo_330.png" group-title="Guam" tvg-country="GU",Harvest Family Radio Guam
+https://streaming.live365.com/a11295
+#EXTINF:-1 tvg-name="Isla 63" tvg-logo="http://cdn-radiotime-logos.tunein.com/s43934q.png" group-title="Guam" tvg-country="GU",Isla 63
+http://www.ophanim.net:9010
+#EXTINF:-1 tvg-name="Isla 63 - KUAM" tvg-logo="https://ui-avatars.com/api/?name=Isla+63+-+KUAM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Guam" tvg-country="GU",Isla 63 - KUAM
+https://www.ophanim.net:8444/s/9010
+#EXTINF:-1 tvg-name="Joy FM 91.9 (KSDA-FM)" tvg-logo="" group-title="Guam" tvg-country="GU",Joy FM 91.9 (KSDA-FM)
+https://ice5.securenetsystems.net:80/JOYFM
+#EXTINF:-1 tvg-name="KICH 630 AM 'Pwipwi Soulang Radio' Hagatna, Guam" tvg-logo="https://cdnrf.securenetsystems.net/file_radio/stations_large/PWIPWI/v5/album-art-default.png" group-title="Guam" tvg-country="GU",KICH 630 AM 'Pwipwi Soulang Radio' Hagatna, Guam
+https://ice25.securenetsystems.net/PWIPWI
+#EXTINF:-1 tvg-name="KIJI 104.3 FM Hagatna, Guam" tvg-logo="https://kiji-fm.linkedupradio.com/assets/images/logo/logo.png" group-title="Guam" tvg-country="GU",KIJI 104.3 FM Hagatna, Guam
+https://ice10.securenetsystems.net:80/KIJI
+#EXTINF:-1 tvg-name="KPRG" tvg-logo="http://cdn-radiotime-logos.tunein.com/s6063q.png" group-title="Guam" tvg-country="GU",KPRG
+https://peridot.streamguys1.com:5095/live
+#EXTINF:-1 tvg-name="KPRG 89.3" tvg-logo="" group-title="Guam" tvg-country="GU",KPRG 89.3
+http://peridot.streamguys.com:5090/live
+#EXTINF:-1 tvg-name="KUSG" tvg-logo="" group-title="Guam" tvg-country="GU",KUSG
+https://ice10.securenetsystems.net/KUSG
+#EXTINF:-1 tvg-name="Power 98" tvg-logo="https://ui-avatars.com/api/?name=Power+98&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Guam" tvg-country="GU",Power 98
+https://ice3.securenetsystems.net/KZGZ
+#EXTINF:-1 tvg-name="The Breeze 93.9 FM" tvg-logo="https://ui-avatars.com/api/?name=The+Breeze+93.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Guam" tvg-country="GU",The Breeze 93.9 FM
+https://www.ophanim.net:8444/s/8370
+#EXTINF:-1 tvg-name="The Kat - KGUM-FM" tvg-logo="https://ui-avatars.com/api/?name=The+Kat+-+KGUM-FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Guam" tvg-country="GU",The Kat - KGUM-FM
+https://ice2.securenetsystems.net/KGUMFM?ver=274640

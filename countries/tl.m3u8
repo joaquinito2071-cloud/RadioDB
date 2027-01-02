@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="AWR Timor Leste 92.3 FM" tvg-logo="https://awrtimorleste.org/icons/icon-512.png" group-title="Timor-Leste" tvg-country="TL",AWR Timor Leste 92.3 FM
+https://mediacp-id1.arenastreaming.com:2020/stream/awrtimorleste
+#EXTINF:-1 tvg-name="Rádio Comunidade Comoro 94.1 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-comunidade-comoro.jpg" group-title="Timor-Leste" tvg-country="TL",Rádio Comunidade Comoro 94.1 FM
+https://streaming.kalohan.net/proxy/comoro?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Comunidade Lospalos 100.9 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-comunidade-lospalos.png" group-title="Timor-Leste" tvg-country="TL",Rádio Comunidade Lospalos 100.9 FM
+https://streaming.kalohan.net/proxy/lospalos?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Comunidade Maubisse Mauloko 89.7 FM" tvg-logo="" group-title="Timor-Leste" tvg-country="TL",Rádio Comunidade Maubisse Mauloko 89.7 FM
+https://streaming.kalohan.net/proxy/mauloko?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Comunidade Tokodede 92.3 FM" tvg-logo="https://www.radiotokodede.tl/wp-content/uploads/2025/10/favicon.png" group-title="Timor-Leste" tvg-country="TL",Rádio Comunidade Tokodede 92.3 FM
+https://streaming.kalohan.net/proxy/tokodede?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Liberdade Dili 95.8 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-liberdade-dili.png" group-title="Timor-Leste" tvg-country="TL",Rádio Liberdade Dili 95.8 FM
+https://streaming.kalohan.net/proxy/raliber?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Povo Viqueque" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-povo-viqueque.png" group-title="Timor-Leste" tvg-country="TL",Rádio Povo Viqueque
+https://streaming.kalohan.net/proxy/viqueque?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Rakambia 99.5 FM" tvg-logo="" group-title="Timor-Leste" tvg-country="TL",Rádio Rakambia 99.5 FM
+https://streaming.kalohan.net/proxy/rakambia?mp=/stream
+#EXTINF:-1 tvg-name="Rádio Voz 89.4 FM (Dili)" tvg-logo="https://radiovozfm.com/wp-content/uploads/2019/06/Radio_Voz_89.4FM_no_tag.png" group-title="Timor-Leste" tvg-country="TL",Rádio Voz 89.4 FM (Dili)
+https://stream4.rcast.net/65809

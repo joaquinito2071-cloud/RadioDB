@@ -1,0 +1,39 @@
+[playlist]
+File1=https://ice25.securenetsystems.net/KKHJ
+Title1=93KHJ (KKHJ-FM 93.1)
+Length1=-1
+File2=https://us3.streamingpulse.com/ssl/7038
+Title2=Christmas 356 Santa's Radio
+Length2=-1
+File3=http://listen.181fm.com/181-xtraditional_128k.mp3?listenerId=esAdblock074493&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1669379836
+Title3=Christmas Classics
+Length3=-1
+File4=https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+Title4=Fox news
+Length4=-1
+File5=https://ice25.securenetsystems.net/KKBT
+Title5=KKBT 104.7 The Beat
+Length5=-1
+File6=https://npr-ice.streamguys1.com/live.mp3
+Title6=National Public Radio
+Length6=-1
+File7=http://mp3.planetradio.de/plrchannels/hqblackbeats.aac
+Title7=Planet black
+Length7=-1
+File8=http://rockfm.rockfm.com.tr:9450/
+Title8=S1lhoutte - Rock FM
+Length8=-1
+File9=https://ice26.securenetsystems.net/WVUV
+Title9=V103 WVUV 103.1
+Length9=-1
+File10=https://streamtunein.whff.radio:8070/stream
+Title10=WHFF 2 Spanish Mix DR Central (Hip Hop en Español)
+Length10=-1
+File11=https://stream.revma.ihrhls.com/zc2677/hls.m3u8?streamid=2677
+Title11=WMIL 106.1 FM
+Length11=-1
+File12=https://livecast1.soundofhope.org:2087/soh-live
+Title12=希望之声
+Length12=-1
+NumberOfEntries=12
+Version=2

@@ -1,0 +1,353 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="#Architectural*Noise" tvg-logo="https://cast.architectural-n.net/api/station/nerurus_room_rest/art/f0877892123ea8a2bd261154" group-title="Japan" tvg-country="JP",#Architectural*Noise
+https://cast.architectural-n.net/listen/nerurus_room_rest/radio.mp3
+#EXTINF:-1 tvg-name="103.7 pinoy love radio (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s188973/images/logoq.jpg?t=151385" group-title="Japan" tvg-country="JP",103.7 pinoy love radio (Adult Hits)
+http://s2.voscast.com:12454/
+#EXTINF:-1 tvg-name="83.4MHz FMSETAGAYA" tvg-logo="https://fmsetagaya.com/wp/wp-content/uploads/2020/02/1400-300x300.jpg" group-title="Japan" tvg-country="JP",83.4MHz FMSETAGAYA
+https://fmsetagaya834.out.airtime.pro/fmsetagaya834_a
+#EXTINF:-1 tvg-name="98.2 The Beat Japan" tvg-logo="" group-title="Japan" tvg-country="JP",98.2 The Beat Japan
+https://stream.zeno.fm/75c2pu6q01zuv
+#EXTINF:-1 tvg-name="A Radio for ACG & others" tvg-logo="https://hkradio.myaddr.io/api/station/new_radio/art/a6ea0df6141aff3b0519c707-1744450585.jpg" group-title="Japan" tvg-country="JP",A Radio for ACG & others
+https://hkradio.myaddr.io/listen/new_radio/radio.mp3
+#EXTINF:-1 tvg-name="AFN 360 Tokyo" tvg-logo="https://ui-avatars.com/api/?name=AFN+360+Tokyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",AFN 360 Tokyo
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_TKO_SC
+#EXTINF:-1 tvg-name="AFN GO TOKYO" tvg-logo="" group-title="Japan" tvg-country="JP",AFN GO TOKYO
+http://13743.live.streamtheworld.com/AFNP_TKO_SC
+#EXTINF:-1 tvg-name="AFN Iwakuni - The Eagle" tvg-logo="https://www.celsoazevedo.com/files/2026/afn-iwakuni.jpg" group-title="Japan" tvg-country="JP",AFN Iwakuni - The Eagle
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_IWA.mp3
+#EXTINF:-1 tvg-name="AFN Iwakuni 1575 (Language Learning)" tvg-logo="http://cdn-profiles.tunein.com/s14580/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Iwakuni 1575 (Language Learning)
+http://13743.live.streamtheworld.com:80/AFNP_IWA_SC?TGT=TuneIn&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNzk4MzE2MTMwLCJ0ZC1yZWciOmZhbHNlfQ.5VKfuU9vW1jsWtRZog_FIwFdTIOYXeusprIrY0jhOHA&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjEzMCwiaXNzIjoidGlzcnYifQ.Xvwllip-h58W-CAYa8cLV-gtMvFWHYcIfWdNNswX8L8&gdpr=0
+#EXTINF:-1 tvg-name="AFN Iwakuni 1575 (Language Learning)" tvg-logo="http://cdn-profiles.tunein.com/s14580/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Iwakuni 1575 (Language Learning)
+http://18433.live.streamtheworld.com:80/AFNP_IWA_SC?TGT=TuneIn&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNzk4MzE2MTc5LCJ0ZC1yZWciOmZhbHNlfQ.Ij5sGunQnzaYZ35MLynKsLnIRZ3xDSTkf6mPyBjszi0&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjE3OSwiaXNzIjoidGlzcnYifQ.xTWiXRmZdLYA-WTSycunCX2s22i1iXpkrue4Ok9GvZU&gdpr=0
+#EXTINF:-1 tvg-name="AFN Iwakuni 1575 (Language Learning)" tvg-logo="http://cdn-profiles.tunein.com/s14580/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Iwakuni 1575 (Language Learning)
+https://13743.live.streamtheworld.com:443/AFNP_IWA_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjEzMCwiaXNzIjoidGlzcnYifQ.Xvwllip-h58W-CAYa8cLV-gtMvFWHYcIfWdNNswX8L8&gdpr=0
+#EXTINF:-1 tvg-name="AFN Iwakuni 1575 (Language Learning)" tvg-logo="http://cdn-profiles.tunein.com/s14580/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Iwakuni 1575 (Language Learning)
+https://18433.live.streamtheworld.com:443/AFNP_IWA_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjE3OSwiaXNzIjoidGlzcnYifQ.xTWiXRmZdLYA-WTSycunCX2s22i1iXpkrue4Ok9GvZU&gdpr=0
+#EXTINF:-1 tvg-name="AFN Misawa - The Eagle" tvg-logo="https://www.celsoazevedo.com/files/2026/afn-misawa.jpg" group-title="Japan" tvg-country="JP",AFN Misawa - The Eagle
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_MSW.mp3
+#EXTINF:-1 tvg-name="AFN Misawa 1575" tvg-logo="http://cdn-profiles.tunein.com/s14574/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Misawa 1575
+http://14943.live.streamtheworld.com:80/AFNP_MSW_SC?TGT=TuneIn&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNzk4MzE2MTI4LCJ0ZC1yZWciOmZhbHNlfQ.8l4tLDZQl8nYih7A68J66UCVbIDs1f9vUvK2_Hn5k60&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjEyOCwiaXNzIjoidGlzcnYifQ.4dHnuo7FUhuZeH8UjPzmqhWvVbHuI0u4YlABWwDPZ40&gdpr=0
+#EXTINF:-1 tvg-name="AFN Misawa 1575" tvg-logo="http://cdn-profiles.tunein.com/s14574/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Misawa 1575
+http://18433.live.streamtheworld.com:80/AFNP_MSW_SC?TGT=TuneIn&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNzk4MzE2MTU0LCJ0ZC1yZWciOmZhbHNlfQ.5n9PBhRfhIcNi1Db5RRSb7MSvgg9J0EsyADcK2tASzc&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjE1NCwiaXNzIjoidGlzcnYifQ.6K2nQEvClXrcT9I92wa_cImKieaWW7_UmaS7DedA3y4&gdpr=0
+#EXTINF:-1 tvg-name="AFN Misawa 1575" tvg-logo="http://cdn-profiles.tunein.com/s14574/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Misawa 1575
+https://14553.live.streamtheworld.com:443/AFNP_MSW_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjEyOCwiaXNzIjoidGlzcnYifQ.4dHnuo7FUhuZeH8UjPzmqhWvVbHuI0u4YlABWwDPZ40&gdpr=0
+#EXTINF:-1 tvg-name="AFN Misawa 1575" tvg-logo="http://cdn-profiles.tunein.com/s14574/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Misawa 1575
+https://14943.live.streamtheworld.com:443/AFNP_MSW_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjE1NCwiaXNzIjoidGlzcnYifQ.6K2nQEvClXrcT9I92wa_cImKieaWW7_UmaS7DedA3y4&gdpr=0
+#EXTINF:-1 tvg-name="AFN Okinawa - The Eagle" tvg-logo="https://www.celsoazevedo.com/files/2026/afn-okinawa.jpg" group-title="Japan" tvg-country="JP",AFN Okinawa - The Eagle
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OKN.mp3
+#EXTINF:-1 tvg-name="AFN Sasebo - The Eagle" tvg-logo="https://www.celsoazevedo.com/files/2026/afn-sasebo.jpg" group-title="Japan" tvg-country="JP",AFN Sasebo - The Eagle
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_SBO.mp3
+#EXTINF:-1 tvg-name="AFN Sasebo 1575 (Language Learning)" tvg-logo="http://cdn-profiles.tunein.com/s14578/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Sasebo 1575 (Language Learning)
+http://27823.live.streamtheworld.com:80/AFNP_SBO_SC?TGT=TuneIn&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNzk4MzE2MTI0LCJ0ZC1yZWciOmZhbHNlfQ.AGg9b-T8xvpwVXIyAGiD97HfatrwsuM_jsVmJ8Zh6kA&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjEyNCwiaXNzIjoidGlzcnYifQ.mX3kwlItDV-1TfE0mKQlqkLPGajvaCYu52zB0t3TjOE&gdpr=0
+#EXTINF:-1 tvg-name="AFN Sasebo 1575 (Language Learning)" tvg-logo="http://cdn-profiles.tunein.com/s14578/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Sasebo 1575 (Language Learning)
+http://27913.live.streamtheworld.com:80/AFNP_SBO_SC?TGT=TuneIn&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNzk4MzE2MjA0LCJ0ZC1yZWciOmZhbHNlfQ.j29mSFKQqZeLz3rseT9-iB3-wGIMSbAR32mqgMKSZ7U&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjIwNCwiaXNzIjoidGlzcnYifQ.jVTTnLfT926OjgzGd9shfweQ7EJd2gP6VVUMtWQzK-0&gdpr=0
+#EXTINF:-1 tvg-name="AFN Sasebo 1575 (Language Learning)" tvg-logo="http://cdn-profiles.tunein.com/s14578/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Sasebo 1575 (Language Learning)
+https://25453.live.streamtheworld.com:443/AFNP_SBO_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjIwNCwiaXNzIjoidGlzcnYifQ.jVTTnLfT926OjgzGd9shfweQ7EJd2gP6VVUMtWQzK-0&gdpr=0
+#EXTINF:-1 tvg-name="AFN Sasebo 1575 (Language Learning)" tvg-logo="http://cdn-profiles.tunein.com/s14578/images/logoq.png" group-title="Japan" tvg-country="JP",AFN Sasebo 1575 (Language Learning)
+https://27863.live.streamtheworld.com:443/AFNP_SBO_SC?TGT=TuneIn&DIST=TuneIn&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjEyNCwiaXNzIjoidGlzcnYifQ.mX3kwlItDV-1TfE0mKQlqkLPGajvaCYu52zB0t3TjOE&gdpr=0
+#EXTINF:-1 tvg-name="AFN The Eagle" tvg-logo="https://ui-avatars.com/api/?name=AFN+The+Eagle&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",AFN The Eagle
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_TKOAAC_SC
+#EXTINF:-1 tvg-name="AISA Radio ALPS" tvg-logo="https://aisa.radioalps.com/static/icons/aisa-radio-icon-180.png" group-title="Japan" tvg-country="JP",AISA Radio ALPS
+https://aisa.radioalps.com/radio
+#EXTINF:-1 tvg-name="All Classical New Releases" tvg-logo="https://cdn.radoxo.com/images/japan/all-classical-new-releases.webp?v=1791194402" group-title="Japan" tvg-country="JP",All Classical New Releases
+https://mpc1.mediacp.eu:8038/stream
+#EXTINF:-1 tvg-name="All Classical Piano Chamber Works and Concertos" tvg-logo="https://cdn.radoxo.com/images/japan/all-classical-piano-chamber-works-and-concertos.webp?v=1791194402" group-title="Japan" tvg-country="JP",All Classical Piano Chamber Works and Concertos
+https://mpc1.mediacp.eu:8040/stream
+#EXTINF:-1 tvg-name="An Opera Celebration" tvg-logo="https://cdn.radoxo.com/images/japan/an-opera-celebration.webp?v=1791194402" group-title="Japan" tvg-country="JP",An Opera Celebration
+https://mpc1.mediacp.eu/stream/beethoveninsequence
+#EXTINF:-1 tvg-name="Anime Para Ti" tvg-logo="https://images.zeno.fm/TrBD3tEtOJbMAdKu3XR64pWUT2XTjBhzgn2n2w_lFnE/rs:fit:500:500/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNBeF92bDF3b01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNBZ0lEeWlBb01vZ0VFZW1WdWJ3L2ltYWdlLz9yZXNpemU9NTAweDUwMCZ1cGRhdGVkPTE2NjI3NzM0MjEwMDA.webp" group-title="Japan" tvg-country="JP",Anime Para Ti
+https://stream.zeno.fm/qpn8mkt8c4duv
+#EXTINF:-1 tvg-name="Animenfo" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2014/11/Animenfo-Radio.jpg" group-title="Japan" tvg-country="JP",Animenfo
+https://stream.zenolive.com/xwa8ckz7mzzuv.aac
+#EXTINF:-1 tvg-name="Antenna Web Tokyo" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Japan" tvg-country="JP",Antenna Web Tokyo
+https://tinyurl.com/Antenna-Web-Tokyo
+#EXTINF:-1 tvg-name="AshiyaRadio〜アシヤ・ラヂヲ〜" tvg-logo="https://static.wixstatic.com/media/da9e0b_7c54de8c1f934d67bdab3cec46be5c3e~mv2.png/v1/fill/w_1070,h_1080,al_c/da9e0b_7c54de8c1f934d67bdab3cec46be5c3e~mv2.png" group-title="Japan" tvg-country="JP",AshiyaRadio〜アシヤ・ラヂヲ〜
+https://s3.radio.co/sc8d895604/listen
+#EXTINF:-1 tvg-name="asia DREAM radio - Japan Hits" tvg-logo="" group-title="Japan" tvg-country="JP",asia DREAM radio - Japan Hits
+https://quincy.torontocast.com:2020/stream.mp3
+#EXTINF:-1 tvg-name="Beacon FM" tvg-logo="http://cdn-profiles.tunein.com/s364430/images/logoq.png?t=1" group-title="Japan" tvg-country="JP",Beacon FM
+https://cast5.asurahosting.com/proxy/sunesis/stream
+#EXTINF:-1 tvg-name="Beethoven Piano Sonatas" tvg-logo="https://cdn.radoxo.com/images/japan/beethoven-piano-sonatas.webp?v=1791194402" group-title="Japan" tvg-country="JP",Beethoven Piano Sonatas
+https://mpc1.mediacp.eu/stream/globaltopcharts
+#EXTINF:-1 tvg-name="Big B Radio #JPOP" tvg-logo="http://cdn-profiles.tunein.com/s135097/images/logoq.png?t=158317" group-title="Japan" tvg-country="JP",Big B Radio #JPOP
+https://antares.dribbcast.com/proxy/jpop?mp=/s
+#EXTINF:-1 tvg-name="BOX : Japan City Pop - 日本のシティポップ" tvg-logo="http://cdn-profiles.tunein.com/s341316/images/logoq.jpg?t=1" group-title="Japan" tvg-country="JP",BOX : Japan City Pop - 日本のシティポップ
+https://play.streamafrica.net/japancitypop
+#EXTINF:-1 tvg-name="Chiafuru" tvg-logo="https://cdn.comic.studio/avatars/37112.3f07b3e0a35911883b8180c5658acbe0.png" group-title="Japan" tvg-country="JP",Chiafuru
+https://chiafuru.fun/stream/nanahira-releases@128
+#EXTINF:-1 tvg-name="City Pop" tvg-logo="" group-title="Japan" tvg-country="JP",City Pop
+https://stream-152.zeno.fm/7ps12542808uv
+#EXTINF:-1 tvg-name="City Pop One" tvg-logo="https://pbs.twimg.com/profile_images/1613873763149283329/mfOYmC0L_400x400.jpg" group-title="Japan" tvg-country="JP",City Pop One
+http://65.21.61.215:8000/citypopone
+#EXTINF:-1 tvg-name="City Poppers" tvg-logo="https://images.zeno.fm/DLSVIBWBYKpUn-nz7V1aA5IAtvvjzpPVVSeAH04VGHU/rs:fill:152:152/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNjY0NzU4MTQtYWJiMy00NWFhLThjZWUtMDk3YzIzOTIyOTQ0L2ltYWdlLz91PTE2NzcxNTExNDEwMDA" group-title="Japan" tvg-country="JP",City Poppers
+https://stream.zeno.fm/ricmeoweux2uv
+#EXTINF:-1 tvg-name="ERS Earth Radio Station" tvg-logo="https://www.celsoazevedo.com/files/2026/ers-earth-radio-station.png" group-title="Japan" tvg-country="JP",ERS Earth Radio Station
+https://live.minano-radio.com/ers
+#EXTINF:-1 tvg-name="FLASHBACK DA MEGA (80's)" tvg-logo="http://cdn-profiles.tunein.com/s356566/images/logoq.png?t=1" group-title="Japan" tvg-country="JP",FLASHBACK DA MEGA (80's)
+https://c44.radioboss.fm:8134/stream
+#EXTINF:-1 tvg-name="fm GIG - Channel A" tvg-logo="https://www.celsoazevedo.com/files/2026/fm-gig.jpg" group-title="Japan" tvg-country="JP",fm GIG - Channel A
+http://219.117.222.167:8020/giglive
+#EXTINF:-1 tvg-name="fm GIG - Channel B" tvg-logo="https://www.celsoazevedo.com/files/2026/fm-gig.jpg" group-title="Japan" tvg-country="JP",fm GIG - Channel B
+http://219.117.222.166:8020/giglive2
+#EXTINF:-1 tvg-name="fm GIG - Channel C" tvg-logo="https://www.celsoazevedo.com/files/2026/fm-gig.jpg" group-title="Japan" tvg-country="JP",fm GIG - Channel C
+http://219.117.222.169:8020/giglive
+#EXTINF:-1 tvg-name="FM Kahoku" tvg-logo="http://cdn-radiotime-logos.tunein.com/s159022q.png" group-title="Japan" tvg-country="JP",FM Kahoku
+http://radio.kahoku.net:8000/
+#EXTINF:-1 tvg-name="FM Kahoku" tvg-logo="https://ui-avatars.com/api/?name=FM+Kahoku&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",FM Kahoku
+https://radio.kahoku.net:8443/
+#EXTINF:-1 tvg-name="FM Kahoku 78.7 (FMかほく, JOZZ5AM-FM, 78.7 MHz, Kahoku City, Ishikawa)" tvg-logo="" group-title="Japan" tvg-country="JP",FM Kahoku 78.7 (FMかほく, JOZZ5AM-FM, 78.7 MHz, Kahoku City, Ishikawa)
+http://radio.kahoku.net:8000/;
+#EXTINF:-1 tvg-name="FM Setagaya 83.4 (192k)" tvg-logo="https://fmsetagaya.com/wp/wp-content/uploads/2019/01/cropped-icon512.gif" group-title="Japan" tvg-country="JP",FM Setagaya 83.4 (192k)
+https://fmsetagaya834.out.airtime.pro/fmsetagaya834_c
+#EXTINF:-1 tvg-name="FMわいわい 77.8 (Local News)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25002q.png" group-title="Japan" tvg-country="JP",FMわいわい 77.8 (Local News)
+https://tcc117.jp/fmyy/asx/simulbroadcast.mp3
+#EXTINF:-1 tvg-name="Fred Film Radio(日本語)" tvg-logo="" group-title="Japan" tvg-country="JP",Fred Film Radio(日本語)
+https://s10.webradio-hosting.com/proxy/fredradiojp/stream
+#EXTINF:-1 tvg-name="Freebird" tvg-logo="https://ui-avatars.com/api/?name=Freebird&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",Freebird
+http://freebird.ddns.net:8010/stream.nsv
+#EXTINF:-1 tvg-name="Future Groove FM" tvg-logo="https://ui-avatars.com/api/?name=Future+Groove+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",Future Groove FM
+https://streamer.radio.co/s4b3dafa6d/listen
+#EXTINF:-1 tvg-name="Gensokyo Radio" tvg-logo="https://gensokyoradio.net/favicon.ico" group-title="Japan" tvg-country="JP",Gensokyo Radio
+https://stream.gensokyoradio.net/3
+#EXTINF:-1 tvg-name="Go-Ozu Radio" tvg-logo="https://good-air.com/wp-content/uploads/2026/03/GOOZU-RADIO-600x600.png" group-title="Japan" tvg-country="JP",Go-Ozu Radio
+https://a11.asurahosting.com:9280/radio.mp3
+#EXTINF:-1 tvg-name="Gotanno Radio micro FM station" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mdnuovYgEJ9KclQYa5ECb4eR_94VbI-hNx4-Ml5YA7OQ=s900-c-k-c0x00ffffff-no-rj" group-title="Japan" tvg-country="JP",Gotanno Radio micro FM station
+https://radio.gotanno.love/;
+#EXTINF:-1 tvg-name="Happy Hardcore Radio (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s175253/images/logoq.jpg" group-title="Japan" tvg-country="JP",Happy Hardcore Radio (Variety)
+http://www.happyhardcore.com/livestreams/p/u9/
+#EXTINF:-1 tvg-name="Happy Hardcore Radio (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s175253/images/logoq.jpg" group-title="Japan" tvg-country="JP",Happy Hardcore Radio (Variety)
+https://www.happyhardcore.com/livestreams/p/u9/
+#EXTINF:-1 tvg-name="ICPRM RADIO Japan" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128" group-title="Japan" tvg-country="JP",ICPRM RADIO Japan
+https://stream.zenolive.com/ens1rg7dk1duv
+#EXTINF:-1 tvg-name="j pop tunner" tvg-logo="https://ui-avatars.com/api/?name=j+pop+tunner&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",j pop tunner
+https://stream3.svrdedicado.org/8064/stream
+#EXTINF:-1 tvg-name="J-Club Powerplay HipHop" tvg-logo="" group-title="Japan" tvg-country="JP",J-Club Powerplay HipHop
+https://kathy.torontocast.com:3350/;
+#EXTINF:-1 tvg-name="J-Club Powerplay HipHop(Asia DREAM Radio)" tvg-logo="" group-title="Japan" tvg-country="JP",J-Club Powerplay HipHop(Asia DREAM Radio)
+https://kathy.torontocast.com:3350/;?shoutcast
+#EXTINF:-1 tvg-name="J-Pop Christmas" tvg-logo="https://moremalc.com/jc512.jpeg" group-title="Japan" tvg-country="JP",J-Pop Christmas
+https://cast3.torontocast.com:1170/;
+#EXTINF:-1 tvg-name="J-POP Powerplay" tvg-logo="https://cdn-radiotime-logos.tunein.com/s260995g.png" group-title="Japan" tvg-country="JP",J-POP Powerplay
+https://kathy.torontocast.com:3560/
+#EXTINF:-1 tvg-name="J-Pop Powerplay" tvg-logo="" group-title="Japan" tvg-country="JP",J-Pop Powerplay
+https://kathy.torontocast.com:3560/;
+#EXTINF:-1 tvg-name="J-Pop Powerplay Kawaii" tvg-logo="" group-title="Japan" tvg-country="JP",J-Pop Powerplay Kawaii
+https://kathy.torontocast.com:3060/;
+#EXTINF:-1 tvg-name="J-Pop Powerplay Kawaii(asia dream radio)" tvg-logo="" group-title="Japan" tvg-country="JP",J-Pop Powerplay Kawaii(asia dream radio)
+https://kathy.torontocast.com:3060/;?shoutcast
+#EXTINF:-1 tvg-name="J-Pop Sakura (asia DREAM radio)" tvg-logo="" group-title="Japan" tvg-country="JP",J-Pop Sakura (asia DREAM radio)
+http://quincy.torontocast.com:2070/stream.mp3
+#EXTINF:-1 tvg-name="J-Pop Sakura (asia DREAM radio)" tvg-logo="https://moremalc.com/natsukashii.jpeg" group-title="Japan" tvg-country="JP",J-Pop Sakura (asia DREAM radio)
+https://quincy.torontocast.com:2070/stream.mp3
+#EXTINF:-1 tvg-name="J-Rock PowerPlay" tvg-logo="" group-title="Japan" tvg-country="JP",J-Rock PowerPlay
+https://kathy.torontocast.com:3340/stream
+#EXTINF:-1 tvg-name="J-Rock Powerplay(Asia DREAM Radio)" tvg-logo="" group-title="Japan" tvg-country="JP",J-Rock Powerplay(Asia DREAM Radio)
+https://kathy.torontocast.com:3340/;?shoutcast
+#EXTINF:-1 tvg-name="J-side Radio Chill" tvg-logo="https://ui-avatars.com/api/?name=J-side+Radio+Chill&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",J-side Radio Chill
+https://stream.zeno.fm/gh0tatii7kitv
+#EXTINF:-1 tvg-name="J1" tvg-logo="https://ui-avatars.com/api/?name=J1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",J1
+https://jenny.torontocast.com:8056/stream.nsv
+#EXTINF:-1 tvg-name="J1 Gold (HTTP)" tvg-logo="" group-title="Japan" tvg-country="JP",J1 Gold (HTTP)
+http://jenny.torontocast.com:8062/
+#EXTINF:-1 tvg-name="J1 HITS" tvg-logo="https://mmo.aiircdn.com/387/5e763985f1dab.png" group-title="Japan" tvg-country="JP",J1 HITS
+https://jenny.torontocast.com:2000/stream/J1HITS?_=184325
+#EXTINF:-1 tvg-name="J1 HITS" tvg-logo="https://mmo.aiircdn.com/387/5e763a347e800.png" group-title="Japan" tvg-country="JP",J1 HITS
+https://jenny.torontocast.com:2000/stream/J1HITS?_=538100
+#EXTINF:-1 tvg-name="J1 Hits (HTTP)" tvg-logo="" group-title="Japan" tvg-country="JP",J1 Hits (HTTP)
+http://jenny.torontocast.com:8056/
+#EXTINF:-1 tvg-name="Japan Hits - asia DREAM radio" tvg-logo="https://moremalc.com/japanhits188.jpg" group-title="Japan" tvg-country="JP",Japan Hits - asia DREAM radio
+http://quincy.torontocast.com:2020/stream.mp3
+#EXTINF:-1 tvg-name="japanculture" tvg-logo="https://assets.laut.fm/2a4195ed8e350d8061f1e4d93e540ed5?t=_120x120" group-title="Japan" tvg-country="JP",japanculture
+https://japanculture.stream.laut.fm/japanculture
+#EXTINF:-1 tvg-name="Japanimradio" tvg-logo="https://studio.create.radio/station/s16e1141774/icon?t=1797893504" group-title="Japan" tvg-country="JP",Japanimradio
+https://streams.create.radio/s16e1141774/listen
+#EXTINF:-1 tvg-name="Japanimradio Music (Japanese Music)" tvg-logo="http://cdn-profiles.tunein.com/s302069/images/logoq.png?t=9" group-title="Japan" tvg-country="JP",Japanimradio Music (Japanese Music)
+https://streams.create.radio/s16e1141774/mobile
+#EXTINF:-1 tvg-name="Jazz Sakura" tvg-logo="" group-title="Japan" tvg-country="JP",Jazz Sakura
+https://kathy.torontocast.com:3330/;
+#EXTINF:-1 tvg-name="Jazz Sakura (asia dream radio)" tvg-logo="" group-title="Japan" tvg-country="JP",Jazz Sakura (asia dream radio)
+http://kathy.torontocast.com:3330/stream/1/?esPlayer&cb=82181.mp3
+#EXTINF:-1 tvg-name="JMusicAnime Radio (J-Pop)" tvg-logo="http://cdn-profiles.tunein.com/s287770/images/logoq.jpg" group-title="Japan" tvg-country="JP",JMusicAnime Radio (J-Pop)
+http://stream.zenolive.com/g0wsfbbaft5tv
+#EXTINF:-1 tvg-name="JMusicAnime Radio (J-Pop)" tvg-logo="http://cdn-profiles.tunein.com/s287770/images/logoq.jpg" group-title="Japan" tvg-country="JP",JMusicAnime Radio (J-Pop)
+https://stream.zenolive.com/g0wsfbbaft5tv
+#EXTINF:-1 tvg-name="JPopsuki Radio" tvg-logo="" group-title="Japan" tvg-country="JP",JPopsuki Radio
+http://65.21.170.149:8000/stream
+#EXTINF:-1 tvg-name="JPopsuki Radio (J-Pop)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s136422q.png" group-title="Japan" tvg-country="JP",JPopsuki Radio (J-Pop)
+http://jpopsuki.fm:8000/stream
+#EXTINF:-1 tvg-name="Justplay" tvg-logo="https://assets.laut.fm/e2ba4c2950bdc47c7af05acebcdb9661" group-title="Japan" tvg-country="JP",Justplay
+https://justplay.stream.laut.fm/justplay
+#EXTINF:-1 tvg-name="Kamakura FM" tvg-logo="" group-title="Japan" tvg-country="JP",Kamakura FM
+https://stream.laut.fm/kamakura
+#EXTINF:-1 tvg-name="Kawaii Anime Radio" tvg-logo="" group-title="Japan" tvg-country="JP",Kawaii Anime Radio
+http://158.69.227.214:8137/stream
+#EXTINF:-1 tvg-name="Knob Bear FM - Ambience" tvg-logo="https://raw.githubusercontent.com/knobbearfm/knobbearfm_assets/e2cfad6333d6d40123b6b267a63a16f60ae8b7a2/knob%20bear.png" group-title="Japan" tvg-country="JP",Knob Bear FM - Ambience
+https://fm.knobbear.com/listen/knobbear.fm/radio.mp3
+#EXTINF:-1 tvg-name="Listen.Moe JPop Vorbis" tvg-logo="https://listen.moe/favicon.ico" group-title="Japan" tvg-country="JP",Listen.Moe JPop Vorbis
+https://listen.moe/stream
+#EXTINF:-1 tvg-name="Mew Wave Radio (80's)" tvg-logo="http://cdn-profiles.tunein.com/s363655/images/logoq.png?t=1" group-title="Japan" tvg-country="JP",Mew Wave Radio (80's)
+https://radio.furry-feline.com/listen/mewwaveradio/radio.mp3
+#EXTINF:-1 tvg-name="Miku Radio" tvg-logo="https://miku.fm/static/uploads/browser_icon/60.1740888865.png" group-title="Japan" tvg-country="JP",Miku Radio
+https://miku.fm/listen/miku/mp3-320
+#EXTINF:-1 tvg-name="MILCpod" tvg-logo="https://booth.pximg.net/1b3b1730-3c83-47fb-bb90-5043af605d63/i/8135483/4636d6a4-f95b-45b3-abd8-cad490173211_base_resized.jpg" group-title="Japan" tvg-country="JP",MILCpod
+https://radio.milradio.info:9000/milcpod.m3u8
+#EXTINF:-1 tvg-name="Moon Mission" tvg-logo="https://ui-avatars.com/api/?name=Moon+Mission&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",Moon Mission
+https://uk5.internet-radio.com/proxy/mmr?mp=/stream
+#EXTINF:-1 tvg-name="Moon Mission Recordings" tvg-logo="" group-title="Japan" tvg-country="JP",Moon Mission Recordings
+http://uk5.internet-radio.com:8306/
+#EXTINF:-1 tvg-name="Moon Mission Recordings, Tokyo Deep and Electronic" tvg-logo="https://static.wixstatic.com/media/b4e9b8_d568257bd6474ac0ad5ea280d38461e4~mv2.png/v1/fill/w_403,h_406,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/MOON%20MISSION%202_0%20%E3%83%AD%E3%82%B4%E3%80%80%E9%BB%92%E3%80%801000x1000.png" group-title="Japan" tvg-country="JP",Moon Mission Recordings, Tokyo Deep and Electronic
+https://uk5.internet-radio.com/proxy/mmr?mp=/stream;
+#EXTINF:-1 tvg-name="Neko-Network Radio: Anime/Japanese" tvg-logo="http://anime-radio.neko-network.net/images/logo.png" group-title="Japan" tvg-country="JP",Neko-Network Radio: Anime/Japanese
+http://listen.nekonetwork.moe:8400/anime.mp3
+#EXTINF:-1 tvg-name="NFRS Radio" tvg-logo="https://static.wixstatic.com/media/1173e1_f007caeef2d94fb0bf49c6def3226b8f%7Emv2.jpg/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/1173e1_f007caeef2d94fb0bf49c6def3226b8f%7Emv2.jpg" group-title="Japan" tvg-country="JP",NFRS Radio
+https://securestreams.autopo.st:2592/stream?t=1769818665235
+#EXTINF:-1 tvg-name="NHK WORLD RADIO" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" group-title="Japan" tvg-country="JP",NHK WORLD RADIO
+https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media2/index.m3u8
+#EXTINF:-1 tvg-name="NHK WORLD RADIO 3" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" group-title="Japan" tvg-country="JP",NHK WORLD RADIO 3
+http://shoutcast.wrn.org:8025/nhk41left
+#EXTINF:-1 tvg-name="NHK WORLD RADIO 4" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" group-title="Japan" tvg-country="JP",NHK WORLD RADIO 4
+http://streaming.edmradio.online:8025/nhk41left
+#EXTINF:-1 tvg-name="NHK WORLD RADIO 5" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" group-title="Japan" tvg-country="JP",NHK WORLD RADIO 5
+http://shoutcast.wrn.org:8025/nhk41right
+#EXTINF:-1 tvg-name="NHK WORLD RADIO 6" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" group-title="Japan" tvg-country="JP",NHK WORLD RADIO 6
+http://streaming.edmradio.online:8025/nhk41right
+#EXTINF:-1 tvg-name="NHK WORLD RADIO-2" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" group-title="Japan" tvg-country="JP",NHK WORLD RADIO-2
+https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media11/index.m3u8
+#EXTINF:-1 tvg-name="NHK WORLD RADIO-3" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" group-title="Japan" tvg-country="JP",NHK WORLD RADIO-3
+https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media12/index.m3u8
+#EXTINF:-1 tvg-name="NHK WORLD RADIO-4" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" group-title="Japan" tvg-country="JP",NHK WORLD RADIO-4
+https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media13/index.m3u8
+#EXTINF:-1 tvg-name="NHK WORLD RADIO-5" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" group-title="Japan" tvg-country="JP",NHK WORLD RADIO-5
+https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media3/index.m3u8
+#EXTINF:-1 tvg-name="NHKワールド・ラジオ日本" tvg-logo="https://www3.nhk.or.jp/nhkworld/assets/images/statics/ja_nw_premium_img_2019.png" group-title="Japan" tvg-country="JP",NHKワールド・ラジオ日本
+https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8
+#EXTINF:-1 tvg-name="Nightwave Plaza (Chill)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s256764q.png" group-title="Japan" tvg-country="JP",Nightwave Plaza (Chill)
+https://radio.plaza.one/mp3
+#EXTINF:-1 tvg-name="Nightwave Plaza (HLS)" tvg-logo="https://plaza.one/icons/apple-touch-icon.png" group-title="Japan" tvg-country="JP",Nightwave Plaza (HLS)
+http://radio.plaza.one/hls
+#EXTINF:-1 tvg-name="Nightwave Plaza (Opus 64)" tvg-logo="https://plaza.one/icons/apple-touch-icon.png" group-title="Japan" tvg-country="JP",Nightwave Plaza (Opus 64)
+http://radio.plaza.one/ogg_low
+#EXTINF:-1 tvg-name="Nightwave Plaza OPUS 96" tvg-logo="" group-title="Japan" tvg-country="JP",Nightwave Plaza OPUS 96
+http://radio.plaza.one/opus
+#EXTINF:-1 tvg-name="Nonstop Casiopea" tvg-logo="http://cdn-profiles.tunein.com/s268922/images/logoq.png?t=1" group-title="Japan" tvg-country="JP",Nonstop Casiopea
+https://nonstopcasiopea.radioca.st/
+#EXTINF:-1 tvg-name="Nonstop Casiopea" tvg-logo="" group-title="Japan" tvg-country="JP",Nonstop Casiopea
+https://nonstopcasiopea.radioca.st/;
+#EXTINF:-1 tvg-name="Opening Radio" tvg-logo="https://zeno.fm/static/icons/apple-icon-120x120.png" group-title="Japan" tvg-country="JP",Opening Radio
+http://stream.zeno.fm/tza2ayy47qruv
+#EXTINF:-1 tvg-name="Otaku Music Radio" tvg-logo="" group-title="Japan" tvg-country="JP",Otaku Music Radio
+https://kathy.torontocast.com:2880/;?type=http&nocache=1606748882
+#EXTINF:-1 tvg-name="otohama Coastal Soundscape from The University of Tokyo International Coastal Research Center (Otsuchi, Iwate)" tvg-logo="http://cyberforest.nenv.k.u-tokyo.ac.jp/image/otohama3.jpg" group-title="Japan" tvg-country="JP",otohama Coastal Soundscape from The University of Tokyo International Coastal Research Center (Otsuchi, Iwate)
+http://mp3s.nc.u-tokyo.ac.jp/OTSUCHI_CyberForest.mp3
+#EXTINF:-1 tvg-name="Ottava" tvg-logo="https://ottava.jp/img/common/touch_icon.png" group-title="Japan" tvg-country="JP",Ottava
+http://ottava2.out.airtime.pro:8000/ottava2_a
+#EXTINF:-1 tvg-name="R/a/dio" tvg-logo="" group-title="Japan" tvg-country="JP",R/a/dio
+https://relay0.r-a-d.io/main.mp3
+#EXTINF:-1 tvg-name="Radi.fm Classical Global" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm Classical Global
+https://live.radi.fm/live/stn%3A69ac40e04d0644b2/index.m3u8
+#EXTINF:-1 tvg-name="Radi.fm Classical Global" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm Classical Global
+https://live.radi.fm/stream/en.aac
+#EXTINF:-1 tvg-name="Radi.fm Clásica Global" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm Clásica Global
+https://live.radi.fm/live/stn%3Aac83060d5fc74312/index.m3u8
+#EXTINF:-1 tvg-name="Radi.fm Clásica Global" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm Clásica Global
+https://live.radi.fm/stream/es.aac
+#EXTINF:-1 tvg-name="Radi.fm Klassik DACH" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm Klassik DACH
+https://live.radi.fm/live/stn%3Adc8e0d915dad44e7/index.m3u8
+#EXTINF:-1 tvg-name="Radi.fm Klassik DACH" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm Klassik DACH
+https://live.radi.fm/stream/de.aac
+#EXTINF:-1 tvg-name="Radi.fm Monde Classique" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm Monde Classique
+https://live.radi.fm/live/stn%3A0af489e6915b4f23/index.m3u8
+#EXTINF:-1 tvg-name="Radi.fm Monde Classique" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm Monde Classique
+https://live.radi.fm/stream/fr.aac
+#EXTINF:-1 tvg-name="Radi.fm Nippon" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm Nippon
+https://live.radi.fm/live/stn%3Af7df1c8bba9c4e50/index.m3u8
+#EXTINF:-1 tvg-name="Radi.fm クラシック Nippon" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm クラシック Nippon
+https://live.radi.fm/stream/ja.aac
+#EXTINF:-1 tvg-name="Radi.fm 中文古典音乐" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm 中文古典音乐
+https://live.radi.fm/live/stn%3A5a8b2c0eb17b4d64/index.m3u8
+#EXTINF:-1 tvg-name="Radi.fm 中文古典音乐" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm 中文古典音乐
+https://live.radi.fm/stream/zh.aac
+#EXTINF:-1 tvg-name="Radi.fm 中文古典音樂" tvg-logo="https://www.xpand.website/assets/images/Radifm_0600.png" group-title="Japan" tvg-country="JP",Radi.fm 中文古典音樂
+https://live.radi.fm/stream/zh-tw.aac
+#EXTINF:-1 tvg-name="RadiCro" tvg-logo="https://www.radicro.com/images/company/main.jpg" group-title="Japan" tvg-country="JP",RadiCro
+https://radicrojapan.out.airtime.pro/radicrojapan_b
+#EXTINF:-1 tvg-name="RadiCro (レディクロ)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s284363q.png" group-title="Japan" tvg-country="JP",RadiCro (レディクロ)
+https://radicrojapan.out.airtime.pro/radicrojapan_a
+#EXTINF:-1 tvg-name="Radio Eigekai Indies" tvg-logo="https://ui-avatars.com/api/?name=Radio+Eigekai+Indies&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",Radio Eigekai Indies
+https://stream.radiojar.com/66zgtscuc1duv
+#EXTINF:-1 tvg-name="Radio Hayama" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/3gzybhgwj45v.png" group-title="Japan" tvg-country="JP",Radio Hayama
+https://server10.reliastream.com/proxy/radiohayama
+#EXTINF:-1 tvg-name="Radio Hayama (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s155398q.png" group-title="Japan" tvg-country="JP",Radio Hayama (Top 40 & Pop Music)
+https://server10.reliastream.com/proxy/radiohayama?mp=/stream
+#EXTINF:-1 tvg-name="Radio leblon" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.oficialserver.com&size=128" group-title="Japan" tvg-country="JP",Radio leblon
+https://sonicpanel.oficialserver.com/8254/stream
+#EXTINF:-1 tvg-name="Radio Shiga" tvg-logo="https://cdn.radoxo.com/images/japan/radio-shiga.webp?v=1791194402" group-title="Japan" tvg-country="JP",Radio Shiga
+https://sv10.hdradios.net:21920/stream
+#EXTINF:-1 tvg-name="Rainwave All" tvg-logo="" group-title="Japan" tvg-country="JP",Rainwave All
+https://relay.rainwave.cc/all.mp3?1:MF0d8GHw2d
+#EXTINF:-1 tvg-name="RCVFM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Frcvfm.fr&size=128" group-title="Japan" tvg-country="JP",RCVFM
+https://stream.rcvfm.fr:8000/rcv32k.aac
+#EXTINF:-1 tvg-name="Real Love Music - Radio Future Funk" tvg-logo="https://zeno.fm/favicon.ico" group-title="Japan" tvg-country="JP",Real Love Music - Radio Future Funk
+https://stream-152.zeno.fm/48533y95cnruv?zs=doyTUcjfTvCVtBOS3nlI8g
+#EXTINF:-1 tvg-name="REPLAY NEWS - 日本語 5分ごとのニュースラジオ" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO REPLAY NEWS-JA.png" group-title="Japan" tvg-country="JP",REPLAY NEWS - 日本語 5分ごとのニュースラジオ
+https://replaynewsja.ice.infomaniak.ch/replaynewsja-128.mp3
+#EXTINF:-1 tvg-name="Retro PC GAME Music Radio" tvg-logo="" group-title="Japan" tvg-country="JP",Retro PC GAME Music Radio
+http://gyusyabu.ddo.jp:8000/
+#EXTINF:-1 tvg-name="Retro PC GAME Music Radio" tvg-logo="http://cdn-radiotime-logos.tunein.com/s97839q.png" group-title="Japan" tvg-country="JP",Retro PC GAME Music Radio
+http://gyusyabu.ddo.jp:8000/;
+#EXTINF:-1 tvg-name="Retro PC Game Music Streaming Radio for Gyusyabu" tvg-logo="" group-title="Japan" tvg-country="JP",Retro PC Game Music Streaming Radio for Gyusyabu
+http://gyusyabu.ddo.jp:8000/;stream.mp3
+#EXTINF:-1 tvg-name="Retro-Ko Radio" tvg-logo="https://radio.retroko.com/static/uploads/browser_icon/original.1794115059.png" group-title="Japan" tvg-country="JP",Retro-Ko Radio
+https://radio.retroko.com/listen/retroko/radio.mp3
+#EXTINF:-1 tvg-name="Rádio Mega Mix Japan" tvg-logo="https://cdn-profiles.tunein.com/s223498/images/logog.png" group-title="Japan" tvg-country="JP",Rádio Mega Mix Japan
+https://c46.radioboss.fm:8135/stream
+#EXTINF:-1 tvg-name="Rádio Mega Mix Japan (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s223498/images/logoq.png?t=156086" group-title="Japan" tvg-country="JP",Rádio Mega Mix Japan (World Music)
+https://c36.radioboss.fm:8135/stream
+#EXTINF:-1 tvg-name="Rádio Transamérica International 79.5 (News)" tvg-logo="http://cdn-profiles.tunein.com/s97273/images/logoq.jpg?t=1760354722000" group-title="Japan" tvg-country="JP",Rádio Transamérica International 79.5 (News)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SP.mp3?dist=Tunein-HQ-TMC&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODMxNjE0OCwiaXNzIjoidGlzcnYifQ.mNCPy81Kibt3Mv71KbrAkD7gA52r_OvefgJCLuoHPGE
+#EXTINF:-1 tvg-name="Sapporo City FM" tvg-logo="https://www.celsoazevedo.com/files/2026/sapporo-city-fm.png" group-title="Japan" tvg-country="JP",Sapporo City FM
+https://live.minano-radio.com/scfm
+#EXTINF:-1 tvg-name="Shonan Beach FM" tvg-logo="https://ui-avatars.com/api/?name=Shonan+Beach+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",Shonan Beach FM
+https://shonanbeachfm.out.airtime.pro/shonanbeachfm_a
+#EXTINF:-1 tvg-name="Shonan Beach FM 78.9" tvg-logo="https://www.beachfm.co.jp/favicon.ico" group-title="Japan" tvg-country="JP",Shonan Beach FM 78.9
+http://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a
+#EXTINF:-1 tvg-name="Shonan Beach FM 78.9 (192k)" tvg-logo="https://www.celsoazevedo.com/files/2026/shonan-beach-fm.png" group-title="Japan" tvg-country="JP",Shonan Beach FM 78.9 (192k)
+https://shonanbeachfm.out.airtime.pro/shonanbeachfm_c
+#EXTINF:-1 tvg-name="Somewhere FM" tvg-logo="https://www.somewherefm.com/icon-512.png" group-title="Japan" tvg-country="JP",Somewhere FM
+https://stream.somewherefm.com/stream
+#EXTINF:-1 tvg-name="SOUND UP STATION NFRS" tvg-logo="https://static.wixstatic.com/ficons/1173e1_15807acf4a474b03a67c854178f38727~mv2.ico" group-title="Japan" tvg-country="JP",SOUND UP STATION NFRS
+https://stream2.rcast.net/70945
+#EXTINF:-1 tvg-name="Súper Tokio Radio" tvg-logo="https://supertokio.com/favicon.ico" group-title="Japan" tvg-country="JP",Súper Tokio Radio
+https://streamer.radio.co/s83eb8ff39/listen
+#EXTINF:-1 tvg-name="Tactacめ" tvg-logo="https://ui-avatars.com/api/?name=Tactac%E3%82%81&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Japan" tvg-country="JP",Tactacめ
+https://stream.zeno.fm/692dbdr067zuv
+#EXTINF:-1 tvg-name="The Maestro Radio – Japan" tvg-logo="https://themaestroradio.com/maestro-radio-logo.png" group-title="Japan" tvg-country="JP",The Maestro Radio – Japan
+https://radio.themaestroradio.com/listen/maestro_japan/radio.mp3
+#EXTINF:-1 tvg-name="tilderadio" tvg-logo="" group-title="Japan" tvg-country="JP",tilderadio
+https://tilderadio.org/listen
+#EXTINF:-1 tvg-name="True Life in God Radio Japanese" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftligradio.org&size=128" group-title="Japan" tvg-country="JP",True Life in God Radio Japanese
+https://stream.tligradio.org/listen/japanese/radio.mp3
+#EXTINF:-1 tvg-name="Vocaloid Radio (Classic & Legacy Stream)" tvg-logo="https://cdn.onlineradiobox.com/img/l/6/12926.v4.png" group-title="Japan" tvg-country="JP",Vocaloid Radio (Classic & Legacy Stream)
+https://stream.zeno.fm/0qmy834zm7zuv?aw_0_req_lsid=466c98abd83ac97274346856d171d0ba
+#EXTINF:-1 tvg-name="VR Soundscape TV" tvg-logo="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://vrstv.jp/&size=128" group-title="Japan" tvg-country="JP",VR Soundscape TV
+https://stream.vrstv.jp/
+#EXTINF:-1 tvg-name="VRC放送局" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://vrctv.jp/&size=128" group-title="Japan" tvg-country="JP",VRC放送局
+https://vrc.gate.vrtv.jp/live?p=g&u=d
+#EXTINF:-1 tvg-name="WHFF 2 Conversations with Dr. Levitch (24/7 Podcast Streams)" tvg-logo="http://cdn-profiles.tunein.com/s360219/images/logoq.png?t=1" group-title="Japan" tvg-country="JP",WHFF 2 Conversations with Dr. Levitch (24/7 Podcast Streams)
+https://streamtunein.whff.radio/8114/stream
+#EXTINF:-1 tvg-name="WREP" tvg-logo="" group-title="Japan" tvg-country="JP",WREP
+http://c13.radioboss.fm:8200/stream
+#EXTINF:-1 tvg-name="XWave Radio" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOR7cP5IK-Znc_XP1IzQQmLE0eQFSfpLKTanmC9NqZ-bRenKauIZvw6lQ&s=10" group-title="Japan" tvg-country="JP",XWave Radio
+http://vps-260b74e9.vps.ovh.net:8000/;stream.mp3
+#EXTINF:-1 tvg-name="yamanakako from Fuji Iyashinomori Woodland Study Center, The University of Tokyo Forests (Yamanakako, Yamanashi)" tvg-logo="" group-title="Japan" tvg-country="JP",yamanakako from Fuji Iyashinomori Woodland Study Center, The University of Tokyo Forests (Yamanakako, Yamanashi)
+http://mp3s.nc.u-tokyo.ac.jp/Fuji_CyberForest.mp3
+#EXTINF:-1 tvg-name="きみのFM88 (Kimino FM)" tvg-logo="" group-title="Japan" tvg-country="JP",きみのFM88 (Kimino FM)
+http://us3.internet-radio.com:8245/live
+#EXTINF:-1 tvg-name="てんしのはしご発信局" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Japan" tvg-country="JP",てんしのはしご発信局
+https://listen.radioking.com/radio/552224/stream/611507
+#EXTINF:-1 tvg-name="ヤツシロラジヲ - Yatsushiro Radio" tvg-logo="https://good-air.com/wp-content/uploads/2025/07/ヤツシロラジヲ正方形-170x170.png" group-title="Japan" tvg-country="JP",ヤツシロラジヲ - Yatsushiro Radio
+https://a13.asurahosting.com/listen/yatsushiro_radio/radio.mp3
+#EXTINF:-1 tvg-name="人吉・球磨ラジヲ - Hitoyoshi-Kuma radio" tvg-logo="https://good-air.com/wp-content/uploads/2026/12/%E4%BA%BA%E5%90%89%E3%83%BB%E7%90%83%E7%A3%A8%E3%81%AE%E9%83%B7%E5%9C%9F%E3%82%81%E3%81%90%E3%82%8A-600x600.png" group-title="Japan" tvg-country="JP",人吉・球磨ラジヲ - Hitoyoshi-Kuma radio
+https://a4.asurahosting.com:6720/radio.mp3
+#EXTINF:-1 tvg-name="大富ラジオ" tvg-logo="" group-title="Japan" tvg-country="JP",大富ラジオ
+https://stream.zeno.fm/oaxp6mswcqltv

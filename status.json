@@ -1,0 +1,11 @@
+{
+  "update_type": "full",
+  "streams_revalidated": true,
+  "radio_browser_available": true,
+  "tunein_enabled": true,
+  "tunein_blocked": false,
+  "tunein_cycle_completed": false,
+  "tunein_requests": 570,
+  "validation_unchecked": 97,
+  "station_count": 99833
+}

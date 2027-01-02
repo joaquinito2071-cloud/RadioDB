@@ -1,0 +1,57 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Al araby" tvg-logo="" group-title="Qatar" tvg-country="QA",Al araby
+https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio
+#EXTINF:-1 tvg-name="Al Jazeera - Arabic" tvg-logo="http://i.ibb.co/ngQWtpY/Al-Jazeera-Arabic.png" group-title="Qatar" tvg-country="QA",Al Jazeera - Arabic
+http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera - English" tvg-logo="https://www.aljazeera.com/wp-content/uploads/2025/05/english-live-1747222410.png?resize=270%2C270&quality=80" group-title="Qatar" tvg-country="QA",Al Jazeera - English
+https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera Arabic" tvg-logo="https://www.aljazeera.net/wp-content/uploads/2025/05/arabic-live-1747222223.jpg" group-title="Qatar" tvg-country="QA",Al Jazeera Arabic
+https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera English (Audio)" tvg-logo="https://www.aljazeera.com/favicon_aje.ico" group-title="Qatar" tvg-country="QA",Al Jazeera English (Audio)
+https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera English (Live)" tvg-logo="https://yt3.googleusercontent.com/XsTga3Nsfc1E6ZgC6HfHfzTG_3zhuZleOnsKxSK2aILMjwkkIm-0vdALFaU-yt0Lw07iLtbSifk=s900-c-k-c0x00ffffff-no-rj" group-title="Qatar" tvg-country="QA",Al Jazeera English (Live)
+https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera Video" tvg-logo="" group-title="Qatar" tvg-country="QA",Al Jazeera Video
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-name="aljazeera" tvg-logo="" group-title="Qatar" tvg-country="QA",aljazeera
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+#EXTINF:-1 tvg-name="Awwab Quran Radio Doha - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الدوحة" tvg-logo="https://awwabradio.com/icon-512.png" group-title="Qatar" tvg-country="QA",Awwab Quran Radio Doha - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الدوحة
+https://awwabradio.com/doha
+#EXTINF:-1 tvg-name="Fame FM Qatar" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsamcloud.spacial.com&size=128" group-title="Qatar" tvg-country="QA",Fame FM Qatar
+https://samcloud.spacial.com/api/listen?sid=122198&m=sc&rid=257535
+#EXTINF:-1 tvg-name="Mazaji FM" tvg-logo="" group-title="Qatar" tvg-country="QA",Mazaji FM
+https://stream.rcast.net/73183
+#EXTINF:-1 tvg-name="Olive Nepal (Nepali Talk)" tvg-logo="http://cdn-profiles.tunein.com/s359403/images/logoq.png?t=1" group-title="Qatar" tvg-country="QA",Olive Nepal (Nepali Talk)
+https://osrnstream.olivesuno.com/nepal.mp3
+#EXTINF:-1 tvg-name="Qabayan Radio 94.3 FM (FLAC)" tvg-logo="https://static.wixstatic.com/media/418af1_49879588b7204884b90d4994f7f25d3e%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/418af1_49879588b7204884b90d4994f7f25d3e%7Emv2.png" group-title="Qatar" tvg-country="QA",Qabayan Radio 94.3 FM (FLAC)
+https://c2.radioboss.fm:8478/live
+#EXTINF:-1 tvg-name="Qatar Radio" tvg-logo="" group-title="Qatar" tvg-country="QA",Qatar Radio
+https://live.kwikmotion.com/qmcqatarradiolive/qatarradio/playlist.m3u8
+#EXTINF:-1 tvg-name="QBS Radio 97 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s345335/images/logoq.jpg?t=2" group-title="Qatar" tvg-country="QA",QBS Radio 97 (Top 40 & Pop Music)
+https://live.kwikmotion.com/qmcqbsradiolive/qbsradio/chunks.m3u8
+#EXTINF:-1 tvg-name="QBS Radio 97.5" tvg-logo="https://qbsradio.qa/assets/images/logomix1.png" group-title="Qatar" tvg-country="QA",QBS Radio 97.5
+https://live.kwikmotion.com/qmcqbsradiolive/qbsradio/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio 98.6 FM Malayalam (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s301862/images/logoq.jpg?t=151264" group-title="Qatar" tvg-country="QA",Radio 98.6 FM Malayalam (World Music)
+http://vokcast.bluecast.in:8227/986fm
+#EXTINF:-1 tvg-name="Radio Olive 106.3 FM" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/vzn5tr4cru4r.png" group-title="Qatar" tvg-country="QA",Radio Olive 106.3 FM
+https://osrnstream.olivesuno.com/olive1063.mp3
+#EXTINF:-1 tvg-name="Radio Olive 106.3 FM | (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s300826/images/logoq.png" group-title="Qatar" tvg-country="QA",Radio Olive 106.3 FM | (Indian Music)
+https://osrnstream.olivesuno.com/olive1063.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODI5OTcwNiwiaXNzIjoidGlzcnYifQ.OAHfpqt7XgTXPghxHmNULc15OK5VSKhQaPIwNXcsGW8
+#EXTINF:-1 tvg-name="Radio Suno 91.7" tvg-logo="https://archive.org/download/radiostationlogos/Qatar/radio-suno-91-7.png" group-title="Qatar" tvg-country="QA",Radio Suno 91.7
+https://osrnstream.olivesuno.com/suno917.mp3
+#EXTINF:-1 tvg-name="Radio Suno 91.7 FM | (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s300828/images/logoq.png" group-title="Qatar" tvg-country="QA",Radio Suno 91.7 FM | (Indian Music)
+https://osrnstream.olivesuno.com/suno917.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODI5OTcwNCwiaXNzIjoidGlzcnYifQ.gU3YK4vgIPfBpVCRuvfadOWltg9ufFoW95qt3Kliaes
+#EXTINF:-1 tvg-name="Radio Suno Lanka 91 (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s235641/images/logoq.jpg?t=1753134343000" group-title="Qatar" tvg-country="QA",Radio Suno Lanka 91 (Indian Music)
+https://osrnstream.olivesuno.com/lanka.mp3
+#EXTINF:-1 tvg-name="Radio Uthamiyae FM" tvg-logo="" group-title="Qatar" tvg-country="QA",Radio Uthamiyae FM
+https://ssl.aloncast.com:1595/
+#EXTINF:-1 tvg-name="rede brazil live Doha" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.oficialserver.com&size=128" group-title="Qatar" tvg-country="QA",rede brazil live Doha
+https://sonicpanel.oficialserver.com:7164/
+#EXTINF:-1 tvg-name="Tethkar 107.4 FM | (Arabic Music)" tvg-logo="http://cdn-profiles.tunein.com/s359402/images/logoq.png?t=1" group-title="Qatar" tvg-country="QA",Tethkar 107.4 FM | (Arabic Music)
+https://osrnstream.olivesuno.com/tethkar1074.mp3
+#EXTINF:-1 tvg-name="أوّاب زمان الدوحة - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Doha" tvg-logo="https://awwabradio.com/icon-zaman.png" group-title="Qatar" tvg-country="QA",أوّاب زمان الدوحة - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Doha
+https://awwabradio.com/doha-z
+#EXTINF:-1 tvg-name="الجزيرة صوت" tvg-logo="https://upload.wikimedia.org/wikipedia/ar/thumb/7/71/Aljazeera.svg/1200px-Aljazeera.svg.png" group-title="Qatar" tvg-country="QA",الجزيرة صوت
+https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
+#EXTINF:-1 tvg-name="قناة الجزيرة" tvg-logo="https://www.aljazeera.net/favicon.ico" group-title="Qatar" tvg-country="QA",قناة الجزيرة
+https://live-hls-web-aja.getaj.net/AJA/06.m3u8

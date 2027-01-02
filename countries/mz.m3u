@@ -1,0 +1,63 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Grandes Clássicos da Música Moçambicana" tvg-logo="" group-title="Mozambique" tvg-country="MZ",Grandes Clássicos da Música Moçambicana
+https://stream.zeno.fm/bm29ouxe0hrtv
+#EXTINF:-1 tvg-name="LM Radio" tvg-logo="" group-title="Mozambique" tvg-country="MZ",LM Radio
+https://ukwesta.streaming.broadcast.radio/lmradio
+#EXTINF:-1 tvg-name="LM Radio Mozambique" tvg-logo="" group-title="Mozambique" tvg-country="MZ",LM Radio Mozambique
+https://edge.iono.fm/xice/392_medium.mp3
+#EXTINF:-1 tvg-name="Maputo Corridor Radio 105.9 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Maputo Corridor Radio 105.9 FM
+http://node.stream-africa.com:8000/MaputoCorridor
+#EXTINF:-1 tvg-name="Radio Fot Lichinga" tvg-logo="" group-title="Mozambique" tvg-country="MZ",Radio Fot Lichinga
+https://stream.zeno.fm/vk1yf5a8z98uv
+#EXTINF:-1 tvg-name="Radio Maria Moçambique" tvg-logo="http://cdn-profiles.tunein.com/s6288/images/logoq.jpg?t=1" group-title="Mozambique" tvg-country="MZ",Radio Maria Moçambique
+https://dreamsiteradiocp2.com/proxy/rmmozambique2?mp=/stream
+#EXTINF:-1 tvg-name="Radio Maria Quelimane" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-maria-mocambique.png" group-title="Mozambique" tvg-country="MZ",Radio Maria Quelimane
+https://dreamsiteradiocp5.com/proxy/rmmozaque?mp=/stream
+#EXTINF:-1 tvg-name="Radio Mocambique 97.9 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s10958q.png" group-title="Mozambique" tvg-country="MZ",Radio Mocambique 97.9 (Adult Hits)
+https://stream.streamgenial.stream/0tcgy4vscv8uv
+#EXTINF:-1 tvg-name="RM Desporto 93.1 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",RM Desporto 93.1 FM
+http://node.stream-africa.com:8000/RMDesporto
+#EXTINF:-1 tvg-name="Rádio 99Fm Moz" tvg-logo="" group-title="Mozambique" tvg-country="MZ",Rádio 99Fm Moz
+https://streaming2.99fm.co.mz/stream
+#EXTINF:-1 tvg-name="Rádio Académica 88.0 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-academica-mz.png" group-title="Mozambique" tvg-country="MZ",Rádio Académica 88.0 FM
+https://stream.zeno.fm/f32qntg3srhvv
+#EXTINF:-1 tvg-name="Rádio Cabeça do Velho 94.0 FM Chimoio" tvg-logo="" group-title="Mozambique" tvg-country="MZ",Rádio Cabeça do Velho 94.0 FM Chimoio
+https://stream.zeno.fm/3me12q256nhvv
+#EXTINF:-1 tvg-name="Rádio Capital 90.7 FM Maputo" tvg-logo="" group-title="Mozambique" tvg-country="MZ",Rádio Capital 90.7 FM Maputo
+https://stream.zeno.fm/hr0guxs2tlguv
+#EXTINF:-1 tvg-name="Rádio Cidade Maputo 97.9 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Rádio Cidade Maputo 97.9 FM
+http://node.stream-africa.com:8000/RadioCidadeMaputo
+#EXTINF:-1 tvg-name="Rádio Egea Gospel - Heaven Full" tvg-logo="" group-title="Mozambique" tvg-country="MZ",Rádio Egea Gospel - Heaven Full
+https://stream.zeno.fm/gbktm9u0czzuv
+#EXTINF:-1 tvg-name="Rádio Girimba 97.4 FM Montepuez" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-girimba.png" group-title="Mozambique" tvg-country="MZ",Rádio Girimba 97.4 FM Montepuez
+https://stream.zeno.fm/hhjc0ie5ruwuv
+#EXTINF:-1 tvg-name="Rádio IMACS 99.2 FM Chókwè" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-imacs.png" group-title="Mozambique" tvg-country="MZ",Rádio IMACS 99.2 FM Chókwè
+https://stream.zeno.fm/qgfxqcnsyzxtv
+#EXTINF:-1 tvg-name="Rádio Mega FM 104.7 Beira" tvg-logo="https://www.celsoazevedo.com/files/2026/mega-fm-beira.png" group-title="Mozambique" tvg-country="MZ",Rádio Mega FM 104.7 Beira
+https://servidor24-4.brlogic.com:7066/live
+#EXTINF:-1 tvg-name="Rádio Miramar" tvg-logo="http://cdn-profiles.tunein.com/s336746/images/logoq.png?t=1" group-title="Mozambique" tvg-country="MZ",Rádio Miramar
+https://nl.digitalrm.pt:8150/stream
+#EXTINF:-1 tvg-name="Rádio Moçambique Emissor Provincial da Zambézia" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Rádio Moçambique Emissor Provincial da Zambézia
+http://node.stream-africa.com:8000/ZambeziaFM
+#EXTINF:-1 tvg-name="Rádio Moçambique Emissor Provincial de Cabo Delgado" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Rádio Moçambique Emissor Provincial de Cabo Delgado
+http://node.stream-africa.com:8000/CaboDelgadoFM
+#EXTINF:-1 tvg-name="Rádio Moçambique Emissor Provincial de Gaza" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Rádio Moçambique Emissor Provincial de Gaza
+http://node.stream-africa.com:8000/Gaza
+#EXTINF:-1 tvg-name="Rádio Moçambique Emissor Provincial de Manica" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Rádio Moçambique Emissor Provincial de Manica
+http://node.stream-africa.com:8000/ManicaFM
+#EXTINF:-1 tvg-name="Rádio Moçambique Emissor Provincial de Maputo" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Rádio Moçambique Emissor Provincial de Maputo
+http://node.stream-africa.com:8000/MaputoFM
+#EXTINF:-1 tvg-name="Rádio Moçambique Emissor Provincial de Nampula" tvg-logo="" group-title="Mozambique" tvg-country="MZ",Rádio Moçambique Emissor Provincial de Nampula
+http://node.stream-africa.com:8000/Nampula
+#EXTINF:-1 tvg-name="Rádio Moçambique Emissor Provincial de Sofala" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Rádio Moçambique Emissor Provincial de Sofala
+http://node.stream-africa.com:8000/Sofala
+#EXTINF:-1 tvg-name="Rádio Moçambique Emissor Provincial de Tete" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Rádio Moçambique Emissor Provincial de Tete
+http://node.stream-africa.com:8000/TeteFM
+#EXTINF:-1 tvg-name="Rádio Moçambique Emissor Provincial do Niassa" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mocambique.png" group-title="Mozambique" tvg-country="MZ",Rádio Moçambique Emissor Provincial do Niassa
+http://node.stream-africa.com:8000/NiassaFM
+#EXTINF:-1 tvg-name="Rádio Pax 103.0 FM Beira" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-pax-beira.png" group-title="Mozambique" tvg-country="MZ",Rádio Pax 103.0 FM Beira
+https://stream.zeno.fm/bonahzgzkkqtv
+#EXTINF:-1 tvg-name="Rádio Terra" tvg-logo="" group-title="Mozambique" tvg-country="MZ",Rádio Terra
+https://stream.zeno.fm/vinnpmoaqopvv
+#EXTINF:-1 tvg-name="Super FM 101.9" tvg-logo="https://static.folhademaputo.co.mz/images_sfm/logo_superfm_108.png" group-title="Mozambique" tvg-country="MZ",Super FM 101.9
+http://41.223.153.14:8000/;stream/1

@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Eritrean Music" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_of_Eritrea.svg/800px-Flag_of_Eritrea.svg.png" group-title="Eritrea" tvg-country="ER",Eritrean Music
+http://linuxfreelancer.com:8000/test.mp3
+#EXTINF:-1 tvg-name="Eritrean/Ethiopian music" tvg-logo="" group-title="Eritrea" tvg-country="ER",Eritrean/Ethiopian music
+https://linuxfreelancer.com:8443/test.mp3
+#EXTINF:-1 tvg-name="Hero Radio (Eritrea)" tvg-logo="https://ui-avatars.com/api/?name=Hero+Radio+%28Eritrea%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Eritrea" tvg-country="ER",Hero Radio (Eritrea)
+https://a2.asurahosting.com:6790/eritrea.mp3
+#EXTINF:-1 tvg-name="hip hop" tvg-logo="https://www.wix.com/favicon.ico" group-title="Eritrea" tvg-country="ER",hip hop
+http://stream.rtlradio.de/rnb/mp3-192/

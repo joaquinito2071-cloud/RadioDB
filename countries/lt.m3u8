@@ -1,0 +1,293 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="-=PoWeR=-" tvg-logo="" group-title="Lithuania" tvg-country="LT",-=PoWeR=-
+https://cast1.my-control-panel.com/proxy/eventas/stream
+#EXTINF:-1 tvg-name="Audiomastering.lt" tvg-logo="" group-title="Lithuania" tvg-country="LT",Audiomastering.lt
+http://radio.audiomastering.lt:8000/hq
+#EXTINF:-1 tvg-name="AutoPostas Radijas" tvg-logo="https://autopostas.lt/wp-content/uploads/2026/11/autopostas-logotipas-kvadratas-512.png" group-title="Lithuania" tvg-country="LT",AutoPostas Radijas
+https://radijas.autopostas.lt/listen/autopostas/radio.mp3
+#EXTINF:-1 tvg-name="BEVEIK RADIJAS" tvg-logo="http://cdn-profiles.tunein.com/s336170/images/logoq.jpg?t=1" group-title="Lithuania" tvg-country="LT",BEVEIK RADIJAS
+https://halo.streamerr.co/listen/beveikradijas/radio.mp3
+#EXTINF:-1 tvg-name="broken teeth radio" tvg-logo="https://voxfutura.space/noize/noize.png" group-title="Lithuania" tvg-country="LT",broken teeth radio
+https://voxfutura.space:8443/NOIZE2.mp3
+#EXTINF:-1 tvg-name="Christmas Radio" tvg-logo="" group-title="Lithuania" tvg-country="LT",Christmas Radio
+https://stream.zeno.fm/xevy5qiypbqvv
+#EXTINF:-1 tvg-name="COOL RADIO" tvg-logo="" group-title="Lithuania" tvg-country="LT",COOL RADIO
+https://c34.radioboss.fm:9058/stream
+#EXTINF:-1 tvg-name="Draugystės radijas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Draugystės radijas
+http://213.226.189.174:8000/radio.mp3
+#EXTINF:-1 tvg-name="Easy FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s260734q.png" group-title="Lithuania" tvg-country="LT",Easy FM
+https://netradio.ziniur.lt/easyfm.mp3
+#EXTINF:-1 tvg-name="estakada99" tvg-logo="http://cdn-profiles.tunein.com/s344392/images/logoq.png?t=2" group-title="Lithuania" tvg-country="LT",estakada99
+https://live.e99.live/main
+#EXTINF:-1 tvg-name="European Hit Radio" tvg-logo="" group-title="Lithuania" tvg-country="LT",European Hit Radio
+https://stream.ehr.lt:8443/ehr
+#EXTINF:-1 tvg-name="FM99 | (Euro Hits)" tvg-logo="http://cdn-profiles.tunein.com/s15896/images/logoq.jpg?t=1" group-title="Lithuania" tvg-country="LT",FM99 | (Euro Hits)
+https://securestream.casthost.net:8617/fm99?fbclid=IwY2xjawUHVjxwZG9mAWV4dG4DYWVtAjEwAGJyaWQRMEdOOHRZa1NBbmlHRVUxcVdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEetbyyk2VLq_so2q44UhO5Iv5BdGnGWU_yDm5QncWtzgCTzOF-v9bo4F1CXhM_aem_XX-f0wle-E-r6JLLACroAA
+#EXTINF:-1 tvg-name="Fred Film Radio-24 lietuvių kalba" tvg-logo="" group-title="Lithuania" tvg-country="LT",Fred Film Radio-24 lietuvių kalba
+https://s10.webradio-hosting.com/proxy/fredradiolt/stream
+#EXTINF:-1 tvg-name="Fréquence Protestante" tvg-logo="https://frequenceprotestante.com/wp-content/uploads/2022/01/icon_player.png" group-title="Lithuania" tvg-country="LT",Fréquence Protestante
+https://freqpro.streamakaci.com/frequenceprotestante.mp3
+#EXTINF:-1 tvg-name="Geras FM" tvg-logo="https://www.gerasfm.lt/wp-content/uploads/2018/07/cropped-gerasfm-192x192.png" group-title="Lithuania" tvg-country="LT",Geras FM
+http://stream.goldfm.lt/gerasfm.aac
+#EXTINF:-1 tvg-name="Geras2 FM" tvg-logo="http://cdn-profiles.tunein.com/s54790/images/logoq.jpg?t=156173" group-title="Lithuania" tvg-country="LT",Geras2 FM
+https://stream.goldfm.lt/gerasfm.mp3
+#EXTINF:-1 tvg-name="Gold FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s110619q.png" group-title="Lithuania" tvg-country="LT",Gold FM
+https://stream.goldfm.lt/goldfm.mp3
+#EXTINF:-1 tvg-name="Grand Boudoir Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/grand-boudoir-radio.jpg" group-title="Lithuania" tvg-country="LT",Grand Boudoir Radio
+https://a9.asurahosting.com/listen/grand_boudoir_radio/radio.mp3
+#EXTINF:-1 tvg-name="Jazz FM" tvg-logo="" group-title="Lithuania" tvg-country="LT",Jazz FM
+https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Kapsai" tvg-logo="" group-title="Lithuania" tvg-country="LT",Kapsai
+http://91.211.246.42:8000/Kapsai-HD
+#EXTINF:-1 tvg-name="Kelyje Kaunas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Kelyje Kaunas
+http://212.95.45.82:8014/stream
+#EXTINF:-1 tvg-name="Kelyje Klaipėda" tvg-logo="" group-title="Lithuania" tvg-country="LT",Kelyje Klaipėda
+http://212.95.45.82:8024/stream
+#EXTINF:-1 tvg-name="Laluna [AAC]" tvg-logo="" group-title="Lithuania" tvg-country="LT",Laluna [AAC]
+http://radio.m-1.fm/laluna/high
+#EXTINF:-1 tvg-name="Laluna [MP3]" tvg-logo="" group-title="Lithuania" tvg-country="LT",Laluna [MP3]
+http://radio.m-1.fm/laluna/mp3
+#EXTINF:-1 tvg-name="Laluna Lounge" tvg-logo="https://www.celsoazevedo.com/files/2026/laluna-lounge.png" group-title="Lithuania" tvg-country="LT",Laluna Lounge
+https://radio.m-1.fm/laluna/lounge
+#EXTINF:-1 tvg-name="Lietus LAB" tvg-logo="https://www.celsoazevedo.com/files/2026/lietus-lab.png" group-title="Lithuania" tvg-country="LT",Lietus LAB
+https://radio.m-1.fm/lietus/LAB
+#EXTINF:-1 tvg-name="Life Chill Music" tvg-logo="" group-title="Lithuania" tvg-country="LT",Life Chill Music
+https://usa6.fastcast4u.com/proxy/wsjfhd?mp=/1
+#EXTINF:-1 tvg-name="Liuteronų radijas" tvg-logo="https://radijas.liuteronai.lt/static/uploads/browser_icon/original.png" group-title="Lithuania" tvg-country="LT",Liuteronų radijas
+https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3
+#EXTINF:-1 tvg-name="LRT 100" tvg-logo="https://www.celsoazevedo.com/files/2026/lrt-100.png" group-title="Lithuania" tvg-country="LT",LRT 100
+https://stream-live.lrt.lt/radio_100/lrt_100.m3u8
+#EXTINF:-1 tvg-name="LRT Klasika" tvg-logo="https://www.lrt.lt/favicon.ico" group-title="Lithuania" tvg-country="LT",LRT Klasika
+https://stream-live.lrt.lt/klasika/master.m3u8
+#EXTINF:-1 tvg-name="LRT Klasika" tvg-logo="https://www.celsoazevedo.com/files/2026/lrt-klasika.png" group-title="Lithuania" tvg-country="LT",LRT Klasika
+https://stream-live.lrt.lt/radio_klasika/lrt_klasika.m3u8
+#EXTINF:-1 tvg-name="LRT Opus" tvg-logo="https://www.lrt.lt/favicon.ico" group-title="Lithuania" tvg-country="LT",LRT Opus
+https://stream-live.lrt.lt/opus/master.m3u8
+#EXTINF:-1 tvg-name="LRT Opus" tvg-logo="https://www.celsoazevedo.com/files/2026/lrt-opus.jpg" group-title="Lithuania" tvg-country="LT",LRT Opus
+https://stream-live.lrt.lt/radio_opus/lrt_opus.m3u8
+#EXTINF:-1 tvg-name="LRT Radijas" tvg-logo="https://www.lrt.lt/favicon.ico" group-title="Lithuania" tvg-country="LT",LRT Radijas
+https://stream-live.lrt.lt/radijas/master.m3u8
+#EXTINF:-1 tvg-name="LRT Radijas" tvg-logo="https://www.lrt.lt/apple-touch-icon.png" group-title="Lithuania" tvg-country="LT",LRT Radijas
+https://stream-live.lrt.lt/radio_radijas/lrt_radijas.m3u8
+#EXTINF:-1 tvg-name="M-1 Dance" tvg-logo="" group-title="Lithuania" tvg-country="LT",M-1 Dance
+https://radio.m-1.fm/m-1dance/aac
+#EXTINF:-1 tvg-name="M-1 Plius" tvg-logo="" group-title="Lithuania" tvg-country="LT",M-1 Plius
+http://radio.m-1.fm/m1plius/mp3
+#EXTINF:-1 tvg-name="M-1 Plius" tvg-logo="" group-title="Lithuania" tvg-country="LT",M-1 Plius
+https://radio.m-1.fm/m1plius/aacp64
+#EXTINF:-1 tvg-name="M-1 Radio" tvg-logo="http://cdn-profiles.tunein.com/s15909/images/logoq.png?t=3" group-title="Lithuania" tvg-country="LT",M-1 Radio
+https://stream.m-1.fm/m1/mp3
+#EXTINF:-1 tvg-name="M1 Dance Workout" tvg-logo="https://www.celsoazevedo.com/files/2026/m1-dance-workout.png" group-title="Lithuania" tvg-country="LT",M1 Dance Workout
+https://radio.m-1.fm/m-1dance/workout
+#EXTINF:-1 tvg-name="M1 Hitai #1" tvg-logo="https://www.celsoazevedo.com/files/2026/m1-hitai.png" group-title="Lithuania" tvg-country="LT",M1 Hitai #1
+https://radio.m-1.fm/m1/hitai
+#EXTINF:-1 tvg-name="M1 PLIUS 1062 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s6692/images/logoq.png?t=1" group-title="Lithuania" tvg-country="LT",M1 PLIUS 1062 (Adult Hits)
+https://stream.m-1.fm/m1plius/mp3
+#EXTINF:-1 tvg-name="M1 Plius Drive" tvg-logo="https://www.celsoazevedo.com/files/2026/m1-plius-drive.png" group-title="Lithuania" tvg-country="LT",M1 Plius Drive
+https://radio.m-1.fm/m1plius/drive
+#EXTINF:-1 tvg-name="M1 Plius Love" tvg-logo="https://www.celsoazevedo.com/files/2026/m1-plius-love.png" group-title="Lithuania" tvg-country="LT",M1 Plius Love
+https://radio.m-1.fm/m1plius/love
+#EXTINF:-1 tvg-name="Mano FM" tvg-logo="" group-title="Lithuania" tvg-country="LT",Mano FM
+http://klausyk.manofm.lt:8000/Icecast2
+#EXTINF:-1 tvg-name="MANO FM LT" tvg-logo="" group-title="Lithuania" tvg-country="LT",MANO FM LT
+http://stream.manofm.lt/listen?
+#EXTINF:-1 tvg-name="Mantinho Dance Pulse FM" tvg-logo="https://mantinhodancepulsefm.com/wp-content/uploads/2020/06/download.png" group-title="Lithuania" tvg-country="LT",Mantinho Dance Pulse FM
+https://mira.streamerr.co/listen/mantinhodancepulsefm/radio.aac
+#EXTINF:-1 tvg-name="Mantra Radio" tvg-logo="http://cdn-profiles.tunein.com/s161839/images/logoq.jpg?t=1" group-title="Lithuania" tvg-country="LT",Mantra Radio
+https://whsh4u-panel.com/proxy/gsedemag?mp=/stream
+#EXTINF:-1 tvg-name="Marijos radijas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Marijos radijas
+http://stream.marijosradijas.lt:8001/marijosradijas.mp3
+#EXTINF:-1 tvg-name="Marijos radijas" tvg-logo="https://www.marijosradijas.lt/apple-touch-icon.png" group-title="Lithuania" tvg-country="LT",Marijos radijas
+https://marijosradijas.lt/marijosradijas.mp3
+#EXTINF:-1 tvg-name="Mazeikiai FM" tvg-logo="" group-title="Lithuania" tvg-country="LT",Mazeikiai FM
+http://91.211.246.42:8000/Mazeikiai
+#EXTINF:-1 tvg-name="Mažeikių Aidas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Mažeikių Aidas
+http://maidas.kli.lt:8000/admin.mp3
+#EXTINF:-1 tvg-name="Mega fm" tvg-logo="" group-title="Lithuania" tvg-country="LT",Mega fm
+https://manoservas.synology.me:1443/listen/mega_fm/radio.mp3
+#EXTINF:-1 tvg-name="Molėtai FM" tvg-logo="" group-title="Lithuania" tvg-country="LT",Molėtai FM
+https://stream.moletaifm.lt/listen/moletai_fm/radio.mp3
+#EXTINF:-1 tvg-name="Monsters FM" tvg-logo="" group-title="Lithuania" tvg-country="LT",Monsters FM
+https://stream.zeno.fm/cwnt2qyr2zhvv
+#EXTINF:-1 tvg-name="MRPL" tvg-logo="" group-title="Lithuania" tvg-country="LT",MRPL
+https://mrpl.babrai.com/stream
+#EXTINF:-1 tvg-name="MRPL" tvg-logo="" group-title="Lithuania" tvg-country="LT",MRPL
+https://mrpl.babrai.com/stream.mp3
+#EXTINF:-1 tvg-name="MRPL Classics" tvg-logo="" group-title="Lithuania" tvg-country="LT",MRPL Classics
+https://mrpl.babrai.com/classics.mp3
+#EXTINF:-1 tvg-name="Neringa FM" tvg-logo="" group-title="Lithuania" tvg-country="LT",Neringa FM
+http://radio.15min.lt:8000/neringafm
+#EXTINF:-1 tvg-name="Neringa fm *" tvg-logo="" group-title="Lithuania" tvg-country="LT",Neringa fm *
+http://185.11.24.72:8000/neringafm
+#EXTINF:-1 tvg-name="Neringa FM – The soundtrack of endless holidays" tvg-logo="https://neringafm.lt/wp-content/uploads/2019/10/NERINGA-FM-permatomas-logo-FB-700x700px-300x300.png" group-title="Lithuania" tvg-country="LT",Neringa FM – The soundtrack of endless holidays
+https://cast5.my-control-panel.com/proxy/mbadvent/neringafmnew_live
+#EXTINF:-1 tvg-name="Palanga Street Radio" tvg-logo="https://palanga.live/assets/favicons/apple-icon-120x120.png" group-title="Lithuania" tvg-country="LT",Palanga Street Radio
+https://stream.palanga.live:8443/palanga128.mp3
+#EXTINF:-1 tvg-name="Patejago Radijas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Patejago Radijas
+https://radio.patejago.lt/stream
+#EXTINF:-1 tvg-name="Play Radio" tvg-logo="" group-title="Lithuania" tvg-country="LT",Play Radio
+https://n08.radiojar.com/d9cm273ystzuv
+#EXTINF:-1 tvg-name="PMR" tvg-logo="https://pmr.lt/favicons/favicon-194x194.png" group-title="Lithuania" tvg-country="LT",PMR
+http://pmr.lt/streams/pmr-1
+#EXTINF:-1 tvg-name="PMR.lt" tvg-logo="" group-title="Lithuania" tvg-country="LT",PMR.lt
+https://stream.pmr.lt/pmr.mp3
+#EXTINF:-1 tvg-name="Positive Impact Radio" tvg-logo="https://ui-avatars.com/api/?name=Positive+Impact+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Lithuania" tvg-country="LT",Positive Impact Radio
+https://ec6.yesstreaming.net:1215/stream
+#EXTINF:-1 tvg-name="PoWeR (Dance)" tvg-logo="http://cdn-profiles.tunein.com/s337027/images/logoq.png?t=1" group-title="Lithuania" tvg-country="LT",PoWeR (Dance)
+http://65.108.105.26:8527/stream
+#EXTINF:-1 tvg-name="Power Gold" tvg-logo="https://cdn.onlineradiobox.com/img/l/8/117328.v2.png" group-title="Lithuania" tvg-country="LT",Power Gold
+https://stream.powerhitradio.lt/PHR_GOLD_AAC
+#EXTINF:-1 tvg-name="Power Gold LT" tvg-logo="https://powerhitradio.tv3.lt/pimg/Site/powerhitradio.ico" group-title="Lithuania" tvg-country="LT",Power Gold LT
+https://n12-eu.rcs.revma.com/asdpz3qfbhuvv
+#EXTINF:-1 tvg-name="Power Hit" tvg-logo="https://ui-avatars.com/api/?name=Power+Hit&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Lithuania" tvg-country="LT",Power Hit
+https://ice2.powerhitradio.lt/PHR_AAC
+#EXTINF:-1 tvg-name="Power Hit Radio LT" tvg-logo="" group-title="Lithuania" tvg-country="LT",Power Hit Radio LT
+https://ice.leviracloud.eu/phr192-mp3
+#EXTINF:-1 tvg-name="Power Hit Radio LT" tvg-logo="" group-title="Lithuania" tvg-country="LT",Power Hit Radio LT
+https://n02a-eu.rcs.revma.com/f31w7e0fveuvv
+#EXTINF:-1 tvg-name="Power LT" tvg-logo="" group-title="Lithuania" tvg-country="LT",Power LT
+http://cast1.my-control-panel.com:8527/;
+#EXTINF:-1 tvg-name="PowerHitRadio Lithuania" tvg-logo="" group-title="Lithuania" tvg-country="LT",PowerHitRadio Lithuania
+https://stream.rcs.revma.com/f31w7e0fveuvv
+#EXTINF:-1 tvg-name="Pukas 2" tvg-logo="http://cdn-profiles.tunein.com/s349684/images/logoq.png?t=1" group-title="Lithuania" tvg-country="LT",Pukas 2
+http://217.20.120.23:8000/stream
+#EXTINF:-1 tvg-name="Puko Radijas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Puko Radijas
+http://212.95.45.82:8000/stream
+#EXTINF:-1 tvg-name="Pulsas" tvg-logo="https://static.wixstatic.com/media/7757d3_77841452a4234261bc90518fa7aca7c4%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/7757d3_77841452a4234261bc90518fa7aca7c4%7emv2.png" group-title="Lithuania" tvg-country="LT",Pulsas
+https://pulsas.lt/stream
+#EXTINF:-1 tvg-name="Pūkas-2" tvg-logo="" group-title="Lithuania" tvg-country="LT",Pūkas-2
+http://217.20.120.23:8074/stream
+#EXTINF:-1 tvg-name="Radijo Klubas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radijo Klubas
+http://didzdvaris.vinlita.lt:8009/stream.aac
+#EXTINF:-1 tvg-name="Radijo Musikii" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radijo Musikii
+https://stream.radijo-musikii.net/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Radijo stotis FM99" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radijo stotis FM99
+https://securestream.casthost.net:8617/fm99
+#EXTINF:-1 tvg-name="Radijo Stotis Kelyje" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radijo Stotis Kelyje
+https://solid55.streamupsolutions.com/proxy/opcubjpd/stream
+#EXTINF:-1 tvg-name="Radijo Stotis Kelyje" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radijo Stotis Kelyje
+https://solid55.streamupsolutions.com/proxy/ugeiluxh/stream
+#EXTINF:-1 tvg-name="Radijo stotis M-1" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radijo stotis M-1
+https://stream.m-1.fm/m1/aacp64
+#EXTINF:-1 tvg-name="Radijo stotis M-1 Plius" tvg-logo="https://ui-avatars.com/api/?name=Radijo+stotis+M-1+Plius&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Lithuania" tvg-country="LT",Radijo stotis M-1 Plius
+https://radio.m-1.fm/m1plius/mp3
+#EXTINF:-1 tvg-name="Radijo stotis Radio3" tvg-logo="http://cdn-profiles.tunein.com/s353524/images/logoq.png?t=1" group-title="Lithuania" tvg-country="LT",Radijo stotis Radio3
+https://stream.rcs.revma.com/8cwskd80zxcwv
+#EXTINF:-1 tvg-name="Radio 3" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radio 3
+https://n23-eu.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABoLM9aPsAjNpxlJ9phX3bxg
+#EXTINF:-1 tvg-name="Radio Fiesta" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radio Fiesta
+https://stream2.radiofiesta.lt/rfs128.mp3
+#EXTINF:-1 tvg-name="Radio Fiesta (Lithuania)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-fiesta-lithuania.png" group-title="Lithuania" tvg-country="LT",Radio Fiesta (Lithuania)
+https://stream4.radijas.lt/fiesta
+#EXTINF:-1 tvg-name="Radio Lietus" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radio Lietus
+https://stream.m-1.fm/lietus/mp3
+#EXTINF:-1 tvg-name="Radio Maria" tvg-logo="https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Lithuania" tvg-country="LT",Radio Maria
+http://streamer.marijosradijas.lt:8001/marijosradijas.mp3
+#EXTINF:-1 tvg-name="Radio R" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radio R
+https://stream1.relaxfm.lt/rrb128.mp3
+#EXTINF:-1 tvg-name="Radio R" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-r-lithuania.png" group-title="Lithuania" tvg-country="LT",Radio R
+https://stream4.radijas.lt/radior
+#EXTINF:-1 tvg-name="Radio stotis Laluna" tvg-logo="http://cdn-profiles.tunein.com/s9851/images/logoq.png?t=161247" group-title="Lithuania" tvg-country="LT",Radio stotis Laluna
+https://radio.m-1.fm/laluna/mp3
+#EXTINF:-1 tvg-name="Radio Vilnius" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radio Vilnius
+https://transliacija.audiomastering.lt/radiovilnius-mp3
+#EXTINF:-1 tvg-name="Radio Znad Wilii" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radio Znad Wilii
+https://plays.zw.lt/zw128
+#EXTINF:-1 tvg-name="Radio Znad Wilii 103.8 (Polish Music)" tvg-logo="http://cdn-profiles.tunein.com/s9793/images/logoq.png?t=1" group-title="Lithuania" tvg-country="LT",Radio Znad Wilii 103.8 (Polish Music)
+https://play.zw.lt/zw
+#EXTINF:-1 tvg-name="Radio ZW FUN" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-zw-fun.png" group-title="Lithuania" tvg-country="LT",Radio ZW FUN
+https://plays.zw.lt/zwfun
+#EXTINF:-1 tvg-name="radio.audiomastering.lt" tvg-logo="https://radio.audiomastering.lt/favicon.ico" group-title="Lithuania" tvg-country="LT",radio.audiomastering.lt
+https://transliacija.audiomastering.lt/pure
+#EXTINF:-1 tvg-name="Radiocentras" tvg-logo="" group-title="Lithuania" tvg-country="LT",Radiocentras
+https://stream2.rc.lt/rc128.mp3
+#EXTINF:-1 tvg-name="Radiocentras" tvg-logo="https://rczipbucket.s3.eu-north-1.amazonaws.com/rc/1665234650.jpg" group-title="Lithuania" tvg-country="LT",Radiocentras
+https://stream2.rockfm.lt/crf128.mp3
+#EXTINF:-1 tvg-name="RADIOR ENERGY" tvg-logo="" group-title="Lithuania" tvg-country="LT",RADIOR ENERGY
+https://klausyk.radijas.lt/listen/energy/live
+#EXTINF:-1 tvg-name="RadioUA.LT" tvg-logo="https://radioua.lt/upload/design/69b872cdbfeb56.44689014.png" group-title="Lithuania" tvg-country="LT",RadioUA.LT
+https://listen.radioking.com/radio/623869/stream/685978
+#EXTINF:-1 tvg-name="RadioUA.LT (Music)" tvg-logo="http://cdn-profiles.tunein.com/s279694/images/logoq.png?t=2" group-title="Lithuania" tvg-country="LT",RadioUA.LT (Music)
+https://listen.radioking.com/radio/623869/stream/686722
+#EXTINF:-1 tvg-name="raiono radio" tvg-logo="https://www.celsoazevedo.com/files/2026/raiono-radio.png" group-title="Lithuania" tvg-country="LT",raiono radio
+https://transliacija.audiomastering.lt/raion
+#EXTINF:-1 tvg-name="Relax FM" tvg-logo="" group-title="Lithuania" tvg-country="LT",Relax FM
+https://stream4.radijas.lt/relaxfm
+#EXTINF:-1 tvg-name="Relax FM 100 Hitu" tvg-logo="" group-title="Lithuania" tvg-country="LT",Relax FM 100 Hitu
+https://klausyk.radijas.lt/listen/100hitu/live
+#EXTINF:-1 tvg-name="RELAX FM Lietuva" tvg-logo="https://relaxfm.lt/wp-content/uploads/2018/12/cropped-r-relax-fm-copy-1-192x192.png" group-title="Lithuania" tvg-country="LT",RELAX FM Lietuva
+https://stream1.relaxfm.lt/relaxfm128.mp3
+#EXTINF:-1 tvg-name="Relax FM Senti" tvg-logo="" group-title="Lithuania" tvg-country="LT",Relax FM Senti
+https://klausyk.radijas.lt/listen/sentimentai/live
+#EXTINF:-1 tvg-name="Rock FM (Lithuania)" tvg-logo="https://www.celsoazevedo.com/files/2026/rock-fm-lithuania.png" group-title="Lithuania" tvg-country="LT",Rock FM (Lithuania)
+https://stream4.radijas.lt/rockfm
+#EXTINF:-1 tvg-name="Rock Radio" tvg-logo="" group-title="Lithuania" tvg-country="LT",Rock Radio
+http://65.21.202.84:8026/stream
+#EXTINF:-1 tvg-name="Start FM" tvg-logo="https://ui-avatars.com/api/?name=Start+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Lithuania" tvg-country="LT",Start FM
+https://eteris.startfm.lt/startfm.mp3
+#EXTINF:-1 tvg-name="Start FM 94.2 MHz Vilnius [MP3]" tvg-logo="http://cdn-profiles.tunein.com/s87594/images/logoq.jpg?t=1" group-title="Lithuania" tvg-country="LT",Start FM 94.2 MHz Vilnius [MP3]
+http://eteris.startfm.lt/startfm.mp3
+#EXTINF:-1 tvg-name="Suano FM" tvg-logo="https://www.celsoazevedo.com/files/2026/suano-fm.jpg" group-title="Lithuania" tvg-country="LT",Suano FM
+https://stream.zeno.fm/lustr3bpsafuv
+#EXTINF:-1 tvg-name="Super FM" tvg-logo="http://www.superfmradio.lt/favicon.ico" group-title="Lithuania" tvg-country="LT",Super FM
+http://82.140.131.217:8000/superfm.mp3
+#EXTINF:-1 tvg-name="Super FM (Lithuania)" tvg-logo="https://www.celsoazevedo.com/files/2026/super-fm-lithuania.png" group-title="Lithuania" tvg-country="LT",Super FM (Lithuania)
+https://stream.ehr.lt:8443/superfm
+#EXTINF:-1 tvg-name="Sviesa.online - šviesos radijas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Sviesa.online - šviesos radijas
+https://streams.sviesa.online/listen/sviesa.online/radio.mp3?from=radio-browser.info
+#EXTINF:-1 tvg-name="Taktas FM" tvg-logo="http://cdn-profiles.tunein.com/s363006/images/logoq.png?t=1" group-title="Lithuania" tvg-country="LT",Taktas FM
+https://c20.radioboss.fm:8752/stream
+#EXTINF:-1 tvg-name="Tau" tvg-logo="" group-title="Lithuania" tvg-country="LT",Tau
+http://radijas.tau.lt:8000/stream
+#EXTINF:-1 tvg-name="Tauragės radijas 98.2" tvg-logo="https://www.celsoazevedo.com/files/2026/taurages-radijas.jpg" group-title="Lithuania" tvg-country="LT",Tauragės radijas 98.2
+http://hf2096bv4f8.sn.mynetname.net:8000/tr1
+#EXTINF:-1 tvg-name="Tavo Balsas LT" tvg-logo="" group-title="Lithuania" tvg-country="LT",Tavo Balsas LT
+https://c18.radioboss.fm:8529/stream
+#EXTINF:-1 tvg-name="TOP FM LT" tvg-logo="" group-title="Lithuania" tvg-country="LT",TOP FM LT
+https://radio.topfm.lt/listen/topfm/topfm-320
+#EXTINF:-1 tvg-name="Truckers Rave" tvg-logo="" group-title="Lithuania" tvg-country="LT",Truckers Rave
+http://live.eugenijus.lt:9000/eugenijus
+#EXTINF:-1 tvg-name="Truckers Rave" tvg-logo="" group-title="Lithuania" tvg-country="LT",Truckers Rave
+https://myradio24.org/eugenijus
+#EXTINF:-1 tvg-name="Upso Radijas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Upso Radijas
+https://klausyk.upsoradijas.lt/upsas_320
+#EXTINF:-1 tvg-name="Utenos Radijas" tvg-logo="" group-title="Lithuania" tvg-country="LT",Utenos Radijas
+https://gyvai.ursrv.eu/stream
+#EXTINF:-1 tvg-name="Vaikų radijas" tvg-logo="http://www.vaikuradijas.lt/favicon.ico" group-title="Lithuania" tvg-country="LT",Vaikų radijas
+http://88.119.151.74:8001/vaikuradijas
+#EXTINF:-1 tvg-name="Vaikų radijas" tvg-logo="https://vaikuradijas.lt/wp-content1AS/uploads/2013/06/logo.png" group-title="Lithuania" tvg-country="LT",Vaikų radijas
+https://securestreams6.autopo.st:2529/vaikuradijas
+#EXTINF:-1 tvg-name="Vilnius fm" tvg-logo="https://vilniusfm.lt/favicon.ico" group-title="Lithuania" tvg-country="LT",Vilnius fm
+https://stream.vilniusfm.lt/stream
+#EXTINF:-1 tvg-name="World music radio (PMR.lt) (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s269782/images/logoq.jpg" group-title="Lithuania" tvg-country="LT",World music radio (PMR.lt) (World Music)
+https://pmr.lt/streams/pmr-tunein
+#EXTINF:-1 tvg-name="X-RADIO" tvg-logo="" group-title="Lithuania" tvg-country="LT",X-RADIO
+http://185.8.60.5:8000/;
+#EXTINF:-1 tvg-name="XFM Radijas" tvg-logo="http://xfm.lt/favicon.ico" group-title="Lithuania" tvg-country="LT",XFM Radijas
+http://88.119.151.74:8001/xfm
+#EXTINF:-1 tvg-name="XFM Radijas" tvg-logo="https://xfm.lt/wp-content/themes/xfm/images/logo.png" group-title="Lithuania" tvg-country="LT",XFM Radijas
+https://securestreams6.autopo.st:2529/xfm
+#EXTINF:-1 tvg-name="ZIP FM" tvg-logo="" group-title="Lithuania" tvg-country="LT",ZIP FM
+https://stream1.zipfm.lt/zipfm128.mp3
+#EXTINF:-1 tvg-name="Zip FM is Kasetes" tvg-logo="" group-title="Lithuania" tvg-country="LT",Zip FM is Kasetes
+https://klausyk.radijas.lt/listen/is-kasetes/live
+#EXTINF:-1 tvg-name="ZipFM" tvg-logo="" group-title="Lithuania" tvg-country="LT",ZipFM
+https://stream2.zipfm.lt/zipfm128.mp3
+#EXTINF:-1 tvg-name="ZW Fun (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s363362/images/logoq.png?t=1" group-title="Lithuania" tvg-country="LT",ZW Fun (Top 40 & Pop Music)
+https://play.zw.lt/zwfun
+#EXTINF:-1 tvg-name="Šviežios sultys" tvg-logo="https://radiovilnius.live/wp-content/uploads/2021/05/cropped-cropped-radio-vilnius-logo-large-270x270.png" group-title="Lithuania" tvg-country="LT",Šviežios sultys
+https://transliacija.audiomastering.lt/svieziosultys
+#EXTINF:-1 tvg-name="Žinių Radijas" tvg-logo="http://www.ziniuradijas.lt/favicon/mstile-70x70.png" group-title="Lithuania" tvg-country="LT",Žinių Radijas
+http://netradio.ziniur.lt:8000/ziniur.mp3
+#EXTINF:-1 tvg-name="Žinių radijas" tvg-logo="https://www.ziniuradijas.lt/favicon/favicon-196x196.png" group-title="Lithuania" tvg-country="LT",Žinių radijas
+https://netradio.ziniur.lt/ziniur.mp3
+#EXTINF:-1 tvg-name="Žinių radijas [64 kbps MP3]" tvg-logo="http://www.ziniuradijas.lt/favicon/mstile-70x70.png" group-title="Lithuania" tvg-country="LT",Žinių radijas [64 kbps MP3]
+http://netradio.ziniur.lt/ziniur_64.mp3
+#EXTINF:-1 tvg-name="Радио RDTK" tvg-logo="" group-title="Lithuania" tvg-country="LT",Радио RDTK
+https://rdtk.out.airtime.pro/rdtk_a
+#EXTINF:-1 tvg-name="Радио Лента" tvg-logo="" group-title="Lithuania" tvg-country="LT",Радио Лента
+https://stream1.unknownclient.com/radio-lenta.mp3
+#EXTINF:-1 tvg-name="Радио Свободынх Народов" tvg-logo="" group-title="Lithuania" tvg-country="LT",Радио Свободынх Народов
+https://radio.freenations.online/listen/radio_free_nations/radio.mp3?refresh=1768495046250
+#EXTINF:-1 tvg-name="Радио Сигнал" tvg-logo="https://radiosignal.news/wp-content/uploads/2025/02/cropped-signal_favicon-192x192.jpg" group-title="Lithuania" tvg-country="LT",Радио Сигнал
+https://stream1.unknownclient.com/radio-signal.mp3

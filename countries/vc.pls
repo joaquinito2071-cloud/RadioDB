@@ -1,0 +1,33 @@
+[playlist]
+File1=http://us1.carihost.com:8380/stream
+Title1=BDS NICE RADIO SVG
+Length1=-1
+File2=https://radio.sttreams.cc/listen/cariloveradio/radio.mp3
+Title2=Caribbean Love Radio
+Length2=-1
+File3=https://usa7.fastcast4u.com/proxy/hot97svg?mp=/1
+Title3=Hot 97.1 FM SVG
+Length3=-1
+File4=https://video1.getstreamhosting.com:8388/stream
+Title4=Magic 103.7 FM SVG
+Length4=-1
+File5=https://us1.carihost.com:2020/stream/NBCSVG/
+Title5=NBC Radio SVG
+Length5=-1
+File6=https://ec3.yesstreaming.net:4245/stream
+Title6=Old School 94.1 FM
+Length6=-1
+File7=http://hestia2.cdnstream.com/1301_128
+Title7=Reggae141
+Length7=-1
+File8=https://stream.zeno.fm/5ugy5k31qf9uv
+Title8=SVG West Radio
+Length8=-1
+File9=https://streaming.radio.co/sdf4651481/listen
+Title9=Sweet Radio SVG
+Length9=-1
+File10=https://video1.getstreamhosting.com:2000/stream/8260
+Title10=WE FM 99.9 SVG
+Length10=-1
+NumberOfEntries=10
+Version=2

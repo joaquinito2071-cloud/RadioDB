@@ -1,0 +1,567 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="100.7 Stereo" tvg-logo="https://cdn-profiles.tunein.com/s221823/images/logog.png?t=1" group-title="El Salvador" tvg-country="SV",100.7 Stereo
+https://stream20.usastreams.com/8138/stream
+#EXTINF:-1 tvg-name="102.9 Radio Astral" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/354/radio-102-nueve-1029-fm.312fafc3.png" group-title="El Salvador" tvg-country="SV",102.9 Radio Astral
+https://free.rcast.net/74066
+#EXTINF:-1 tvg-name="105 Salsa" tvg-logo="" group-title="El Salvador" tvg-country="SV",105 Salsa
+https://stream.zeno.fm/mdn371ycuwzuv
+#EXTINF:-1 tvg-name="106.9 FM" tvg-logo="https://ui-avatars.com/api/?name=106.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",106.9 FM
+http://media.dominiocreativo.com:8044/stream?type=.mp3
+#EXTINF:-1 tvg-name="107.7 Fuego FM" tvg-logo="https://i1.sndcdn.com/avatars-000114470786-96l9qw-t1080x1080.jpg" group-title="El Salvador" tvg-country="SV",107.7 Fuego FM
+https://mgvfuego-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
+#EXTINF:-1 tvg-name="503 Radio Zone" tvg-logo="https://www.503radiozone.com/wp-content/uploads/2022/05/favicon.png" group-title="El Salvador" tvg-country="SV",503 Radio Zone
+https://a5.asurahosting.com:8910/radio.mp3
+#EXTINF:-1 tvg-name="90.5 FM San Julián | (Music)" tvg-logo="http://cdn-profiles.tunein.com/s353105/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",90.5 FM San Julián | (Music)
+https://stream.zeno.fm/pix5oy339zivv
+#EXTINF:-1 tvg-name="90NueveFM | (Urbano Latino)" tvg-logo="http://cdn-profiles.tunein.com/s350100/images/logoq.jpg?t=2" group-title="El Salvador" tvg-country="SV",90NueveFM | (Urbano Latino)
+https://stream.giostreaming.app:8008/stream
+#EXTINF:-1 tvg-name="92.5 Club" tvg-logo="" group-title="El Salvador" tvg-country="SV",92.5 Club
+http://158.69.200.1:8030/stream
+#EXTINF:-1 tvg-name="94.9 KISS FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",94.9 KISS FM
+https://stream.zeno.fm/8b0u27r3568uv
+#EXTINF:-1 tvg-name="ABC 100.1" tvg-logo="https://cdn.instant.audio/images/logos/radios-com-sv/abc.png" group-title="El Salvador" tvg-country="SV",ABC 100.1
+https://streaming.rcs.com.sv/proxy/abc/stream
+#EXTINF:-1 tvg-name="Activa Radio 90.5 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s177713/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Activa Radio 90.5 (Variety)
+http://stm.voxhd.com.br:7328/
+#EXTINF:-1 tvg-name="Activa Radio 90.5 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s177713/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Activa Radio 90.5 (Variety)
+http://stm.voxhd.com.br:7328/;
+#EXTINF:-1 tvg-name="Activa Radio 90.5 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s177713/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Activa Radio 90.5 (Variety)
+https://stm.voxhd.com.br:7328/;
+#EXTINF:-1 tvg-name="ADNBeats (Dance)" tvg-logo="http://cdn-profiles.tunein.com/s357094/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",ADNBeats (Dance)
+https://adnbeats.mom/alexa.mp3
+#EXTINF:-1 tvg-name="Alerta Final 102 (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s355112/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Alerta Final 102 (Religious Music)
+https://radiocret.net:8124/live
+#EXTINF:-1 tvg-name="ALTISIMO RADIO (Religion & Spirituality)" tvg-logo="http://cdn-profiles.tunein.com/s358218/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",ALTISIMO RADIO (Religion & Spirituality)
+https://radios0790.vegamultimedioshn.com:7121/
+#EXTINF:-1 tvg-name="AM 97 (90's)" tvg-logo="http://cdn-profiles.tunein.com/s354232/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",AM 97 (90's)
+https://stream.zeno.fm/03vqe42q008uv
+#EXTINF:-1 tvg-name="AURA 99.3 FM | (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s362863/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",AURA 99.3 FM | (Dance & Electronic)
+https://stream.miradio.in/proxy/aura/stream?_=1791426674060
+#EXTINF:-1 tvg-name="AURA FM 99.3" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/460/mesias-radio-993-fm.8fb08a60.jpg" group-title="El Salvador" tvg-country="SV",AURA FM 99.3
+https://stream.miradio.in/proxy/aura/stream
+#EXTINF:-1 tvg-name="C3 Radio" tvg-logo="" group-title="El Salvador" tvg-country="SV",C3 Radio
+https://azuracast.myautodj.com/radio/8170/radio.mp3
+#EXTINF:-1 tvg-name="CIRCUITO GUANACO (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s356061/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",CIRCUITO GUANACO (Latin Music)
+https://c13.radioboss.fm:8727/stream
+#EXTINF:-1 tvg-name="Coco FM Hits El Salvador" tvg-logo="" group-title="El Salvador" tvg-country="SV",Coco FM Hits El Salvador
+https://stream.zeno.fm/ghszejbcegbuv
+#EXTINF:-1 tvg-name="Cojute Radio" tvg-logo="https://www.cojuteradio.com/wp-content/uploads/2024/05/logo-radio.png" group-title="El Salvador" tvg-country="SV",Cojute Radio
+https://guri.tepuyserver.net:8078/stream
+#EXTINF:-1 tvg-name="Colección Musical Solo Recuerdos" tvg-logo="" group-title="El Salvador" tvg-country="SV",Colección Musical Solo Recuerdos
+https://server01.heplayer.com:7116/;type=mp3
+#EXTINF:-1 tvg-name="Compasión Radio (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s354020/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",Compasión Radio (Religious Music)
+https://us9.maindigitalstream.com/stream/compasionradio
+#EXTINF:-1 tvg-name="COOL FM 89.3" tvg-logo="https://statics-v3.streema.com/static/img/radios/profile_background_default_380.abf7abe7e86a.jpg" group-title="El Salvador" tvg-country="SV",COOL FM 89.3
+http://media.dominiocreativo.com:8006/coolfm
+#EXTINF:-1 tvg-name="COOL FM 89.3 | (Comedy)" tvg-logo="http://cdn-profiles.tunein.com/s2941/images/logoq.png?t=156292" group-title="El Salvador" tvg-country="SV",COOL FM 89.3 | (Comedy)
+https://media.dominiocreativo.com:8011/coolfm
+#EXTINF:-1 tvg-name="Der Klassic" tvg-logo="https://ui-avatars.com/api/?name=Der+Klassic&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Der Klassic
+https://stream.zeno.fm/026ua5cft18uv
+#EXTINF:-1 tvg-name="Der Klassik Radio (Symphony)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s279629q.png" group-title="El Salvador" tvg-country="SV",Der Klassik Radio (Symphony)
+https://stream.zeno.fm/zyhed5cft18uv
+#EXTINF:-1 tvg-name="El Salón Radio" tvg-logo="http://cdn-profiles.tunein.com/s330371/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",El Salón Radio
+https://stream.zeno.fm/u09fbrpydy8uv
+#EXTINF:-1 tvg-name="ESTEREO GETZEMANI HD (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s290107/images/logoq.jpg?t=1665380386000" group-title="El Salvador" tvg-country="SV",ESTEREO GETZEMANI HD (Christian Spanish)
+https://stream.zeno.fm/b2pixaf5ipwuv
+#EXTINF:-1 tvg-name="EURO 80's" tvg-logo="https://ui-avatars.com/api/?name=EURO+80%27s&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",EURO 80's
+https://stream.zeno.fm/fmrzu273ud0uv
+#EXTINF:-1 tvg-name="Exa FM" tvg-logo="https://ui-avatars.com/api/?name=Exa+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Exa FM
+https://exa.watahosting.com/radio/8028/radio.mp3
+#EXTINF:-1 tvg-name="Exa FM 91.3 El Salvador" tvg-logo="" group-title="El Salvador" tvg-country="SV",Exa FM 91.3 El Salvador
+http://158.69.219.162:8028/stream
+#EXTINF:-1 tvg-name="Exa FM El Salvador" tvg-logo="http://exaelsalvador.com/wp-content/uploads/2020/01/cropped-favicon-01-1-180x180.png" group-title="El Salvador" tvg-country="SV",Exa FM El Salvador
+http://158.69.219.162:8028/
+#EXTINF:-1 tvg-name="Exceed Radio" tvg-logo="" group-title="El Salvador" tvg-country="SV",Exceed Radio
+https://stream.zeno.fm/7k10ppa64bhvv
+#EXTINF:-1 tvg-name="Fiesta 104.9 FM | (Tropical/Tropical Cumbia/Meren)" tvg-logo="http://cdn-profiles.tunein.com/s97537/images/logoq.png?t=161313" group-title="El Salvador" tvg-country="SV",Fiesta 104.9 FM | (Tropical/Tropical Cumbia/Meren)
+https://tunein-live-f.cdnstream1.com/10735_128.mp3?aw_0_1st.skey=1798328866&lat=45.8401&lon=-119.705&aw_0_1st.abtest=&aw_0_1st.stationId=s97537&aw_0_1st.premium=false&source=TuneIn&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g4156&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2ces&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.programId=p370205&aw_0_1st.affiliateIds=a39100%2ca40075&aw_0_1st.bandId=2&delivery=1
+#EXTINF:-1 tvg-name="Fiesta 104.9 FM | (Tropical/Tropical Cumbia/Meren)" tvg-logo="http://cdn-profiles.tunein.com/s97537/images/logoq.png?t=161313" group-title="El Salvador" tvg-country="SV",Fiesta 104.9 FM | (Tropical/Tropical Cumbia/Meren)
+https://tunein-live-f.cdnstream1.com/10735_128.mp3?aw_0_1st.skey=1798329040&lat=45.8401&lon=-119.705&aw_0_1st.abtest=&aw_0_1st.stationId=s97537&aw_0_1st.premium=false&source=TuneIn&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g4156&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2ces&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.programId=p370205&aw_0_1st.affiliateIds=a39100%2ca40075&aw_0_1st.bandId=2&delivery=1
+#EXTINF:-1 tvg-name="Filipenses Radio El Salvador" tvg-logo="https://ui-avatars.com/api/?name=Filipenses+Radio+El+Salvador&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Filipenses Radio El Salvador
+https://stream.zeno.fm/4d8tqkhwe5zuv
+#EXTINF:-1 tvg-name="FM Globo 93.3" tvg-logo="" group-title="El Salvador" tvg-country="SV",FM Globo 93.3
+http://158.69.219.162:8026/stream
+#EXTINF:-1 tvg-name="fmazulradio (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s331480/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",fmazulradio (00's Music)
+https://c15.radioboss.fm:8449/stream
+#EXTINF:-1 tvg-name="Fuerza503FM" tvg-logo="http://cdn-profiles.tunein.com/s334022/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Fuerza503FM
+https://stream.zeno.fm/nxe3fdm171zuv
+#EXTINF:-1 tvg-name="Genesis 89.1 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Genesis 89.1 FM
+https://stream.zeno.fm/15bt7pz5708uv
+#EXTINF:-1 tvg-name="Gospel FM" tvg-logo="https://ui-avatars.com/api/?name=Gospel+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Gospel FM
+https://ssl.rockhost.com/proxy/gospel?mp=/mp3_64
+#EXTINF:-1 tvg-name="IGLESIA DE DIOS EL ZAPOTE (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s335665/images/logoq.png?t=1755032587000" group-title="El Salvador" tvg-country="SV",IGLESIA DE DIOS EL ZAPOTE (Christian Spanish)
+https://qualitysoft-shoutcast.com/8012/stream
+#EXTINF:-1 tvg-name="Ilumina 106.9 FM | (Music)" tvg-logo="http://cdn-profiles.tunein.com/s338153/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Ilumina 106.9 FM | (Music)
+https://s5.radio.co/sa69499a1b/listen
+#EXTINF:-1 tvg-name="Imagen Radio El Salvador" tvg-logo="http://cdn-profiles.tunein.com/s259336/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Imagen Radio El Salvador
+https://azuracast.aguilarsoluciones.com/listen/imagenradiosv/stream
+#EXTINF:-1 tvg-name="Impac Records Radio" tvg-logo="https://www.impacrecords.com/wp-content/uploads/2019/05/cropped-Logo_App-Impac-Records-512-180x180.png" group-title="El Salvador" tvg-country="SV",Impac Records Radio
+https://c7.radioboss.fm:8128/stream
+#EXTINF:-1 tvg-name="Impac Records Radio (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s270396/images/logoq.png?t=153538" group-title="El Salvador" tvg-country="SV",Impac Records Radio (Latin Music)
+https://c7.radioboss.fm:18128/stream
+#EXTINF:-1 tvg-name="Inolvidable" tvg-logo="https://ui-avatars.com/api/?name=Inolvidable&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Inolvidable
+https://stream.zeno.fm/2cs67xucna0uv
+#EXTINF:-1 tvg-name="jesus vive del nombre (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s288923/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",jesus vive del nombre (Christian Spanish)
+http://stream.zeno.fm/0kmdu4b743duv
+#EXTINF:-1 tvg-name="jesus vive del nombre (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s288923/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",jesus vive del nombre (Christian Spanish)
+https://stream.zeno.fm/0kmdu4b743duv
+#EXTINF:-1 tvg-name="Jesús es el Camino (Chinameca SV) (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s238647/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Jesús es el Camino (Chinameca SV) (Christian Spanish)
+http://s8.yesstreaming.net:7058/
+#EXTINF:-1 tvg-name="Jesús es el Camino (Chinameca SV) (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s238647/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Jesús es el Camino (Chinameca SV) (Christian Spanish)
+https://s8.yesstreaming.net:7058/
+#EXTINF:-1 tvg-name="La 503 Online" tvg-logo="http://cdn-profiles.tunein.com/s334126/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",La 503 Online
+https://stream.zeno.fm/a2x172k0miqvv
+#EXTINF:-1 tvg-name="La Boom Radio" tvg-logo="https://www.laboomradio.com/Assets/Icons/apple-touch-icon.png" group-title="El Salvador" tvg-country="SV",La Boom Radio
+https://c20.radioboss.fm:8354/stream
+#EXTINF:-1 tvg-name="La Estación de la Palabra" tvg-logo="https://ui-avatars.com/api/?name=La+Estaci%C3%B3n+de+la+Palabra&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",La Estación de la Palabra
+https://ssl.rockhost.com/proxy/540am?mp=/mp3_128
+#EXTINF:-1 tvg-name="La Guapa 99.7 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",La Guapa 99.7 FM
+https://streaming.rcs.com.sv/proxy/guapa/stream
+#EXTINF:-1 tvg-name="La Jefa Radio El Salvador" tvg-logo="https://lajefaradio.blogspot.com/favicon.ico" group-title="El Salvador" tvg-country="SV",La Jefa Radio El Salvador
+http://stream.zeno.fm/b264csn0sy8uv
+#EXTINF:-1 tvg-name="La Mega 95.3 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",La Mega 95.3 FM
+https://c18.radioboss.fm:18191/stream
+#EXTINF:-1 tvg-name="La Mejor FM 98.9" tvg-logo="" group-title="El Salvador" tvg-country="SV",La Mejor FM 98.9
+http://158.69.219.162:8024/stream
+#EXTINF:-1 tvg-name="La Más Perrona" tvg-logo="" group-title="El Salvador" tvg-country="SV",La Más Perrona
+https://stream.zeno.fm/2hfxnd7rqfhvv
+#EXTINF:-1 tvg-name="La Original" tvg-logo="" group-title="El Salvador" tvg-country="SV",La Original
+https://stream.zeno.fm/vpfebszu1f9uv
+#EXTINF:-1 tvg-name="La Pop 98.9" tvg-logo="https://miradio.com.sv/wp-content/uploads/2026/10/Logo-04.png" group-title="El Salvador" tvg-country="SV",La Pop 98.9
+https://mejor.watahosting.com/radio/8024/radio.mp3
+#EXTINF:-1 tvg-name="La Pregonera SV" tvg-logo="" group-title="El Salvador" tvg-country="SV",La Pregonera SV
+https://as100.globalhost1.com/8122/stream
+#EXTINF:-1 tvg-name="La Radio del Dios Eterno" tvg-logo="" group-title="El Salvador" tvg-country="SV",La Radio del Dios Eterno
+https://radio.cimaspeed.com:8270/stream
+#EXTINF:-1 tvg-name="La Senda Antigua Radio" tvg-logo="http://cdn-profiles.tunein.com/s353677/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",La Senda Antigua Radio
+https://504streaming.com:8422/stream
+#EXTINF:-1 tvg-name="La Tribu FM" tvg-logo="https://latribu.fm/logo2.png" group-title="El Salvador" tvg-country="SV",La Tribu FM
+https://streamer.radio.co/s3a3c12873/listen
+#EXTINF:-1 tvg-name="La Urbana 94.9" tvg-logo="https://radiocorporacionelsalvador.com/wp-content/uploads/2024/10/La-Urbana.png" group-title="El Salvador" tvg-country="SV",La Urbana 94.9
+https://streaming.rcs.com.sv/proxy/urbana/stream
+#EXTINF:-1 tvg-name="La Voz de La Palabra Que Cambia" tvg-logo="http://cdn-radiotime-logos.tunein.com/s293078q.png" group-title="El Salvador" tvg-country="SV",La Voz de La Palabra Que Cambia
+https://stream.zeno.fm/m74sw0cfe18uv
+#EXTINF:-1 tvg-name="LVS Radio - La Voz del Sur" tvg-logo="http://cdn-profiles.tunein.com/s346127/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",LVS Radio - La Voz del Sur
+https://azuracast.aguilarsoluciones.com/listen/radiolvs/stream
+#EXTINF:-1 tvg-name="Malu Radio" tvg-logo="" group-title="El Salvador" tvg-country="SV",Malu Radio
+https://stream.zeno.fm/v803rgh98ehvv
+#EXTINF:-1 tvg-name="Merea" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128" group-title="El Salvador" tvg-country="SV",Merea
+https://stream.zenolive.com/5eh0tde4ud0uv.aac
+#EXTINF:-1 tvg-name="Mi Pachangon Radio" tvg-logo="http://cdn-profiles.tunein.com/s295284/images/logoq.png?t=161968" group-title="El Salvador" tvg-country="SV",Mi Pachangon Radio
+https://azuracast.aguilarsoluciones.com/listen/mipachangonradio/stream
+#EXTINF:-1 tvg-name="Mia 90.5 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Mia 90.5 FM
+https://server01.heplayer.com:8142/;
+#EXTINF:-1 tvg-name="Mia 90.5 FM COJUTEPEQUE | (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s363061/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Mia 90.5 FM COJUTEPEQUE | (Latin Music)
+https://server01.heplayer.com:8142
+#EXTINF:-1 tvg-name="Ministerio La Palabra Viva" tvg-logo="https://lapalabraviva.net/wp-content/uploads/2024/01/cropped-cropped-logo-palabra-viva-180x180.png" group-title="El Salvador" tvg-country="SV",Ministerio La Palabra Viva
+https://stream.zeno.fm/8xzxvch8n48uv
+#EXTINF:-1 tvg-name="Ministerio Profetico Emmanuel (Religion & Spirituality)" tvg-logo="http://cdn-profiles.tunein.com/s350932/images/logoq.jpg?t=2" group-title="El Salvador" tvg-country="SV",Ministerio Profetico Emmanuel (Religion & Spirituality)
+https://504streaming.com/emmanuelradio/stream
+#EXTINF:-1 tvg-name="MIXIA FM Latinoamérica (MP3)" tvg-logo="https://www.mixiafm.com/_api/app/icon?size=512" group-title="El Salvador" tvg-country="SV",MIXIA FM Latinoamérica (MP3)
+https://www.mixiafm.com/_api/radio/mp3?ed=sv
+#EXTINF:-1 tvg-name="Nayo Live!" tvg-logo="https://ui-avatars.com/api/?name=Nayo+Live%21&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Nayo Live!
+https://stream.zeno.fm/wzq0aafv3gruv
+#EXTINF:-1 tvg-name="Noticias Izalco 94.5 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Noticias Izalco 94.5 FM
+https://stream.zeno.fm/w1aqrh7bqkhvv
+#EXTINF:-1 tvg-name="Oye FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Oye FM
+https://laradio.stream/proxy/oyefm/stream
+#EXTINF:-1 tvg-name="Plenitud Radio" tvg-logo="https://radio.elim.org.sv/plenitud/tmp/images/default.png" group-title="El Salvador" tvg-country="SV",Plenitud Radio
+https://ssl.rockhost.com/proxy/plenitud?mp=/mp3_64
+#EXTINF:-1 tvg-name="Plus 101.3" tvg-logo="https://plus1013.com/img/logoplus.png" group-title="El Salvador" tvg-country="SV",Plus 101.3
+https://media.dominiocreativo.com:9006/;?type=http&nocache=1693284624
+#EXTINF:-1 tvg-name="PLUS 101.3 FM | (Regional Mexican/Banda/Cumbia)" tvg-logo="http://cdn-profiles.tunein.com/s86502/images/logoq.png?t=158465" group-title="El Salvador" tvg-country="SV",PLUS 101.3 FM | (Regional Mexican/Banda/Cumbia)
+http://media.dominiocreativo.com:9006/
+#EXTINF:-1 tvg-name="PLUS 101.3 FM | (Regional Mexican/Banda/Cumbia)" tvg-logo="http://cdn-profiles.tunein.com/s86502/images/logoq.png?t=158465" group-title="El Salvador" tvg-country="SV",PLUS 101.3 FM | (Regional Mexican/Banda/Cumbia)
+https://media.dominiocreativo.com:9006/
+#EXTINF:-1 tvg-name="POP 98.9 FM" tvg-logo="https://ui-avatars.com/api/?name=POP+98.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",POP 98.9 FM
+http://158.69.219.162:8024/start
+#EXTINF:-1 tvg-name="Pop On The Rocks" tvg-logo="http://cdn-profiles.tunein.com/s351535/images/logoq.png?t=3" group-title="El Salvador" tvg-country="SV",Pop On The Rocks
+https://azuracast.aguilarsoluciones.com/listen/radio_pop_on_the_rocks/stream
+#EXTINF:-1 tvg-name="Punto 105" tvg-logo="https://ui-avatars.com/api/?name=Punto+105&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Punto 105
+https://punto105-stream2muchgroup.radioca.st/stream
+#EXTINF:-1 tvg-name="Punto 105 105.3 (90's)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s135043q.png" group-title="El Salvador" tvg-country="SV",Punto 105 105.3 (90's)
+https://punto105-stream2muchgroup.radioca.st/
+#EXTINF:-1 tvg-name="Que Chaparrita Radio" tvg-logo="" group-title="El Salvador" tvg-country="SV",Que Chaparrita Radio
+https://stream.zeno.fm/pz5yq17xn0hvv
+#EXTINF:-1 tvg-name="Radio Adventista" tvg-logo="https://ui-avatars.com/api/?name=Radio+Adventista&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Adventista
+https://cloudstream2030.conectarhosting.com/9866/stream
+#EXTINF:-1 tvg-name="Radio Alerta Final 102.1 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Alerta Final 102.1 FM
+http://radiocret.net:8024/live
+#EXTINF:-1 tvg-name="Radio Astral 102.9 FM" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241106_171436681.jpg?alt=media&token=79b5a454-56cf-4717-9002-5e8428978448" group-title="El Salvador" tvg-country="SV",Radio Astral 102.9 FM
+https://streaming.rcs.com.sv/proxy/astral/stream
+#EXTINF:-1 tvg-name="Radio Asís" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Asís
+https://stream.zeno.fm/4tga96nm3p8uv
+#EXTINF:-1 tvg-name="Radio Asís (Christian Spanish)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="El Salvador" tvg-country="SV",Radio Asís (Christian Spanish)
+http://stream.zeno.fm/p2v5n8nm3p8uv
+#EXTINF:-1 tvg-name="Radio Asís (Christian Spanish)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="El Salvador" tvg-country="SV",Radio Asís (Christian Spanish)
+https://stream.zeno.fm/p2v5n8nm3p8uv
+#EXTINF:-1 tvg-name="Radio Bautista" tvg-logo="https://tabernaculo.net/favicon.ico" group-title="El Salvador" tvg-country="SV",Radio Bautista
+https://s2.radio.co/s3a7dc3d82/listen
+#EXTINF:-1 tvg-name="Radio Cadena YSKL 104.1 (News)" tvg-logo="http://cdn-profiles.tunein.com/s86506/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Cadena YSKL 104.1 (News)
+https://tunein-live-c.cdnstream1.com/10706_96.mp3?aw_0_1st.skey=1798328867&lat=45.8401&lon=-119.705&aw_0_1st.abtest=&aw_0_1st.stationId=s86506&aw_0_1st.premium=false&source=TuneIn&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g255&aw_0_1st.class=talk&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2ces&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.affiliateIds=a39100&aw_0_1st.bandId=2&delivery=1
+#EXTINF:-1 tvg-name="Radio Cadena YSKL 104.1 (News)" tvg-logo="http://cdn-profiles.tunein.com/s86506/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Cadena YSKL 104.1 (News)
+https://tunein-live-c.cdnstream1.com/10706_96.mp3?aw_0_1st.skey=1798329003&lat=45.8401&lon=-119.705&aw_0_1st.abtest=&aw_0_1st.stationId=s86506&aw_0_1st.premium=false&source=TuneIn&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g255&aw_0_1st.class=talk&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2ces&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.affiliateIds=a39100&aw_0_1st.bandId=2&delivery=1
+#EXTINF:-1 tvg-name="Radio Cadena YSKL La Poderosa" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Cadena YSKL La Poderosa
+http://media.dominiocreativo.com:8000/radioyskl
+#EXTINF:-1 tvg-name="Radio Campirana" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Campirana
+https://sonicpanel.cloudstreaming.eu/7206/stream
+#EXTINF:-1 tvg-name="Radio Cedros FM" tvg-logo="http://cdn-profiles.tunein.com/s340743/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Cedros FM
+https://azuracast.aguilarsoluciones.com/listen/radio_cedros/stream
+#EXTINF:-1 tvg-name="Radio Celestial" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Celestial
+https://stream.zeno.fm/2wd4wgq0txhvv
+#EXTINF:-1 tvg-name="Radio Centroamericana" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Centroamericana
+http://whsh4u-panel.com:14149/index.html/;
+#EXTINF:-1 tvg-name="Radio Centroamericana (Music Talk)" tvg-logo="http://cdn-profiles.tunein.com/s355378/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",Radio Centroamericana (Music Talk)
+https://whsh4u-clients.com:18323/proxy/ylqrljzd?mp=/stream
+#EXTINF:-1 tvg-name="Radio Clasica" tvg-logo="https://ui-avatars.com/api/?name=Radio+Clasica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Clasica
+http://streaming.mundoclasicaupa.com:8000/radioclasica
+#EXTINF:-1 tvg-name="Radio Coleccion Musical (80's)" tvg-logo="http://cdn-profiles.tunein.com/s363384/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Coleccion Musical (80's)
+https://server01.heplayer.com:7116
+#EXTINF:-1 tvg-name="Radio Compacto" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Compacto
+https://miestacion.turadioonline.com.ar:8282/;
+#EXTINF:-1 tvg-name="Radio Cret 1080 AM | (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s184898/images/logoq.png?t=157355" group-title="El Salvador" tvg-country="SV",Radio Cret 1080 AM | (Christian Spanish)
+http://198.71.62.181:8000/live
+#EXTINF:-1 tvg-name="Radio Cret 1080 AM | (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s184898/images/logoq.png?t=157355" group-title="El Salvador" tvg-country="SV",Radio Cret 1080 AM | (Christian Spanish)
+http://198.71.62.181:8000/stream
+#EXTINF:-1 tvg-name="Radio Cret San Miguel" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiocret.net&size=128" group-title="El Salvador" tvg-country="SV",Radio Cret San Miguel
+https://radiocret.net:8100/stream
+#EXTINF:-1 tvg-name="Radio Cristiana Amor Eterno" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Cristiana Amor Eterno
+https://stream.zeno.fm/nvek3ko3qn8uv
+#EXTINF:-1 tvg-name="RADIO CRISTIANA DE EL SALVADOR (Evangélica)" tvg-logo="http://cdn-profiles.tunein.com/s278614/images/logoq.png?t=152267" group-title="El Salvador" tvg-country="SV",RADIO CRISTIANA DE EL SALVADOR (Evangélica)
+http://stream.zeno.fm/3mqszxaw69duv
+#EXTINF:-1 tvg-name="RADIO CRISTIANA DE EL SALVADOR (Evangélica)" tvg-logo="http://cdn-profiles.tunein.com/s278614/images/logoq.png?t=152267" group-title="El Salvador" tvg-country="SV",RADIO CRISTIANA DE EL SALVADOR (Evangélica)
+https://stream.zeno.fm/3mqszxaw69duv
+#EXTINF:-1 tvg-name="Radio Cristiana El Salvador" tvg-logo="http://cdn-profiles.tunein.com/s366340/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Cristiana El Salvador
+https://stream.zeno.fm/62t2w9vxcfhvv
+#EXTINF:-1 tvg-name="Radio Cristiana la Voz de Dios en Usulután y Radio Cristiana La (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s336561/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",Radio Cristiana la Voz de Dios en Usulután y Radio Cristiana La (Religious Music)
+https://stream.zeno.fm/wgbfpsyylattv
+#EXTINF:-1 tvg-name="RADIO CRISTIANA MI FE (Evangélica)" tvg-logo="http://cdn-profiles.tunein.com/s355278/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",RADIO CRISTIANA MI FE (Evangélica)
+https://servidor21.brlogic.com:7092/live
+#EXTINF:-1 tvg-name="Radio Cristiana Palabra de Vida (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s347173/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Cristiana Palabra de Vida (Religious Music)
+https://castlive.stream/8052/stream
+#EXTINF:-1 tvg-name="Radio Cristo Fiel (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s291993/images/logoq.jpg?t=162619" group-title="El Salvador" tvg-country="SV",Radio Cristo Fiel (Christian Spanish)
+http://stm.newvoxlive.net:7036/
+#EXTINF:-1 tvg-name="Radio Cristo Salvador" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Cristo Salvador
+http://65.60.45.74:5350//stream
+#EXTINF:-1 tvg-name="Radio DJ Internacional" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128" group-title="El Salvador" tvg-country="SV",Radio DJ Internacional
+https://stream.zenolive.com/nr952x4w9s5tv
+#EXTINF:-1 tvg-name="Radio ECO El Salvador" tvg-logo="http://cdn-profiles.tunein.com/s359384/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio ECO El Salvador
+https://azuracast.aguilarsoluciones.com/listen/radio_eco_el_salvador/stream
+#EXTINF:-1 tvg-name="Radio Edén 93.3 (Gospel)" tvg-logo="http://cdn-profiles.tunein.com/s352831/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Edén 93.3 (Gospel)
+https://radio15.servidorderadio.net/8062/stream
+#EXTINF:-1 tvg-name="Radio El Buen Pastor" tvg-logo="https://ui-avatars.com/api/?name=Radio+El+Buen+Pastor&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio El Buen Pastor
+http://max.miradio.in:8221/stream
+#EXTINF:-1 tvg-name="Radio El Camino" tvg-logo="https://iglesiadelcamino.org/wp-content/uploads/2020/06/logo.png" group-title="El Salvador" tvg-country="SV",Radio El Camino
+https://www.streamingcp.com:2000/stream/elcaminofm/;
+#EXTINF:-1 tvg-name="Radio El Mundo - 93.7 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio El Mundo - 93.7 FM
+http://streaming.mundoclasicaupa.com:8000/radioelmundo
+#EXTINF:-1 tvg-name="Radio El Salvador 96.9 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s345990/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio El Salvador 96.9 (Music)
+https://streamingcwsradio30.com:7079
+#EXTINF:-1 tvg-name="Radio El Salvador del Mundo" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio15.servidorderadio.net&size=128" group-title="El Salvador" tvg-country="SV",Radio El Salvador del Mundo
+https://radio15.servidorderadio.net:7019/stream
+#EXTINF:-1 tvg-name="Radio Elohim" tvg-logo="https://www.radioelohim.org/wp-content/uploads/2016/12/fav.png" group-title="El Salvador" tvg-country="SV",Radio Elohim
+https://panel.yupistream.com/proxy/yselohim/stream
+#EXTINF:-1 tvg-name="Radio Emiliani" tvg-logo="https://emiliani.edu.sv/wp-content/uploads/2024/08/cropped-cropped-Diseno-sin-titulo-23-180x180.png" group-title="El Salvador" tvg-country="SV",Radio Emiliani
+https://cdn4.onstream.audio/proxy/radioemiliani/stream
+#EXTINF:-1 tvg-name="Radio Esperanza Viva (Gospel)" tvg-logo="http://cdn-profiles.tunein.com/s363278/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Esperanza Viva (Gospel)
+https://sonic.comunikados.stream:8054
+#EXTINF:-1 tvg-name="Radio Estereo Vision" tvg-logo="https://ui-avatars.com/api/?name=Radio+Estereo+Vision&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Estereo Vision
+https://server2.watahosting.com/radio/8004/radio.mp3
+#EXTINF:-1 tvg-name="Radio ESV El Salvador Vintage" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio ESV El Salvador Vintage
+https://a6.asurahosting.com:8580/radio.mp3
+#EXTINF:-1 tvg-name="Radio Evangélica Betel" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Evangélica Betel
+https://stream.zeno.fm/hr65wgbagc9uv
+#EXTINF:-1 tvg-name="Radio Evangélica Betel (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s184929/images/logoq.jpg" group-title="El Salvador" tvg-country="SV",Radio Evangélica Betel (Variety)
+https://panel.yupistream.com/proxy/ysbetel/stream
+#EXTINF:-1 tvg-name="Radio Evangélica Josué (Religious Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s284078q.png" group-title="El Salvador" tvg-country="SV",Radio Evangélica Josué (Religious Music)
+https://panel.yupistream.com/proxy/ysjosue/stream
+#EXTINF:-1 tvg-name="Radio Evangélica Ríos de Agua Viva (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s274534/images/logoq.jpg?t=154324" group-title="El Salvador" tvg-country="SV",Radio Evangélica Ríos de Agua Viva (Religious Music)
+https://panel.yupistream.com/proxy/ysagua/stream
+#EXTINF:-1 tvg-name="Radio Faro de Luz (Evangélica)" tvg-logo="http://cdn-profiles.tunein.com/s289646/images/logoq.png?t=159918" group-title="El Salvador" tvg-country="SV",Radio Faro de Luz (Evangélica)
+https://stream.zeno.fm/hmhematqgtxtv
+#EXTINF:-1 tvg-name="Radio Fe" tvg-logo="https://ui-avatars.com/api/?name=Radio+Fe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Fe
+https://innovaudioradio.com/radio/8000/radio.mp3?ver=296901
+#EXTINF:-1 tvg-name="Radio Femenina | 102.5 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Femenina | 102.5 FM
+https://sp4.colombiatelecom.com.co/8028/stream
+#EXTINF:-1 tvg-name="Radio Fiesta" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Fiesta
+https://sp4.colombiatelecom.com.co/8026/stream
+#EXTINF:-1 tvg-name="Radio Frecuencia Musical (Pop Latino)" tvg-logo="http://cdn-profiles.tunein.com/s175213/images/logoq.png?t=163477" group-title="El Salvador" tvg-country="SV",Radio Frecuencia Musical (Pop Latino)
+https://c5.radioboss.fm:18273/stream
+#EXTINF:-1 tvg-name="Radio Fuente de Libano (Gospel)" tvg-logo="http://cdn-profiles.tunein.com/s353159/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Fuente de Libano (Gospel)
+https://hd.streamingfullhd.net/8024/stream
+#EXTINF:-1 tvg-name="Radio Fuerza (Pop Latino)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s206578q.png" group-title="El Salvador" tvg-country="SV",Radio Fuerza (Pop Latino)
+http://s22.myradiostream.com:8212/;
+#EXTINF:-1 tvg-name="Radio Fuerza Zacatecoluca" tvg-logo="https://radiofuerza.net/wp-content/uploads/2022/08/cropped-favicon-180x180.jpg" group-title="El Salvador" tvg-country="SV",Radio Fuerza Zacatecoluca
+https://s22.myradiostream.com/:8212/listen.mp3
+#EXTINF:-1 tvg-name="RADIO IP JESÚS EL BUEN PASTOR (Protestantismo)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s276487q.png" group-title="El Salvador" tvg-country="SV",RADIO IP JESÚS EL BUEN PASTOR (Protestantismo)
+http://stream.zeno.fm/5zg7sqy7grruv
+#EXTINF:-1 tvg-name="RADIO IP JESÚS EL BUEN PASTOR (Protestantismo)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s276487q.png" group-title="El Salvador" tvg-country="SV",RADIO IP JESÚS EL BUEN PASTOR (Protestantismo)
+https://stream.zeno.fm/5zg7sqy7grruv
+#EXTINF:-1 tvg-name="Radio Izcanal" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Izcanal
+https://radio02.com:7090/stream
+#EXTINF:-1 tvg-name="Radio Jesucristo Es La Respuesta (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s347456/images/logoq.png?t=2" group-title="El Salvador" tvg-country="SV",Radio Jesucristo Es La Respuesta (Religious Music)
+https://castlive.stream/8106/stream
+#EXTINF:-1 tvg-name="Radio Jesucristo Luz (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s354074/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Jesucristo Luz (Christian Contemporary)
+https://504streaming.com/jesucristoluz/stream
+#EXTINF:-1 tvg-name="Radio Jesús" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamingned.com&size=128" group-title="El Salvador" tvg-country="SV",Radio Jesús
+https://streamingned.com:7114/stream
+#EXTINF:-1 tvg-name="Radio Jesús El Camino" tvg-logo="https://radiojesuselcamino.com/img/logo.jpeg" group-title="El Salvador" tvg-country="SV",Radio Jesús El Camino
+https://stream.zeno.fm/cjvp5xop2f3vv
+#EXTINF:-1 tvg-name="Radio Juda (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s331055/images/logoq.jpg?t=3" group-title="El Salvador" tvg-country="SV",Radio Juda (Religious Music)
+https://mediastreamm.com/8172/stream
+#EXTINF:-1 tvg-name="Radio JUVI 92.1 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio JUVI 92.1 FM
+http://aler.org:8000/juvi
+#EXTINF:-1 tvg-name="Radio La Caliente 90.1 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio La Caliente 90.1 FM
+http://streaming.rcs.com.sv:8014/stream
+#EXTINF:-1 tvg-name="Radio la Chvere 100.9" tvg-logo="https://cdn.instant.audio/images/logos/radios-com-sv/radio-la-chevere.png" group-title="El Salvador" tvg-country="SV",Radio la Chvere 100.9
+https://streaming.rcs.com.sv/proxy/chevere/stream
+#EXTINF:-1 tvg-name="Radio La De Moda FM 98.1 (Entertainment & Media)" tvg-logo="http://cdn-profiles.tunein.com/s335859/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio La De Moda FM 98.1 (Entertainment & Media)
+https://azuracast.aguilarsoluciones.com/listen/radiolademoda/stream
+#EXTINF:-1 tvg-name="Radio La Ke Suena" tvg-logo="http://cdn-profiles.tunein.com/s353217/images/logoq.png?t=2" group-title="El Salvador" tvg-country="SV",Radio La Ke Suena
+https://azuracast.aguilarsoluciones.com/listen/radio_la_ke_suena/stream
+#EXTINF:-1 tvg-name="Radio La Paz FM" tvg-logo="https://www.lapaz.fm/img/logonuevoico.ico" group-title="El Salvador" tvg-country="SV",Radio La Paz FM
+https://stream.consultoradas.com/8042/stream
+#EXTINF:-1 tvg-name="Radio la Voz de Dios (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s336723/images/logoq.png?t=2" group-title="El Salvador" tvg-country="SV",Radio la Voz de Dios (Religious Music)
+https://stm1.hostingtico.com:7080/
+#EXTINF:-1 tvg-name="Radio la voz de Dios en tu hogar (Music)" tvg-logo="http://cdn-profiles.tunein.com/s337248/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio la voz de Dios en tu hogar (Music)
+https://stream-172.zeno.fm/s9b87pd8pkhvv?zt=
+#EXTINF:-1 tvg-name="Radio la voz de la palabra que cambia (Gospel)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s293078q.png" group-title="El Salvador" tvg-country="SV",Radio la voz de la palabra que cambia (Gospel)
+http://stream.zeno.fm/m74sw0cfe18uv
+#EXTINF:-1 tvg-name="Radio Latina HD 96.9 (Entertainment & Media)" tvg-logo="http://cdn-profiles.tunein.com/s16292/images/logoq.jpg?t=2" group-title="El Salvador" tvg-country="SV",Radio Latina HD 96.9 (Entertainment & Media)
+https://sp3.servidorrprivado.com:8218
+#EXTINF:-1 tvg-name="Radio Latina HD 96.9 (Entertainment & Media)" tvg-logo="http://cdn-profiles.tunein.com/s16292/images/logoq.jpg?t=2" group-title="El Salvador" tvg-country="SV",Radio Latina HD 96.9 (Entertainment & Media)
+https://sp3.servidorrprivado.com:8218/stream
+#EXTINF:-1 tvg-name="Radio Lemuel" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Lemuel
+https://sonicpanel.cloudstreaming.eu/9308/stream
+#EXTINF:-1 tvg-name="Radio Láser Español" tvg-logo="https://www.laser.com.sv/wp-content/uploads/2020/09/cropped-favicon-180x180.png" group-title="El Salvador" tvg-country="SV",Radio Láser Español
+https://sp4.colombiatelecom.com.co/8030/stream
+#EXTINF:-1 tvg-name="Radio Láser Inglés" tvg-logo="https://laser.com.sv/wp-content/uploads/2020/09/cropped-favicon-180x180.png" group-title="El Salvador" tvg-country="SV",Radio Láser Inglés
+https://sp4.colombiatelecom.com.co/8032/stream
+#EXTINF:-1 tvg-name="radio manantiales tongolona (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s269702/images/logoq.jpg?t=161972" group-title="El Salvador" tvg-country="SV",radio manantiales tongolona (Christian Spanish)
+https://whmsonic.playerfullhd.com/8326/stream
+#EXTINF:-1 tvg-name="Radio Maria" tvg-logo="https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Maria
+https://dreamsiteradiocp2.com/proxy/rmelsalvador2?mp=/stream?ver=882392
+#EXTINF:-1 tvg-name="Radio María El Salvador 107.3 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio María El Salvador 107.3 FM
+http://dreamsiteradiocp.com:8098/stream
+#EXTINF:-1 tvg-name="Radio Mercado Metapan" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Mercado Metapan
+https://centova.playerfullhd.com/proxy/brfrtxcf/stream
+#EXTINF:-1 tvg-name="Radio Merfli (Christian Spanish)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s257756q.png" group-title="El Salvador" tvg-country="SV",Radio Merfli (Christian Spanish)
+https://hd.streamingfullhd.net:7070/
+#EXTINF:-1 tvg-name="RADIO MINISTERIO CASTILLO NOEL Y KAREN (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s336434/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",RADIO MINISTERIO CASTILLO NOEL Y KAREN (Religious Music)
+https://stream.zeno.fm/pg9fgc6eum3vv
+#EXTINF:-1 tvg-name="Radio Misionera Santa Barbara (Gospel)" tvg-logo="http://cdn-profiles.tunein.com/s358918/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Misionera Santa Barbara (Gospel)
+https://sonic.comunikados.stream:8234
+#EXTINF:-1 tvg-name="Radio Misionera VDA (Christian Spanish)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s256721q.png" group-title="El Salvador" tvg-country="SV",Radio Misionera VDA (Christian Spanish)
+http://radio.ministeriotv.com:8015/stream
+#EXTINF:-1 tvg-name="Radio Mix El Salvador" tvg-logo="https://ui-avatars.com/api/?name=Radio+Mix+El+Salvador&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Mix El Salvador
+https://stream.zeno.fm/0w3hgpmh6gruv
+#EXTINF:-1 tvg-name="Radio Mix El Salvador (80's)" tvg-logo="http://cdn-profiles.tunein.com/s225264/images/logoq.png?t=2" group-title="El Salvador" tvg-country="SV",Radio Mix El Salvador (80's)
+https://stream.zeno.fm/ftvkps6v6rhvv
+#EXTINF:-1 tvg-name="Radio Mosaiko" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Mosaiko
+https://stream.zeno.fm/xdfw8re3czzuv
+#EXTINF:-1 tvg-name="Radio Nacional de El Salvador - 96.9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RNES_logo.svg/320px-RNES_logo.svg.png" group-title="El Salvador" tvg-country="SV",Radio Nacional de El Salvador - 96.9
+https://streamingcwsradio30.com/8156/stream
+#EXTINF:-1 tvg-name="RADIO NAZARETH 94.1FM & 106.1FM - EL SALVADOR | (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s347801/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",RADIO NAZARETH 94.1FM & 106.1FM - EL SALVADOR | (Christian Spanish)
+https://stream.casthost.net/listen/radio_nazareth/radio.mp3
+#EXTINF:-1 tvg-name="RADIO NUEVA VIDA (Religion & Spirituality)" tvg-logo="http://cdn-profiles.tunein.com/s336789/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",RADIO NUEVA VIDA (Religion & Spirituality)
+https://control.voztream.com/8006/stream
+#EXTINF:-1 tvg-name="Radio Nueva Vida (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s340242/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Nueva Vida (Religious Music)
+https://stream.zeno.fm/e2u5um1e7e9uv
+#EXTINF:-1 tvg-name="Radio Pachanguera" tvg-logo="https://ui-avatars.com/api/?name=Radio+Pachanguera&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Pachanguera
+https://stream.zeno.fm/ncem6wfvgtzuv
+#EXTINF:-1 tvg-name="Radio Palabra Que Cambia Refugio" tvg-logo="https://ui-avatars.com/api/?name=Radio+Palabra+Que+Cambia+Refugio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Palabra Que Cambia Refugio
+https://palabraquecambiarfj-cristoviene2.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Pan de Vida Eterna (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s352335/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Pan de Vida Eterna (Religious Music)
+https://castlive.stream/8228/stream
+#EXTINF:-1 tvg-name="Radio Parrandera" tvg-logo="https://ui-avatars.com/api/?name=Radio+Parrandera&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Parrandera
+https://stream.zeno.fm/vmbseqgdhkeuv
+#EXTINF:-1 tvg-name="Radio Patriota" tvg-logo="https://ui-avatars.com/api/?name=Radio+Patriota&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Patriota
+http://centova.hostingelectrica.net:8090/index
+#EXTINF:-1 tvg-name="Radio Proactiva" tvg-logo="http://cdn-profiles.tunein.com/s335860/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Proactiva
+https://azuracast.aguilarsoluciones.com/listen/radioproactiva/stream
+#EXTINF:-1 tvg-name="RADIO PROFETICA DISCIPULOS DE CRISTO (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s364828/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",RADIO PROFETICA DISCIPULOS DE CRISTO (Christian Contemporary)
+https://stream.zeno.fm/cuw0gqud6litv
+#EXTINF:-1 tvg-name="Radio profética Jesucristo es la Respuesta (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s366942/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",Radio profética Jesucristo es la Respuesta (Christian Spanish)
+https://stream.zeno.fm/srb95qlberxtv
+#EXTINF:-1 tvg-name="Radio Progreso 90.5 FM" tvg-logo="https://ui-avatars.com/api/?name=Radio+Progreso+90.5+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Progreso 90.5 FM
+https://www.streamingcp.com:2000/stream/radioprogreso/
+#EXTINF:-1 tvg-name="Radio Progreso 90.5 FM | (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s13198q.png" group-title="El Salvador" tvg-country="SV",Radio Progreso 90.5 FM | (World Music)
+https://www.streamingcp.com:2000/stream/radioprogreso/;
+#EXTINF:-1 tvg-name="Radio Que Buena 88.9" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Que Buena 88.9
+https://cast3.my-control-panel.com/proxy/gabriel4/stream
+#EXTINF:-1 tvg-name="Radio Ranchera" tvg-logo="https://ranchera.com.sv/wp-content/uploads/2020/07/logo-1.png" group-title="El Salvador" tvg-country="SV",Radio Ranchera
+https://sp4.colombiatelecom.com.co/8024/stream
+#EXTINF:-1 tvg-name="Radio Remanente 92 (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s345478/images/logoq.png?t=4" group-title="El Salvador" tvg-country="SV",Radio Remanente 92 (Christian Spanish)
+https://radio-proxy-43og.onrender.com/radio
+#EXTINF:-1 tvg-name="Radio Remanente Fiel 90.9 (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s275316/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Remanente Fiel 90.9 (Christian Spanish)
+https://radio.playerfullhd.com/8106/stream
+#EXTINF:-1 tvg-name="Radio Remanente Fiel 90.9 (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s275316/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Remanente Fiel 90.9 (Christian Spanish)
+https://radio.playerfullhd.com:7066/;
+#EXTINF:-1 tvg-name="Radio Restauracion" tvg-logo="https://radio.elim.org.sv/restauracion/tmp/images/default.jpg" group-title="El Salvador" tvg-country="SV",Radio Restauracion
+https://ssl.rockhost.com/proxy/restauracion?mp=/mp3_64
+#EXTINF:-1 tvg-name="Radio Rock SV" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Rock SV
+https://stream.zeno.fm/2f15s8vukm0uv
+#EXTINF:-1 tvg-name="Radio Romantica Ingles (Baladas)" tvg-logo="http://cdn-profiles.tunein.com/s168467/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Romantica Ingles (Baladas)
+https://a11.asurahosting.com:8160/radio.mp3
+#EXTINF:-1 tvg-name="Radio Rumba Latina" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Rumba Latina
+https://c11.radioboss.fm:18303/stream
+#EXTINF:-1 tvg-name="Radio Rumba Latina" tvg-logo="https://radiorumbalatina.com/wp-content/uploads/2023/10/LOGO2021.png" group-title="El Salvador" tvg-country="SV",Radio Rumba Latina
+https://c11.radioboss.fm:8303/stream
+#EXTINF:-1 tvg-name="Radio RX 99.7 (Urbano Latino)" tvg-logo="http://cdn-profiles.tunein.com/s98355/images/logoq.png?t=152752" group-title="El Salvador" tvg-country="SV",Radio RX 99.7 (Urbano Latino)
+http://media.dominiocreativo.com:8005/radiorx
+#EXTINF:-1 tvg-name="Radio RX 99.7 (Urbano Latino)" tvg-logo="http://cdn-profiles.tunein.com/s98355/images/logoq.png?t=152752" group-title="El Salvador" tvg-country="SV",Radio RX 99.7 (Urbano Latino)
+https://media.dominiocreativo.com:8010/radiorx
+#EXTINF:-1 tvg-name="Radio Salem 92.5" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Salem 92.5
+http://streamingcontrol.com:8500/;
+#EXTINF:-1 tvg-name="Radio Salem 92.5 (Variety)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s139169q.png" group-title="El Salvador" tvg-country="SV",Radio Salem 92.5 (Variety)
+http://streamingcontrol.com:8500
+#EXTINF:-1 tvg-name="Radio San Miguel El Salvador" tvg-logo="http://cdn-profiles.tunein.com/s332854/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",Radio San Miguel El Salvador
+https://stream.zeno.fm/zfyyak8ti3rtv
+#EXTINF:-1 tvg-name="RADIO SEMILLA DE FE (Religion & Spirituality)" tvg-logo="http://cdn-profiles.tunein.com/s336786/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",RADIO SEMILLA DE FE (Religion & Spirituality)
+https://control.voztream.com/8010/stream
+#EXTINF:-1 tvg-name="Radio Sensacional El Salvador (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s336754/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",Radio Sensacional El Salvador (Latin Music)
+https://stream.zeno.fm/vdbfaumncmguv
+#EXTINF:-1 tvg-name="Radio Señorial" tvg-logo="https://ui-avatars.com/api/?name=Radio+Se%C3%B1orial&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Señorial
+https://stream.zeno.fm/7vuxks6any8uv
+#EXTINF:-1 tvg-name="RADIO SINAI (24/7 Podcast Streams)" tvg-logo="http://cdn-profiles.tunein.com/s359383/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",RADIO SINAI (24/7 Podcast Streams)
+https://whmsonic.playerfullhd.com:7169/stream
+#EXTINF:-1 tvg-name="Radio Sivar" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sivar&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Sivar
+https://stream.zeno.fm/6bc1eaczczzuv
+#EXTINF:-1 tvg-name="Radio Soda Stereo 105.3 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Soda Stereo 105.3 FM
+http://streaming.rcs.com.sv/proxy/soda/stream
+#EXTINF:-1 tvg-name="Radio Sol 105.3 FM San Vicente" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Sol 105.3 FM San Vicente
+https://server01.heplayer.com:8122/;
+#EXTINF:-1 tvg-name="Radio Sonora 104.5 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Sonora 104.5 FM
+http://190.5.147.67:8000/radiosonora
+#EXTINF:-1 tvg-name="Radio Sonsomix 92.5 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s185852/images/logoq.jpg?t=1667226365000" group-title="El Salvador" tvg-country="SV",Radio Sonsomix 92.5 (Music)
+http://stream.zeno.fm/p1fazzrnbleuv
+#EXTINF:-1 tvg-name="Radio Sonsomix 92.5 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s185852/images/logoq.jpg?t=1667226365000" group-title="El Salvador" tvg-country="SV",Radio Sonsomix 92.5 (Music)
+https://stream.zeno.fm/p1fazzrnbleuv
+#EXTINF:-1 tvg-name="Radio Sonsomix 92.5 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Sonsomix 92.5 FM
+https://stream.zeno.fm/xmupt779kzrtv
+#EXTINF:-1 tvg-name="Radio Stereo Perla" tvg-logo="http://cdn-profiles.tunein.com/s335467/images/logoq.png?t=3" group-title="El Salvador" tvg-country="SV",Radio Stereo Perla
+https://azuracast.aguilarsoluciones.com/listen/radiostereoperla/stream
+#EXTINF:-1 tvg-name="Radio Stereo Rubí 105.3 (Entertainment & Media)" tvg-logo="http://cdn-profiles.tunein.com/s358462/images/logoq.png?t=2" group-title="El Salvador" tvg-country="SV",Radio Stereo Rubí 105.3 (Entertainment & Media)
+https://azuracast.aguilarsoluciones.com/listen/radio_que_bonita/stream
+#EXTINF:-1 tvg-name="Radio Super Stereo El Salvador" tvg-logo="http://cdn-profiles.tunein.com/s335856/images/logoq.png?t=2" group-title="El Salvador" tvg-country="SV",Radio Super Stereo El Salvador
+https://azuracast.aguilarsoluciones.com/listen/radiosuperstereosv/stream
+#EXTINF:-1 tvg-name="Radio Supra 90.5 FM" tvg-logo="http://cdn-profiles.tunein.com/s347995/images/logoq.png?t=2" group-title="El Salvador" tvg-country="SV",Radio Supra 90.5 FM
+https://stream-52.zeno.fm/cpoqmejvb7ftv?zs=r9mYF1zHSD-C0In5SO_XUg
+#EXTINF:-1 tvg-name="Radio Tehuacan (Music)" tvg-logo="http://cdn-profiles.tunein.com/s300005/images/logoq.jpg?t=1658764944000" group-title="El Salvador" tvg-country="SV",Radio Tehuacan (Music)
+http://stream.zeno.fm/g1bg65duftzuv
+#EXTINF:-1 tvg-name="Radio Uncion y Gloria (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s347191/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Uncion y Gloria (Religious Music)
+https://castlive.stream/8064/stream
+#EXTINF:-1 tvg-name="Radio UPA 90.9 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio UPA 90.9 FM
+https://streaming.mundoclasicaupa.com/radioupa
+#EXTINF:-1 tvg-name="Radio Variedades" tvg-logo="https://ui-avatars.com/api/?name=Radio+Variedades&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Radio Variedades
+https://stream.zeno.fm/cep63mrpu0quv
+#EXTINF:-1 tvg-name="Radio Variedades 94.1 (Analysis and Commentary)" tvg-logo="http://cdn-profiles.tunein.com/s158662/images/logoq.png?t=1668013747000" group-title="El Salvador" tvg-country="SV",Radio Variedades 94.1 (Analysis and Commentary)
+http://stream.zeno.fm/cep63mrpu0quv
+#EXTINF:-1 tvg-name="Radio Verdad 95.7 FM" tvg-logo="https://www.radioverdad.com/wp-content/uploads/2021/01/logoRVerdad_mini.png" group-title="El Salvador" tvg-country="SV",Radio Verdad 95.7 FM
+https://cloudstream2036.conectarhosting.com/8168/stream
+#EXTINF:-1 tvg-name="Radio Vida El Salvador" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Vida El Salvador
+https://azuracast.aguilarsoluciones.com/listen/radiovidasv/stream
+#EXTINF:-1 tvg-name="RADIO VIDA ETERNA EL SALVADOR 94.9 (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s341236/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",RADIO VIDA ETERNA EL SALVADOR 94.9 (Religious Music)
+https://sonicpanel.tmcreativos.com/8028/stream
+#EXTINF:-1 tvg-name="Radio Vijaer" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio Vijaer
+https://stream.zeno.fm/v5kea3weq8quv
+#EXTINF:-1 tvg-name="Radio YSAX (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s280942/images/logoq.png?t=159224" group-title="El Salvador" tvg-country="SV",Radio YSAX (Christian Spanish)
+http://c20.radioboss.fm:8108/stream
+#EXTINF:-1 tvg-name="Radio YSKL 104.1 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio YSKL 104.1 FM
+https://media.dominiocreativo.com:8000/stream/1/
+#EXTINF:-1 tvg-name="Radio YSUCA, 91.7 FM" tvg-logo="https://ysuca.org.sv/wp-content/uploads/2024/08/favicon-base-blanca-circle.png" group-title="El Salvador" tvg-country="SV",Radio YSUCA, 91.7 FM
+https://fast.citrus3.com:8314/stream
+#EXTINF:-1 tvg-name="Radio Zona 503" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fjm8n.net&size=128" group-title="El Salvador" tvg-country="SV",Radio Zona 503
+https://jm8n.net:7025/
+#EXTINF:-1 tvg-name="Radio Zoom SV" tvg-logo="http://cdn-profiles.tunein.com/s336155/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Radio Zoom SV
+https://azuracast.aguilarsoluciones.com/listen/radiozoomsv/stream
+#EXTINF:-1 tvg-name="RadioCaseraSV" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fwhmsonic.playerfullhd.com&size=128" group-title="El Salvador" tvg-country="SV",RadioCaseraSV
+https://whmsonic.playerfullhd.com/8014/stream
+#EXTINF:-1 tvg-name="Recuer2 Radio" tvg-logo="http://cdn-profiles.tunein.com/s334021/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Recuer2 Radio
+https://stream.zeno.fm/eszwx2tsga0uv
+#EXTINF:-1 tvg-name="Restauracion / 100.5 FM - Mision Cristiana Elim" tvg-logo="https://www.elim.org.sv/wp-content/uploads/2023/04/cropped-imagotipo-elim-blanco-1-180x180.png" group-title="El Salvador" tvg-country="SV",Restauracion / 100.5 FM - Mision Cristiana Elim
+https://ssl.rockhost.com/proxy/restauracion?mp=/mp3_320
+#EXTINF:-1 tvg-name="Restauración 100.5 (World Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s164825q.png" group-title="El Salvador" tvg-country="SV",Restauración 100.5 (World Talk)
+http://cdn-radio.elim.org.sv:8007/mp3_128
+#EXTINF:-1 tvg-name="Restauración 100.5 (World Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s164825q.png" group-title="El Salvador" tvg-country="SV",Restauración 100.5 (World Talk)
+http://cdn-radio.elim.org.sv:8007/mp3_320
+#EXTINF:-1 tvg-name="Restauración 100.5 (World Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s164825q.png" group-title="El Salvador" tvg-country="SV",Restauración 100.5 (World Talk)
+http://cdn-radio.elim.org.sv:8007/mp3_64
+#EXTINF:-1 tvg-name="rumbon 247 fm (Salsa Music)" tvg-logo="http://cdn-profiles.tunein.com/s336486/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",rumbon 247 fm (Salsa Music)
+https://stream.zeno.fm/6ojagzh6pkguv
+#EXTINF:-1 tvg-name="Satelite Radio en linea (Electronic Garage)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s264522q.png" group-title="El Salvador" tvg-country="SV",Satelite Radio en linea (Electronic Garage)
+http://stream.zeno.fm/beh0d2bd7f0uv
+#EXTINF:-1 tvg-name="Satelite Radio en linea (Electronic Garage)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s264522q.png" group-title="El Salvador" tvg-country="SV",Satelite Radio en linea (Electronic Garage)
+https://stream.zeno.fm/beh0d2bd7f0uv
+#EXTINF:-1 tvg-name="Scan 96.1" tvg-logo="" group-title="El Salvador" tvg-country="SV",Scan 96.1
+http://158.69.200.1:8022/stream
+#EXTINF:-1 tvg-name="Shalom Radio" tvg-logo="" group-title="El Salvador" tvg-country="SV",Shalom Radio
+https://tecnoservix.stream:4007/stream
+#EXTINF:-1 tvg-name="Shock Radio" tvg-logo="https://shockradiosv.com/assets/logo.png" group-title="El Salvador" tvg-country="SV",Shock Radio
+https://stream.zeno.fm/seyvnxryx1zuv
+#EXTINF:-1 tvg-name="ShuK Radio" tvg-logo="" group-title="El Salvador" tvg-country="SV",ShuK Radio
+https://stream.zeno.fm/1empsfh16bhvv
+#EXTINF:-1 tvg-name="Sol FM 105.3 San Vicente | (70's)" tvg-logo="http://cdn-profiles.tunein.com/s366847/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Sol FM 105.3 San Vicente | (70's)
+https://server01.heplayer.com:8122
+#EXTINF:-1 tvg-name="Soyacity" tvg-logo="https://ui-avatars.com/api/?name=Soyacity&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Soyacity
+https://stream.zeno.fm/nfwqbgfu9druv
+#EXTINF:-1 tvg-name="Stereo Cristo Viene (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s347230/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Stereo Cristo Viene (Religious Music)
+https://castlive.stream/8070/stream
+#EXTINF:-1 tvg-name="Stereo Rey El Salvador 96.5 FM | (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s365750/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Stereo Rey El Salvador 96.5 FM | (Christian Spanish)
+https://cast3.asurahosting.com/proxy/iglesiac/stream
+#EXTINF:-1 tvg-name="STEREO-RENACER-EL-SALVADOR (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s295884/images/logoq.jpg?t=1667998653000" group-title="El Salvador" tvg-country="SV",STEREO-RENACER-EL-SALVADOR (Christian Contemporary)
+http://stream.zeno.fm/hfggkumm65quv
+#EXTINF:-1 tvg-name="STEREO-RENACER-EL-SALVADOR (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s295884/images/logoq.jpg?t=1667998653000" group-title="El Salvador" tvg-country="SV",STEREO-RENACER-EL-SALVADOR (Christian Contemporary)
+https://radio.playerfullhd.com/8130/stream
+#EXTINF:-1 tvg-name="STEREO-RENACER-EL-SALVADOR (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s295884/images/logoq.jpg?t=1667998653000" group-title="El Salvador" tvg-country="SV",STEREO-RENACER-EL-SALVADOR (Christian Contemporary)
+https://radio.playerfullhd.com:7079/;
+#EXTINF:-1 tvg-name="STEREO-RENACER-EL-SALVADOR (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s295884/images/logoq.jpg?t=1667998653000" group-title="El Salvador" tvg-country="SV",STEREO-RENACER-EL-SALVADOR (Christian Contemporary)
+https://whmsonic.playerfullhd.com/8006/stream
+#EXTINF:-1 tvg-name="Super Estrella 94.1 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Super Estrella 94.1 FM
+http://streaming.rcs.com.sv/proxy/super/stream
+#EXTINF:-1 tvg-name="Suspiros de Poetas Radio" tvg-logo="https://suspirosdepoetas.com/wp-content/uploads/2026/01/1000077257-300x300.jpg" group-title="El Salvador" tvg-country="SV",Suspiros de Poetas Radio
+https://stream.zeno.fm/56k2p4w4rchvv
+#EXTINF:-1 tvg-name="Taylor Swift Radio" tvg-logo="https://e1.pngegg.com/pngimages/630/656/png-clipart-taylor-swift-taylor-swift-1-thumbnail.png" group-title="El Salvador" tvg-country="SV",Taylor Swift Radio
+https://stream.zeno.fm/xiothj9jrxfvv
+#EXTINF:-1 tvg-name="Teleonda" tvg-logo="https://ui-avatars.com/api/?name=Teleonda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",Teleonda
+https://stream.zeno.fm/m7kv6639my8uv
+#EXTINF:-1 tvg-name="TOMIX RADIO (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s357517/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",TOMIX RADIO (00's Music)
+https://servidor20-5.brlogic.com:7060/live
+#EXTINF:-1 tvg-name="Tu Radio Grupera El Salvador" tvg-logo="https://www.turadiogrupera.com.sv/icons/apple-touch-icon.png" group-title="El Salvador" tvg-country="SV",Tu Radio Grupera El Salvador
+https://streaming.sistemasx.com:8020/radio.mp3
+#EXTINF:-1 tvg-name="Ultra Records Radio (Music)" tvg-logo="http://cdn-profiles.tunein.com/s351365/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",Ultra Records Radio (Music)
+https://c20.radioboss.fm:8679/stream
+#EXTINF:-1 tvg-name="Unción y Presencia de Dios AM 1300" tvg-logo="http://cdn-profiles.tunein.com/s297098/images/logoq.jpg?t=160735" group-title="El Salvador" tvg-country="SV",Unción y Presencia de Dios AM 1300
+https://panel.yupistream.com/proxy/ysuncion/stream
+#EXTINF:-1 tvg-name="V.I.P. Radio El Salvador" tvg-logo="" group-title="El Salvador" tvg-country="SV",V.I.P. Radio El Salvador
+https://sonic.miradiohd.pro:8016/stream
+#EXTINF:-1 tvg-name="Va'Pues Radio (80's)" tvg-logo="http://cdn-profiles.tunein.com/s357502/images/logoq.png?t=1" group-title="El Salvador" tvg-country="SV",Va'Pues Radio (80's)
+https://a7.asurahosting.com/listen/va_pues_radio/radio.mp3
+#EXTINF:-1 tvg-name="VidaPlus radio (Religion & Spirituality)" tvg-logo="http://cdn-profiles.tunein.com/s142882/images/logoq.jpg?t=153548" group-title="El Salvador" tvg-country="SV",VidaPlus radio (Religion & Spirituality)
+https://stream.radiojar.com/zsa40c6arfeuv
+#EXTINF:-1 tvg-name="VivaRadio 93.3 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",VivaRadio 93.3 FM
+https://servidor38-3.brlogic.com:7196/live
+#EXTINF:-1 tvg-name="Vox FM" tvg-logo="https://www.voxfm.com/wp-content/uploads/2019/10/cropped-logo-0f7bbd36a1db77073538e98e69346455.png" group-title="El Salvador" tvg-country="SV",Vox FM
+https://cast3.asurahosting.com/proxy/gabriel/stream
+#EXTINF:-1 tvg-name="VOX FM 94.5 (Pop Latino)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s17608q.png" group-title="El Salvador" tvg-country="SV",VOX FM 94.5 (Pop Latino)
+http://cast3.asurahosting.com/proxy/gabriel/stream
+#EXTINF:-1 tvg-name="W Radio El Salvador" tvg-logo="https://www.wradioelsalvador.com/icons/apple-touch-icon.png" group-title="El Salvador" tvg-country="SV",W Radio El Salvador
+https://streaming.sistemasx.com:8030/radio.mp3
+#EXTINF:-1 tvg-name="Xtremevibes" tvg-logo="https://xtremevibes.com/img/covers/cover.png" group-title="El Salvador" tvg-country="SV",Xtremevibes
+https://c17.radioboss.fm:8162/stream
+#EXTINF:-1 tvg-name="Yeshúa Radio 90.5 (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s125511/images/logoq.jpg?t=160494" group-title="El Salvador" tvg-country="SV",Yeshúa Radio 90.5 (Christian Spanish)
+http://stream.zeno.fm/rxbvu4f5v7zuv
+#EXTINF:-1 tvg-name="Yeshúa Radio 90.5 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Yeshúa Radio 90.5 FM
+https://stream.zeno.fm/rxbvu4f5v7zuv
+#EXTINF:-1 tvg-name="YSAX" tvg-logo="https://ui-avatars.com/api/?name=YSAX&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" tvg-country="SV",YSAX
+https://c20.radioboss.fm:18108/stream
+#EXTINF:-1 tvg-name="YSU radiocadena" tvg-logo="http://cdn-radiotime-logos.tunein.com/s13210q.png" group-title="El Salvador" tvg-country="SV",YSU radiocadena
+https://stream.zeno.fm/y90eqr9x0f9uv
+#EXTINF:-1 tvg-name="YSU Radiocadena 107.3 (Pop Latino)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s13210q.png" group-title="El Salvador" tvg-country="SV",YSU Radiocadena 107.3 (Pop Latino)
+http://stream.zeno.fm/y90eqr9x0f9uv
+#EXTINF:-1 tvg-name="YXY 105.7" tvg-logo="" group-title="El Salvador" tvg-country="SV",YXY 105.7
+http://158.69.200.1:8020/stream
+#EXTINF:-1 tvg-name="Zanate Radio (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s347337/images/logoq.jpg?t=1" group-title="El Salvador" tvg-country="SV",Zanate Radio (Dance & Electronic)
+https://stream.zeno.fm/j26ojmr5vuxvv
+#EXTINF:-1 tvg-name="Zona Stereo (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s192536/images/logoq.jpg?t=1721470607000" group-title="El Salvador" tvg-country="SV",Zona Stereo (Latin Music)
+https://app.sonicpanelradio.com/8200/stream

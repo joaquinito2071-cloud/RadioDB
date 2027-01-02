@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="93KHJ (KKHJ-FM 93.1)" tvg-logo="" group-title="American Samoa" tvg-country="AS",93KHJ (KKHJ-FM 93.1)
+https://ice25.securenetsystems.net/KKHJ
+#EXTINF:-1 tvg-name="Christmas 356 Santa's Radio" tvg-logo="" group-title="American Samoa" tvg-country="AS",Christmas 356 Santa's Radio
+https://us3.streamingpulse.com/ssl/7038
+#EXTINF:-1 tvg-name="Christmas Classics" tvg-logo="" group-title="American Samoa" tvg-country="AS",Christmas Classics
+http://listen.181fm.com/181-xtraditional_128k.mp3?listenerId=esAdblock074493&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1669379836
+#EXTINF:-1 tvg-name="Fox news" tvg-logo="" group-title="American Samoa" tvg-country="AS",Fox news
+https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+#EXTINF:-1 tvg-name="KKBT 104.7 The Beat" tvg-logo="" group-title="American Samoa" tvg-country="AS",KKBT 104.7 The Beat
+https://ice25.securenetsystems.net/KKBT
+#EXTINF:-1 tvg-name="National Public Radio" tvg-logo="" group-title="American Samoa" tvg-country="AS",National Public Radio
+https://npr-ice.streamguys1.com/live.mp3
+#EXTINF:-1 tvg-name="Planet black" tvg-logo="" group-title="American Samoa" tvg-country="AS",Planet black
+http://mp3.planetradio.de/plrchannels/hqblackbeats.aac
+#EXTINF:-1 tvg-name="S1lhoutte - Rock FM" tvg-logo="" group-title="American Samoa" tvg-country="AS",S1lhoutte - Rock FM
+http://rockfm.rockfm.com.tr:9450/
+#EXTINF:-1 tvg-name="V103 WVUV 103.1" tvg-logo="" group-title="American Samoa" tvg-country="AS",V103 WVUV 103.1
+https://ice26.securenetsystems.net/WVUV
+#EXTINF:-1 tvg-name="WHFF 2 Spanish Mix DR Central (Hip Hop en Español)" tvg-logo="http://cdn-profiles.tunein.com/s360223/images/logoq.png?t=1" group-title="American Samoa" tvg-country="AS",WHFF 2 Spanish Mix DR Central (Hip Hop en Español)
+https://streamtunein.whff.radio:8070/stream
+#EXTINF:-1 tvg-name="WMIL 106.1 FM" tvg-logo="" group-title="American Samoa" tvg-country="AS",WMIL 106.1 FM
+https://stream.revma.ihrhls.com/zc2677/hls.m3u8?streamid=2677
+#EXTINF:-1 tvg-name="希望之声" tvg-logo="https://www.soundofhope.org/img/logo.svg" group-title="American Samoa" tvg-country="AS",希望之声
+https://livecast1.soundofhope.org:2087/soh-live

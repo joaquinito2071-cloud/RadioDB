@@ -1,0 +1,125 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="106.3 fm.az" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2018/01/106.3-FM.jpg" group-title="Azerbaijan" tvg-country="AZ",106.3 fm.az
+https://audiostr.atv.az/106.3fm
+#EXTINF:-1 tvg-name="106fm" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",106fm
+https://audiostr.atv.az/106fm
+#EXTINF:-1 tvg-name="Anti Radio" tvg-logo="http://cdn-profiles.tunein.com/s271819/images/logoq.png?t=152942" group-title="Azerbaijan" tvg-country="AZ",Anti Radio
+https://stream.antiradio.net/listen/anti_radio/mp3
+#EXTINF:-1 tvg-name="Anti Radio" tvg-logo="https://antiradio.net/favicon.ico" group-title="Azerbaijan" tvg-country="AZ",Anti Radio
+https://stream.antiradio.net/radio/8000/mp3
+#EXTINF:-1 tvg-name="Anti Radio (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s271819/images/logoq.png?t=152942" group-title="Azerbaijan" tvg-country="AZ",Anti Radio (Dance & Electronic)
+https://stream.antiradio.net/listen/anti_radio/web
+#EXTINF:-1 tvg-name="Araz fm 103.3" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Araz fm 103.3
+http://s39.myradiostream.com/5458/listen.mp3
+#EXTINF:-1 tvg-name="Araz fm 103.3" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Araz fm 103.3
+https://s14.myradiostream.com/30454/listen.mp3
+#EXTINF:-1 tvg-name="Araz Supermarket Radio" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Araz Supermarket Radio
+http://5.191.241.101:8000/arazmarket
+#EXTINF:-1 tvg-name="Asan Radio" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Asan Radio
+http://94.20.74.206:4448/stream1
+#EXTINF:-1 tvg-name="ASAN Radio" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",ASAN Radio
+https://play.asanradio.az/
+#EXTINF:-1 tvg-name="AutoLife Azerbaijan" tvg-logo="http://cdn-profiles.tunein.com/s231487/images/logoq.png?t=2" group-title="Azerbaijan" tvg-country="AZ",AutoLife Azerbaijan
+https://radio.autoliferadio.com:8005/radio
+#EXTINF:-1 tvg-name="AutoLife Radio Azerbaijan" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",AutoLife Radio Azerbaijan
+http://radio.autoliferadio.com:8090/radio
+#EXTINF:-1 tvg-name="AutoLife Radio Azerbaijan (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s231487/images/logoq.png?t=2" group-title="Azerbaijan" tvg-country="AZ",AutoLife Radio Azerbaijan (World Music)
+https://radio.autoliferadio.com:8095/radio
+#EXTINF:-1 tvg-name="AVTO FM" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",AVTO FM
+http://5.191.241.101:8000/avtofm
+#EXTINF:-1 tvg-name="Azadliq Radiosu - Radio Liberty" tvg-logo="https://ui-avatars.com/api/?name=Azadliq+Radiosu+-+Radio+Liberty&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Azerbaijan" tvg-country="AZ",Azadliq Radiosu - Radio Liberty
+https://stream.radiojar.com/s90a46bpn3quv
+#EXTINF:-1 tvg-name="Ağdam radio" tvg-logo="https://ui-avatars.com/api/?name=A%C4%9Fdam+radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Azerbaijan" tvg-country="AZ",Ağdam radio
+https://a2.asurahosting.com:6650/radio.mp3
+#EXTINF:-1 tvg-name="Baku Hit FM" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Baku Hit FM
+https://stream.bakuradioalliance.az/hitfm
+#EXTINF:-1 tvg-name="Baku Jazz Radio" tvg-logo="https://cdn-profiles.tunein.com/s354857/images/logod.jpg?t=639109095420000000" group-title="Azerbaijan" tvg-country="AZ",Baku Jazz Radio
+https://a9.asurahosting.com/listen/bakujazzredio/radio.mp3
+#EXTINF:-1 tvg-name="BAKU JUKEBOX (Music)" tvg-logo="http://cdn-profiles.tunein.com/s263460/images/logoq.png?t=636345" group-title="Azerbaijan" tvg-country="AZ",BAKU JUKEBOX (Music)
+http://188.227.222.68:8001/bkjbox
+#EXTINF:-1 tvg-name="Baku Retro FM" tvg-logo="http://cdn-profiles.tunein.com/s352998/images/logoq.png?t=1" group-title="Azerbaijan" tvg-country="AZ",Baku Retro FM
+https://stream.bakuradioalliance.az/retrofm
+#EXTINF:-1 tvg-name="Best FM" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Best FM
+https://radyo.radyoimza.com:8012/stream
+#EXTINF:-1 tvg-name="Bravo Supermarket Radio" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Bravo Supermarket Radio
+http://5.191.241.101:8000/bravo
+#EXTINF:-1 tvg-name="Dalga fm 92.5" tvg-logo="https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.pmg.az%2Fassets%2Fimages%2Flogos%2Fdalga%2520fm.jpg&f=1&nofb=1&ipt=b412b28afecdd19355decea45277c711c84b7d27dd8691bbf578c9c30db818f2&ipo=images" group-title="Azerbaijan" tvg-country="AZ",Dalga fm 92.5
+https://live.dinle.az/dalgafm
+#EXTINF:-1 tvg-name="Day.Az Radio" tvg-logo="https://radio.day.az/covers/default.png" group-title="Azerbaijan" tvg-country="AZ",Day.Az Radio
+https://radio.day.az:9443/aac128
+#EXTINF:-1 tvg-name="Day.Az Radio (192 kbps)" tvg-logo="https://radio.day.az/covers/default.png" group-title="Azerbaijan" tvg-country="AZ",Day.Az Radio (192 kbps)
+https://radio.day.az:9443/aac192
+#EXTINF:-1 tvg-name="Day.Az Radio (48 kbps)" tvg-logo="https://radio.day.az/covers/default.png" group-title="Azerbaijan" tvg-country="AZ",Day.Az Radio (48 kbps)
+https://radio.day.az:9443/aac48
+#EXTINF:-1 tvg-name="HIT FM 91.7 (Classic Hits)" tvg-logo="http://cdn-profiles.tunein.com/s364300/images/logoq.png?t=1" group-title="Azerbaijan" tvg-country="AZ",HIT FM 91.7 (Classic Hits)
+https://radio.telesmart.az/listen/hitfm/radio.mp3
+#EXTINF:-1 tvg-name="İctimai Radio – 90 FM" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",İctimai Radio – 90 FM
+https://stream.itv.az/rtmp:/radio/playlist.m3u8
+#EXTINF:-1 tvg-name="Jazzradio (Smooth Jazz)" tvg-logo="http://cdn-profiles.tunein.com/s365338/images/logoq.png?t=1" group-title="Azerbaijan" tvg-country="AZ",Jazzradio (Smooth Jazz)
+https://stream.radiojar.com/789upfkg1tpwv
+#EXTINF:-1 tvg-name="Max tv Azerbaycan" tvg-logo="https://media.licdn.com/dms/image/v2/D4D0BAQFXVzaA2YrWHw/company-logo_200_200/B4DZ1dwTk2IoAI-/0/1775394438234?e=2147483647&v=beta&t=xfU5k86JcUVLsDsDV-OjKEay9YuvLONyb6QcPHo50mk" group-title="Azerbaijan" tvg-country="AZ",Max tv Azerbaycan
+https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Media FM Classic" tvg-logo="https://mediafm.az/wp-content/uploads/2026/03/Media_Classic_309x309.png" group-title="Azerbaijan" tvg-country="AZ",Media FM Classic
+https://icecast.livetv.az/mediafm
+#EXTINF:-1 tvg-name="Media fm jazz" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Media fm jazz
+http://icecast.livetv.az/mediajazz
+#EXTINF:-1 tvg-name="Media FM Mugam" tvg-logo="https://mediafm.az/wp-content/uploads/2026/02/Media_MugamLogo309x309.png" group-title="Azerbaijan" tvg-country="AZ",Media FM Mugam
+http://icecast.livetv.az/mediamugam
+#EXTINF:-1 tvg-name="Media FM Relax" tvg-logo="https://mediafm.az/wp-content/uploads/2026/03/Media_Reax_309x309.png" group-title="Azerbaijan" tvg-country="AZ",Media FM Relax
+http://icecast.livetv.az/mediarelax
+#EXTINF:-1 tvg-name="Moon Din Radio (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s361145/images/logoq.png?t=1" group-title="Azerbaijan" tvg-country="AZ",Moon Din Radio (Dance & Electronic)
+https://a11.asurahosting.com:8140/radio.mp3
+#EXTINF:-1 tvg-name="NAZ RADIO" tvg-logo="http://cdn-profiles.tunein.com/s344082/images/logoq.jpg?t=1" group-title="Azerbaijan" tvg-country="AZ",NAZ RADIO
+https://s2.myradiostream.com/5286/listen.mp3
+#EXTINF:-1 tvg-name="PlanetFM 88.7" tvg-logo="http://cdn-profiles.tunein.com/s349020/images/logoq.jpg?t=1" group-title="Azerbaijan" tvg-country="AZ",PlanetFM 88.7
+https://live.dinle.az/planetfm
+#EXTINF:-1 tvg-name="Qebele Radio" tvg-logo="https://ui-avatars.com/api/?name=Qebele+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Azerbaijan" tvg-country="AZ",Qebele Radio
+https://a5.asurahosting.com:8040/radio.mp3
+#EXTINF:-1 tvg-name="Radio Enerji 101.1 FM" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Radio Enerji 101.1 FM
+https://icecast.livetv.az/antennfm
+#EXTINF:-1 tvg-name="Radio Plus 88 (Euro Hits)" tvg-logo="http://cdn-profiles.tunein.com/s364268/images/logoq.png?t=1" group-title="Azerbaijan" tvg-country="AZ",Radio Plus 88 (Euro Hits)
+https://radio.telesmart.az/listen/radio_plus/radio.mp3
+#EXTINF:-1 tvg-name="Radio Space 104FM" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Radio Space 104FM
+https://stream.surfernetwork.com/rxzd8t0l1ivvv
+#EXTINF:-1 tvg-name="Radio Vətən 93.2 (90's)" tvg-logo="http://cdn-profiles.tunein.com/s364182/images/logoq.png?t=1" group-title="Azerbaijan" tvg-country="AZ",Radio Vətən 93.2 (90's)
+https://radio.telesmart.az/listen/radioveten/radio.mp3
+#EXTINF:-1 tvg-name="Radio YSF" tvg-logo="https://ui-avatars.com/api/?name=Radio+YSF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Azerbaijan" tvg-country="AZ",Radio YSF
+https://icecast.livetv.az/yusif
+#EXTINF:-1 tvg-name="Rahat Supermarket Radio" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Rahat Supermarket Radio
+http://5.191.241.101:8000/rahatmarket
+#EXTINF:-1 tvg-name="Rap FM Azerbaijan 98.1 (Hip Hop Music)" tvg-logo="http://cdn-profiles.tunein.com/s364303/images/logoq.png?t=1" group-title="Azerbaijan" tvg-country="AZ",Rap FM Azerbaijan 98.1 (Hip Hop Music)
+https://radio.telesmart.az/listen/rapfmazerbaijan/radio.mp3
+#EXTINF:-1 tvg-name="Real FM 107" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Real FM 107
+http://94.20.137.130:8995/realfm?n=1ae9db9ce6bdfe42937a
+#EXTINF:-1 tvg-name="RETRO FM 89 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s364297/images/logoq.png?t=1" group-title="Azerbaijan" tvg-country="AZ",RETRO FM 89 (World Music)
+https://radio.telesmart.az/listen/retro_fm/radio.mp3
+#EXTINF:-1 tvg-name="Sağlam Radio" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Sağlam Radio
+https://s24.myradiostream.com/:17446/listen.mp3?nocache=1717082000
+#EXTINF:-1 tvg-name="Selenic System Radio (Techno)" tvg-logo="http://cdn-profiles.tunein.com/s365096/images/logoq.png?t=1" group-title="Azerbaijan" tvg-country="AZ",Selenic System Radio (Techno)
+https://stream.selenicsystem.net/radio.mp3
+#EXTINF:-1 tvg-name="Sən Günəşsən" tvg-logo="https://ui-avatars.com/api/?name=S%C9%99n+G%C3%BCn%C9%99%C5%9Fs%C9%99n&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Azerbaijan" tvg-country="AZ",Sən Günəşsən
+https://a5.asurahosting.com:6560/radio.mp3
+#EXTINF:-1 tvg-name="TMB 100.5" tvg-logo="http://cdn-radiotime-logos.tunein.com/s199942q.png" group-title="Azerbaijan" tvg-country="AZ",TMB 100.5
+http://s39.myradiostream.com:5458/
+#EXTINF:-1 tvg-name="Uşaqlar radio" tvg-logo="https://ui-avatars.com/api/?name=U%C5%9Faqlar+radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Azerbaijan" tvg-country="AZ",Uşaqlar radio
+https://a2.asurahosting.com:7660/radio.mp3
+#EXTINF:-1 tvg-name="Vintage Radio Azerbaijan" tvg-logo="https://streamurl.link/logos/uFZrTYg4pHL.webp?t=79QtremmSSt_F6a2IqItVA&e=1790024400" group-title="Azerbaijan" tvg-country="AZ",Vintage Radio Azerbaijan
+https://trucker.autoliferadio.com:1045/stream
+#EXTINF:-1 tvg-name="Vintage Radio Azerbaijan (80's)" tvg-logo="http://cdn-profiles.tunein.com/s352951/images/logoq.png?t=2" group-title="Azerbaijan" tvg-country="AZ",Vintage Radio Azerbaijan (80's)
+https://trucker.autoliferadio.com:1105/stream
+#EXTINF:-1 tvg-name="Vintage Radio Azerbaijan (80's)" tvg-logo="http://cdn-profiles.tunein.com/s352951/images/logoq.png?t=2" group-title="Azerbaijan" tvg-country="AZ",Vintage Radio Azerbaijan (80's)
+https://trucker.autoliferadio.com:1115/stream
+#EXTINF:-1 tvg-name="Vintage Radio Azerbaijan (80's)" tvg-logo="http://cdn-profiles.tunein.com/s352951/images/logoq.png?t=2" group-title="Azerbaijan" tvg-country="AZ",Vintage Radio Azerbaijan (80's)
+https://trucker.autoliferadio.com:1125/stream
+#EXTINF:-1 tvg-name="Vintage Radio Azerbaijan (80's)" tvg-logo="http://cdn-profiles.tunein.com/s352951/images/logoq.png?t=2" group-title="Azerbaijan" tvg-country="AZ",Vintage Radio Azerbaijan (80's)
+https://trucker.autoliferadio.com:1135/stream
+#EXTINF:-1 tvg-name="Xezer 103 Fm" tvg-logo="https://ui-avatars.com/api/?name=Xezer+103+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Azerbaijan" tvg-country="AZ",Xezer 103 Fm
+https://s40.myradiostream.com/22546/listen.mp3
+#EXTINF:-1 tvg-name="Xezer FM" tvg-logo="http://xezerfm.az/favicon.ico" group-title="Azerbaijan" tvg-country="AZ",Xezer FM
+https://s40.myradiostream.com/:22546/listen.mp3?
+#EXTINF:-1 tvg-name="yalnizfm.com" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Azerbaijan" tvg-country="AZ",yalnizfm.com
+https://listen.radioking.com/radio/103396/stream/142219
+#EXTINF:-1 tvg-name="Yurd fm" tvg-logo="https://yurdfm.az/logo.png" group-title="Azerbaijan" tvg-country="AZ",Yurd fm
+http://icecast.livetv.az/yurdfm
+#EXTINF:-1 tvg-name="Yurd FM" tvg-logo="" group-title="Azerbaijan" tvg-country="AZ",Yurd FM
+https://icecast.livetv.az/yurdfm

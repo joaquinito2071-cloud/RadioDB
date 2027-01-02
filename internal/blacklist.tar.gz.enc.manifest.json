@@ -1,0 +1,10 @@
+{
+  "format": "tar.gz+RadioDB v1 AES-256-GCM/scrypt",
+  "parts": [
+    {
+      "file": "blacklist.tar.gz.enc",
+      "bytes": 167,
+      "sha256": "52babe11512381422cb984b7a05d795ae09410ac0b35452af05241f7858b04c9"
+    }
+  ]
+}

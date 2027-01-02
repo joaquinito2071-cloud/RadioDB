@@ -1,0 +1,409 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Albanian Baby Radio" tvg-logo="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/MQ1s1nBeqNgtvN5wlvewLIHrnwQMT5rbIKI59Qm82-c/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1F4ZnJZa3dzTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1ExYV9NbkFrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTcxMTc4NDAwMA.webp" group-title="Albania" tvg-country="AL",Albanian Baby Radio
+https://stream.zeno.fm/d6v0xkba04zuv
+#EXTINF:-1 tvg-name="Radio Tirana Fëmijë" tvg-logo="" group-title="Albania" tvg-country="AL",Radio Tirana Fëmijë
+http://79.106.48.2:8000/radiotiranafemije
+#EXTINF:-1 tvg-name="Jow Radio - Jow Kids" tvg-logo="" group-title="Algeria" tvg-country="DZ",Jow Radio - Jow Kids
+https://azuracast.dataplayapps.com/listen/jow_kids/radio.mp3
+#EXTINF:-1 tvg-name="Panda NG" tvg-logo="https://zeno.fm/_ipx/q_85&fit_cover&s_288x288/https://images.zeno.fm/LptBR19kqyZBq1dQgNEG6jxnwpkGY51-OnG2c_j1viI/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRElsT3pWbkFvTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJREl0T3pvbWdnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTEwOTA3MzAwMA.webp" group-title="Argentina" tvg-country="AR",Panda NG
+https://stream.zeno.fm/61ux2pwbuuhvv
+#EXTINF:-1 tvg-name="Radio Disney (Argentina) - 94.3 FM - LRL301 - Ciudad de Buenos Aires, Argentina" tvg-logo="https://ar.radiodisney.com/favicon.ico" group-title="Argentina" tvg-country="AR",Radio Disney (Argentina) - 94.3 FM - LRL301 - Ciudad de Buenos Aires, Argentina
+https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac
+#EXTINF:-1 tvg-name="ABC Kids listen" tvg-logo="https://live-production.wcms.abc-cdn.net.au/fca9b9528d2502f6ed38568557274e21" group-title="Australia" tvg-country="AU",ABC Kids listen
+https://streaming.abc-cdn.net.au/audio/hls/abcextra.m3u8?source=web
+#EXTINF:-1 tvg-name="Tank FM - Kempsey - 103.1 FM (AAC)" tvg-logo="https://i.ibb.co/TWRgzTn/125298576-3944741562313700-3896665899795207404-n.jpg" group-title="Australia" tvg-country="AU",Tank FM - Kempsey - 103.1 FM (AAC)
+http://playerservices.streamtheworld.com/api/livestream-redirect/2WETAAC.aac
+#EXTINF:-1 tvg-name="Tank FM - Kempsey - 103.1 FM (MP3)" tvg-logo="https://i.ibb.co/TWRgzTn/125298576-3944741562313700-3896665899795207404-n.jpg" group-title="Australia" tvg-country="AU",Tank FM - Kempsey - 103.1 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/2WET.mp3
+#EXTINF:-1 tvg-name="Radino - Mein Kinderradio Wien 103,2" tvg-logo="https://www.meinkinderradio.at/wp-content/uploads/2021/07/favicon.png" group-title="Austria" tvg-country="AT",Radino - Mein Kinderradio Wien 103,2
+http://stream01.zogl.net:8906/stream
+#EXTINF:-1 tvg-name="Family Radio (België/Belgique/Belgien)" tvg-logo="http://cdn-profiles.tunein.com/s48107/images/logoq.jpg?t=160089" group-title="Belgium" tvg-country="BE",Family Radio (België/Belgique/Belgien)
+http://www.clubfmserver.be:8000/family.mp3
+#EXTINF:-1 tvg-name="Ketnet Hits" tvg-logo="https://cdn.uc.assets.prezly.com/9989f680-5bbb-42f4-b51a-aceef9a9d93f/-/preview/1500x1500/-/resize/1200/Karrewiet-logo-pos-rgb.png" group-title="Belgium" tvg-country="BE",Ketnet Hits
+http://icecast.vrtcdn.be/ketnetradio-high.mp3
+#EXTINF:-1 tvg-name="Libelle Radio" tvg-logo="" group-title="Belgium" tvg-country="BE",Libelle Radio
+https://stream.libelle.be/libelle_livestream.aac?FLID=5
+#EXTINF:-1 tvg-name="Rádio do Tio Pipa" tvg-logo="" group-title="Brazil" tvg-country="BR",Rádio do Tio Pipa
+https://stream.zeno.fm/zbekt3atehruv
+#EXTINF:-1 tvg-name="Rádio Espírita Sementinha de Luz" tvg-logo="" group-title="Brazil" tvg-country="BR",Rádio Espírita Sementinha de Luz
+https://stream.zeno.fm/5zafh0egfg8uv
+#EXTINF:-1 tvg-name="Rádio Mini Kids" tvg-logo="" group-title="Brazil" tvg-country="BR",Rádio Mini Kids
+https://stream.zeno.fm/shgv9qu39f0uv
+#EXTINF:-1 tvg-name="Briefley Radio" tvg-logo="https://www.briefley.com/images/logo_only_black.png" group-title="Bulgaria" tvg-country="BG",Briefley Radio
+https://listen.radioking.com/radio/772229/stream/839543
+#EXTINF:-1 tvg-name="Family FM 99.5 (Witthyu Krousar)" tvg-logo="" group-title="Cambodia" tvg-country="KH",Family FM 99.5 (Witthyu Krousar)
+https://s14.myradiostream.com/10064/;.mp3
+#EXTINF:-1 tvg-name="Sangkem Radio" tvg-logo="" group-title="Cambodia" tvg-country="KH",Sangkem Radio
+https://live.sangkemtv.com/radio.mp3?src=radiobrowser
+#EXTINF:-1 tvg-name="FM93 Québec" tvg-logo="" group-title="Canada" tvg-country="CA",FM93 Québec
+https://playerservices.streamtheworld.com/api/livestream-redirect/CJMFFM_SC.aac
+#EXTINF:-1 tvg-name="Radio Himbing" tvg-logo="" group-title="Canada" tvg-country="CA",Radio Himbing
+https://live.tambayan.app/himbing.mp3
+#EXTINF:-1 tvg-name="Pirinola" tvg-logo="" group-title="Chile" tvg-country="CL",Pirinola
+http://curiosity.shoutca.st:6451/autodj
+#EXTINF:-1 tvg-name="Radio Alas de Águilas 107.5 FM" tvg-logo="https://alasdeaguilas.cl/wp-content/uploads/2020/03/cropped-aguila-1.jpg" group-title="Chile" tvg-country="CL",Radio Alas de Águilas 107.5 FM
+http://stream.alasdeaguilas.cl:9332/;
+#EXTINF:-1 tvg-name="CCTV-少儿伴音" tvg-logo="" group-title="China" tvg-country="CN",CCTV-少儿伴音
+https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
+#EXTINF:-1 tvg-name="CETV早期教育广播" tvg-logo="https://so1.360tres.com/t11938a0349e3f4507b4776be50.png" group-title="China" tvg-country="CN",CETV早期教育广播
+https://stream.zeno.fm/qefuzz74kfhvv
+#EXTINF:-1 tvg-name="DLR-5 大连少儿广播" tvg-logo="" group-title="China" tvg-country="CN",DLR-5 大连少儿广播
+https://lhttp.qtfm.cn/live/5022506/64k.mp3
+#EXTINF:-1 tvg-name="DLR-5 大连少儿广播（HLS）" tvg-logo="" group-title="China" tvg-country="CN",DLR-5 大连少儿广播（HLS）
+https://ls-hw.qtfm.cn/live/5022506/64k.m3u8
+#EXTINF:-1 tvg-name="DLR-5 大连少儿广播（HLS）" tvg-logo="" group-title="China" tvg-country="CN",DLR-5 大连少儿广播（HLS）
+https://ls-hw.qtfm.cn/live/5022506/64k.m3u8?format=aac
+#EXTINF:-1 tvg-name="优优宝贝广播" tvg-logo="https://so1.360tres.com/t019dac03c3a9d0b20f.jpg" group-title="China" tvg-country="CN",优优宝贝广播
+https://stream.zeno.fm/de26yhn9yy8uv
+#EXTINF:-1 tvg-name="大连少儿广播" tvg-logo="" group-title="China" tvg-country="CN",大连少儿广播
+http://ls.qingting.fm/live/1084.m3u8
+#EXTINF:-1 tvg-name="幸福956 大连新城乡广播" tvg-logo="" group-title="China" tvg-country="CN",幸福956 大连新城乡广播
+http://ls.qingting.fm/live/1089.m3u8
+#EXTINF:-1 tvg-name="汉川少儿广播" tvg-logo="https://i2.hdslb.com/bfs/face/51589874ae7fb25769d80b29414ea25f07310911.jpg@168w_168h_1c.webp" group-title="China" tvg-country="CN",汉川少儿广播
+https://stream.zeno.fm/6pa9cwlcb98vv
+#EXTINF:-1 tvg-name="Alegría y Gozo Radio Católica" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6Zjd3x-OZlfQlEmhfcBYZmETHDm0aTX5xuuT7VkPycYEskA0NksNUqjxZGKh97B5n2e9P7PdfipcrxzPEVezklJyvcJPWxqe8P5qgGEv0Zua_lxwCPLaHDJMB_pJ1U30b5AN_HXX8iO0/s1600/LOGO+RADIO+2+%25281%2529.jpg" group-title="Colombia" tvg-country="CO",Alegría y Gozo Radio Católica
+https://server2.ejeserver.com:8890/stream
+#EXTINF:-1 tvg-name="Impacto Stereo 98.2 FM" tvg-logo="" group-title="Colombia" tvg-country="CO",Impacto Stereo 98.2 FM
+https://stream.zeno.fm/ezes9wd0ag8uv
+#EXTINF:-1 tvg-name="Izamar" tvg-logo="" group-title="Colombia" tvg-country="CO",Izamar
+https://stream.zeno.fm/m36zpwaecnruv
+#EXTINF:-1 tvg-name="Avance Radio" tvg-logo="https://avanceradio.com/images/logo.svg" group-title="Costa Rica" tvg-country="CR",Avance Radio
+https://radios.solumedia.com:6512/;
+#EXTINF:-1 tvg-name="Faro del Caribe 97.1 FM y 1080 AM" tvg-logo="https://www.farodelcaribe.org/images/emisoras-cintillo.png" group-title="Costa Rica" tvg-country="CR",Faro del Caribe 97.1 FM y 1080 AM
+https://sp.unoredcdn.net/8032/stream
+#EXTINF:-1 tvg-name="Visiticas" tvg-logo="https://visiticas.com/images/visiticas-logo-600.png" group-title="Costa Rica" tvg-country="CR",Visiticas
+https://radio.triptica.com/listen/visiticas/visiticas.aac
+#EXTINF:-1 tvg-name="CMC Kids" tvg-logo="https://www.celsoazevedo.com/files/2026/hr-cmc-radio.png" group-title="Croatia" tvg-country="HR",CMC Kids
+https://radio-stream.cmc.com.hr:9019/stream
+#EXTINF:-1 tvg-name="Radio Belišće" tvg-logo="https://radio-belisce.net/wp-content/uploads/2019/05/GRBlogobijeliobrub.png" group-title="Croatia" tvg-country="HR",Radio Belišće
+https://mcp1.mydataknox.com:8006/stream
+#EXTINF:-1 tvg-name="Radio Đakovo" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/XxwX7VSzXB.jpg" group-title="Croatia" tvg-country="HR",Radio Đakovo
+https://ec2s.crolive.com.hr:8305/stream
+#EXTINF:-1 tvg-name="Pigy.cz – Disko Trysko" tvg-logo="" group-title="Czechia" tvg-country="CZ",Pigy.cz – Disko Trysko
+http://ice.actve.net/web-pg-disko
+#EXTINF:-1 tvg-name="Pigy.cz – Pohádky" tvg-logo="" group-title="Czechia" tvg-country="CZ",Pigy.cz – Pohádky
+http://ice.actve.net/web-pg-pohadky
+#EXTINF:-1 tvg-name="Radio UPA 90.9 FM" tvg-logo="" group-title="El Salvador" tvg-country="SV",Radio UPA 90.9 FM
+https://streaming.mundoclasicaupa.com/radioupa
+#EXTINF:-1 tvg-name="Allzic Radio 0/4 ans" tvg-logo="http://www.allzicradio.com/favicon.ico" group-title="France" tvg-country="FR",Allzic Radio 0/4 ans
+http://allzic14.ice.infomaniak.ch/allzic14.mp3
+#EXTINF:-1 tvg-name="Allzic Radio 4/7 ans" tvg-logo="http://www.allzicradio.com/favicon.ico" group-title="France" tvg-country="FR",Allzic Radio 4/7 ans
+http://allzic014.ice.infomaniak.ch/allzic15.mp3
+#EXTINF:-1 tvg-name="Allzic Radio 7-12 ans" tvg-logo="http://www.allzicradio.com/favicon.ico" group-title="France" tvg-country="FR",Allzic Radio 7-12 ans
+http://allzic16.ice.infomaniak.ch/allzic16.mp3
+#EXTINF:-1 tvg-name="Allzic Radio Comptines" tvg-logo="http://www.allzicradio.com/favicon.ico" group-title="France" tvg-country="FR",Allzic Radio Comptines
+http://allzic05.ice.infomaniak.ch/allzic05.mp3
+#EXTINF:-1 tvg-name="Allzic Radio Disney" tvg-logo="https://www.allzicradio.com/apple-touch-icon-120x120.png" group-title="France" tvg-country="FR",Allzic Radio Disney
+http://allzic52.ice.infomaniak.ch/allzic52.mp3
+#EXTINF:-1 tvg-name="ESSENTIEL kidz" tvg-logo="http://www.essentielradio.com/upload/Radios%20digitales/ESSENTIELKidz1200.png" group-title="France" tvg-country="FR",ESSENTIEL kidz
+http://essentielradioing.streamakaci.com/essentielkidz.mp3
+#EXTINF:-1 tvg-name="Générikids" tvg-logo="http://cdn-profiles.tunein.com/s339914/images/logoq.jpg?t=1" group-title="France" tvg-country="FR",Générikids
+https://listen.radioking.com/radio/497599/stream/554719
+#EXTINF:-1 tvg-name="La radio du père noël" tvg-logo="https://static.wixstatic.com/media/42a18e_bfdea88082a84b248ae9bed2389e1e51~mv2.png" group-title="France" tvg-country="FR",La radio du père noël
+https://c26.radioboss.fm:8320/stream
+#EXTINF:-1 tvg-name="La radio sous la cerise" tvg-logo="" group-title="France" tvg-country="FR",La radio sous la cerise
+https://laradio.souslacerise.fr/radio.m3u8
+#EXTINF:-1 tvg-name="M40 Baby" tvg-logo="https://m40radio.fr/uploads/media/5b6ca49195adeb14483e9fb2a92f94dc.webp" group-title="France" tvg-country="FR",M40 Baby
+https://live.m40radio.fr/listen/m40-baby/m40-baby-128.mp3
+#EXTINF:-1 tvg-name="Magical Disney La Radio" tvg-logo="https://magicaldisney.fr/assets/img/webapps/site-192.png?v=1.28.1" group-title="France" tvg-country="FR",Magical Disney La Radio
+https://manager.onde360.fr/listen/magical_disney_la_radio/radio.mp3
+#EXTINF:-1 tvg-name="Mon Petit France Inter" tvg-logo="" group-title="France" tvg-country="FR",Mon Petit France Inter
+https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter_hifi.m3u8
+#EXTINF:-1 tvg-name="Mon tout petit France Inter" tvg-logo="" group-title="France" tvg-country="FR",Mon tout petit France Inter
+https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter_hifi.m3u8?id=radiofrance
+#EXTINF:-1 tvg-name="Radio of Magic" tvg-logo="https://www.radio-of-magic.com/wp-content/uploads/2021/05/favicon-512x512-1.png" group-title="France" tvg-country="FR",Radio of Magic
+https://listen.radioking.com/radio/418372/stream/471466
+#EXTINF:-1 tvg-name="Radio SCOOP - kids" tvg-logo="" group-title="France" tvg-country="FR",Radio SCOOP - kids
+https://scoopscoopy.ice.infomaniak.ch/radioscoop-scoopy-64.aac
+#EXTINF:-1 tvg-name="SUN Junior" tvg-logo="https://assets.radioplayer.org/250/2501923/600/600/mrp1g2m0.png" group-title="France" tvg-country="FR",SUN Junior
+https://diffusion.lafrap.fr/sun-junior.mp3
+#EXTINF:-1 tvg-name="1A Hits für Kids" tvg-logo="" group-title="Germany" tvg-country="DE",1A Hits für Kids
+http://stream.1a-webradio.de/saw-kids/aac-48/radiosure-1a/stream.mp3
+#EXTINF:-1 tvg-name="1A Hits für Kids" tvg-logo="" group-title="Germany" tvg-country="DE",1A Hits für Kids
+http://stream.1a-webradio.de/saw-kids/mp3-128/radio-browser-1a/stream.mp3
+#EXTINF:-1 tvg-name="Antenne Bayern - Hits für Kids" tvg-logo="https://mytuner.global.ssl.fastly.net/media/tvos_radios/vzvQkVkWCJ.png" group-title="Germany" tvg-country="DE",Antenne Bayern - Hits für Kids
+http://stream.antenne.de/hits-fuer-kids
+#EXTINF:-1 tvg-name="Antenne Bayern - Weihnachtslieder für Kids" tvg-logo="https://www.antenne.de/media/cache/3/version/196727/streamlogo-weihnachtshits-fuer-kids-aby-neu-2026-v1.png/47d52ae2c9ff3ade.webp" group-title="Germany" tvg-country="DE",Antenne Bayern - Weihnachtslieder für Kids
+https://stream.antenne.de/hits-fuer-kids/stream/mp3
+#EXTINF:-1 tvg-name="Karls Erlebnis-Radio" tvg-logo="" group-title="Germany" tvg-country="DE",Karls Erlebnis-Radio
+https://radio.karls.de/karls-erlebnisradio/mp3-192
+#EXTINF:-1 tvg-name="Keksplanet" tvg-logo="https://assets.laut.fm/6dbece016eb5150e45d1dd3241f421a9?t=_120x120" group-title="Germany" tvg-country="DE",Keksplanet
+https://keksplanet.stream.laut.fm/keksplanet
+#EXTINF:-1 tvg-name="Kinder Rockradio" tvg-logo="" group-title="Germany" tvg-country="DE",Kinder Rockradio
+http://stream.laut.fm/kinderrockradio
+#EXTINF:-1 tvg-name="Kinder-Weihnacht" tvg-logo="" group-title="Germany" tvg-country="DE",Kinder-Weihnacht
+http://stream.laut.fm/kinderweihnachtsradio
+#EXTINF:-1 tvg-name="Kinderlieder Radio" tvg-logo="" group-title="Germany" tvg-country="DE",Kinderlieder Radio
+http://stream.laut.fm/kinderlieder
+#EXTINF:-1 tvg-name="Kinderlieder-123" tvg-logo="" group-title="Germany" tvg-country="DE",Kinderlieder-123
+http://stream.laut.fm/kinderlieder-123
+#EXTINF:-1 tvg-name="KISS FM Kids" tvg-logo="https://images.kissfm.de/files/2026-12/stream-icons-app-kids.png" group-title="Germany" tvg-country="DE",KISS FM Kids
+https://stream.kissfm.de/kissfm-kids/mp3-192/dir-xiph-org/
+#EXTINF:-1 tvg-name="Laut.FM Kinderradio" tvg-logo="https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300" group-title="Germany" tvg-country="DE",Laut.FM Kinderradio
+http://stream.laut.fm/kinderradio
+#EXTINF:-1 tvg-name="Laut.fm Minidisco im Urlaub" tvg-logo="" group-title="Germany" tvg-country="DE",Laut.fm Minidisco im Urlaub
+http://minidisco.stream.laut.fm/minidisco
+#EXTINF:-1 tvg-name="MDR tweens" tvg-logo="" group-title="Germany" tvg-country="DE",MDR tweens
+http://mdr-991101-0.sslcast.mdr.de/mdr/991101/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-name="Naturmacher Radio" tvg-logo="https://workloom.de/media/radio/logo512.png" group-title="Germany" tvg-country="DE",Naturmacher Radio
+https://workloom.de/radio/live.mp3
+#EXTINF:-1 tvg-name="Ohrka Radio - Gute Musik und Hörspiele von Ohrka.de" tvg-logo="https://assets.laut.fm/f0131b4118a6fa5af3d175ec4f30651f?t=_120x120" group-title="Germany" tvg-country="DE",Ohrka Radio - Gute Musik und Hörspiele von Ohrka.de
+https://stream.laut.fm/ohrka
+#EXTINF:-1 tvg-name="RADIO PSR Grosse Kids" tvg-logo="https://upload.radiopsr.de/production/static/1699276561931/icons/icon_64.cawac0w0200.png" group-title="Germany" tvg-country="DE",RADIO PSR Grosse Kids
+https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o373pp8%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1798782152
+#EXTINF:-1 tvg-name="RADIO PSR Hits fuer kleine Kids" tvg-logo="https://upload.radiopsr.de/production/static/1693298881101/icons/icon_64.cawac0w0200.png" group-title="Germany" tvg-country="DE",RADIO PSR Hits fuer kleine Kids
+https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o371o6r%230%23315q43sr5sp97s02sqr2698r9ss3q34s%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1798773614
+#EXTINF:-1 tvg-name="Radio Regenbogen Kinderlieder" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Regenbogen Kinderlieder
+https://stream.regenbogen.de/kinderlieder/mp3-128/radiobrowser
+#EXTINF:-1 tvg-name="radio SAW - Hits für Kids" tvg-logo="" group-title="Germany" tvg-country="DE",radio SAW - Hits für Kids
+http://stream.radiosaw.de/saw-kids/mp3-128/radio-browser/stream.mp3
+#EXTINF:-1 tvg-name="radio SAW-Hits für Kids" tvg-logo="" group-title="Germany" tvg-country="DE",radio SAW-Hits für Kids
+https://stream.radiosaw.de/saw-kids/mp3-192/radio-browser/
+#EXTINF:-1 tvg-name="Radio Taddy - Classics" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Taddy - Classics
+http://streamtdy.ir-media-tec.com/teddyclassics/mp3-128/web/play.mp3
+#EXTINF:-1 tvg-name="Radio Teddy - Classics" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - Classics
+https://streamtdy.ir-media-tec.com/teddyclassics/mp3-128/web/play.mp3
+#EXTINF:-1 tvg-name="Radio Teddy - Deutschpop Nonstop" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - Deutschpop Nonstop
+http://streamtdy.ir-media-tec.com/deutschpop/mp3-128/web/play.mp3
+#EXTINF:-1 tvg-name="Radio Teddy - Gute Nacht Musik" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - Gute Nacht Musik
+http://streamtdy.ir-media-tec.com/gutenacht/mp3-128/web/play.mp3
+#EXTINF:-1 tvg-name="Radio Teddy - Kinder Disco" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - Kinder Disco
+http://streamtdy.ir-media-tec.com/disco/mp3-128/web/play.mp3
+#EXTINF:-1 tvg-name="Radio Teddy - Kinderlieder" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - Kinderlieder
+http://streamtdy.ir-media-tec.com/kinderlieder/mp3-128/web/play.mp3
+#EXTINF:-1 tvg-name="Radio Teddy - Kita Kabelsalat" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - Kita Kabelsalat
+https://streamtdy.ir-media-tec.com/kita-kabelsalat/mp3-128/dmhubweb/play.mp3?sabcsid=3024868989&context=fHA6LTE=
+#EXTINF:-1 tvg-name="Radio Teddy - Livestream" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - Livestream
+http://streamtdy.ir-media-tec.com/live/mp3-128/web/play.mp3
+#EXTINF:-1 tvg-name="Radio Teddy - Rolf Zuckowski" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - Rolf Zuckowski
+https://streamtdy.ir-media-tec.com/zuckowski/mp3-128/dmhubweb/play.mp3?sabcsid=3024868989&context=fHA6LTE=
+#EXTINF:-1 tvg-name="Radio Teddy - TEDDY Cool" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - TEDDY Cool
+http://streamtdy.ir-media-tec.com/cool/mp3-128/web/play.mp3
+#EXTINF:-1 tvg-name="Radio Teddy - Weihnachtslieder" tvg-logo="" group-title="Germany" tvg-country="DE",Radio Teddy - Weihnachtslieder
+http://streamtdy.ir-media-tec.com/weihnachtslieder/mp3-128/web/play.mp3
+#EXTINF:-1 tvg-name="Radiofloh" tvg-logo="https://assets.laut.fm/a9bbb966f16584a0222c2ebd70217d6f?t=_640x640" group-title="Germany" tvg-country="DE",Radiofloh
+https://stream.laut.fm/radiofloh
+#EXTINF:-1 tvg-name="TOGGO Radio" tvg-logo="https://www.toggo.de/favicon.ico" group-title="Germany" tvg-country="DE",TOGGO Radio
+http://radio.toggo.de/live/mp3-192
+#EXTINF:-1 tvg-name="TOGGO Radio" tvg-logo="https://media.plus.rtl.de/music/upload/Toggo_Radio_Logo_2021_1400_x_1400_85180bd8af.png" group-title="Germany" tvg-country="DE",TOGGO Radio
+https://radio.toggo.de/live/mp3-192
+#EXTINF:-1 tvg-name="TOGGO Radio Deutsch-Pop" tvg-logo="https://www.toggo.de/favicon.ico" group-title="Germany" tvg-country="DE",TOGGO Radio Deutsch-Pop
+http://radio.toggo.de/deutsch/mp3-192
+#EXTINF:-1 tvg-name="TOGGO Radio Party" tvg-logo="https://www.toggo.de/favicon.ico" group-title="Germany" tvg-country="DE",TOGGO Radio Party
+http://radio.toggo.de/party/mp3-192
+#EXTINF:-1 tvg-name="TOGGO Radio – Woozle Mix" tvg-logo="https://www.phonostar.de/images/auto_created/toggo_radio_woozle2184x184.png" group-title="Germany" tvg-country="DE",TOGGO Radio – Woozle Mix
+https://superrtl.streamabc.net/srtl-woozlesmusik-mp3-128-9901876
+#EXTINF:-1 tvg-name="Arion Kids" tvg-logo="https://cdn.e-radio.gr/logos/gr/big/arionkids.png" group-title="Greece" tvg-country="GR",Arion Kids
+https://ice2.onestreaming.com/arionkids
+#EXTINF:-1 tvg-name="Bobos Family" tvg-logo="https://static.wixstatic.com/media/b8e749_5d09e2b8655244028af1d59e241d308b%7emv2.jpg/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/b8e749_5d09e2b8655244028af1d59e241d308b%7emv2.jpg" group-title="Greece" tvg-country="GR",Bobos Family
+http://n05.radiojar.com/3h7ncy1y9vzuv?rj-ttl=5&rj-tok=AAABeKgazAUAdnYvDVxAK843MA
+#EXTINF:-1 tvg-name="Family 89.5" tvg-logo="https://www.radiofamily.gr/wp-content/uploads/2024/01/cropped-site-icon-180x180.png" group-title="Greece" tvg-country="GR",Family 89.5
+http://193.227.111.111:8002/;
+#EXTINF:-1 tvg-name="Kids Radio" tvg-logo="https://sao.fm/wp-content/uploads/20240824164954119.jpg" group-title="Greece" tvg-country="GR",Kids Radio
+https://n03.rcs.revma.com/n7d6z9ez1duvv
+#EXTINF:-1 tvg-name="Polis 91.1 HeyKids Παιδικά" tvg-logo="https://akoustakalytera.gr/polis911/wp-content/uploads/2017/01/polis-logo-pedika.webp" group-title="Greece" tvg-country="GR",Polis 91.1 HeyKids Παιδικά
+https://s2.e-resellers.gr/proxy/poliskids/stream/;
+#EXTINF:-1 tvg-name="Csukás Meserádió" tvg-logo="https://mediaklikk.hu/wp-content/plugins/hms-mediaklikk/common/styles/images/csukas_logo_horizontal_v2.svg" group-title="Hungary" tvg-country="HU",Csukás Meserádió
+https://mr-stream.connectmedia.hu/4611/mr10.mp3
+#EXTINF:-1 tvg-name="Oxygen Kids" tvg-logo="" group-title="Hungary" tvg-country="HU",Oxygen Kids
+https://oxygenmusic.hu:8443/oxygenkids
+#EXTINF:-1 tvg-name="Tilos Rádió Mesék" tvg-logo="" group-title="Hungary" tvg-country="HU",Tilos Rádió Mesék
+http://stream.tilos.hu/mese
+#EXTINF:-1 tvg-name="Heartline Tangerang" tvg-logo="" group-title="Indonesia" tvg-country="ID",Heartline Tangerang
+https://stream.heartline.co.id:8443/heartline_tangerang
+#EXTINF:-1 tvg-name="RRI Pro 1 Jakarta 91.2 FM" tvg-logo="https://ppid.rri.go.id/download/dokumen/pro_1.png/276134" group-title="Indonesia" tvg-country="ID",RRI Pro 1 Jakarta 91.2 FM
+http://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3
+#EXTINF:-1 tvg-name="Patefona · Kids Music Box 0+" tvg-logo="https://patefona.com/img/icon-512.png" group-title="Israel" tvg-country="IL",Patefona · Kids Music Box 0+
+https://patefona.com/radio-kids.mp3
+#EXTINF:-1 tvg-name="Baby Radio DAB (Roma)" tvg-logo="https://www.celsoazevedo.com/files/2026/baby-radio-dab-roma.png" group-title="Italy" tvg-country="IT",Baby Radio DAB (Roma)
+https://nr12.newradio.it/stream/8710
+#EXTINF:-1 tvg-name="Radio Cron" tvg-logo="https://radiocron.altervista.org/wp-content/uploads/2021/03/cropped-radio-cron-512-180x180.png" group-title="Italy" tvg-country="IT",Radio Cron
+https://cron.stream.laut.fm/cron
+#EXTINF:-1 tvg-name="Rai Radio Kids" tvg-logo="http://cdn-profiles.tunein.com/s132646/images/logoq.jpg?t=152086" group-title="Italy" tvg-country="IT",Rai Radio Kids
+http://icestreaming.rai.it/11.mp3
+#EXTINF:-1 tvg-name="Darhan Radio - Balapan" tvg-logo="https://www.celsoazevedo.com/files/2026/darhan-balapan.png" group-title="Kazakhstan" tvg-country="KZ",Darhan Radio - Balapan
+https://stream.darhanradio.com/balapan
+#EXTINF:-1 tvg-name="Skontons" tvg-logo="https://www.celsoazevedo.com/files/2026/skontons.png" group-title="Latvia" tvg-country="LV",Skontons
+https://streams.radioskonto.lv:8443/skontons
+#EXTINF:-1 tvg-name="Vaikų radijas" tvg-logo="https://vaikuradijas.lt/wp-content1AS/uploads/2013/06/logo.png" group-title="Lithuania" tvg-country="LT",Vaikų radijas
+https://securestreams6.autopo.st:2529/vaikuradijas
+#EXTINF:-1 tvg-name="Timveni Online" tvg-logo="" group-title="Malawi" tvg-country="MW",Timveni Online
+https://strw3.openstream.co/495
+#EXTINF:-1 tvg-name="Disney Junior México" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/48/DisneyJr3Dver.png/revision/latest?cb=20240601030018" group-title="Mexico" tvg-country="MX",Disney Junior México
+http://190.14.10.19:16000/play/a02d/index.m3u8
+#EXTINF:-1 tvg-name="Genesis 102.7 HD" tvg-logo="" group-title="Mexico" tvg-country="MX",Genesis 102.7 HD
+https://streaming01.radiosenlinea.com.ar:9478/;
+#EXTINF:-1 tvg-name="Nexohits radio" tvg-logo="" group-title="Mexico" tvg-country="MX",Nexohits radio
+https://azuracast01.sonicpanelradio.com/listen/nexohits_radio/radio.mp3
+#EXTINF:-1 tvg-name="Radio Disney (Mazatlán) - 93.1 FM -XHMZT-FM - Grupo Siete - Mazatlán, Sinaloa" tvg-logo="https://mx.radiodisney.com/favicon.ico" group-title="Mexico" tvg-country="MX",Radio Disney (Mazatlán) - 93.1 FM -XHMZT-FM - Grupo Siete - Mazatlán, Sinaloa
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHMZTFMAAC.aac
+#EXTINF:-1 tvg-name="sonorizados kids" tvg-logo="" group-title="Mexico" tvg-country="MX",sonorizados kids
+https://kids.sonorizados.com/
+#EXTINF:-1 tvg-name="Хүүхэд радио 107.5 (Huuhed Radio)" tvg-logo="https://www.celsoazevedo.com/files/2026/huuhed-radio.jpg" group-title="Mongolia" tvg-country="MN",Хүүхэд радио 107.5 (Huuhed Radio)
+https://radio1075.online/stream
+#EXTINF:-1 tvg-name="صوت الأمل أطفال" tvg-logo="https://www.radiosawtalamal.com/logo/sawt-al-amal-logo-512.png" group-title="Morocco" tvg-country="MA",صوت الأمل أطفال
+https://stream.zeno.fm/xk3p6u7rvy8uv.mp3
+#EXTINF:-1 tvg-name="Kanaal 7" tvg-logo="https://k7.com.na/favicon.ico" group-title="Namibia" tvg-country="NA",Kanaal 7
+https://zas3.ndx.co.za:8040/stream
+#EXTINF:-1 tvg-name="BrightFM Kids" tvg-logo="https://www.bright.fm/wp-content/uploads/2016/08/cropped-bright.fm-ico-180x180.png" group-title="Netherlands" tvg-country="NL",BrightFM Kids
+http://str1.hollanddata.eu:8020/;
+#EXTINF:-1 tvg-name="Efteling Kids Radio" tvg-logo="" group-title="Netherlands" tvg-country="NL",Efteling Kids Radio
+http://25243.live.streamtheworld.com/TLPSTR07_SC
+#EXTINF:-1 tvg-name="Efteling Kids Radio (nieuw)" tvg-logo="" group-title="Netherlands" tvg-country="NL",Efteling Kids Radio (nieuw)
+https://media.hostin.live/audio/efteling.mp3?source=eftelingcom
+#EXTINF:-1 tvg-name="RadioNL kids" tvg-logo="http://cdn-profiles.tunein.com/s301909/images/logoq.png?t=1" group-title="Netherlands" tvg-country="NL",RadioNL kids
+https://stream.radionlkids.nl/rnlkids
+#EXTINF:-1 tvg-name="Sinterklaas Radio" tvg-logo="" group-title="Netherlands" tvg-country="NL",Sinterklaas Radio
+http://stream.tbmp.nl:8000/sinterklaasradiohigh.mp3
+#EXTINF:-1 tvg-name="Sinterklaas Radio" tvg-logo="http://cdn-profiles.tunein.com/s300674/images/logoq.png?t=163901" group-title="Netherlands" tvg-country="NL",Sinterklaas Radio
+https://stream.tbmp.nl:8000/sinterklaasradiohigh.mp3
+#EXTINF:-1 tvg-name="SinterklaasRadio" tvg-logo="http://cdn-radiotime-logos.tunein.com/s183381q.png" group-title="Netherlands" tvg-country="NL",SinterklaasRadio
+https://stream06.dotpoint.nl:8004/stream
+#EXTINF:-1 tvg-name="Inform Me Radio" tvg-logo="" group-title="Nigeria" tvg-country="NG",Inform Me Radio
+http://stream.zeno.fm/ta1fke6sz1zuv
+#EXTINF:-1 tvg-name="Kids FM 101.7 Lagos" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/kids-fm-101-7-lagos.png" group-title="Nigeria" tvg-country="NG",Kids FM 101.7 Lagos
+https://kids1017fmlagos-atunwadigital.streamguys1.com/kids1017fmlagos
+#EXTINF:-1 tvg-name="Solutions 93.9 FM" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/solutions-93-9-fm.png" group-title="Nigeria" tvg-country="NG",Solutions 93.9 FM
+https://radiocentrix.com/proxy/solutions-939-fm-ibadan-burx/live
+#EXTINF:-1 tvg-name="Galactic Hearts Radio" tvg-logo="https://cast1.typicalmedia.net/api/storage/object?key=workspaces%2F68b710a1-bcb2-45db-a2f0-d47a4687204a%2Fimages%2F1795157677686-99084b2fdf1c.png&exp=2110579200000&sig=4cbe0700bf47cfafd7526a9ddc43c1d2590aa29a4ffb449b94d8de752b192c18" group-title="Philippines" tvg-country="PH",Galactic Hearts Radio
+https://cloud.stream.tmghls.com/n778sd.mp3
+#EXTINF:-1 tvg-name="ESKA2 Dla Dzieci" tvg-logo="https://cdn.music.smcloud.net/t/cover/2ec59c76-76c0-4eb4-8466-3a64acccc8de_ESKA2_dla_dzieci_500x500.jpg" group-title="Poland" tvg-country="PL",ESKA2 Dla Dzieci
+https://ic1.smcdn.pl/6220-1.mp3
+#EXTINF:-1 tvg-name="Polskie Radio Dzieciom" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl7cjFZEQL8Ap_j7lrlhjKvVWrUxrEAXdPlQ&s" group-title="Poland" tvg-country="PL",Polskie Radio Dzieciom
+https://stream85.polskieradio.pl/live/radio_dzieciom.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio ZET Kids" tvg-logo="" group-title="Poland" tvg-country="PL",Radio ZET Kids
+http://zetkid-01.cdn.eurozet.pl:8434/listen.pls
+#EXTINF:-1 tvg-name="RMF Dla dzieci" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" group-title="Poland" tvg-country="PL",RMF Dla dzieci
+http://195.150.20.8/BABY
+#EXTINF:-1 tvg-name="RMF Dla dzieci + FAKTY" tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" group-title="Poland" tvg-country="PL",RMF Dla dzieci + FAKTY
+http://195.150.20.8/BABYF
+#EXTINF:-1 tvg-name="Palavra Antiga Kids" tvg-logo="https://kids.palavraantiga.org/web/image/695-8db68381/logo-kids-512.png" group-title="Portugal" tvg-country="PT",Palavra Antiga Kids
+https://radio.palavraantiga.org/listen/kids/radio.mp3
+#EXTINF:-1 tvg-name="Rádio Comercial Kids" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Comercial Kids
+https://stream-icy.bauermedia.pt/rckids.aac
+#EXTINF:-1 tvg-name="Rádio Perlépia" tvg-logo="" group-title="Portugal" tvg-country="PT",Rádio Perlépia
+https://radio.nitro-server.uk/listen/rdioperlpia/radio.mp3
+#EXTINF:-1 tvg-name="Rádio Zig Zag" tvg-logo="https://www.celsoazevedo.com/files/2022/11/radio-zig-zag.png" group-title="Portugal" tvg-country="PT",Rádio Zig Zag
+https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
+#EXTINF:-1 tvg-name="Renacer Radio" tvg-logo="" group-title="Puerto Rico" tvg-country="PR",Renacer Radio
+https://sp.unoredcdn.net/8150/stream
+#EXTINF:-1 tvg-name="Clasic Radio_Kids -București" tvg-logo="https://www.clasicradio.ro/logo/kids.jpg" group-title="Romania" tvg-country="RO",Clasic Radio_Kids -București
+https://live.radioclasic.com/listen/radio_clasic_kids/live.mp3
+#EXTINF:-1 tvg-name="itsybitsy" tvg-logo="" group-title="Romania" tvg-country="RO",itsybitsy
+http://live.itsybitsy.ro:8000/itsybitsy
+#EXTINF:-1 tvg-name="Radio ASP (Asociatia Paraschiva Arges) - Retevoiești" tvg-logo="https://www.radioexpert.net/radio-logo/romania/radio-asp-561-arge%C8%99-romania-320.jpg" group-title="Romania" tvg-country="RO",Radio ASP (Asociatia Paraschiva Arges) - Retevoiești
+https://ssl.omegahost.ro/8096/stream
+#EXTINF:-1 tvg-name="Radio Kids" tvg-logo="https://cp.castpanel.eu/w/radiokids/logo.png" group-title="Romania" tvg-country="RO",Radio Kids
+https://live.radiokids.ro/radio
+#EXTINF:-1 tvg-name="Deti.FM - Radio for Kids (Moscow)" tvg-logo="https://detifm.ru/favicon.ico" group-title="Russia" tvg-country="RU",Deti.FM - Radio for Kids (Moscow)
+https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8
+#EXTINF:-1 tvg-name="Staroye Radio Detskoye" tvg-logo="" group-title="Russia" tvg-country="RU",Staroye Radio Detskoye
+http://195.91.237.50:8000/detskoe128
+#EXTINF:-1 tvg-name="Детский Канал - Русское Радио" tvg-logo="" group-title="Russia" tvg-country="RU",Детский Канал - Русское Радио
+https://rr-detskijkanal.hostingradio.ru/detskijkanal96.aacp
+#EXTINF:-1 tvg-name="Детское радио Сыктывкар 92.0 FM" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241022_205614445.jpg?alt=media&token=363bd323-56de-4c78-bb8c-07104e5e5d88" group-title="Russia" tvg-country="RU",Детское радио Сыктывкар 92.0 FM
+https://cast.severmedia.ru:5443/DET_11_01
+#EXTINF:-1 tvg-name="МОЙГИДтв — аудиоэкскурсии (moygid.online)" tvg-logo="https://moygid.online/icon-512.png" group-title="Russia" tvg-country="RU",МОЙГИДтв — аудиоэкскурсии (moygid.online)
+https://moygid.online/radio.mp3
+#EXTINF:-1 tvg-name="Naxi Kids" tvg-logo="https://www.naxi.rs/filemanager/digital/Digatal%20male%20slike/kids-mala.png" group-title="Serbia" tvg-country="RS",Naxi Kids
+https://naxidigital-kids128ssl.streaming.rs:8052/;
+#EXTINF:-1 tvg-name="Radio Balkan Dečija" tvg-logo="https://www.celsoazevedo.com/files/2026/rs-balkan.png" group-title="Serbia" tvg-country="RS",Radio Balkan Dečija
+https://radiobalkan.live/radio/live/decija.mp3
+#EXTINF:-1 tvg-name="Radio S Kids" tvg-logo="https://www.radios.rs/media/PNG%20LOGOS/Crna-pozadina-Kids-350x350px.png" group-title="Serbia" tvg-country="RS",Radio S Kids
+https://stream.radios.rs:9022/stream
+#EXTINF:-1 tvg-name="Detské rádio" tvg-logo="" group-title="Slovakia" tvg-country="SK",Detské rádio
+http://stream.21.sk/detskeradio-128.mp3
+#EXTINF:-1 tvg-name="Detské Rádio" tvg-logo="https://www.detske.radio/favicon-32x32.png" group-title="Slovakia" tvg-country="SK",Detské Rádio
+http://stream.21.sk/detskeradio-192.mp3
+#EXTINF:-1 tvg-name="Rádio Expres - Detské hity" tvg-logo="" group-title="Slovakia" tvg-country="SK",Rádio Expres - Detské hity
+https://stream.bauermedia.sk/detske-hity-hi.aac
+#EXTINF:-1 tvg-name="SRo9 Rádio Junior" tvg-logo="" group-title="Slovakia" tvg-country="SK",SRo9 Rádio Junior
+http://live.slovakradio.sk:8000/Junior_128.mp3
+#EXTINF:-1 tvg-name="Babyradio Cuentos Infantiles" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k2PqG2pKYF9_qLh_ut69Z0MtU-jXsRvezCZQtbjivJsX8=s200" group-title="Spain" tvg-country="ES",Babyradio Cuentos Infantiles
+https://srv6022.dns-lcinternet.com:8049/stream
+#EXTINF:-1 tvg-name="Babyradio España" tvg-logo="" group-title="Spain" tvg-country="ES",Babyradio España
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAM04AAC34_SC
+#EXTINF:-1 tvg-name="Babyradio Latinoamérica" tvg-logo="" group-title="Spain" tvg-country="ES",Babyradio Latinoamérica
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAM04AAC33_SC
+#EXTINF:-1 tvg-name="Babyradio Nanas" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k2PqG2pKYF9_qLh_ut69Z0MtU-jXsRvezCZQtbjivJsX8=s200" group-title="Spain" tvg-country="ES",Babyradio Nanas
+https://srv6022.dns-lcinternet.com:8027/stream
+#EXTINF:-1 tvg-name="BANANRADION" tvg-logo="https://lyssna.bananradion.se/static/uploads/bananradion/background.1740701637.png" group-title="Sweden" tvg-country="SE",BANANRADION
+https://lyssna.bananradion.se/listen/bananradion/128aac
+#EXTINF:-1 tvg-name="Himlen TV7" tvg-logo="" group-title="Sweden" tvg-country="SE",Himlen TV7
+http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Radioapans knattekanal (aac-320)" tvg-logo="https://image-api.sr.se/v1/static/AA/2755/1fa2e5fc-da61-45b0-b604-f321013da477.jpg" group-title="Sweden" tvg-country="SE",Radioapans knattekanal (aac-320)
+https://live1.sr.se/knattekanalen-aac-320
+#EXTINF:-1 tvg-name="1.FM - Kids FM Radio" tvg-logo="" group-title="Switzerland" tvg-country="CH",1.FM - Kids FM Radio
+http://strm112.1.fm/kidsfm_mobile_mp3
+#EXTINF:-1 tvg-name="Adonia-KidsRadio" tvg-logo="" group-title="Switzerland" tvg-country="CH",Adonia-KidsRadio
+http://puma.streemlion.com:1930/stream
+#EXTINF:-1 tvg-name="Whats up? Radio" tvg-logo="" group-title="Taiwan" tvg-country="TW",Whats up? Radio
+https://stream.zeno.fm/xbw7hk9exzzuv
+#EXTINF:-1 tvg-name="Babyland" tvg-logo="" group-title="Türkiye" tvg-country="TR",Babyland
+https://stream.radyotvonline.net/hls/play/radyoland_babyland.m3u8
+#EXTINF:-1 tvg-name="Fun Radio For Kids - Bedtime Stories" tvg-logo="https://forkids.radio/static/assets/img/apple-icon-120x120.png" group-title="United Arab Emirates" tvg-country="AE",Fun Radio For Kids - Bedtime Stories
+https://drive.uber.radio/uber/forkidzbedtimestories/icecast.audio
+#EXTINF:-1 tvg-name="Positively Sleep Kids -om" tvg-logo="https://manager.uber.radio/static/uploads/station/94d1af8b-a87c-49d3-96cd-a6727ac5eaed.png" group-title="United Arab Emirates" tvg-country="AE",Positively Sleep Kids -om
+https://streaming.positivity.radio/pr/sleepkids/icecast.audio
+#EXTINF:-1 tvg-name="EB IT Radio Story Time" tvg-logo="https://ebitradio.co.uk/icons/icon-512.png" group-title="United Kingdom" tvg-country="GB",EB IT Radio Story Time
+https://radio.eb-it.uk/story
+#EXTINF:-1 tvg-name="Fun Kids Junior" tvg-logo="https://assets.radioplayer.org/826/8261471/600/600/kwdqc7lt.png" group-title="United Kingdom" tvg-country="GB",Fun Kids Junior
+http://listen-funkids.sharp-stream.com/funkidsjunior.mp3
+#EXTINF:-1 tvg-name="Fun Kids Soundtracks" tvg-logo="https://cdn-profiles.tunein.com/s309604/images/logog.png" group-title="United Kingdom" tvg-country="GB",Fun Kids Soundtracks
+https://stream.rcs.revma.com/x8wbda03tm0uv
+#EXTINF:-1 tvg-name="Lullaby Radio" tvg-logo="https://lullaby.dulcet.cloud/icons/stations/lullaby-2200.png" group-title="United Kingdom" tvg-country="GB",Lullaby Radio
+https://stream.dulcet.cloud/lullaby
+#EXTINF:-1 tvg-name="011.FM - Cruise Control - Road Trip Radio" tvg-logo="" group-title="United States" tvg-country="US",011.FM - Cruise Control - Road Trip Radio
+https://listen.011fm.com/stream30
+#EXTINF:-1 tvg-name="181.FM - Christmas Kids" tvg-logo="http://www.181.fm/favicon.ico" group-title="United States" tvg-country="US",181.FM - Christmas Kids
+https://listen.181fm.com/181-xkids_128k.mp3
+#EXTINF:-1 tvg-name="3ABN Radio" tvg-logo="" group-title="United States" tvg-country="US",3ABN Radio
+http://war.str3am.com:7180/live
+#EXTINF:-1 tvg-name="95alive Audio Book Library" tvg-logo="" group-title="United States" tvg-country="US",95alive Audio Book Library
+http://95alive.net:8020/radio.mp3
+#EXTINF:-1 tvg-name="China Radio-5 少儿频道" tvg-logo="https://imgres.crsky.com/crsky/123/611013-202405061645176638989d866f0.jpg" group-title="United States" tvg-country="US",China Radio-5 少儿频道
+https://lhttp-hw.qtfm.cn/live/20500038/64k.mp3?
+#EXTINF:-1 tvg-name="Creature Feature Kids | Stupid Potato" tvg-logo="https://stupidpotato.com/creature-feature-kids/brand/cover-600.jpg" group-title="United States" tvg-country="US",Creature Feature Kids | Stupid Potato
+https://stupidpotato.com/creature-feature-kids/live
+#EXTINF:-1 tvg-name="Disney Resorts Radio" tvg-logo="https://i.iheart.com/v3/re/new_assets/6261902a5f6390ce49dad01d?ops=fit(960%2C960)%2Cresize(0%2C390)" group-title="United States" tvg-country="US",Disney Resorts Radio
+https://stream.revma.ihrhls.com/zc9414/hls.m3u8
+#EXTINF:-1 tvg-name="En Familia Radio 740 AM" tvg-logo="https://static.wixstatic.com/media/a0404e_a8310db0ff484845b66891714f423a24~mv2.png/v1/fill/w_324,h_180,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/a0404e_a8310db0ff484845b66891714f423a24~mv2.png" group-title="United States" tvg-country="US",En Familia Radio 740 AM
+http://stream.radiojar.com/ynxaw7n8x74tv
+#EXTINF:-1 tvg-name="Iheart Kids Hits" tvg-logo="https://i.iheart.com/v3/re/new_assets/8f12c8d7-de43-4b74-82f7-db4929a32cc8?ops=fit(960%2C960)%2Cresize(0%2C390)" group-title="United States" tvg-country="US",Iheart Kids Hits
+https://stream.revma.ihrhls.com/zc7223/hls.m3u8
+#EXTINF:-1 tvg-name="Jabberwocky Kids Radio" tvg-logo="" group-title="United States" tvg-country="US",Jabberwocky Kids Radio
+http://kidspublicradio.got.net:8000/jabberwocky
+#EXTINF:-1 tvg-name="KCMP Minnesota Public Radio 'Rock the Cradle' Stream - Northfield, MN" tvg-logo="http://www.thecurrent.org/favicon.ico" group-title="United States" tvg-country="US",KCMP Minnesota Public Radio 'Rock the Cradle' Stream - Northfield, MN
+http://rockthecradle.stream.publicradio.org/rockthecradle.mp3
+#EXTINF:-1 tvg-name="KDFC Glissando" tvg-logo="" group-title="United States" tvg-country="US",KDFC Glissando
+https://18193.live.streamtheworld.com/CC9_S01AAC_96_SC
+#EXTINF:-1 tvg-name="Keys for Kids" tvg-logo="" group-title="United States" tvg-country="US",Keys for Kids
+https://streaming.live365.com/a78246
+#EXTINF:-1 tvg-name="Lighthouse Christian Radio - SonLight Kids' Radio" tvg-logo="https://www.lighthouse.radio/wp-content/themes/lighthouse-christian-radio/assets/images/lighthouse-logo-20261006.webp" group-title="United States" tvg-country="US",Lighthouse Christian Radio - SonLight Kids' Radio
+https://lighthouseradio.network/proxy/kids/stream
+#EXTINF:-1 tvg-name="Magic of the Mouse Radio" tvg-logo="https://res.cloudinary.com/dfuxhgkej/image/upload/f_png,w_512,h_512,c_limit/images_upscayl_2x_digital-art-4x_1_wkxaw1.png" group-title="United States" tvg-country="US",Magic of the Mouse Radio
+https://das-edge62-live365-dal03.cdnstream.com/a07079
+#EXTINF:-1 tvg-name="Next Kids Worldwide" tvg-logo="" group-title="United States" tvg-country="US",Next Kids Worldwide
+https://usa14.fastcast4u.com/proxy/tigreene?mp=/1
+#EXTINF:-1 tvg-name="Plus Radio - Klinci" tvg-logo="" group-title="United States" tvg-country="US",Plus Radio - Klinci
+https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3150576_SC
+#EXTINF:-1 tvg-name="Saturday Mornings | Stupid Potato" tvg-logo="https://stupidpotato.com/saturday-mornings/brand/cover-600.jpg" group-title="United States" tvg-country="US",Saturday Mornings | Stupid Potato
+https://stupidpotato.com/saturday-mornings/live
+#EXTINF:-1 tvg-name="thegreatiamb Kids" tvg-logo="https://zeno.fm/favicon.ico" group-title="United States" tvg-country="US",thegreatiamb Kids
+https://stream.zeno.fm/fwcpjdir9o1uv
+#EXTINF:-1 tvg-name="UMOLights Kids Radio" tvg-logo="https://umolightskids.com/assets/apple-touch.png" group-title="United States" tvg-country="US",UMOLights Kids Radio
+https://streaming.radio.co/s8224784a7/listen
+#EXTINF:-1 tvg-name="Walt's Radio" tvg-logo="https://archive.org/download/radiostationlogos/USA/walt-s-radio.jpg" group-title="United States" tvg-country="US",Walt's Radio
+https://dyaostream.net/proxy/walts/stream
+#EXTINF:-1 tvg-name="WBFR 89.5 FM Family Radio" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%3Fid%3DOIP.50gAPcfnYU_j7NoHczbJdQHaHa%26pid%3DApi&f=1&ipt=f3de3ebe5e98cc6a21310d3cb94dedf6614926c49ff0cbeb5faf45841aa22988&ipo=images" group-title="United States" tvg-country="US",WBFR 89.5 FM Family Radio
+https://ais-sa3.cdnstream1.com/2641_64.aac
+#EXTINF:-1 tvg-name="WVCY TV 30 - Milwaukee, Wisconsin" tvg-logo="https://i0.wp.com/www.vcy.org/wp-content/uploads/2024/07/vcytv.jpg?resize=768%2C432&ssl=1" group-title="United States" tvg-country="US",WVCY TV 30 - Milwaukee, Wisconsin
+https://2-fss-2.streamhoster.com/pl_138/207876-7517306-1/playlist.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon And Disney" tvg-logo="https://assets.laut.fm/8bcf4ec5341fa63bfdb4297937a7392f?t=_120x120" group-title="Unknown" tvg-country="ZZ",Nickelodeon And Disney
+https://nickelodeonanddisney.stream.laut.fm/nickelodeon_and_disney
+#EXTINF:-1 tvg-name="Radio Kueken Swiss" tvg-logo="https://assets.laut.fm/61e09083bebb5660540986ac5fb30f39?t=_120x120" group-title="Unknown" tvg-country="ZZ",Radio Kueken Swiss
+https://radio-kueken-swiss.stream.laut.fm/radio-kueken-swiss
+#EXTINF:-1 tvg-name="Radio Chiveo" tvg-logo="" group-title="Uruguay" tvg-country="UY",Radio Chiveo
+https://comodin.uy/listen/chiveo/320.mp3
+#EXTINF:-1 tvg-name="La Mejor FM 98.7" tvg-logo="" group-title="Venezuela" tvg-country="VE",La Mejor FM 98.7
+https://stream.zeno.fm/oagtn0cyv79uv

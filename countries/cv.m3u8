@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Caboradio" tvg-logo="" group-title="Cabo Verde" tvg-country="CV",Caboradio
+https://listen.radioking.com/radio/281506/stream/327253
+#EXTINF:-1 tvg-name="Cidade FM Cabo Verde" tvg-logo="https://websitenoar.net/contents/558/cover/xm2c62381a21b3489696f003a4358a42e5_558_1751307969.png" group-title="Cabo Verde" tvg-country="CV",Cidade FM Cabo Verde
+https://hts02.brascast.com:9288/stream
+#EXTINF:-1 tvg-name="Crioula FM" tvg-logo="https://www.crioulafm.cv/wp-content/uploads/2026/01/logo_site_alpha.png" group-title="Cabo Verde" tvg-country="CV",Crioula FM
+https://nl.digitalrm.pt:8098/stream
+#EXTINF:-1 tvg-name="Cultura Musical CV" tvg-logo="https://www.celsoazevedo.com/files/2026/cultura-musical-cv.jpg" group-title="Cabo Verde" tvg-country="CV",Cultura Musical CV
+https://stream.zeno.fm/y5caardr1v8uv
+#EXTINF:-1 tvg-name="Praia FM" tvg-logo="https://praiafm.biz/wp-content/themes/praiafm/img/logo_2.png" group-title="Cabo Verde" tvg-country="CV",Praia FM
+https://mpc1.mediacp.eu:8030/stream
+#EXTINF:-1 tvg-name="Radio Atlantico" tvg-logo="http://cdn-profiles.tunein.com/s338458/images/logoq.jpg?t=1" group-title="Cabo Verde" tvg-country="CV",Radio Atlantico
+https://stream.cvhosting.uk/listen/radio_atlantico/radio.mp3
+#EXTINF:-1 tvg-name="Radio Cabo Verde 80s90s00s" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-cabo-verde-80s90s00s.jpg" group-title="Cabo Verde" tvg-country="CV",Radio Cabo Verde 80s90s00s
+https://stream.zeno.fm/2ft4d84eka0uv
+#EXTINF:-1 tvg-name="Radio Cabo Verde International" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-cabo-verde-international.png" group-title="Cabo Verde" tvg-country="CV",Radio Cabo Verde International
+https://a5.asurahosting.com:9200/radio.mp3
+#EXTINF:-1 tvg-name="Radio Comercial" tvg-logo="https://radiocomercial.cv/wp-content/uploads/2024/03/logo_PNG-2.png" group-title="Cabo Verde" tvg-country="CV",Radio Comercial
+https://stream-175.zeno.fm/loombkxpekavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJsb29tYmt4cGVrYXZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImlBZGFIMXN6U2wtTm9NcXpsS21nTVEiLCJpYXQiOjE3ODAyMjUwMTEsImV4cCI6MTc4MDIyNTA3MX0.uRzV1zuJQ28KAdi6l9JGZ8hhp5gIbltCUWgFAgDF3Pw
+#EXTINF:-1 tvg-name="Radio de Santo Antao - RSA" tvg-logo="" group-title="Cabo Verde" tvg-country="CV",Radio de Santo Antao - RSA
+https://stream.cvhosting.uk/listen/radio_santo_antao/radio.mp3?refresh=1781085695418
+#EXTINF:-1 tvg-name="Radio Maria - Cabo Verde" tvg-logo="https://radiomaria.cv/wp-content/themes/radiomaria/img/logo-chiaro.png" group-title="Cabo Verde" tvg-country="CV",Radio Maria - Cabo Verde
+https://dreamsiteradiocp4.com/proxy/rmcapover?mp=/stream
+#EXTINF:-1 tvg-name="Radio Morabeza" tvg-logo="https://radiomorabeza.cv/wp-content/uploads/2018/08/morabeza_logo-1024x321.png" group-title="Cabo Verde" tvg-country="CV",Radio Morabeza
+https://sp0.redeaudio.com:10988/9798/stream
+#EXTINF:-1 tvg-name="RCM - Rádio Comunitária para o Desenvolvimento da Mulher" tvg-logo="https://www.celsoazevedo.com/files/2026/rcm-paul.jpg" group-title="Cabo Verde" tvg-country="CV",RCM - Rádio Comunitária para o Desenvolvimento da Mulher
+https://stream.zeno.fm/tefkyzvo5otuv
+#EXTINF:-1 tvg-name="Ribeira Brava FM - Ilha de Sao Nicolau" tvg-logo="https://ribeirabravafm.com/wp-content/uploads/2023/11/cropped-unnamed-192x192.png" group-title="Cabo Verde" tvg-country="CV",Ribeira Brava FM - Ilha de Sao Nicolau
+https://sc1.xdevel.com/ribeirabrava
+#EXTINF:-1 tvg-name="RTV Memaia" tvg-logo="https://www.celsoazevedo.com/files/2026/rtv-memaia.jpg" group-title="Cabo Verde" tvg-country="CV",RTV Memaia
+https://stream.zeno.fm/03f61ois5bsvv
+#EXTINF:-1 tvg-name="Rádio Atlântico Clássico" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-atlantico-classico.jpg" group-title="Cabo Verde" tvg-country="CV",Rádio Atlântico Clássico
+https://stream.zeno.fm/1cdm58dwezzuv
+#EXTINF:-1 tvg-name="Rádio Comunitária Voz de Ponta d'Água 96.5" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-voz-de-ponta-dagua.png" group-title="Cabo Verde" tvg-country="CV",Rádio Comunitária Voz de Ponta d'Água 96.5
+https://stream.zeno.fm/fk9znc52tchvv
+#EXTINF:-1 tvg-name="Rádio Kardisantu" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-kardisantu.jpg" group-title="Cabo Verde" tvg-country="CV",Rádio Kardisantu
+https://stream.zeno.fm/5f35xb6h1k0uv
+#EXTINF:-1 tvg-name="Web Rádio Uni-CV" tvg-logo="https://www.celsoazevedo.com/files/2026/web-radio-uni-cv.png" group-title="Cabo Verde" tvg-country="CV",Web Rádio Uni-CV
+https://stream.zeno.fm/hmv2684k4f8uv

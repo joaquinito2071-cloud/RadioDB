@@ -1,0 +1,4 @@
+name,url,country_code,country,categories,tags,sources,language,homepage,logo,codec,bitrate,source_id
+Island FM 104.7,https://n19a-eu.rcs.revma.com/epatpyebanzuv,GG,Guernsey,Pop,"hits,pop",Radio Browser,english,https://www.islandfm.com/,,MP3,,41f0affc-bb6a-4028-9bc2-aee2c7ae4d60
+QUAY-FM,https://stream.quayfm.gg:1071/live,GG,Guernsey,Pop; Community,"adult contemporary,community radio,local",Radio Browser,english,http://www.quayfm.gg/,https://www.celsoazevedo.com/files/2026/quay-fm.jpg,MP3,128,240d8dcb-dde2-400e-958d-8647bc40ec8f
+Riduna-radio.com,https://stream.radio.co/sa70b464db/listen,GG,Guernsey,Pop; Rock; News; Country & Folk; Community,"country,local news,local radio,pop,rock,smooth",Radio Browser,,https://www.riduna-radio.com/,,MP3,128,93641447-cd25-435f-bb2e-3c7072336d0d

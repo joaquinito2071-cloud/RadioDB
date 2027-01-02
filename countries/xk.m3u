@@ -1,0 +1,123 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="92.1 Capital FM" tvg-logo="" group-title="Kosovo" tvg-country="XK",92.1 Capital FM
+http://cfm.albaservers.com:8010/
+#EXTINF:-1 tvg-name="Antena Radio" tvg-logo="http://cdn-profiles.tunein.com/s255110/images/logoq.jpg?t=2" group-title="Kosovo" tvg-country="XK",Antena Radio
+http://87.117.201.166:8000
+#EXTINF:-1 tvg-name="Capital FM 92.1 (Kosovo)" tvg-logo="https://www.celsoazevedo.com/files/2026/capital-fm-kosovo.png" group-title="Kosovo" tvg-country="XK",Capital FM 92.1 (Kosovo)
+https://cfm.albaservers.com:8012/live.m4a
+#EXTINF:-1 tvg-name="Club FM Kosove" tvg-logo="http://cdn-profiles.tunein.com/s350423/images/logoq.png?t=1" group-title="Kosovo" tvg-country="XK",Club FM Kosove
+https://cp1.sednastream.com/proxy/clubfmkosova/stream
+#EXTINF:-1 tvg-name="Extra FM 96.2 (Leposavić)" tvg-logo="https://www.celsoazevedo.com/files/2026/extra-fm-leposavic.png" group-title="Kosovo" tvg-country="XK",Extra FM 96.2 (Leposavić)
+http://uk2freenew.listen2myradio.com:36372/;
+#EXTINF:-1 tvg-name="Geg FM 97.9 (Gjilan)" tvg-logo="https://www.celsoazevedo.com/files/2026/geg-fm.png" group-title="Kosovo" tvg-country="XK",Geg FM 97.9 (Gjilan)
+https://carina.streamerr.co/stream/gegfm
+#EXTINF:-1 tvg-name="Glam Caffe" tvg-logo="https://glamradio.fm/images/Cafe_1637571735.png" group-title="Kosovo" tvg-country="XK",Glam Caffe
+https://stream.glamradio.fm:8443/glamcoffee
+#EXTINF:-1 tvg-name="Glam Gold" tvg-logo="https://glamradio.fm/images/Gold_1637571725.png" group-title="Kosovo" tvg-country="XK",Glam Gold
+https://stream.glamradio.fm:8443/rockglam.ogg
+#EXTINF:-1 tvg-name="Glam Radio" tvg-logo="https://glamradio.fm/images/Cafe_1637571735_1637577445.png" group-title="Kosovo" tvg-country="XK",Glam Radio
+https://stream.glamradio.fm:8443/glamradio
+#EXTINF:-1 tvg-name="Hits Radio" tvg-logo="http://cdn-profiles.tunein.com/s342121/images/logoq.jpg?t=1753895418000" group-title="Kosovo" tvg-country="XK",Hits Radio
+http://ec6.yesstreaming.net:2080/stream
+#EXTINF:-1 tvg-name="KLAN Kosova FM" tvg-logo="" group-title="Kosovo" tvg-country="XK",KLAN Kosova FM
+http://s4.radio.co/sd1d1904dc/listen
+#EXTINF:-1 tvg-name="Klan Kosova FM 95.2" tvg-logo="https://images.radio.co/station_logos/sd1d1904dc.20211106013311.jpg" group-title="Kosovo" tvg-country="XK",Klan Kosova FM 95.2
+https://s4.radio.co/sd1d1904dc/listen
+#EXTINF:-1 tvg-name="Kolektiv Radio (Prizren)" tvg-logo="https://kolektivradio.com/wp-content/uploads/2023/11/cropped-Kolektivradio-Logo-cat.png" group-title="Kosovo" tvg-country="XK",Kolektiv Radio (Prizren)
+https://kolektivstudio.com/listen/kolektiv_radio/radio.mp3
+#EXTINF:-1 tvg-name="Kolektiv Radio KR2" tvg-logo="https://kolektivradio.com/wp-content/uploads/2023/11/cropped-Kolektivradio-Logo-cat.png" group-title="Kosovo" tvg-country="XK",Kolektiv Radio KR2
+https://kolektivstudio.com/listen/kr2/radio.mp3
+#EXTINF:-1 tvg-name="Radio 1 98.0 FM (Pejë)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-1-peje.jpg" group-title="Kosovo" tvg-country="XK",Radio 1 98.0 FM (Pejë)
+https://ec6.yesstreaming.net:3430/stream
+#EXTINF:-1 tvg-name="Radio Alba 91.2 (European Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s246861q.png" group-title="Kosovo" tvg-country="XK",Radio Alba 91.2 (European Music)
+http://server.radioalba.eu:8000/;
+#EXTINF:-1 tvg-name="Radio Alba 91.2 FM (Klinë)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-alba-kosovo.png" group-title="Kosovo" tvg-country="XK",Radio Alba 91.2 FM (Klinë)
+https://server.radioalba.eu:8443/stream
+#EXTINF:-1 tvg-name="Radio Alba Folk (Klinë)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-alba-folk.png" group-title="Kosovo" tvg-country="XK",Radio Alba Folk (Klinë)
+https://server.radioalba.eu:8443/folk
+#EXTINF:-1 tvg-name="Radio Arkiva Islame" tvg-logo="https://arkivaislame.com/wp-content/uploads/2025/02/cropped-Arkiva-Islame.jpg" group-title="Kosovo" tvg-country="XK",Radio Arkiva Islame
+https://cast6.asurahosting.com/proxy/radioarkivaislame/
+#EXTINF:-1 tvg-name="Radio Criteria" tvg-logo="" group-title="Kosovo" tvg-country="XK",Radio Criteria
+https://www.radiocriteria.com/stream
+#EXTINF:-1 tvg-name="Radio Dodona 2" tvg-logo="https://radiododona.com/wp-content/uploads/2025/04/cropped-Icon_Dodona_Finale.png" group-title="Kosovo" tvg-country="XK",Radio Dodona 2
+https://yayin2.canliyayin.org/8064/stream
+#EXTINF:-1 tvg-name="Radio Dodona 88.2 FM (Drenas)" tvg-logo="https://radiododona.com/wp-content/uploads/2025/04/cropped-Icon_Dodona_Finale.png" group-title="Kosovo" tvg-country="XK",Radio Dodona 88.2 FM (Drenas)
+https://yayin2.canliyayin.org/8062/stream
+#EXTINF:-1 tvg-name="Radio Dukagjini" tvg-logo="http://www.dukagjini.com/favicon.ico" group-title="Kosovo" tvg-country="XK",Radio Dukagjini
+http://s6.voscast.com:8824/;stream.mp3
+#EXTINF:-1 tvg-name="Radio Energji 103.3 FM (Gjilan)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-energji-gjilan.jpg" group-title="Kosovo" tvg-country="XK",Radio Energji 103.3 FM (Gjilan)
+https://radioenergji.ice.infomaniak.ch/radioenergji-128.aac
+#EXTINF:-1 tvg-name="Radio Fontana 98.8 FM (Istog)" tvg-logo="https://radiofontana.org/logortvfontana.jpg" group-title="Kosovo" tvg-country="XK",Radio Fontana 98.8 FM (Istog)
+https://live.radiostreaming.al:8010/stream.mp3
+#EXTINF:-1 tvg-name="Radio Gora 106.3 FM (Dragaš)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-gora-dragas.png" group-title="Kosovo" tvg-country="XK",Radio Gora 106.3 FM (Dragaš)
+http://uzivo.radiogora.org:8117/stream
+#EXTINF:-1 tvg-name="Radio Gračanica 90.7 FM (Kosovo)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-gracanica-kosovo.png" group-title="Kosovo" tvg-country="XK",Radio Gračanica 90.7 FM (Kosovo)
+http://188.40.95.74:8012/stream
+#EXTINF:-1 tvg-name="Radio Hasi Thatë (Prizren)" tvg-logo="https://hasi-thate.com/assets/icon-512.png" group-title="Kosovo" tvg-country="XK",Radio Hasi Thatë (Prizren)
+https://listen.lspublic.com:8000/stream.mp3
+#EXTINF:-1 tvg-name="Radio Helix 104.4 FM" tvg-logo="" group-title="Kosovo" tvg-country="XK",Radio Helix 104.4 FM
+https://radyo1.radyo-dinle.tc:8276/stream
+#EXTINF:-1 tvg-name="Radio Impuls 100.3 FM (Leposavić)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-impuls-leposavic.png" group-title="Kosovo" tvg-country="XK",Radio Impuls 100.3 FM (Leposavić)
+https://srv.mediastriming.com/8050/stream
+#EXTINF:-1 tvg-name="Radio K4 90.2 FM (Shqip)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-k4-kosovo.png" group-title="Kosovo" tvg-country="XK",Radio K4 90.2 FM (Shqip)
+https://radiokfor.com/1/proxy.php
+#EXTINF:-1 tvg-name="Radio K4 96.6 FM (Srpski)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-k4-kosovo.png" group-title="Kosovo" tvg-country="XK",Radio K4 96.6 FM (Srpski)
+https://radiokfor.com/2/proxy/proxy.php
+#EXTINF:-1 tvg-name="Radio K4 Shqip" tvg-logo="" group-title="Kosovo" tvg-country="XK",Radio K4 Shqip
+http://fm.radiokfor.com:8080/;
+#EXTINF:-1 tvg-name="RADIO K4 SHQIP 90.2 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s106089/images/logoq.png?t=154935" group-title="Kosovo" tvg-country="XK",RADIO K4 SHQIP 90.2 (Top 40 & Pop Music)
+http://fm.radiokfor.com:8080
+#EXTINF:-1 tvg-name="Radio Kontakt Plus 101.9 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-kontakt-plus.png" group-title="Kosovo" tvg-country="XK",Radio Kontakt Plus 101.9 FM
+https://radio.dukahosting.com:7005/stream
+#EXTINF:-1 tvg-name="Radio Kosova E Lire" tvg-logo="https://www.radiokosovaelire.com/wp-content/uploads/RKL_UCK-e1469806643318.jpg" group-title="Kosovo" tvg-country="XK",Radio Kosova E Lire
+http://quasar.shoutca.st:8018/
+#EXTINF:-1 tvg-name="Radio Kosova e Lirë" tvg-logo="http://cdn-profiles.tunein.com/s71228/images/logoq.png?t=1" group-title="Kosovo" tvg-country="XK",Radio Kosova e Lirë
+https://radiokos.radioca.st
+#EXTINF:-1 tvg-name="Radio Kosova e Lirë 94.2 FM" tvg-logo="https://www.radiokosovaelire.com/wp-content/uploads/RKL_UCK-e1469806643318.jpg" group-title="Kosovo" tvg-country="XK",Radio Kosova e Lirë 94.2 FM
+https://stream.radiokosovaelire.com/radio
+#EXTINF:-1 tvg-name="Radio Llapi 103.2 FM (Podujevë)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-llapi.png" group-title="Kosovo" tvg-country="XK",Radio Llapi 103.2 FM (Podujevë)
+https://radio.1dhe1.com:8555/stream
+#EXTINF:-1 tvg-name="Radio Maria Kosovë" tvg-logo="https://www.radiomariakosove.org/wp-content/uploads/2017/10/cropped-per-favicon.jpg" group-title="Kosovo" tvg-country="XK",Radio Maria Kosovë
+https://dreamsiteradiocp6.com/proxy/rmkosovo?mp=/stream
+#EXTINF:-1 tvg-name="Radio Maria Kosovë 107.4" tvg-logo="" group-title="Kosovo" tvg-country="XK",Radio Maria Kosovë 107.4
+http://dreamsiteradiocp2.com:8124/stream
+#EXTINF:-1 tvg-name="Radio Mitrovica 99.0 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mitrovica.png" group-title="Kosovo" tvg-country="XK",Radio Mitrovica 99.0 FM
+https://streaming.pexhost.net:8084/stream
+#EXTINF:-1 tvg-name="Radio Peja 93.0 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-peja.png" group-title="Kosovo" tvg-country="XK",Radio Peja 93.0 FM
+http://ns5.albaservers.com:8020/;
+#EXTINF:-1 tvg-name="Radio Pelivan" tvg-logo="https://radiopelivan.rs/wp-content/uploads/2025/10/cropped-IMG-ce20a6823d2583bb108f111cc0e7795c-V-2.png" group-title="Kosovo" tvg-country="XK",Radio Pelivan
+https://as1.radioserveri.com:8100/radiopelivan
+#EXTINF:-1 tvg-name="Radio Pelivan Extra" tvg-logo="https://radiopelivan.rs/wp-content/uploads/2026/12/Retro-radio-logo-PELIVAN-1-300x300.png" group-title="Kosovo" tvg-country="XK",Radio Pelivan Extra
+https://as1.radioserveri.com:8060/radiopelivanextra
+#EXTINF:-1 tvg-name="Radio Pelivan Plus" tvg-logo="https://radiopelivan.rs/wp-content/uploads/2025/10/file_000000006d6c61f6903370f180bb8522-1-1-300x300.png" group-title="Kosovo" tvg-country="XK",Radio Pelivan Plus
+https://as1.radioserveri.com:8210/radiopelivanplus
+#EXTINF:-1 tvg-name="Radio Plus" tvg-logo="https://www.radioplus.fm/favicon.ico" group-title="Kosovo" tvg-country="XK",Radio Plus
+https://cast2.my-control-panel.com/proxy/radiopl1/stream
+#EXTINF:-1 tvg-name="Radio Prishtina" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Kosovo" tvg-country="XK",Radio Prishtina
+https://stream.radio.co/sbe73908d2/listen
+#EXTINF:-1 tvg-name="Radio Puls 104.8 FM (Šilovo)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-puls-silovo.png" group-title="Kosovo" tvg-country="XK",Radio Puls 104.8 FM (Šilovo)
+http://109.206.96.34:8060/;stream.mp3
+#EXTINF:-1 tvg-name="Radio Star 96.4 FM (Gjilan)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-star-gjilan.png" group-title="Kosovo" tvg-country="XK",Radio Star 96.4 FM (Gjilan)
+https://radio.1dhe1.com:9400/stream
+#EXTINF:-1 tvg-name="Radio Vala 98.3 FM (Suharekë)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-vala-suhareke.jpg" group-title="Kosovo" tvg-country="XK",Radio Vala 98.3 FM (Suharekë)
+https://play.axemedia.al/stream.php
+#EXTINF:-1 tvg-name="Radio Vizioni 88.1 FM (Podujevë)" tvg-logo="https://www.radio-vizioni.com/wp-content/uploads/2026/08/cropped-608920286_1681644476568427_3669674890914810807_n.jpg" group-title="Kosovo" tvg-country="XK",Radio Vizioni 88.1 FM (Podujevë)
+https://stream1.rcast.net/67487
+#EXTINF:-1 tvg-name="Radio Zëri i Shtimes" tvg-logo="" group-title="Kosovo" tvg-country="XK",Radio Zëri i Shtimes
+http://radio.1dhe1.com:8090/stream
+#EXTINF:-1 tvg-name="Radio Zëri i Shtimes 89.6 FM" tvg-logo="" group-title="Kosovo" tvg-country="XK",Radio Zëri i Shtimes 89.6 FM
+https://radio.1dhe1.com:8090/stream
+#EXTINF:-1 tvg-name="Regionalni BB Radio (Folk Music)" tvg-logo="http://cdn-profiles.tunein.com/s342556/images/logoq.png?t=1" group-title="Kosovo" tvg-country="XK",Regionalni BB Radio (Folk Music)
+https://mhpanel.mediahosting025.com/listen/regionalni_bb_radio/
+#EXTINF:-1 tvg-name="Rock Fans Kosova" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICw_qSP_wkMCxIOU3RhdGlvblByb2ZpbGUYgICImLTd5QgMogEEemVubw/image/?u=1786456143000" group-title="Kosovo" tvg-country="XK",Rock Fans Kosova
+https://stream.zeno.fm/ybwz7k5gzchvv
+#EXTINF:-1 tvg-name="RTK Radio Kosova 1" tvg-logo="https://www.rtklive.com/sq/livestream/radiokosova/images/radio-1.jpg" group-title="Kosovo" tvg-country="XK",RTK Radio Kosova 1
+https://gjirafa-video-live.gjirafa.net/gjvideo-radio/radio-kosova-1/index.m3u8
+#EXTINF:-1 tvg-name="RTK Radio Kosova 2" tvg-logo="https://www.rtklive.com/sq/livestream/radiokosova2/images/radio-2.jpg" group-title="Kosovo" tvg-country="XK",RTK Radio Kosova 2
+https://gjirafa-video-live.gjirafa.net/gjvideo-radio/radio-kosova-2/index.m3u8
+#EXTINF:-1 tvg-name="Top Iliria Radio (Deçan)" tvg-logo="https://www.celsoazevedo.com/files/2026/top-iliria-radio.jpg" group-title="Kosovo" tvg-country="XK",Top Iliria Radio (Deçan)
+https://mars.streamerr.co:8412/;
+#EXTINF:-1 tvg-name="Top Radio 103.3 FM (Gjakovë)" tvg-logo="https://www.celsoazevedo.com/files/2026/top-radio-gjakove.jpg" group-title="Kosovo" tvg-country="XK",Top Radio 103.3 FM (Gjakovë)
+https://a1.asurahosting.com/listen/top_radio/radio.mp3
+#EXTINF:-1 tvg-name="UBT Campus Radio 100.7 FM" tvg-logo="https://www.celsoazevedo.com/files/2026/ubt-campus-radio.png" group-title="Kosovo" tvg-country="XK",UBT Campus Radio 100.7 FM
+https://radiostream.ubt-uni.net/live

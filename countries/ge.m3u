@@ -1,0 +1,91 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ESTEREO ALEGRE CRISTIANA HD (Music)" tvg-logo="http://cdn-profiles.tunein.com/s265234/images/logoq.jpg?t=1673175401000" group-title="Georgia" tvg-country="GE",ESTEREO ALEGRE CRISTIANA HD (Music)
+https://stream.zeno.fm/b7rft7tatd0uv
+#EXTINF:-1 tvg-name="Georgian Radio (Radio 1)" tvg-logo="" group-title="Georgia" tvg-country="GE",Georgian Radio (Radio 1)
+https://tv.cdn.xsg.ge/gpb-radio1/tracks-a1/mono.m3u8
+#EXTINF:-1 tvg-name="Hereti FM" tvg-logo="https://cdn.onlineradiobox.com/img/logo/6/43916.png" group-title="Georgia" tvg-country="GE",Hereti FM
+http://iis.ge:8000/hereti.mp3
+#EXTINF:-1 tvg-name="JUKEBOX 94.3" tvg-logo="https://www.radiojukebox.ge/logo.png" group-title="Georgia" tvg-country="GE",JUKEBOX 94.3
+https://stream.radiojukebox.ge/stream.ogg
+#EXTINF:-1 tvg-name="KSPX Sparkx Radio Network" tvg-logo="https://ui-avatars.com/api/?name=KSPX+Sparkx+Radio+Network&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Georgia" tvg-country="GE",KSPX Sparkx Radio Network
+https://stream.zeno.fm/ydlthtqj9fkvv
+#EXTINF:-1 tvg-name="LF Radio" tvg-logo="" group-title="Georgia" tvg-country="GE",LF Radio
+https://rtn.cdnstream1.com/2582_96.aac
+#EXTINF:-1 tvg-name="Mtverifm Radio" tvg-logo="https://assets.laut.fm/7dffa104dbf4ad6bc03dce074c16a516?t=_120x120" group-title="Georgia" tvg-country="GE",Mtverifm Radio
+https://mtverifmradio.stream.laut.fm/mtverifmradio
+#EXTINF:-1 tvg-name="Mutant Radio" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaRUX0p_TXYrbqA_Twv9PFt_R3lRIAMDLjShtcD_8DbS0YB93vyNKYRjPI&s=10" group-title="Georgia" tvg-country="GE",Mutant Radio
+https://listen.radioking.com/radio/282820/stream/328621
+#EXTINF:-1 tvg-name="Radio 2 - Tbilisi FM 100,9" tvg-logo="https://top-radio.ru/assets/image/radio/180/radio2ge.jpg" group-title="Georgia" tvg-country="GE",Radio 2 - Tbilisi FM 100,9
+https://tv.cdn.xsg.ge/gpb-radio2/tracks-a1/index.m3u8
+#EXTINF:-1 tvg-name="Radio Citrus FM 97.3 / რადიო ციტრუსი" tvg-logo="" group-title="Georgia" tvg-country="GE",Radio Citrus FM 97.3 / რადიო ციტრუსი
+http://stream.iis.ge:8000/CitrusFm.mp3
+#EXTINF:-1 tvg-name="Radio Old City 107.9" tvg-logo="http://cdn-radiotime-logos.tunein.com/s120878q.png" group-title="Georgia" tvg-country="GE",Radio Old City 107.9
+http://iis.ge:8000/radiodk.mp3
+#EXTINF:-1 tvg-name="Radio Positive 104.3 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s214605/images/logoq.png?t=157607" group-title="Georgia" tvg-country="GE",Radio Positive 104.3 (Adult Hits)
+http://stream.radiojar.com/sr4vzamzfnruv
+#EXTINF:-1 tvg-name="Radio Punjab" tvg-logo="https://ui-avatars.com/api/?name=Radio+Punjab&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Georgia" tvg-country="GE",Radio Punjab
+https://stream.zeno.fm/c30rk1318s5tv
+#EXTINF:-1 tvg-name="Radio Tbilisi FM 93.5 / რადიო თბილისი" tvg-logo="" group-title="Georgia" tvg-country="GE",Radio Tbilisi FM 93.5 / რადიო თბილისი
+http://stream.iis.ge:8000/radiotbilisi.mp3
+#EXTINF:-1 tvg-name="Radio24.ge" tvg-logo="https://radio24.ge/wp-content/plugins/radio24-player/assets/images/radio24-logo.png" group-title="Georgia" tvg-country="GE",Radio24.ge
+https://usa14.fastcast4u.com/proxy/multimediaradio?mp=/1
+#EXTINF:-1 tvg-name="Relax Web Radio" tvg-logo="" group-title="Georgia" tvg-country="GE",Relax Web Radio
+http://stream.iis.ge:8000/relax.mp3
+#EXTINF:-1 tvg-name="SIO - Air" tvg-logo="https://sioaudio.com/apple-touch-icon.png" group-title="Georgia" tvg-country="GE",SIO - Air
+https://stream.sioaudio.com/air
+#EXTINF:-1 tvg-name="SIO - Air (AAC Hi-Fi)" tvg-logo="https://sioaudio.com/apple-touch-icon.png" group-title="Georgia" tvg-country="GE",SIO - Air (AAC Hi-Fi)
+https://stream.sioaudio.com/air.aac
+#EXTINF:-1 tvg-name="SIO - Dream" tvg-logo="https://sioaudio.com/apple-touch-icon.png" group-title="Georgia" tvg-country="GE",SIO - Dream
+https://stream.sioaudio.com/dream
+#EXTINF:-1 tvg-name="SIO - Dream (AAC Hi-Fi)" tvg-logo="https://sioaudio.com/apple-touch-icon.png" group-title="Georgia" tvg-country="GE",SIO - Dream (AAC Hi-Fi)
+https://stream.sioaudio.com/dream.aac
+#EXTINF:-1 tvg-name="SIO - Late Night" tvg-logo="https://sioaudio.com/apple-touch-icon.png" group-title="Georgia" tvg-country="GE",SIO - Late Night
+https://stream.sioaudio.com/latenight
+#EXTINF:-1 tvg-name="SIO - Late Night (AAC Hi-Fi)" tvg-logo="https://sioaudio.com/apple-touch-icon.png" group-title="Georgia" tvg-country="GE",SIO - Late Night (AAC Hi-Fi)
+https://stream.sioaudio.com/latenight.aac
+#EXTINF:-1 tvg-name="SIO - Sensuality" tvg-logo="https://sioaudio.com/apple-touch-icon.png" group-title="Georgia" tvg-country="GE",SIO - Sensuality
+https://stream.sioaudio.com/sensuality
+#EXTINF:-1 tvg-name="SIO - Sensuality (AAC Hi-Fi)" tvg-logo="https://sioaudio.com/apple-touch-icon.png" group-title="Georgia" tvg-country="GE",SIO - Sensuality (AAC Hi-Fi)
+https://stream.sioaudio.com/sensuality.aac
+#EXTINF:-1 tvg-name="Soothing jazz" tvg-logo="" group-title="Georgia" tvg-country="GE",Soothing jazz
+http://213.238.180.199:8020/soothingjazz
+#EXTINF:-1 tvg-name="South 93.5" tvg-logo="https://ui-avatars.com/api/?name=South+93.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Georgia" tvg-country="GE",South 93.5
+https://ais-sa1.streamon.fm/7081_24k.aac
+#EXTINF:-1 tvg-name="Tbi DnB (Drum 'N' Bass)" tvg-logo="http://cdn-profiles.tunein.com/s363698/images/logoq.png?t=1" group-title="Georgia" tvg-country="GE",Tbi DnB (Drum 'N' Bass)
+https://c5.radioboss.fm:8356/stream
+#EXTINF:-1 tvg-name="Vikentis Radio" tvg-logo="https://vikentisradio.com/wp-content/uploads/2026/09/Gemini_Generated_Image_uunyd7uunyd7uuny.png" group-title="Georgia" tvg-country="GE",Vikentis Radio
+https://servidor33-3.brlogic.com:7210/live
+#EXTINF:-1 tvg-name="WRUU 107.5 FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fwruu.org&size=128" group-title="Georgia" tvg-country="GE",WRUU 107.5 FM
+https://listen.wruu.org/stream
+#EXTINF:-1 tvg-name="WUGA" tvg-logo="https://ui-avatars.com/api/?name=WUGA&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Georgia" tvg-country="GE",WUGA
+https://wuga-ice.streamguys1.com/live-mp3
+#EXTINF:-1 tvg-name="Арадио Sputnik Аҧсны" tvg-logo="https://cdnn1.img.sputnik-abkhazia.info/i/logo/logo.svg" group-title="Georgia" tvg-country="GE",Арадио Sputnik Аҧсны
+https://icecast-rian.cdnvideo.ru/voicesuh
+#EXTINF:-1 tvg-name="ავტორადიო (Avtoradio)" tvg-logo="https://cdn.fortuna.ge/app/uploads/2024/02/avtoradio-logo-2024-01-30-14-11-32-376900-2024-02-08_07-48-41_122881.svg" group-title="Georgia" tvg-country="GE",ავტორადიო (Avtoradio)
+https://tv.cdn.xsg.ge/cld9-0386/avtoradio/tracks-a1/mono.m3u8
+#EXTINF:-1 tvg-name="არ დაიდარდო (Ar Daidardo)" tvg-logo="https://cdn.fortuna.ge/app/uploads/2024/02/ardaidardo-logo-2024-01-30-14-10-56-268127-2024-02-08_07-48-26_828205.svg" group-title="Georgia" tvg-country="GE",არ დაიდარდო (Ar Daidardo)
+https://tv.cdn.xsg.ge/cld9-0386/ardaidardo/tracks-a1/mono.m3u8
+#EXTINF:-1 tvg-name="თბილისი FM (Tbilisi FM)" tvg-logo="https://tbilisifm.ge/wp-content/uploads/2017/03/radio-iwyeba-chvenit-2-1-150x150.png" group-title="Georgia" tvg-country="GE",თბილისი FM (Tbilisi FM)
+http://iis.ge:8000/radiotbilisi.mp3
+#EXTINF:-1 tvg-name="რადიო აჭარა (Radio Adjara)" tvg-logo="https://mixlr-assets.s3.amazonaws.com/users/2bb3547edc11c2c070b2c512ea13eaa3/thumb.jpg" group-title="Georgia" tvg-country="GE",რადიო აჭარა (Radio Adjara)
+https://edge.mixlr.com/channel/bzorq
+#EXTINF:-1 tvg-name="რადიო იმედი (Radio Imedi)" tvg-logo="https://www.imedi.ge/m/i/favicons/apple-touch-icon.png" group-title="Georgia" tvg-country="GE",რადიო იმედი (Radio Imedi)
+https://tv.cdn.xsg.ge/radioimedi/stream01/shoutcast
+#EXTINF:-1 tvg-name="რადიო მაესტრო (Radio Maestro)" tvg-logo="" group-title="Georgia" tvg-country="GE",რადიო მაესტრო (Radio Maestro)
+http://62.212.34.4:8000/live
+#EXTINF:-1 tvg-name="რადიო პალიტრა (Radio Palitra)" tvg-logo="https://www.radiopalitra.ge/static/logos/logo_icon.svg" group-title="Georgia" tvg-country="GE",რადიო პალიტრა (Radio Palitra)
+https://radiostream.palitra.ge/stream.mp3
+#EXTINF:-1 tvg-name="რადიო პოზიტივი (Radio Positive)" tvg-logo="https://www.positive.ge/img/logo.png" group-title="Georgia" tvg-country="GE",რადიო პოზიტივი (Radio Positive)
+https://stream.radiojar.com/sr4vzamzfnruv
+#EXTINF:-1 tvg-name="რადიო სივრცე (Radio Sivrce)" tvg-logo="" group-title="Georgia" tvg-country="GE",რადიო სივრცე (Radio Sivrce)
+https://proxy.streamer.mediabox.ge/ice/8000/sivrce
+#EXTINF:-1 tvg-name="რადიო ფორტუნა (Radio Fortuna)" tvg-logo="https://cdn.fortuna.ge/app/uploads/2024/02/fortuna-logo-2024-02-08_07-57-34_538522-e1709715846610.png" group-title="Georgia" tvg-country="GE",რადიო ფორტუნა (Radio Fortuna)
+https://tv.cdn.xsg.ge/cld9-0386/fortuna/tracks-a1/mono.m3u8
+#EXTINF:-1 tvg-name="რადიო ქართული" tvg-logo="" group-title="Georgia" tvg-country="GE",რადიო ქართული
+http://213.238.180.199:8010/kartuliradio
+#EXTINF:-1 tvg-name="რადიო ჩევნებური (Radio Chveneburi)" tvg-logo="https://radiochveneburi.ge/images/LOGO%20GE.png" group-title="Georgia" tvg-country="GE",რადიო ჩევნებური (Radio Chveneburi)
+https://radio.cdn.xsg.ge/cld9-1050/chveneburi/tracks-a1/mono.m3u8
+#EXTINF:-1 tvg-name="რადიო ჩვენებური" tvg-logo="" group-title="Georgia" tvg-country="GE",რადიო ჩვენებური
+https://radio.cdn.xsg.ge/cld9-1050/chveneburi/index.m3u8
+#EXTINF:-1 tvg-name="უცნობი FM (Ucnobi FM)" tvg-logo="http://ucnobifm.ge/wp-content/uploads/2020/10/mainlogo-white.png" group-title="Georgia" tvg-country="GE",უცნობი FM (Ucnobi FM)
+http://149.3.104.166:8000/stream.ogg

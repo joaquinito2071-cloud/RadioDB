@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Muziekknallers" tvg-logo="" group-title="Niger" tvg-country="NE",Muziekknallers
+https://server-28.stream-server.nl/stream/RadioHitgolficeCast
+#EXTINF:-1 tvg-name="Radio BLAU Leipzig (trocken 320kbps)" tvg-logo="" group-title="Niger" tvg-country="NE",Radio BLAU Leipzig (trocken 320kbps)
+http://icecast.radioblau.de:8000/blau_320_dry
+#EXTINF:-1 tvg-name="Wadata Radio 107.4 Niamey" tvg-logo="" group-title="Niger" tvg-country="NE",Wadata Radio 107.4 Niamey
+http://stream.zeno.fm/1y2c3qbgbchvv

@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Armenian Bible Study Radio" tvg-logo="https://armenianbiblestudy.com/wp-content/uploads/2021/07/ABS-Logo.png" group-title="Armenia" tvg-country="AM",Armenian Bible Study Radio
+https://ssl.nexuscast.com:8082/stream?type=http&nocache=30722
+#EXTINF:-1 tvg-name="Armenian Christian Radio - Bashde Radio" tvg-logo="http://bashde.org/favicon.ico" group-title="Armenia" tvg-country="AM",Armenian Christian Radio - Bashde Radio
+https://streams.radio.co/sa0bf8ec29/listen?sid=1
+#EXTINF:-1 tvg-name="Armenian Gospel Radio" tvg-logo="https://ui-avatars.com/api/?name=Armenian+Gospel+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Armenia" tvg-country="AM",Armenian Gospel Radio
+https://s8.myradiostream.com/15554/listen.mp3
+#EXTINF:-1 tvg-name="Im Radio 103.8" tvg-logo="" group-title="Armenia" tvg-country="AM",Im Radio 103.8
+https://eu1.stream4cast.com/proxy/aamiry02/stream
+#EXTINF:-1 tvg-name="Lav Radio" tvg-logo="https://www.lavradio.am/wp-content/uploads/2020/08/lav350.png" group-title="Armenia" tvg-country="AM",Lav Radio
+https://eu.stream4cast.com/proxy/lavradio/stream
+#EXTINF:-1 tvg-name="Lav Radio Mix" tvg-logo="" group-title="Armenia" tvg-country="AM",Lav Radio Mix
+http://live.lavradio.am:8006/stream2
+#EXTINF:-1 tvg-name="Lratvakan Radio" tvg-logo="https://www.lratvakan.am/media/company/logo/corporate-logo_IAoQCpL.png" group-title="Armenia" tvg-country="AM",Lratvakan Radio
+http://212.34.233.78:8000/live
+#EXTINF:-1 tvg-name="NSHKHAR" tvg-logo="https://ui-avatars.com/api/?name=NSHKHAR&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Armenia" tvg-country="AM",NSHKHAR
+https://cast5.my-control-panel.com/proxy/mher/stream
+#EXTINF:-1 tvg-name="OneCast. Включай свое. (Pop Latino)" tvg-logo="http://cdn-profiles.tunein.com/s359960/images/logoq.png?t=1" group-title="Armenia" tvg-country="AM",OneCast. Включай свое. (Pop Latino)
+https://onecast.am/maunt/newlive
+#EXTINF:-1 tvg-name="Public Radio of Armenia" tvg-logo="https://ui-avatars.com/api/?name=Public+Radio+of+Armenia&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Armenia" tvg-country="AM",Public Radio of Armenia
+https://eu1.stream4cast.com/proxy/publicra/stream
+#EXTINF:-1 tvg-name="Radio Energy" tvg-logo="https://ui-avatars.com/api/?name=Radio+Energy&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Armenia" tvg-country="AM",Radio Energy
+https://eu.stream4cast.com/proxy/energyfm/stream
+#EXTINF:-1 tvg-name="Radio FAMA" tvg-logo="" group-title="Armenia" tvg-country="AM",Radio FAMA
+http://eu.stream4cast.com:8036/stream/
+#EXTINF:-1 tvg-name="Radio Mariam" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiomariam.am&size=128" group-title="Armenia" tvg-country="AM",Radio Mariam
+https://live.radiomariam.am/RadioMariam
+#EXTINF:-1 tvg-name="Radio Marshall" tvg-logo="https://www.radiomarshall.am/images/logo.png" group-title="Armenia" tvg-country="AM",Radio Marshall
+https://eu.stream4cast.com/proxy/marshallfm/stream
+#EXTINF:-1 tvg-name="Radio Mshakuyt" tvg-logo="" group-title="Armenia" tvg-country="AM",Radio Mshakuyt
+https://eu1.stream4cast.com/proxy/aamiry01/stream/;
+#EXTINF:-1 tvg-name="radioyeraz (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s144095/images/logoq.jpg" group-title="Armenia" tvg-country="AM",radioyeraz (World Music)
+http://149.255.60.194:8008/32
+#EXTINF:-1 tvg-name="radioyeraz (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s144095/images/logoq.jpg" group-title="Armenia" tvg-country="AM",radioyeraz (World Music)
+http://149.255.60.194:8008/64
+#EXTINF:-1 tvg-name="XFM Radio" tvg-logo="http://www.lavradio.am/wp-content/uploads/2019/05/xfmlg.png" group-title="Armenia" tvg-country="AM",XFM Radio
+https://eu.stream4cast.com/proxy/xfmradio/stream
+#EXTINF:-1 tvg-name="Yerevan FM 101.9" tvg-logo="https://ui-avatars.com/api/?name=Yerevan+FM+101.9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Armenia" tvg-country="AM",Yerevan FM 101.9
+https://eu1.stream4cast.com/proxy/arradioi/stream

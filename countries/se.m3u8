@@ -1,0 +1,481 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="24/7 Cotinuous Music" tvg-logo="" group-title="Sweden" tvg-country="SE",24/7 Cotinuous Music
+https://securestream.cuelightsmedia.com.au/listen/247_continuous_music/radio.mp3
+#EXTINF:-1 tvg-name="AI Playlist Radio" tvg-logo="https://radio.aiplaylist.io/brand/apr-logo-master.png?v=20260807-1" group-title="Sweden" tvg-country="SE",AI Playlist Radio
+https://radio.aiplaylist.io/radio.mp3
+#EXTINF:-1 tvg-name="Auralis Radio" tvg-logo="https://auralis-radio.com/favicon.svg" group-title="Sweden" tvg-country="SE",Auralis Radio
+https://auralis-radio.com/radio.mp3
+#EXTINF:-1 tvg-name="BANANRADION" tvg-logo="https://lyssna.bananradion.se/static/uploads/bananradion/background.1740701637.png" group-title="Sweden" tvg-country="SE",BANANRADION
+https://lyssna.bananradion.se/listen/bananradion/128aac
+#EXTINF:-1 tvg-name="Banjalučki Sevdah Radio Šeherčani" tvg-logo="https://1fc37794eb.cbaul-cdnwnd.com/2c9019783c06142013565e2eaf54e92d/200000528-42732436c7/samir_logo%5B1%5D-8.png?ph=1fc37794eb" group-title="Sweden" tvg-country="SE",Banjalučki Sevdah Radio Šeherčani
+https://stream-172.zeno.fm/wazhcyi9ak5vv?zs=tApDLixiTGuqRhXqTfctZQ&1709234440014
+#EXTINF:-1 tvg-name="Best Music Ever" tvg-logo="https://ui-avatars.com/api/?name=Best+Music+Ever&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Best Music Ever
+http://s47.myradiostream.com:12196/listen.m4a
+#EXTINF:-1 tvg-name="Best of ericade.radio" tvg-logo="" group-title="Sweden" tvg-country="SE",Best of ericade.radio
+https://radio.ericade.net/sc/stream/2/
+#EXTINF:-1 tvg-name="Borås Närradio" tvg-logo="https://websitebuilder.one.com/favicon/favicon.ico" group-title="Sweden" tvg-country="SE",Borås Närradio
+http://lyssna.fnf.nu:8080/radioboras.mp3
+#EXTINF:-1 tvg-name="BozRadio" tvg-logo="" group-title="Sweden" tvg-country="SE",BozRadio
+http://streaming.live365.com/a80252
+#EXTINF:-1 tvg-name="Clubalicious" tvg-logo="https://ui-avatars.com/api/?name=Clubalicious&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Clubalicious
+https://listen.radioking.com/radio/319832/stream/524243
+#EXTINF:-1 tvg-name="Country Rocks Radio" tvg-logo="http://www.countryrocksradio.com/images/CRR_web.png" group-title="Sweden" tvg-country="SE",Country Rocks Radio
+http://stream.dbmedia.se/crr96
+#EXTINF:-1 tvg-name="Country Rocks Radio" tvg-logo="" group-title="Sweden" tvg-country="SE",Country Rocks Radio
+http://stream.dbmedia.se/crrMP3
+#EXTINF:-1 tvg-name="Dagnys Jukebox" tvg-logo="https://www.dagnysjukebox.se/wp-content/uploads/2021/06/cropped-dagnys-jukebox-logo-180x180.png" group-title="Sweden" tvg-country="SE",Dagnys Jukebox
+https://stream.dagnysjukebox.se/dagny
+#EXTINF:-1 tvg-name="Dagnys Musikcafe" tvg-logo="https://ui-avatars.com/api/?name=Dagnys+Musikcafe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Dagnys Musikcafe
+https://ice.nordblommedia.se/dagny.mp3
+#EXTINF:-1 tvg-name="Dagnys Musikcafe" tvg-logo="https://ui-avatars.com/api/?name=Dagnys+Musikcafe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Dagnys Musikcafe
+https://ssl-streaming.nordblommedia.se/dagny.mp3
+#EXTINF:-1 tvg-name="Dansbandskanalen.se*" tvg-logo="" group-title="Sweden" tvg-country="SE",Dansbandskanalen.se*
+https://stream.dbmedia.se/dbkMP3
+#EXTINF:-1 tvg-name="DansBandsRadio.se" tvg-logo="https://dansbandsradio.se/images/dbr2.png" group-title="Sweden" tvg-country="SE",DansBandsRadio.se
+https://sc.dansbandsradio.se/dbr64.aac
+#EXTINF:-1 tvg-name="DansBandsRadio.se" tvg-logo="https://dansbandsradio.se/images/dbr2.png" group-title="Sweden" tvg-country="SE",DansBandsRadio.se
+https://sc.dansbandsradio.se/dbr96.aac
+#EXTINF:-1 tvg-name="delusions" tvg-logo="https://hls.aweradio.app/stations/delusions/avatar-256.png?v=1794176818571" group-title="Sweden" tvg-country="SE",delusions
+http://icy.aweradio.app/delusions/music
+#EXTINF:-1 tvg-name="DistFM" tvg-logo="https://ui-avatars.com/api/?name=DistFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",DistFM
+https://ams1.reliastream.com/proxy/distfmsam192?mp=%2Fstream
+#EXTINF:-1 tvg-name="Dunken FM" tvg-logo="https://cdn.webrad.io/images/logos/radio-org-se/dunken.png" group-title="Sweden" tvg-country="SE",Dunken FM
+http://stream.nsp.se:8000/DFM_AAC_Hi
+#EXTINF:-1 tvg-name="Dunken FM" tvg-logo="https://i0.wp.com/www.dunkenfm.se/wp-content/uploads/2015/12/12341492_10153354784835292_7253184332756180756_n.jpg?fit=180%2c138" group-title="Sweden" tvg-country="SE",Dunken FM
+http://stream.nsp.se:8000/DFM_MP3_Hi
+#EXTINF:-1 tvg-name="Dunken FM" tvg-logo="https://www.dunkenfm.se/uploads/stations/93981709-ddd5-4b56-a2a3-4994d727d36d-w150.png" group-title="Sweden" tvg-country="SE",Dunken FM
+https://stream.nsp.se/DFM_AAC_Lo
+#EXTINF:-1 tvg-name="ericade.radio" tvg-logo="" group-title="Sweden" tvg-country="SE",ericade.radio
+https://radio.ericade.net/sc/stream/1/
+#EXTINF:-1 tvg-name="FUN RADIO 95,3 Sweden" tvg-logo="" group-title="Sweden" tvg-country="SE",FUN RADIO 95,3 Sweden
+http://stream.funradio.se:81/live192
+#EXTINF:-1 tvg-name="Guldkanalen" tvg-logo="https://ui-avatars.com/api/?name=Guldkanalen&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Guldkanalen
+https://stream.dbmedia.se/gkMP3
+#EXTINF:-1 tvg-name="Guldkanalen (80-tal)" tvg-logo="https://playnow.se/wp-content/uploads/gk_play.jpg" group-title="Sweden" tvg-country="SE",Guldkanalen (80-tal)
+https://stream.dbmedia.se/gk80tal96
+#EXTINF:-1 tvg-name="Guldkanalen (90-tal)" tvg-logo="" group-title="Sweden" tvg-country="SE",Guldkanalen (90-tal)
+https://stream.dbmedia.se/gk90tal96
+#EXTINF:-1 tvg-name="Guldkanalen 60-tal" tvg-logo="" group-title="Sweden" tvg-country="SE",Guldkanalen 60-tal
+https://stream.dbmedia.se/gk60tal96
+#EXTINF:-1 tvg-name="Guldkanalen 70-Tal" tvg-logo="" group-title="Sweden" tvg-country="SE",Guldkanalen 70-Tal
+http://stream.dbmedia.se/gk70talMP3
+#EXTINF:-1 tvg-name="Guldkanalen Helsingborg" tvg-logo="https://guldkanalen.se/wp-content/uploads/2015/10/cropped-favoicon-180x180.gif" group-title="Sweden" tvg-country="SE",Guldkanalen Helsingborg
+http://stream.dbmedia.se/gkhbg96
+#EXTINF:-1 tvg-name="Guldkanalen Malmö/Lund" tvg-logo="https://guldkanalen.se/wp-content/uploads/2015/10/cropped-favoicon-180x180.gif" group-title="Sweden" tvg-country="SE",Guldkanalen Malmö/Lund
+http://stream.dbmedia.se/gk96
+#EXTINF:-1 tvg-name="Göteborgs Närradio 102.6 MHz" tvg-logo="" group-title="Sweden" tvg-country="SE",Göteborgs Närradio 102.6 MHz
+http://lyssna.fnf.nu:8080/gnf102.mp3
+#EXTINF:-1 tvg-name="Göteborgs Närradio 103.1 MHz" tvg-logo="" group-title="Sweden" tvg-country="SE",Göteborgs Närradio 103.1 MHz
+http://lyssna.fnf.nu:8080/gnf103.mp3
+#EXTINF:-1 tvg-name="Göteborgs Närradio 94.9 Mhz" tvg-logo="" group-title="Sweden" tvg-country="SE",Göteborgs Närradio 94.9 Mhz
+http://lyssna.fnf.nu:8080/gnf094.mp3
+#EXTINF:-1 tvg-name="Hackerspace radio" tvg-logo="https://signal.hackerspaces.org/img/logo.jpg" group-title="Sweden" tvg-country="SE",Hackerspace radio
+https://broadcast.sonologic.net/signal.ogg
+#EXTINF:-1 tvg-name="Hamsafar Radio" tvg-logo="https://ui-avatars.com/api/?name=Hamsafar+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Hamsafar Radio
+https://stream.radiojar.com/pyea7q9h5ehvv.m4a
+#EXTINF:-1 tvg-name="Helsinborgs närradio" tvg-logo="" group-title="Sweden" tvg-country="SE",Helsinborgs närradio
+http://deb.patrikmalmgrenrask.se:8010/
+#EXTINF:-1 tvg-name="Himlen TV7" tvg-logo="" group-title="Sweden" tvg-country="SE",Himlen TV7
+http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="HitNet Radio" tvg-logo="https://hitnetradio.se/apple-touch-icon.png" group-title="Sweden" tvg-country="SE",HitNet Radio
+https://stream.hitnetradio.se/hd
+#EXTINF:-1 tvg-name="Hoganas Narradio" tvg-logo="https://ui-avatars.com/api/?name=Hoganas+Narradio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Hoganas Narradio
+http://deb.patrikmalmgrenrask.se:10000/high/
+#EXTINF:-1 tvg-name="Höganäs Närradio" tvg-logo="https://www.radio-kullabygden.se/wp-content/uploads/2016/04/hnfloggo_100px.png" group-title="Sweden" tvg-country="SE",Höganäs Närradio
+https://deb.patrikmalmgrenrask.se:10443/
+#EXTINF:-1 tvg-name="K103" tvg-logo="https://ui-avatars.com/api/?name=K103&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",K103
+https://stream.k103.se/webradio.mp3
+#EXTINF:-1 tvg-name="Kanon FM 98,6" tvg-logo="https://www.kanonfm.com/wp-content/uploads/2025/01/cropped-kanon-fm-986-2023.png" group-title="Sweden" tvg-country="SE",Kanon FM 98,6
+http://stream.kanonfm.com:8000/live
+#EXTINF:-1 tvg-name="Laeget" tvg-logo="https://assets.laut.fm/f93e471083de71b9eda76ae1d07a8ae3?t=_120x120" group-title="Sweden" tvg-country="SE",Laeget
+https://laeget.stream.laut.fm/laeget
+#EXTINF:-1 tvg-name="LeonFM" tvg-logo="https://ui-avatars.com/api/?name=LeonFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",LeonFM
+https://leonfmlive.stream.laut.fm/leonfmlive
+#EXTINF:-1 tvg-name="Linköpings närradio" tvg-logo="" group-title="Sweden" tvg-country="SE",Linköpings närradio
+https://stream.linkopingsnarradio.se:8005/radioprogram
+#EXTINF:-1 tvg-name="Lite FM" tvg-logo="https://ui-avatars.com/api/?name=Lite+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Lite FM
+https://streaming.943.se/litefm
+#EXTINF:-1 tvg-name="Lite FM 101.1" tvg-logo="http://www.litefm.se/apple-touch-icon.png" group-title="Sweden" tvg-country="SE",Lite FM 101.1
+http://live.litefm.se:8000/stream_mp3
+#EXTINF:-1 tvg-name="Ljungbykanalen" tvg-logo="https://ui-avatars.com/api/?name=Ljungbykanalen&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Ljungbykanalen
+http://lyssna.ljungbykanalen.se/lkweb
+#EXTINF:-1 tvg-name="Lórien" tvg-logo="" group-title="Sweden" tvg-country="SE",Lórien
+https://play.radiorivendell.com/radio/8020/radio.mp3
+#EXTINF:-1 tvg-name="Magic Radio" tvg-logo="https://magicradio.se/logo.png" group-title="Sweden" tvg-country="SE",Magic Radio
+http://stream.magicradio.se/magic
+#EXTINF:-1 tvg-name="meanwhile" tvg-logo="https://assets.laut.fm/f201ea0d731ec4d81a463d9639738d4b?t=_120x120" group-title="Sweden" tvg-country="SE",meanwhile
+https://meanwhile.stream.laut.fm/meanwhile
+#EXTINF:-1 tvg-name="Mittradion" tvg-logo="https://ui-avatars.com/api/?name=Mittradion&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Mittradion
+http://stream.ueteknik.se:8000/mittradion/
+#EXTINF:-1 tvg-name="Mix Megapol 104,3" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/451.jpg" group-title="Sweden" tvg-country="SE",Mix Megapol 104,3
+https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_aacp
+#EXTINF:-1 tvg-name="Mix Megapol 104,3" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/451.jpg" group-title="Sweden" tvg-country="SE",Mix Megapol 104,3
+https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_mp3
+#EXTINF:-1 tvg-name="Mix Megapol Göteborg 107,3" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/451.jpg" group-title="Sweden" tvg-country="SE",Mix Megapol Göteborg 107,3
+https://live-bauerse-fm.sharp-stream.com/mixmegapolgbg_instream_se_mp3
+#EXTINF:-1 tvg-name="MRS 90.5 Stockholm" tvg-logo="" group-title="Sweden" tvg-country="SE",MRS 90.5 Stockholm
+http://radiostreamone.mine.nu/MRS9050one
+#EXTINF:-1 tvg-name="Narradion Boden" tvg-logo="" group-title="Sweden" tvg-country="SE",Narradion Boden
+http://radio.bodensradio.se:8000/stream.ogg
+#EXTINF:-1 tvg-name="Nonstop Casiopea" tvg-logo="https://ui-avatars.com/api/?name=Nonstop+Casiopea&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Nonstop Casiopea
+http://hyades.shoutca.st:8551/stream.nsv
+#EXTINF:-1 tvg-name="Northern Metal Radio" tvg-logo="https://usercontent.one/wp/www.northernmetalradio.com/wp-content/uploads/2021/08/cropped-northern-metal-hand-12-1-180x180.png?media=1686508177" group-title="Sweden" tvg-country="SE",Northern Metal Radio
+https://dc5.serverse.com/proxy/lvzgnvcj/stream
+#EXTINF:-1 tvg-name="Northern Metal Radio Extreme" tvg-logo="https://usercontent.one/wp/www.northernmetalradio.com/wp-content/uploads/2023/05/NMR-Extreme-1.png?media=1686508177" group-title="Sweden" tvg-country="SE",Northern Metal Radio Extreme
+https://s2.free-shoutcast.com/stream/18092
+#EXTINF:-1 tvg-name="NRJ" tvg-logo="" group-title="Sweden" tvg-country="SE",NRJ
+http://live-bauerse-fm.sharp-stream.com/nrj_instreamtest_se_mp3
+#EXTINF:-1 tvg-name="Numberstations" tvg-logo="" group-title="Sweden" tvg-country="SE",Numberstations
+https://broadcast.sonologic.net/numberstations.mp3
+#EXTINF:-1 tvg-name="Oldies FM" tvg-logo="" group-title="Sweden" tvg-country="SE",Oldies FM
+https://stream3.themediasite.co.uk:8030/
+#EXTINF:-1 tvg-name="Oldies FM Gävle" tvg-logo="https://ui-avatars.com/api/?name=Oldies+FM+G%C3%A4vle&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Oldies FM Gävle
+https://stream3.themediasite.co.uk:8030/stream
+#EXTINF:-1 tvg-name="P4 Jämtland" tvg-logo="" group-title="Sweden" tvg-country="SE",P4 Jämtland
+https://live1.sr.se/p4jmtl-aac-320
+#EXTINF:-1 tvg-name="P4 Kalmar" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" group-title="Sweden" tvg-country="SE",P4 Kalmar
+https://live1.sr.se/p4kalm-mp3-96
+#EXTINF:-1 tvg-name="P4 Plus" tvg-logo="" group-title="Sweden" tvg-country="SE",P4 Plus
+https://live1.sr.se/p4plus-mp3-96
+#EXTINF:-1 tvg-name="P4 Värmland" tvg-logo="" group-title="Sweden" tvg-country="SE",P4 Värmland
+https://live1.sr.se/p4vrml-aac-320
+#EXTINF:-1 tvg-name="P4 Västernorrland" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" group-title="Sweden" tvg-country="SE",P4 Västernorrland
+https://live1.sr.se/p4vnrl-mp3-96
+#EXTINF:-1 tvg-name="P4 Västmanland" tvg-logo="" group-title="Sweden" tvg-country="SE",P4 Västmanland
+https://live1.sr.se/p4vstm-mp3-96
+#EXTINF:-1 tvg-name="Pain" tvg-logo="" group-title="Sweden" tvg-country="SE",Pain
+https://stream.pcradio.ru/Pain-hi
+#EXTINF:-1 tvg-name="Pieces of Pix" tvg-logo="https://api.nobexradio.com/public/stations/piecesofpix/logo" group-title="Sweden" tvg-country="SE",Pieces of Pix
+https://listen.nobexradio.com/station_piecesofpix?ref=radiobrowser
+#EXTINF:-1 tvg-name="Pirate Rock" tvg-logo="https://ui-avatars.com/api/?name=Pirate+Rock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Pirate Rock
+https://stream.piraterock.se:8100/webradio
+#EXTINF:-1 tvg-name="Pirate Rock Västkustens bästa rock" tvg-logo="https://piraterock.se/favicon.ico" group-title="Sweden" tvg-country="SE",Pirate Rock Västkustens bästa rock
+http://stream.piraterock.se:8101/webradio
+#EXTINF:-1 tvg-name="Polarlicht" tvg-logo="https://ui-avatars.com/api/?name=Polarlicht&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Polarlicht
+https://polarlicht.stream.laut.fm/polarlicht
+#EXTINF:-1 tvg-name="Polushon" tvg-logo="https://thumbnailer.mixcloud.com/unsafe/300x300/profile/5/d/0/1/aa1b-e4e6-48e8-9128-75506e38dd92.jpg" group-title="Sweden" tvg-country="SE",Polushon
+https://whsh4u-clients.com:18323/proxy/ndhfnbqx?mp=/stream
+#EXTINF:-1 tvg-name="Pop & Rock" tvg-logo="" group-title="Sweden" tvg-country="SE",Pop & Rock
+http://62.101.46.15:8000/poporock
+#EXTINF:-1 tvg-name="Pop och Rock" tvg-logo="https://ui-avatars.com/api/?name=Pop+och+Rock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Pop och Rock
+http://stream.ueteknik.se:8000/poporock
+#EXTINF:-1 tvg-name="Pop Radio Stockholm" tvg-logo="https://popradio.se/data/media/0/0/jrMediaPro_logo.png" group-title="Sweden" tvg-country="SE",Pop Radio Stockholm
+http://master.shoutcast.com:8000/popradio-stockholm
+#EXTINF:-1 tvg-name="Popradio Stockholm" tvg-logo="https://ui-avatars.com/api/?name=Popradio+Stockholm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Popradio Stockholm
+https://popradiostream.se/streamIn
+#EXTINF:-1 tvg-name="Puls FM Borås" tvg-logo="" group-title="Sweden" tvg-country="SE",Puls FM Borås
+http://stream.pulsfm.se:8908/stream
+#EXTINF:-1 tvg-name="Puls FM Varberg" tvg-logo="" group-title="Sweden" tvg-country="SE",Puls FM Varberg
+https://pulsfmvbg.radioca.st/stream
+#EXTINF:-1 tvg-name="Qadishapp Radio" tvg-logo="" group-title="Sweden" tvg-country="SE",Qadishapp Radio
+https://s80.radiolize.com:8090/radio.mp3
+#EXTINF:-1 tvg-name="RaaFM Sinhala Radio" tvg-logo="https://assets.zyrosite.com/A1aPBayBOgcGb4GM/fev-200-mP4O2lDOEKiLnp5w.png" group-title="Sweden" tvg-country="SE",RaaFM Sinhala Radio
+https://stream.raafm.com/listen/raafm_sinhala_pilot/radio.mp3
+#EXTINF:-1 tvg-name="Radio 88 Partille" tvg-logo="https://ui-avatars.com/api/?name=Radio+88+Partille&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio 88 Partille
+https://streaming.943.se/radio88
+#EXTINF:-1 tvg-name="Radio 88 Partille - Golden Hits" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio 88 Partille - Golden Hits
+https://streaming.943.se/radio88dans
+#EXTINF:-1 tvg-name="Radio 94,3" tvg-logo="https://radio943.se/Logotype.png" group-title="Sweden" tvg-country="SE",Radio 94,3
+https://stream.radio943.se/stream
+#EXTINF:-1 tvg-name="Radio Active" tvg-logo="https://ui-avatars.com/api/?name=Radio+Active&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Active
+http://stream.nsp.se:8000/radioactive48
+#EXTINF:-1 tvg-name="Radio Amerigano" tvg-logo="https://fablesh.com/images/radio/radio-amerigano.webp" group-title="Sweden" tvg-country="SE",Radio Amerigano
+https://radio-amerigano.fablesh.com/radio.mp3
+#EXTINF:-1 tvg-name="Radio Avesta" tvg-logo="https://radioavesta.se/radioavesta_logo.jpg" group-title="Sweden" tvg-country="SE",Radio Avesta
+https://stream.radioavesta.se/;stream.mp3
+#EXTINF:-1 tvg-name="Radio Bohuslan" tvg-logo="https://ui-avatars.com/api/?name=Radio+Bohuslan&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Bohuslan
+https://rb.enson.se/rb1
+#EXTINF:-1 tvg-name="Radio Båstad" tvg-logo="https://impro.usercontent.one/appid/oneComWsb/domain/radiobastad.se/media/radiobastad.se/onewebmedia/256742-314242-gh757dh3xq.png?etag=%2215a98-64edeed2%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=576%2B576&extract=0%2B0%2B576%2B544" group-title="Sweden" tvg-country="SE",Radio Båstad
+https://streams.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
+#EXTINF:-1 tvg-name="Radio Euvropa" tvg-logo="https://playout.fablesh.com/v1/public/logo/radio-euvropa/square?v=square-tonu31.webp" group-title="Sweden" tvg-country="SE",Radio Euvropa
+https://radio-euvropa.fablesh.com/radio.mp3
+#EXTINF:-1 tvg-name="Radio Fablesh" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Fablesh
+https://radio.mediarosenqvist.com/listen/radio-fablesh/radio.mp3
+#EXTINF:-1 tvg-name="Radio Faceit FM" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Faceit FM
+https://stream.zeno.fm/c6ufpty9w1ctv
+#EXTINF:-1 tvg-name="Radio Falköping" tvg-logo="https://ui-avatars.com/api/?name=Radio+Falk%C3%B6ping&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Falköping
+http://lyssna.fnf.nu:8080/fnf.mp3
+#EXTINF:-1 tvg-name="Radio Fryksdalen" tvg-logo="https://ui-avatars.com/api/?name=Radio+Fryksdalen&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Fryksdalen
+https://webradio.radiofryksdalen.se/RF_Live
+#EXTINF:-1 tvg-name="Radio Gbg LAGANINI" tvg-logo="https://ui-avatars.com/api/?name=Radio+Gbg+LAGANINI&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Gbg LAGANINI
+https://stream.radiogbg.se:8050/relay3
+#EXTINF:-1 tvg-name="Radio Gbg NARODNA" tvg-logo="https://ui-avatars.com/api/?name=Radio+Gbg+NARODNA&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Gbg NARODNA
+https://stream.radiogbg.se:8050/relay2
+#EXTINF:-1 tvg-name="Radio Gbg Sevdah" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Gbg Sevdah
+https://stream.radiogbg.se:8050/relay4
+#EXTINF:-1 tvg-name="Radio Gbg ZABAVNA" tvg-logo="https://ui-avatars.com/api/?name=Radio+Gbg+ZABAVNA&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Gbg ZABAVNA
+https://stream.radiogbg.se:8050/relay
+#EXTINF:-1 tvg-name="Radio Globe" tvg-logo="https://playout.fablesh.com/v1/public/logo/radio-globe/square?v=square-mwl3ex22.png" group-title="Sweden" tvg-country="SE",Radio Globe
+https://radio-globe.fablesh.com/radio.mp3
+#EXTINF:-1 tvg-name="Radio Gold Sweden" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Gold Sweden
+https://streaming.943.se/radiogold
+#EXTINF:-1 tvg-name="Radio Gällivare" tvg-logo="https://ui-avatars.com/api/?name=Radio+G%C3%A4llivare&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Gällivare
+https://stream.radiogellivare.se/listen/977mhz/radio.mp3
+#EXTINF:-1 tvg-name="Radio Gävle" tvg-logo="https://ui-avatars.com/api/?name=Radio+G%C3%A4vle&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Gävle
+http://kepler.shoutca.st:8271/stream
+#EXTINF:-1 tvg-name="Radio Halmstad" tvg-logo="https://radiohalmstad.se/wp-content/uploads/2022/12/cropped-icon.png" group-title="Sweden" tvg-country="SE",Radio Halmstad
+https://s26.myradiostream.com:23322/listen.mp3
+#EXTINF:-1 tvg-name="Radio Haninge Direkt" tvg-logo="https://radiohaninge.se/images/logo/rhdlogo01.png" group-title="Sweden" tvg-country="SE",Radio Haninge Direkt
+http://213.115.49.175:1157/;
+#EXTINF:-1 tvg-name="Radio Hope" tvg-logo="http://www.radiohope.se/favicon.ico" group-title="Sweden" tvg-country="SE",Radio Hope
+http://s2.radio.co/sfbf5f5b85/listen
+#EXTINF:-1 tvg-name="Radio Hope" tvg-logo="http://www.radiohope.se/favicon.ico" group-title="Sweden" tvg-country="SE",Radio Hope
+https://s2.radio.co/sfbf5f5b85/listen
+#EXTINF:-1 tvg-name="Radio Hope Classic" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Hope Classic
+https://s5.radio.co/sf8ef6db2b/listen
+#EXTINF:-1 tvg-name="Radio Hugin - 24/7 Viking & Nordic Folk" tvg-logo="https://www.radiohugin.com/images/app/app-icon.png" group-title="Sweden" tvg-country="SE",Radio Hugin - 24/7 Viking & Nordic Folk
+https://stream.radiohugin.com/live.m3u8
+#EXTINF:-1 tvg-name="Radio Kinnekulle" tvg-logo="https://impro.usercontent.one/appid/oneComWsb/domain/radiokinnekulle.se/media/radiokinnekulle.se/onewebmedia/RK-logga%202020.001.png" group-title="Sweden" tvg-country="SE",Radio Kinnekulle
+https://radio.fnf.nu/radiokinnekulle.mp3
+#EXTINF:-1 tvg-name="Radio Krokom" tvg-logo="https://ui-avatars.com/api/?name=Radio+Krokom&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Krokom
+http://radiokrokom.ddns.net/
+#EXTINF:-1 tvg-name="Radio Laholm" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Laholm
+http://stream.zeno.fm/tf8vczzxrg0uv
+#EXTINF:-1 tvg-name="Radio Lidköping" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Lidköping
+https://radio.fnf.nu/lidkoping.mp3
+#EXTINF:-1 tvg-name="Radio Malmokanalen" tvg-logo="https://ui-avatars.com/api/?name=Radio+Malmokanalen&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Malmokanalen
+http://stream.nsp.se:8000/MNR89_AAC_Hi
+#EXTINF:-1 tvg-name="Radio MNF" tvg-logo="https://ui-avatars.com/api/?name=Radio+MNF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio MNF
+https://radio.fnf.nu/gnf102.mp3
+#EXTINF:-1 tvg-name="Radio Nacka" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Nacka
+http://radiostreamone.mine.nu/9990MHz
+#EXTINF:-1 tvg-name="Radio Nattsudd" tvg-logo="https://ui-avatars.com/api/?name=Radio+Nattsudd&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Nattsudd
+https://listen.radioking.com/radio/405787/stream/458038
+#EXTINF:-1 tvg-name="Radio Nord 98,3" tvg-logo="https://ui-avatars.com/api/?name=Radio+Nord+98%2C3&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Nord 98,3
+http://radio.tabyenskilda.se:8050/
+#EXTINF:-1 tvg-name="Radio Nostalgi" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1675257327/brand_manager/stations/lhx9kbonnysevy9wq7zx.svg" group-title="Sweden" tvg-country="SE",Radio Nostalgi
+https://live-bauerse-fm.sharp-stream.com/nostalgi_aacp
+#EXTINF:-1 tvg-name="Radio Nostalgi SE" tvg-logo="https://radioplay.se/tesla/static/favicons/radioplay-se/apple-touch-icon.png" group-title="Sweden" tvg-country="SE",Radio Nostalgi SE
+https://live-bauerse-fm.sharp-stream.com/nostalgi_mp3
+#EXTINF:-1 tvg-name="Radio Nybro" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Nybro
+http://deb.patrikmalmgrenrask.se:8020/;
+#EXTINF:-1 tvg-name="Radio Orinoco" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Orinoco
+https://icecast.radio-orinoco.com/orinoco
+#EXTINF:-1 tvg-name="Radio Osteraker" tvg-logo="https://ui-avatars.com/api/?name=Radio+Osteraker&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Osteraker
+http://lyssna.osteraker.se/live-mp3-128
+#EXTINF:-1 tvg-name="Radio P5" tvg-logo="https://www.radiop5.se/assets/apple-touch-icon.png" group-title="Sweden" tvg-country="SE",Radio P5
+https://stream.nsp.se/P5
+#EXTINF:-1 tvg-name="Radio Payam" tvg-logo="https://radiopayam.se/wp-content/uploads/2019/05/cropped-logo512x512-2.png" group-title="Sweden" tvg-country="SE",Radio Payam
+https://stream.radiopayam.se:8443/;
+#EXTINF:-1 tvg-name="Radio pE20" tvg-logo="https://ui-avatars.com/api/?name=Radio+pE20&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio pE20
+https://streaming.943.se/radiope20
+#EXTINF:-1 tvg-name="Radio Rivendell" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Rivendell
+https://play.radiorivendell.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Radio Sandviken" tvg-logo="https://radiosandviken.se/wp-content/uploads/2024/12/rslogotyp2-1.png" group-title="Sweden" tvg-country="SE",Radio Sandviken
+https://shout.rs8990.com/;
+#EXTINF:-1 tvg-name="Radio Sotenäs" tvg-logo="http://www.radiosotenas.se/favicon.png?509110" group-title="Sweden" tvg-country="SE",Radio Sotenäs
+http://sc1.radiosotenas.se/
+#EXTINF:-1 tvg-name="Radio Strömsund" tvg-logo="https://www.radiostromsund.se/Bilder/logo.png" group-title="Sweden" tvg-country="SE",Radio Strömsund
+https://stream.radiostromsund.se/stream
+#EXTINF:-1 tvg-name="Radio Sydvast" tvg-logo="https://radiosydvast.se/wp-content/uploads/2021/05/rs-logo-banner-3-768x43.png" group-title="Sweden" tvg-country="SE",Radio Sydvast
+http://radiosydvast.duckdns.org:12932/stream
+#EXTINF:-1 tvg-name="Radio Treby" tvg-logo="https://www.radiotreby.se/wp-content/uploads/fbrfg/apple-touch-icon.png?v=yyx94lglyx" group-title="Sweden" tvg-country="SE",Radio Treby
+http://streaming.943.se/treby878
+#EXTINF:-1 tvg-name="Radio Trelleborg" tvg-logo="https://ui-avatars.com/api/?name=Radio+Trelleborg&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Trelleborg
+https://stream.nsp.se/RaTbg_AAC_Hi
+#EXTINF:-1 tvg-name="Radio Trelleborg" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Trelleborg
+https://stream.nsp.se/RaTbg_MP3_Lo
+#EXTINF:-1 tvg-name="Radio Trollhättan" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Trollhättan
+https://radio.fnf.nu/radiotrollhattan.mp3
+#EXTINF:-1 tvg-name="Radio Uppsala" tvg-logo="https://radiouppsala.se/favicon.png" group-title="Sweden" tvg-country="SE",Radio Uppsala
+https://radio.mediarosenqvist.com/listen/radio-uppsala/radio.mp3
+#EXTINF:-1 tvg-name="Radio Vara" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Vara
+https://radio.fnf.nu/radiovara.mp3
+#EXTINF:-1 tvg-name="Radio Viking" tvg-logo="https://ui-avatars.com/api/?name=Radio+Viking&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Viking
+https://stream.rcs.revma.com/qp6w2wzrruhvv
+#EXTINF:-1 tvg-name="Radio Viking 101.4" tvg-logo="https://www.radioviking.se/wp-content/uploads/2025/04/Loggo-ide-RadioViking_utan-300x143-4.png" group-title="Sweden" tvg-country="SE",Radio Viking 101.4
+https://n25-eu.rcs.revma.com/qp6w2wzrruhvv?rj-ttl=5&amp
+#EXTINF:-1 tvg-name="Radio Vättervåg" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Vättervåg
+https://uk5.internet-radio.com/proxy/radiovattervag?mp=/stream
+#EXTINF:-1 tvg-name="Radio Wix" tvg-logo="https://ui-avatars.com/api/?name=Radio+Wix&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio Wix
+https://s2.radio.co/s74d4d7992/listen
+#EXTINF:-1 tvg-name="Radio Yalla" tvg-logo="https://www.radioyalla.se/upload/design/6af46e415f1245.02390096.png" group-title="Sweden" tvg-country="SE",Radio Yalla
+https://listen.radioking.com/radio/838281/stream/907696
+#EXTINF:-1 tvg-name="Radio Öckerö" tvg-logo="" group-title="Sweden" tvg-country="SE",Radio Öckerö
+https://radio.darub.se/ockero.mp3
+#EXTINF:-1 tvg-name="radio öland" tvg-logo="" group-title="Sweden" tvg-country="SE",radio öland
+https://gra16-eu-icy.clrd.net/5c040def?_ic2=1797027187016&fbclid=IwVERFWAWJVOhleHRuA2FlbQIxMQBwZG9mAWZkaWQWUT6ca7DVtQk5sjBNfJw7me7whwvg9HNydGMGYXBwX2lkDzE3Mzg0NzY0MjY3MDM3MAABH2FKkcyh1zPkSDjZ2bte2vJTKZYd0Zq-Q4VxlCSgO2nO3cyehilIFThQ8JoQ_aem_xSsvFkPO4yUa4-UKY66xxw
+#EXTINF:-1 tvg-name="Radio-Schweden" tvg-logo="https://ui-avatars.com/api/?name=Radio-Schweden&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Radio-Schweden
+https://radio-schweden.stream.laut.fm/radio-schweden
+#EXTINF:-1 tvg-name="Radio45 (Dalsland Sweden)" tvg-logo="https://radio45.se/webplayer/favicon-96x96.png" group-title="Sweden" tvg-country="SE",Radio45 (Dalsland Sweden)
+https://streaming.943.se/radio45
+#EXTINF:-1 tvg-name="Radioapans knattekanal (aac-320)" tvg-logo="https://image-api.sr.se/v1/static/AA/2755/1fa2e5fc-da61-45b0-b604-f321013da477.jpg" group-title="Sweden" tvg-country="SE",Radioapans knattekanal (aac-320)
+https://live1.sr.se/knattekanalen-aac-320
+#EXTINF:-1 tvg-name="RadioHits" tvg-logo="https://ui-avatars.com/api/?name=RadioHits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",RadioHits
+https://stream.rcast.net/71184
+#EXTINF:-1 tvg-name="Radiosol Sollefteå" tvg-logo="" group-title="Sweden" tvg-country="SE",Radiosol Sollefteå
+http://live.radiosol.se:8000/;stream.mp3
+#EXTINF:-1 tvg-name="Redback Radio" tvg-logo="" group-title="Sweden" tvg-country="SE",Redback Radio
+https://redback.mywire.org/stream.mp3
+#EXTINF:-1 tvg-name="Relax FM 92,0" tvg-logo="" group-title="Sweden" tvg-country="SE",Relax FM 92,0
+https://stream.madmenmedia.se/relax
+#EXTINF:-1 tvg-name="Relay Seven" tvg-logo="" group-title="Sweden" tvg-country="SE",Relay Seven
+https://relayseven.se/relayseven
+#EXTINF:-1 tvg-name="REPLAY NEWS - Svenska" tvg-logo="https://www.publicsante.com/BIENVENU/LOGO%20REPLAY%20NEWS-SE.png" group-title="Sweden" tvg-country="SE",REPLAY NEWS - Svenska
+https://replaynewsse.ice.infomaniak.ch/replaynewsse-128.mp3
+#EXTINF:-1 tvg-name="Retreat Radio" tvg-logo="https://static.wixstatic.com/media/26a367_00d41c5bf97948a1b1d6cf122ffcc7eb%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/26a367_00d41c5bf97948a1b1d6cf122ffcc7eb%7emv2.png" group-title="Sweden" tvg-country="SE",Retreat Radio
+http://retreatradio.out.airtime.pro:8000/retreatradio_b
+#EXTINF:-1 tvg-name="Retro FM Sverige" tvg-logo="" group-title="Sweden" tvg-country="SE",Retro FM Sverige
+https://stream.rcs.revma.com/25knctp5vepwv
+#EXTINF:-1 tvg-name="Rocket FM Rock Home of Stockholm" tvg-logo="http://www.rocket.fm/uploads/2/4/4/4/24446553/6026142.png?38" group-title="Sweden" tvg-country="SE",Rocket FM Rock Home of Stockholm
+http://stream.thsradio.se:8000/rocket_hi.mp3
+#EXTINF:-1 tvg-name="Rockklassiker" tvg-logo="https://ui-avatars.com/api/?name=Rockklassiker&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Rockklassiker
+https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_aacp
+#EXTINF:-1 tvg-name="Rockklassiker 106,7" tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1592841144/brand_manager/stations/bpnhincodnqx2ovi5bdj.png" group-title="Sweden" tvg-country="SE",Rockklassiker 106,7
+https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_mp3
+#EXTINF:-1 tvg-name="Roslagen Live" tvg-logo="https://roslagenlive.com/icons/icon-180.png" group-title="Sweden" tvg-country="SE",Roslagen Live
+https://radio.mediarosenqvist.com/listen/roslagen-live/radio.mp3
+#EXTINF:-1 tvg-name="Roxette" tvg-logo="" group-title="Sweden" tvg-country="SE",Roxette
+https://stream.pcradio.ru/Roxette-hi
+#EXTINF:-1 tvg-name="Sauna Radio" tvg-logo="https://cdn.prod.website-files.com/68299d95b4257010638944e5/6a95f1c5530f9b3492a55af3_sauna-radio-favicon-512.png" group-title="Sweden" tvg-country="SE",Sauna Radio
+https://stream.saunaradio.com/live
+#EXTINF:-1 tvg-name="SceneSat Radio (AAC+ mobile)" tvg-logo="" group-title="Sweden" tvg-country="SE",SceneSat Radio (AAC+ mobile)
+https://streams.scenesat.com/main/mobile.aac
+#EXTINF:-1 tvg-name="SceneSat Radio (MP3)" tvg-logo="http://scenesat.com/quadsputnik.png" group-title="Sweden" tvg-country="SE",SceneSat Radio (MP3)
+https://streams.scenesat.com/main/hq.mp3
+#EXTINF:-1 tvg-name="SDX synthetic experience - EBM, Synth and Industrial" tvg-logo="" group-title="Sweden" tvg-country="SE",SDX synthetic experience - EBM, Synth and Industrial
+http://radio.dawnshadow.se:8000/stream
+#EXTINF:-1 tvg-name="Sierra Radio Broadcast Network" tvg-logo="https://api.nobexradio.com/public/stations/sierrabroadcastnetwork/logo" group-title="Sweden" tvg-country="SE",Sierra Radio Broadcast Network
+https://listen.nobexradio.com/station_sierrabroadcastnetwork?ref=radiobrowser
+#EXTINF:-1 tvg-name="SkandiAlb Radio" tvg-logo="https://skandialbradio.se/wp-content/uploads/2024/02/logo.webp" group-title="Sweden" tvg-country="SE",SkandiAlb Radio
+https://radio.skandialbradio.se/broadwavehigh.mp3
+#EXTINF:-1 tvg-name="Slay" tvg-logo="https://ui-avatars.com/api/?name=Slay&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Slay
+http://relay3.slayradio.org:8100/
+#EXTINF:-1 tvg-name="Soulfood" tvg-logo="" group-title="Sweden" tvg-country="SE",Soulfood
+https://laut.fm/soulfood
+#EXTINF:-1 tvg-name="Spinning Seal FM" tvg-logo="" group-title="Sweden" tvg-country="SE",Spinning Seal FM
+https://stream.zeno.fm/9q3ez3k3fchvv
+#EXTINF:-1 tvg-name="SR P1" tvg-logo="https://static-cdn.sr.se/images/3632/2276510_512_512.jpg" group-title="Sweden" tvg-country="SE",SR P1
+https://live1.sr.se/p1-aac-32
+#EXTINF:-1 tvg-name="SR P1" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p1.png" group-title="Sweden" tvg-country="SE",SR P1
+https://live1.sr.se/p1-mp3-96
+#EXTINF:-1 tvg-name="SR P4 Jönköping" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/63/SR_P4_logo.svg?utm_source=sv.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sweden" tvg-country="SE",SR P4 Jönköping
+https://live1.sr.se/p4jkpg-aac-320
+#EXTINF:-1 tvg-name="SR P4 Radio Malmöhus" tvg-logo="" group-title="Sweden" tvg-country="SE",SR P4 Radio Malmöhus
+https://live1.sr.se/p4malm-mp3-96
+#EXTINF:-1 tvg-name="SR P4 Radio Malmöhus" tvg-logo="https://sverigesradio.se/icon.png" group-title="Sweden" tvg-country="SE",SR P4 Radio Malmöhus
+https://ljud1-cdn.sr.se/lc/p4malm.m3u8
+#EXTINF:-1 tvg-name="SR4- Sthlm" tvg-logo="" group-title="Sweden" tvg-country="SE",SR4- Sthlm
+https://live1.sr.se/p4sth-aac-32
+#EXTINF:-1 tvg-name="Stocholm Närradio FM 95.3" tvg-logo="http://www.narradio.se/logo_205.gif" group-title="Sweden" tvg-country="SE",Stocholm Närradio FM 95.3
+http://live.narradio.se:8020/;stream.mp3
+#EXTINF:-1 tvg-name="Stockholm Närradio FM 101.1" tvg-logo="" group-title="Sweden" tvg-country="SE",Stockholm Närradio FM 101.1
+http://live.narradio.se:8030/;stream.mp3
+#EXTINF:-1 tvg-name="Stockholm Närradio FM 88.0" tvg-logo="" group-title="Sweden" tvg-country="SE",Stockholm Närradio FM 88.0
+http://live.narradio.se:8010/;stream.mp3
+#EXTINF:-1 tvg-name="Stockholm Närradio FM 95.3" tvg-logo="" group-title="Sweden" tvg-country="SE",Stockholm Närradio FM 95.3
+https://953.narradio.se/;stream.mp3
+#EXTINF:-1 tvg-name="Sveiges Radio - P4 Kristianstad" tvg-logo="" group-title="Sweden" tvg-country="SE",Sveiges Radio - P4 Kristianstad
+https://live1.sr.se/p4krist-mp3-96
+#EXTINF:-1 tvg-name="Sveiges Radio - P4 Malmöhus" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" group-title="Sweden" tvg-country="SE",Sveiges Radio - P4 Malmöhus
+https://sverigesradio.se/topsy/direkt/207-hi.mp3
+#EXTINF:-1 tvg-name="Svensk Folkmusik - AkkA radio" tvg-logo="" group-title="Sweden" tvg-country="SE",Svensk Folkmusik - AkkA radio
+http://mediaserv38.live-streams.nl:8107/stream
+#EXTINF:-1 tvg-name="Sveriges Radio - P1" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" group-title="Sweden" tvg-country="SE",Sveriges Radio - P1
+http://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http
+#EXTINF:-1 tvg-name="Sveriges Radio - P1" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" group-title="Sweden" tvg-country="SE",Sveriges Radio - P1
+https://live1.sr.se/p1-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio - P2 Språk och musik" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" group-title="Sweden" tvg-country="SE",Sveriges Radio - P2 Språk och musik
+https://live1.sr.se/p2sm-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio - P3 Din gata" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-default.png" group-title="Sweden" tvg-country="SE",Sveriges Radio - P3 Din gata
+https://live1.sr.se/dingata-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio - P4 Blekinge" tvg-logo="https://static-cdn.sr.se/images/105/6a0862c4-ed4b-4e04-b703-c73cd1067ac7.jpg?preset=100x100" group-title="Sweden" tvg-country="SE",Sveriges Radio - P4 Blekinge
+https://live1.sr.se/p4blek-mp3-96
+#EXTINF:-1 tvg-name="Sveriges Radio - P4 Sjuhärad" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQtosAvN4DU-pQuFNjv-DkYUobGoZnBrfsYdv-ZfWEHw&s" group-title="Sweden" tvg-country="SE",Sveriges Radio - P4 Sjuhärad
+https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
+#EXTINF:-1 tvg-name="Sveriges Radio - P4 Väst" tvg-logo="" group-title="Sweden" tvg-country="SE",Sveriges Radio - P4 Väst
+https://live1.sr.se/p4vast-mp3-96
+#EXTINF:-1 tvg-name="Sveriges Radio Ekot sänder direkt" tvg-logo="https://static-cdn.sr.se/images/4540/688b8291-4a77-489a-8223-0d496cbd0ff5.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio Ekot sänder direkt
+https://live1.sr.se/ekotdirekt-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio Finska" tvg-logo="https://static-cdn.sr.se/images/226/adbad6dc-0609-4bd8-845a-6dec501eec11.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio Finska
+https://ljud1-cdn.sr.se/lc/finska.m3u8
+#EXTINF:-1 tvg-name="Sveriges Radio P1" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p1.png" group-title="Sweden" tvg-country="SE",Sveriges Radio P1
+https://edge1.sr.se/p1-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P2" tvg-logo="https://www.sverigesradio.se/dist/images/apple-touch-icon-p2.png" group-title="Sweden" tvg-country="SE",Sveriges Radio P2
+https://live1.sr.se/p2-aac-128
+#EXTINF:-1 tvg-name="Sveriges Radio P2 (320k AAC)" tvg-logo="https://www.sverigesradio.se/dist/images/apple-touch-icon-p2.png" group-title="Sweden" tvg-country="SE",Sveriges Radio P2 (320k AAC)
+https://live1.sr.se/p2-aac-320
+#EXTINF:-1 tvg-name="Sveriges radio P2 flac" tvg-logo="" group-title="Sweden" tvg-country="SE",Sveriges radio P2 flac
+https://edge1.sr.se/p2-flac
+#EXTINF:-1 tvg-name="Sveriges Radio P2 flac" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p2.png" group-title="Sweden" tvg-country="SE",Sveriges Radio P2 flac
+https://live1.sr.se/p2-flac
+#EXTINF:-1 tvg-name="Sveriges Radio P3" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p3.png" group-title="Sweden" tvg-country="SE",Sveriges Radio P3
+https://edge1.sr.se/p3-aac-320
+#EXTINF:-1 tvg-name="Sveriges radio P3" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p3.png" group-title="Sweden" tvg-country="SE",Sveriges radio P3
+https://live1.sr.se/p3-mp3-96
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Dalarna" tvg-logo="" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Dalarna
+https://live1.sr.se/p4dala-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Gotland" tvg-logo="https://static-cdn.sr.se/images/205/54ac17b7-08a7-4a84-bd1a-ed0915e9f3d2.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Gotland
+https://live1.sr.se/p4gotl-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Gävleborg" tvg-logo="" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Gävleborg
+https://live1.sr.se/p4gavl-mp3-96
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Göteborg" tvg-logo="https://static-cdn.sr.se/images/212/2bbff638-3464-4214-a7ba-9c1057cc116d.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Göteborg
+https://live1.sr.se/p4gbg-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Halland" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p4.png" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Halland
+https://live1.sr.se/p4hall-aac-128
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Jönköping" tvg-logo="https://dbs.radioline.fr/pictures/radio_24e52089504b5cbb27258e50c0c3e2af/logo600.jpg" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Jönköping
+https://live1.sr.se/p4jkpg-mp3-96
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Kronoberg" tvg-logo="https://dbs.radioline.fr/pictures/radio_46cc9a02a8c7127d6f70690ea5d167e4/logo600.jpg" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Kronoberg
+https://live1.sr.se/p4kron-mp3-96
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Malmöhus" tvg-logo="https://image-proxy.clipsource.com/eyJidWNrZXQiOiJjbGlwc291cmNlLXNvdXJjZS1pbWFnZXMtYW5kLWZpbGVzIiwia2V5IjoiNjlhYWJkOWRlNmE5MFwvc3ZlLTY5YWFiZGI3MTgyYjVcLzIwMjZcLzA0XC8xN1wvNjllMjA1OTIyMmZjZC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyODAsImhlaWdodCI6bnVsbH19fQ==?format=webp" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Malmöhus
+https://live1.sr.se/p4malm-aac-32
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Skaraborg" tvg-logo="https://static-cdn.sr.se/images/208/a78b1009-7795-4f73-9ff0-49cf725ddec0.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Skaraborg
+https://live1.sr.se/p4skbg-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Stockholm" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p4.png" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Stockholm
+https://edge1.sr.se/p4sth-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Stockholm (mp3)" tvg-logo="https://sverigesradio.se/dist/images/apple-touch-icon-p4.png" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Stockholm (mp3)
+https://live1.sr.se/p4sth-mp3-96
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Sörmland" tvg-logo="https://static-cdn.sr.se/images/202/96186ca9-b91c-4518-9edb-1122b4253730.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Sörmland
+https://live1.sr.se/p4sorm-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Uppland" tvg-logo="" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Uppland
+https://live1.sr.se/p4uppl-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Värmland" tvg-logo="" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Värmland
+https://live1.sr.se/p4vrml-mp3-96
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Västerbotten" tvg-logo="https://static.mytuner.mobi/media/radios-150px/477/sveriges-radio-p4-vasterbotten.cacc1f69.jpg" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Västerbotten
+https://live1.sr.se/p4vbtn-mp3-96
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Örebro" tvg-logo="https://static-cdn.sr.se/images/221/7f948535-c7b7-4ee0-9ac2-1af3ee7eeccc.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Örebro
+https://live1.sr.se/p4oreb-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P4 Östergötland" tvg-logo="https://static-cdn.sr.se/images/222/4b47c890-d0ab-42ef-a011-9e0540be8ff0.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio P4 Östergötland
+https://live1.sr.se/p4ostg-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio P6" tvg-logo="https://static-cdn.sr.se/images/166/36d8e8d4-68bc-4de9-b69c-63e2faa43eee.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio P6
+https://live1.sr.se/p6-aac-320
+#EXTINF:-1 tvg-name="Sveriges Radio Sápmi (Sameradion)" tvg-logo="https://static-cdn.sr.se/images/224/d069fd81-53e8-499c-afd3-6d58fe567e51.jpg?preset=api-default-square" group-title="Sweden" tvg-country="SE",Sveriges Radio Sápmi (Sameradion)
+https://live1.sr.se/sameradion-aac-320
+#EXTINF:-1 tvg-name="Swarm Radio" tvg-logo="" group-title="Sweden" tvg-country="SE",Swarm Radio
+https://stream.zeno.fm/d6ozvqgvrvktv
+#EXTINF:-1 tvg-name="The Beat" tvg-logo="https://ui-avatars.com/api/?name=The+Beat&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",The Beat
+https://soundicradio.radioca.st/stream
+#EXTINF:-1 tvg-name="The Green Dragon" tvg-logo="" group-title="Sweden" tvg-country="SE",The Green Dragon
+https://play.radiorivendell.com/radio/8010/radio.mp3
+#EXTINF:-1 tvg-name="The ModStation - Amiga ProTracker Modules" tvg-logo="" group-title="Sweden" tvg-country="SE",The ModStation - Amiga ProTracker Modules
+https://broadcast.sonologic.net/modstation.mp3
+#EXTINF:-1 tvg-name="The ModStation - Amiga ProTracker Modules" tvg-logo="" group-title="Sweden" tvg-country="SE",The ModStation - Amiga ProTracker Modules
+https://broadcast.sonologic.net/modstation.ogg
+#EXTINF:-1 tvg-name="Tjenamors Radio!" tvg-logo="https://radio.tjenamors.se/static/uploads/tjenamors_radio/album_art.1781430542.jpg" group-title="Sweden" tvg-country="SE",Tjenamors Radio!
+https://radio.tjenamors.se/listen/tjenamors_radio/radio.mp3
+#EXTINF:-1 tvg-name="Treby Country" tvg-logo="https://www.radiotreby.se/country/apple-touch-icon.png" group-title="Sweden" tvg-country="SE",Treby Country
+https://streaming.943.se/country
+#EXTINF:-1 tvg-name="Treby Dansband" tvg-logo="https://www.radiotreby.se/dansband/apple-touch-icon.png" group-title="Sweden" tvg-country="SE",Treby Dansband
+https://streaming.943.se/db
+#EXTINF:-1 tvg-name="Treby Retro" tvg-logo="https://www.radiotreby.se/retro/apple-touch-icon.png" group-title="Sweden" tvg-country="SE",Treby Retro
+https://streaming.943.se/retro
+#EXTINF:-1 tvg-name="Treby Rock" tvg-logo="https://www.radiotreby.se/rock/apple-touch-icon.png" group-title="Sweden" tvg-country="SE",Treby Rock
+https://streaming.943.se/rockby
+#EXTINF:-1 tvg-name="Trucknet" tvg-logo="https://ui-avatars.com/api/?name=Trucknet&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",Trucknet
+http://stream.ueteknik.se:8000/trucknetradio/
+#EXTINF:-1 tvg-name="True Life in God Radio Swedish" tvg-logo="https://ui-avatars.com/api/?name=True+Life+in+God+Radio+Swedish&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sweden" tvg-country="SE",True Life in God Radio Swedish
+https://stream.tligradio.org/listen/swedish/radio.mp3
+#EXTINF:-1 tvg-name="Tyresöradion" tvg-logo="https://www.tyresoradion.se/images/favicon/apple-touch-icon.png" group-title="Sweden" tvg-country="SE",Tyresöradion
+https://s5.radio.co/s8ace52d32/listen
+#EXTINF:-1 tvg-name="Vinylgodis" tvg-logo="https://play-lh.googleusercontent.com/sjJ6efGC0YpjeT2ehVnVuIewLsEyf2SmqGTWr-wIxc12Ch4rJYBtxJnsedvVNLHTkDYYL8pxvoEgtT6vWm5btYo" group-title="Sweden" tvg-country="SE",Vinylgodis
+https://fwd.autopo.st/runedervall
+#EXTINF:-1 tvg-name="Västerås Närradio" tvg-logo="" group-title="Sweden" tvg-country="SE",Västerås Närradio
+https://sstream.ueteknik.se/listen/fmiv/radio.mp3
+#EXTINF:-1 tvg-name="Växjö Närradio" tvg-logo="" group-title="Sweden" tvg-country="SE",Växjö Närradio
+https://deb.patrikmalmgrenrask.se:8446/;
+#EXTINF:-1 tvg-name="Wolf FM" tvg-logo="https://wolffmradio.se/wp-content/uploads/2026/01/logotype.webp" group-title="Sweden" tvg-country="SE",Wolf FM
+https://sstream.ueteknik.se/listen/wolffm/radio.mp3
+#EXTINF:-1 tvg-name="Örebro Närradio" tvg-logo="" group-title="Sweden" tvg-country="SE",Örebro Närradio
+http://81.94.165.187:4445/live
+#EXTINF:-1 tvg-name="Örkelljunga Närradio" tvg-logo="" group-title="Sweden" tvg-country="SE",Örkelljunga Närradio
+https://deb.patrikmalmgrenrask.se:8445/;

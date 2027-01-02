@@ -1,0 +1,141 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="261 Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/261-radio.jpg" group-title="Madagascar" tvg-country="MG",261 Radio
+https://stream.zeno.fm/iwura2h6sx9tv
+#EXTINF:-1 tvg-name="alefamusic" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Madagascar" tvg-country="MG",alefamusic
+https://listen.radioking.com/radio/20/stream/635
+#EXTINF:-1 tvg-name="alefamusic (320 kbps)" tvg-logo="https://www.celsoazevedo.com/files/2026/alefamusic.png" group-title="Madagascar" tvg-country="MG",alefamusic (320 kbps)
+https://listen.radioking.com/radio/20/stream/70388
+#EXTINF:-1 tvg-name="ALEFAMUSIC (African Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s215388q.png" group-title="Madagascar" tvg-country="MG",ALEFAMUSIC (African Music)
+http://listen.radioking.com/radio/20/stream/70388
+#EXTINF:-1 tvg-name="ALEFAMUSIC (African Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s215388q.png" group-title="Madagascar" tvg-country="MG",ALEFAMUSIC (African Music)
+http://www.radioking.com/play/alefamusic/70388
+#EXTINF:-1 tvg-name="ALEFAMUSIC (African Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s215388q.png" group-title="Madagascar" tvg-country="MG",ALEFAMUSIC (African Music)
+https://www.radioking.com/play/alefamusic/70388
+#EXTINF:-1 tvg-name="Alliance 92 FM (Antananarivo)" tvg-logo="https://www.celsoazevedo.com/files/2026/alliance-92.png" group-title="Madagascar" tvg-country="MG",Alliance 92 FM (Antananarivo)
+https://alliance92.duckdns.org:8443/stream.mp3
+#EXTINF:-1 tvg-name="Alliance 92 FM 92.0 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s6266/images/logoq.jpg?t=153971" group-title="Madagascar" tvg-country="MG",Alliance 92 FM 92.0 (Top 40 & Pop Music)
+http://41.188.43.211:8000/alliance92.mp3
+#EXTINF:-1 tvg-name="Cevam" tvg-logo="http://cdn-profiles.tunein.com/s333645/images/logoq.jpg?t=1" group-title="Madagascar" tvg-country="MG",Cevam
+https://play.radioking.io/cevam-radio-2
+#EXTINF:-1 tvg-name="Cevam Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Madagascar" tvg-country="MG",Cevam Radio
+https://listen.radioking.com/radio/331132/stream/379453
+#EXTINF:-1 tvg-name="DJ Bam (Madagascar)" tvg-logo="https://www.celsoazevedo.com/files/2026/dj-bam.png" group-title="Madagascar" tvg-country="MG",DJ Bam (Madagascar)
+https://live.webradio.mg/listen/djbam/radio.mp3
+#EXTINF:-1 tvg-name="ESDES Radio" tvg-logo="https://www.esdesmada.com/wp-content/uploads/2024/11/esdes-logo-80x80-1.png" group-title="Madagascar" tvg-country="MG",ESDES Radio
+https://esdesradio.netpro.tv/listen/esdes_radio/radio.mp3
+#EXTINF:-1 tvg-name="Fiami Radio" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICI5IHP-goMCxIOU3RhdGlvblByb2ZpbGUYgICI1JPUyQoMogEEemVubw/image/?u=1681685772000" group-title="Madagascar" tvg-country="MG",Fiami Radio
+https://stream.zeno.fm/56v03bnh6ehvv
+#EXTINF:-1 tvg-name="Fiderana Web Radio" tvg-logo="https://a9.asurahosting.com/api/station/fiderana/art/86a67c3417b1f0dbddacc826" group-title="Madagascar" tvg-country="MG",Fiderana Web Radio
+https://a9.asurahosting.com/listen/fiderana/radio.mp3
+#EXTINF:-1 tvg-name="Hopefy Radio" tvg-logo="https://ui-avatars.com/api/?name=Hopefy+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Madagascar" tvg-country="MG",Hopefy Radio
+https://hopefy.fanantenanahoanao.org/hls/hopefy_radio_mg/live.m3u8
+#EXTINF:-1 tvg-name="Hopefy Radio MG" tvg-logo="https://hopefy.fanantenanahoanao.org/static/uploads/album_art.1718582233.png" group-title="Madagascar" tvg-country="MG",Hopefy Radio MG
+https://hopefy.fanantenanahoanao.org/listen/hopefy_radio_mg/radio.mp3
+#EXTINF:-1 tvg-name="Impact FM 92.4 (Mahajanga)" tvg-logo="https://impactfm92.4.webradio.mg/images/impactfm-cover.jpg" group-title="Madagascar" tvg-country="MG",Impact FM 92.4 (Mahajanga)
+https://live.webradio.mg/listen/prem1/radio.mp3
+#EXTINF:-1 tvg-name="JRadio (Madagascar)" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQ5uK0jwoMCxIOU3RhdGlvblByb2ZpbGUYgICQ5sL_rQkMogEEemVubw/image/?u=1661678332000" group-title="Madagascar" tvg-country="MG",JRadio (Madagascar)
+https://stream.zeno.fm/0qfx700ruzzuv
+#EXTINF:-1 tvg-name="Kultura FM 104.2 (Antananarivo)" tvg-logo="" group-title="Madagascar" tvg-country="MG",Kultura FM 104.2 (Antananarivo)
+https://linkrofia.univ-fianarantsoa.mg/4
+#EXTINF:-1 tvg-name="Mixxvibes (Madagascar)" tvg-logo="https://www.celsoazevedo.com/files/2026/mixxvibes.png" group-title="Madagascar" tvg-country="MG",Mixxvibes (Madagascar)
+https://mixxvibes.duckdns.org/listen/full_system/radio.mp3
+#EXTINF:-1 tvg-name="MRE webradio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Madagascar" tvg-country="MG",MRE webradio
+https://listen.radioking.com/radio/62953/stream/100504
+#EXTINF:-1 tvg-name="Olivasoa Radio 91 FM" tvg-logo="" group-title="Madagascar" tvg-country="MG",Olivasoa Radio 91 FM
+https://live.webradio.mg/listen/olivasoa/radio.mp3
+#EXTINF:-1 tvg-name="Radio Ankoay 105 FM (Ambanja)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-ankoay.png" group-title="Madagascar" tvg-country="MG",Radio Ankoay 105 FM (Ambanja)
+https://a12.my-control-panel.com/listen/ankoay/radio.mp3
+#EXTINF:-1 tvg-name="Radio Bitsika" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Bitsika
+https://hosting.studioradiomedia.fr:1325/stream
+#EXTINF:-1 tvg-name="Radio Don Bosco" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Don Bosco
+http://onair15.xdevel.com:9248/;
+#EXTINF:-1 tvg-name="Radio Don Bosco" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Don Bosco
+http://onair15.xdevel.com:9248/;stream.mp3
+#EXTINF:-1 tvg-name="Radio Don Bosco 93.4 FM (Antananarivo)" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICAgP7KvgoMCxIOU3RhdGlvblByb2ZpbGUYgICwhN7D1woMogEEemVubw/image/?u=1617650322000" group-title="Madagascar" tvg-country="MG",Radio Don Bosco 93.4 FM (Antananarivo)
+https://stream.zeno.fm/9ar8ggfsks8uv
+#EXTINF:-1 tvg-name="Radio Emia 88.0 FM (Antananarivo)" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Emia 88.0 FM (Antananarivo)
+https://a6.asurahosting.com:7840/radio.mp3
+#EXTINF:-1 tvg-name="Radio Fahazavana" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Madagascar" tvg-country="MG",Radio Fahazavana
+https://listen.radioking.com/radio/3657/stream/11144
+#EXTINF:-1 tvg-name="Radio Fahazavana 88.6 FM (192 kbps)" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Fahazavana 88.6 FM (192 kbps)
+https://listen.radioking.com/radio/3657/stream/63199
+#EXTINF:-1 tvg-name="Radio Fanambarana 98.4 (Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s176588q.png" group-title="Madagascar" tvg-country="MG",Radio Fanambarana 98.4 (Music)
+http://serveur.wanastream.com:21300
+#EXTINF:-1 tvg-name="Radio Fanambarana 98.4 FM" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Fanambarana 98.4 FM
+http://serveur.wanastream.com:21300/;
+#EXTINF:-1 tvg-name="Radio Fañiry Maria 105.4 FM (Antsiranana)" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Fañiry Maria 105.4 FM (Antsiranana)
+https://radio6.pro-fhi.net/live/ECAR%20RADIO%20FANIRY
+#EXTINF:-1 tvg-name="Radio Feon'ny Demokrasia" tvg-logo="https://feonydemokrasia.mg/wp-content/uploads/2023/10/cropped-icon-270x270.jpg" group-title="Madagascar" tvg-country="MG",Radio Feon'ny Demokrasia
+https://s1.ssl-stream.com/listen/radio_feonny_demokrasia/radio.mp3
+#EXTINF:-1 tvg-name="Radio Feon'ny Filazantsara" tvg-logo="https://flm-rff.org/logo.png" group-title="Madagascar" tvg-country="MG",Radio Feon'ny Filazantsara
+https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=8622&type=s1
+#EXTINF:-1 tvg-name="Radio Fivoarana 88.2 FM" tvg-logo="https://radio.fivoarana.com/Radio_Fivoarana.png" group-title="Madagascar" tvg-country="MG",Radio Fivoarana 88.2 FM
+https://c34.radioboss.fm:9032/live
+#EXTINF:-1 tvg-name="Radio FMFOI 107.4 (Antananarivo)" tvg-logo="https://proxy.zeno.fm/content/stations/405c5eda-6011-4d9e-901f-ea1147055c00/image/?u=1793981424000" group-title="Madagascar" tvg-country="MG",Radio FMFOI 107.4 (Antananarivo)
+https://stream.zeno.fm/tc6qiq23sz2uv
+#EXTINF:-1 tvg-name="Radio Hai 97.6 FM (Ambalavao)" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Hai 97.6 FM (Ambalavao)
+http://51.75.120.46:8000/studio
+#EXTINF:-1 tvg-name="Radio HIFI" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio HIFI
+https://listen.radioking.com/radio/52108/stream/89122
+#EXTINF:-1 tvg-name="Radio Mampita 94 FM (Fianarantsoa)" tvg-logo="https://radiomampita-fr.weebly.com/uploads/5/6/7/5/56759711/1446110228.png" group-title="Madagascar" tvg-country="MG",Radio Mampita 94 FM (Fianarantsoa)
+https://linkrofia.univ-fianarantsoa.mg/3
+#EXTINF:-1 tvg-name="Radio Maria Madagascar" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Maria Madagascar
+http://dreamsiteradiocp4.com:8108/stream
+#EXTINF:-1 tvg-name="Radio Maria Madagascar (AAC)" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Maria Madagascar (AAC)
+https://dreamsiteradiocp4.com/proxy/rmmadagascar?mp=/stream
+#EXTINF:-1 tvg-name="Radio Oasis" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Oasis
+https://hopefy.fanantenanahoanao.org/listen/radiooasistana/radio.mp3
+#EXTINF:-1 tvg-name="Radio Paradisagasy" tvg-logo="https://www.celsoazevedo.com/files/2026/paradisagasy.jpg" group-title="Madagascar" tvg-country="MG",Radio Paradisagasy
+https://stream.deevaradio.net/radio/paradisagasy
+#EXTINF:-1 tvg-name="Radio Rock Madagascar" tvg-logo="http://cdn-profiles.tunein.com/s350429/images/logoq.jpg?t=8" group-title="Madagascar" tvg-country="MG",Radio Rock Madagascar
+https://tanjona.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Rofia 91.4 FM (Fianarantsoa)" tvg-logo="https://www.univ-fianarantsoa.mg/assets/site/img/logoUF.png" group-title="Madagascar" tvg-country="MG",Radio Rofia 91.4 FM (Fianarantsoa)
+https://linkrofia.univ-fianarantsoa.mg/2
+#EXTINF:-1 tvg-name="Radio RSF 109 Antanifotsy" tvg-logo="https://www.tropicastradio.com/tropicast-logo-256.png" group-title="Madagascar" tvg-country="MG",Radio RSF 109 Antanifotsy
+https://listen.tropicastradio.com/stations/3freccr11b/live.mp3
+#EXTINF:-1 tvg-name="Radio SOAFY 103 FM" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio SOAFY 103 FM
+https://play.radioking.io/radio-soafy
+#EXTINF:-1 tvg-name="Radio Tsiry Fianara 105 FM" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Tsiry Fianara 105 FM
+http://109.123.251.210:8000/radio_tsiry
+#EXTINF:-1 tvg-name="Radio Université Toliara 91.4 FM" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDQ8r2yqwoMCxIOU3RhdGlvblByb2ZpbGUYgIDQstntrwoMogEEemVubw/image/?u=1655492192000" group-title="Madagascar" tvg-country="MG",Radio Université Toliara 91.4 FM
+https://stream.zeno.fm/rbytt2r6td0uv
+#EXTINF:-1 tvg-name="Radio Vaovao Mahasoa 106.8 FM" tvg-logo="https://radio.rvm.mg/assets/logo-rvm-D01VJXnV.png" group-title="Madagascar" tvg-country="MG",Radio Vaovao Mahasoa 106.8 FM
+https://radio.vps-rvm.com/listen/radio_vaovao_mahasoa/radio.mp3
+#EXTINF:-1 tvg-name="Radio Vazo Gasy" tvg-logo="" group-title="Madagascar" tvg-country="MG",Radio Vazo Gasy
+https://stream.radiovazogasy.com/stream?1.mp3
+#EXTINF:-1 tvg-name="RDJ" tvg-logo="https://becakgalon.com/img/begal-fiveicon.png" group-title="Madagascar" tvg-country="MG",RDJ
+http://rdj966.net:8000/rdj966.mp3
+#EXTINF:-1 tvg-name="RDJ 96.6 FM (Antananarivo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rdj.jpg" group-title="Madagascar" tvg-country="MG",RDJ 96.6 FM (Antananarivo)
+https://stream.rdj.mg/stream
+#EXTINF:-1 tvg-name="RDJ 96.6 FM | (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s47702/images/logoq.jpg?t=160038" group-title="Madagascar" tvg-country="MG",RDJ 96.6 FM | (Top 40 & Pop Music)
+http://www.rdj966.net:8000/rdj966.mp3
+#EXTINF:-1 tvg-name="RNA - Radio Ny Antsika (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s221504q.png" group-title="Madagascar" tvg-country="MG",RNA - Radio Ny Antsika (Local Music)
+http://live-rna.dagoradiosound.info:9001/
+#EXTINF:-1 tvg-name="Rna Antananarivo" tvg-logo="https://ui-avatars.com/api/?name=Rna+Antananarivo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Madagascar" tvg-country="MG",Rna Antananarivo
+https://stream.zeno.fm/p1zt1ahsks8uv
+#EXTINF:-1 tvg-name="RNA Madagascar" tvg-logo="http://www.rna-madagascar.com/favicon.ico" group-title="Madagascar" tvg-country="MG",RNA Madagascar
+http://drs-live-rna.gasy-internet.info:9001/;
+#EXTINF:-1 tvg-name="RTV Soafia 103 FM (Fianarantsoa)" tvg-logo="https://rtvsoafia.mg/storage/2022/01/cropped-Logo-FInal.png" group-title="Madagascar" tvg-country="MG",RTV Soafia 103 FM (Fianarantsoa)
+http://102.16.44.51:8000/radiosoafia
+#EXTINF:-1 tvg-name="Soa i Madagasikara" tvg-logo="https://www.celsoazevedo.com/files/2026/soa-i-madagasikara.png" group-title="Madagascar" tvg-country="MG",Soa i Madagasikara
+https://planner.soaimadagasikara.org:8443/streaming
+#EXTINF:-1 tvg-name="Source de Grâce Radio" tvg-logo="https://sourcedegrace.com/images/logo.svg" group-title="Madagascar" tvg-country="MG",Source de Grâce Radio
+https://rcast.pro-fhi.net:9044/stream
+#EXTINF:-1 tvg-name="Taratra FM" tvg-logo="" group-title="Madagascar" tvg-country="MG",Taratra FM
+http://41.188.43.211:8000/taratraradio.mp3
+#EXTINF:-1 tvg-name="Ti-R 104 FM (Ambatolampy)" tvg-logo="https://tir104.mg/apple-touch-icon.png" group-title="Madagascar" tvg-country="MG",Ti-R 104 FM (Ambatolampy)
+https://radio.tir104.mg/radiolive/radio
+#EXTINF:-1 tvg-name="Tiako be... La radio" tvg-logo="https://ui-avatars.com/api/?name=Tiako+be...+La+radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Madagascar" tvg-country="MG",Tiako be... La radio
+https://tiakobe.ice.infomaniak.ch/tiakobe-64.aac
+#EXTINF:-1 tvg-name="Top Radio Madagascar" tvg-logo="" group-title="Madagascar" tvg-country="MG",Top Radio Madagascar
+https://listen.radioking.com/radio/309053/stream/356036
+#EXTINF:-1 tvg-name="Tropicast Radio Station" tvg-logo="https://www.tropicastradio.com/tropicast-logo-256.png" group-title="Madagascar" tvg-country="MG",Tropicast Radio Station
+https://listen.tropicastradio.com/stations/gwjhbnsfzq/live.mp3
+#EXTINF:-1 tvg-name="Tsara Vibe Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/tsara-vibe-radio.jpg" group-title="Madagascar" tvg-country="MG",Tsara Vibe Radio
+https://stream.zeno.fm/squ603a6cxhvv
+#EXTINF:-1 tvg-name="TSARA VIBE RADIO (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s355492/images/logoq.png?t=3" group-title="Madagascar" tvg-country="MG",TSARA VIBE RADIO (00's Music)
+https://stream-57.zeno.fm/squ603a6cxhvv
+#EXTINF:-1 tvg-name="UCG Mada" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICI5K20lwsMCxIOU3RhdGlvblByb2ZpbGUYgICI1KLb4QoMogEEemVubw/image/?u=1681685801000" group-title="Madagascar" tvg-country="MG",UCG Mada
+https://stream.zeno.fm/mp24wpdh6ehvv
+#EXTINF:-1 tvg-name="Zion WEBCOM" tvg-logo="https://proxy.zeno.fm/content/stations/5d5f4101-e37b-448a-96fa-1566b274c04b/image/?u=1704204647000" group-title="Madagascar" tvg-country="MG",Zion WEBCOM
+https://stream.zeno.fm/gkvgajmvhl1vv

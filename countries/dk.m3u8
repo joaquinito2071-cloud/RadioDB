@@ -1,0 +1,825 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="00's Hits" tvg-logo="https://ui-avatars.com/api/?name=00%27s+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",00's Hits
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac
+#EXTINF:-1 tvg-name="00's Hits (original stream)" tvg-logo="https://static.mytuner-radio.net/media/tvos_radios/522/00s-hits.5ed3fd2e.jpg" group-title="Denmark" tvg-country="DK",00's Hits (original stream)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac?direct=true&aisGetOriginalStream=true
+#EXTINF:-1 tvg-name="10's Hits" tvg-logo="https://ui-avatars.com/api/?name=10%27s+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",10's Hits
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP13.aac
+#EXTINF:-1 tvg-name="100% Kim Larsen" tvg-logo="http://www.kimlarsen.dk/favicon.png" group-title="Denmark" tvg-country="DK",100% Kim Larsen
+http://stream2.wlmm.dk/kimlarsenmp3
+#EXTINF:-1 tvg-name="2town Radio" tvg-logo="https://s0.wp.com/i/blank.jpg" group-title="Denmark" tvg-country="DK",2town Radio
+http://streaming.radio.co/sd9d980ff0/listen
+#EXTINF:-1 tvg-name="2town Radio" tvg-logo="http://cdn-profiles.tunein.com/s210485/images/logoq.jpg?t=1660036231000" group-title="Denmark" tvg-country="DK",2town Radio
+https://streaming.radio.co/sd9d980ff0/listen
+#EXTINF:-1 tvg-name="70'er Pop/Rock (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-70er-poprock.jpg" group-title="Denmark" tvg-country="DK",70'er Pop/Rock (Rayo)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP31.aac
+#EXTINF:-1 tvg-name="70er Hits" tvg-logo="https://ui-avatars.com/api/?name=70er+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",70er Hits
+https://live-bauerdk.sharp-stream.com/RP37_premium_96.aac
+#EXTINF:-1 tvg-name="80'er Hits (Classic Pop)" tvg-logo="https://classicpop.dk/wp-content/uploads/sites/6/2026/10/80_er_Hits_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",80'er Hits (Classic Pop)
+https://netradio.classicpop.dk/80er
+#EXTINF:-1 tvg-name="80's Hits" tvg-logo="" group-title="Denmark" tvg-country="DK",80's Hits
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP04.aac
+#EXTINF:-1 tvg-name="90'er Hits (Classic Pop)" tvg-logo="https://classicpop.dk/wp-content/uploads/sites/6/2026/10/90_er_Hits_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",90'er Hits (Classic Pop)
+https://netradio.classicpop.dk/90er
+#EXTINF:-1 tvg-name="90's Hits" tvg-logo="https://ui-avatars.com/api/?name=90%27s+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",90's Hits
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP06.aac
+#EXTINF:-1 tvg-name="902 FM" tvg-logo="" group-title="Denmark" tvg-country="DK",902 FM
+http://s38.myradiostream.com:8598/.mp3
+#EXTINF:-1 tvg-name="902FM Ballerup" tvg-logo="https://www.902fm.com/wp-content/uploads/2026/08/cropped-Retro-radio-with-902FM-logo-270x270.png" group-title="Denmark" tvg-country="DK",902FM Ballerup
+https://s25.myradiostream.com/15246/listen.mp3
+#EXTINF:-1 tvg-name="All The Hits Partyshaker Radio (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s344033/images/logoq.png?t=3" group-title="Denmark" tvg-country="DK",All The Hits Partyshaker Radio (Dance & Electronic)
+https://a2.asurahosting.com:6880/radio.mp3
+#EXTINF:-1 tvg-name="Allsound FM" tvg-logo="https://assets.laut.fm/e8332f13fd5d84c58a23279a7120e3b1?t=_120x120" group-title="Denmark" tvg-country="DK",Allsound FM
+https://allsoundfm.stream.laut.fm/allsoundfm
+#EXTINF:-1 tvg-name="Always Elvis Radio" tvg-logo="https://cdn6.aptoide.com/imgs/c/3/b/c3b89d33b4eda78e379811a3993c2d48_icon.png?w=128" group-title="Denmark" tvg-country="DK",Always Elvis Radio
+http://radioserver.dk/alwayselvisradio
+#EXTINF:-1 tvg-name="Always ELVIS Radio" tvg-logo="" group-title="Denmark" tvg-country="DK",Always ELVIS Radio
+https://radioserver.dk/alwayselvisradio
+#EXTINF:-1 tvg-name="ANR" tvg-logo="" group-title="Denmark" tvg-country="DK",ANR
+http://stream.anr.dk/anr
+#EXTINF:-1 tvg-name="Arkens Radio" tvg-logo="" group-title="Denmark" tvg-country="DK",Arkens Radio
+http://85.218.176.74:88/broadwave.mp3
+#EXTINF:-1 tvg-name="Boybands Forever" tvg-logo="https://cdn.onlineradiobox.com/img/l/9/130269.v1.png" group-title="Denmark" tvg-country="DK",Boybands Forever
+https://live-bauerdk.sharp-stream.com/RP10_premium_96.aac
+#EXTINF:-1 tvg-name="Charlie Classical" tvg-logo="" group-title="Denmark" tvg-country="DK",Charlie Classical
+https://ec6.yesstreaming.net:4365/stream
+#EXTINF:-1 tvg-name="Charlie Tourist (Sydvest)" tvg-logo="" group-title="Denmark" tvg-country="DK",Charlie Tourist (Sydvest)
+https://ec6.yesstreaming.net:4385/stream
+#EXTINF:-1 tvg-name="Christianshavns Kanal (Music Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s282040q.png" group-title="Denmark" tvg-country="DK",Christianshavns Kanal (Music Talk)
+https://sonic.mediacp.eu/8006/stream
+#EXTINF:-1 tvg-name="Classic 80s Rock" tvg-logo="https://ui-avatars.com/api/?name=Classic+80s+Rock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Classic 80s Rock
+https://live-bauerdk.sharp-stream.com/RP32_premium_96.aac
+#EXTINF:-1 tvg-name="Classic FM" tvg-logo="" group-title="Denmark" tvg-country="DK",Classic FM
+http://webradio.classicfm.dk/classichorsens
+#EXTINF:-1 tvg-name="Classic FM (Fyn)" tvg-logo="https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png" group-title="Denmark" tvg-country="DK",Classic FM (Fyn)
+https://netradio.classicfm.dk/cla12a
+#EXTINF:-1 tvg-name="Classic FM Østjylland" tvg-logo="https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png" group-title="Denmark" tvg-country="DK",Classic FM Østjylland
+https://netradio.classicfm.dk/cla8a
+#EXTINF:-1 tvg-name="Classic Pop Aarhus" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Aarhus
+https://netradio.classicpop.dk/classicpopaarhus
+#EXTINF:-1 tvg-name="Classic Pop Fyn" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Fyn
+https://netradio.classicpop.dk/classicpopfyn
+#EXTINF:-1 tvg-name="Classic Pop Midtjylland" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Midtjylland
+https://netradio.classicpop.dk/classicpopmidtjylland
+#EXTINF:-1 tvg-name="Classic Pop Nordjylland" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Nordjylland
+https://netradio.classicpop.dk/classicpopnordjylland
+#EXTINF:-1 tvg-name="Classic Pop Nordjylland Vest" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Nordjylland Vest
+https://netradio.classicpop.dk/classicpopnordjyllandvest
+#EXTINF:-1 tvg-name="Classic Pop Sydvestjylland" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Sydvestjylland
+https://netradio.classicpop.dk/classicpopvestjyllandsyd
+#EXTINF:-1 tvg-name="Classic Pop Sønderjylland" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Sønderjylland
+https://netradio.classicpop.dk/classicpopsdrjylland
+#EXTINF:-1 tvg-name="Classic Pop Trekantområdet" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Trekantområdet
+https://netradio.classicpop.dk/classicpoptrekant
+#EXTINF:-1 tvg-name="Classic Pop Vestjylland" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Vestjylland
+https://netradio.classicpop.dk/classicpopvestjyllandnord
+#EXTINF:-1 tvg-name="Classic Pop Vestsjælland" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Vestsjælland
+https://netradio.classicpop.dk/classicpopvestsj%C3%A6lland
+#EXTINF:-1 tvg-name="Classic Pop Østsjælland" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2026/10/classic_pop_logo_260x260_runde_hjoerner_med_pil_ikon_player.png" group-title="Denmark" tvg-country="DK",Classic Pop Østsjælland
+https://netradio.classicpop.dk/classicpopkbh
+#EXTINF:-1 tvg-name="Classic Rock Danmark" tvg-logo="http://cdn-profiles.tunein.com/s224662/images/logoq.png?t=158342" group-title="Denmark" tvg-country="DK",Classic Rock Danmark
+https://netradio.classicfm.dk/classicrock
+#EXTINF:-1 tvg-name="Classic.fm" tvg-logo="https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png" group-title="Denmark" tvg-country="DK",Classic.fm
+http://netradio.classicfm.dk/cla8d
+#EXTINF:-1 tvg-name="classic.fm (80's)" tvg-logo="http://cdn-profiles.tunein.com/s264602/images/logoq.png?t=1651172139000" group-title="Denmark" tvg-country="DK",classic.fm (80's)
+http://netradio.classicfm.dk/cla11d
+#EXTINF:-1 tvg-name="classic.fm (80's)" tvg-logo="http://cdn-profiles.tunein.com/s264602/images/logoq.png?t=1651172139000" group-title="Denmark" tvg-country="DK",classic.fm (80's)
+https://netradio.classicfm.dk/cla6d
+#EXTINF:-1 tvg-name="classic.fm (80's)" tvg-logo="http://cdn-profiles.tunein.com/s264602/images/logoq.png?t=1651172139000" group-title="Denmark" tvg-country="DK",classic.fm (80's)
+https://netradio.classicfm.dk/cla8d
+#EXTINF:-1 tvg-name="Country 108" tvg-logo="" group-title="Denmark" tvg-country="DK",Country 108
+https://icepool.silvacast.com/COUNTRY108.mp3
+#EXTINF:-1 tvg-name="Country Classics (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-country-classics.jpg" group-title="Denmark" tvg-country="DK",Country Classics (Rayo)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP29.aac
+#EXTINF:-1 tvg-name="Country Modern (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-country-modern.jpg" group-title="Denmark" tvg-country="DK",Country Modern (Rayo)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP30.aac
+#EXTINF:-1 tvg-name="Danmarks Radio p2" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p2.041e766f.svg" group-title="Denmark" tvg-country="DK",Danmarks Radio p2
+https://live-icy.dr.dk/A/A04L.mp3
+#EXTINF:-1 tvg-name="Danmarks Radio P3" tvg-logo="" group-title="Denmark" tvg-country="DK",Danmarks Radio P3
+https://live-icy.dr.dk/A/A27L.mp3
+#EXTINF:-1 tvg-name="Danmarks Radio P4; Trekanten" tvg-logo="https://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",Danmarks Radio P4; Trekanten
+http://live-icy.dr.dk/A/A13H.mp3
+#EXTINF:-1 tvg-name="Danmarks Radio P6" tvg-logo="https://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",Danmarks Radio P6
+https://live-icy.dr.dk/A/A29H.mp3
+#EXTINF:-1 tvg-name="Danske 00'er Hits (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-danske-00er-hits.jpg" group-title="Denmark" tvg-country="DK",Danske 00'er Hits (Rayo)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP24.aac
+#EXTINF:-1 tvg-name="Danske 80'er Hits" tvg-logo="https://ui-avatars.com/api/?name=Danske+80%27er+Hits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Danske 80'er Hits
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP05.aac
+#EXTINF:-1 tvg-name="Danske 90'er Hits (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-danske-90er-hits.jpg" group-title="Denmark" tvg-country="DK",Danske 90'er Hits (Rayo)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP23.aac
+#EXTINF:-1 tvg-name="Dansktop Favoritter" tvg-logo="https://ui-avatars.com/api/?name=Dansktop+Favoritter&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Dansktop Favoritter
+https://live-bauerdk.sharp-stream.com/RP38_premium_96.aac
+#EXTINF:-1 tvg-name="Dansktop Kanalen" tvg-logo="" group-title="Denmark" tvg-country="DK",Dansktop Kanalen
+https://netradio.classicfm.dk/dansktop
+#EXTINF:-1 tvg-name="De Største Filmklassikere" tvg-logo="https://ui-avatars.com/api/?name=De+St%C3%B8rste+Filmklassikere&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",De Største Filmklassikere
+https://live-bauerdk.sharp-stream.com/RP20_premium_96.aac
+#EXTINF:-1 tvg-name="De Største Rockballader (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-de-stoerste-rockballader.jpg" group-title="Denmark" tvg-country="DK",De Største Rockballader (Rayo)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP28.aac
+#EXTINF:-1 tvg-name="Den Tunge Radio" tvg-logo="https://www.dentungeradio.dk/favicon.png" group-title="Denmark" tvg-country="DK",Den Tunge Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R5178857.mp3
+#EXTINF:-1 tvg-name="Den Tunge Radio (Metal)" tvg-logo="http://cdn-profiles.tunein.com/s243640/images/logoq.png?t=2" group-title="Denmark" tvg-country="DK",Den Tunge Radio (Metal)
+https://samcloud.spacial.com/api/listen?sid=143899&m=sc&rid=308794&t=ssl
+#EXTINF:-1 tvg-name="Dennis' Weekendmix" tvg-logo="https://ui-avatars.com/api/?name=Dennis%27+Weekendmix&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Dennis' Weekendmix
+https://live-bauerdk.sharp-stream.com/RP27_premium_96.aac
+#EXTINF:-1 tvg-name="Din Radio" tvg-logo="" group-title="Denmark" tvg-country="DK",Din Radio
+http://stream.wlmm.dk/DinRadiomp3
+#EXTINF:-1 tvg-name="DR Nyheder" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR Nyheder
+http://live-icy.dr.dk/A/A02L.mp3
+#EXTINF:-1 tvg-name="DR Nyheder" tvg-logo="https://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR Nyheder
+http://live-icy.gss.dr.dk/A/A02H.mp3
+#EXTINF:-1 tvg-name="DR P1" tvg-logo="https://asset.dr.dk/imagescaler/?protocol=https&server=www.dr.dk&file=%2Fimages%2Fother%2F2020%2F02%2F10%2Fp1_logo_primaert.jpg" group-title="Denmark" tvg-country="DK",DR P1
+http://live-icy.dr.dk/A/A03H.mp3
+#EXTINF:-1 tvg-name="DR P1" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P1
+http://live-icy.gss.dr.dk/A/A03H.mp3
+#EXTINF:-1 tvg-name="DR P1 (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p1.29c35f9c.svg" group-title="Denmark" tvg-country="DK",DR P1 (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p1/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P1 90.8 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s24860/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P1 90.8 (World Music)
+http://live-icy.dr.dk:80/A/A03L.mp3
+#EXTINF:-1 tvg-name="DR P2" tvg-logo="https://asset.dr.dk/imagescaler/?protocol=https&server=www.dr.dk&file=%2Fimages%2Fother%2F2020%2F01%2F10%2Fp2_logo_primaert.jpg" group-title="Denmark" tvg-country="DK",DR P2
+http://live-icy.dr.dk/A/A04H.mp3
+#EXTINF:-1 tvg-name="DR P2" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" group-title="Denmark" tvg-country="DK",DR P2
+http://live-icy.gss.dr.dk/A/A04H.mp3
+#EXTINF:-1 tvg-name="DR P2 (AAC)" tvg-logo="https://www.celsoazevedo.com/files/2026/dr-p2.png" group-title="Denmark" tvg-country="DK",DR P2 (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p2/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P2 Klassisk (Classical)" tvg-logo="http://cdn-profiles.tunein.com/s37197/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P2 Klassisk (Classical)
+http://live-icy.dr.dk:80/A/A04L.mp3
+#EXTINF:-1 tvg-name="DR P3" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P3
+http://live-icy.dr.dk/A/A05H.mp3
+#EXTINF:-1 tvg-name="DR P3 (AAC)" tvg-logo="https://www.celsoazevedo.com/files/2026/dr-p3.png" group-title="Denmark" tvg-country="DK",DR P3 (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p3/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P3 93.9 (Euro Hits)" tvg-logo="http://cdn-profiles.tunein.com/s24861/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P3 93.9 (Euro Hits)
+http://live-icy.dr.dk:80/A/A05L.mp3
+#EXTINF:-1 tvg-name="DR P4 Bornholm" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 Bornholm
+http://live-icy.dr.dk/A/A06H.mp3
+#EXTINF:-1 tvg-name="DR P4 Bornholm" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" group-title="Denmark" tvg-country="DK",DR P4 Bornholm
+http://live-icy.gss.dr.dk/A/A06H.mp3
+#EXTINF:-1 tvg-name="DR P4 Bornholm (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 Bornholm (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4bornholm/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P4 Esbjerg" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 Esbjerg
+http://live-icy.dr.dk/A/A15H.mp3
+#EXTINF:-1 tvg-name="DR P4 Esbjerg" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" group-title="Denmark" tvg-country="DK",DR P4 Esbjerg
+http://live-icy.gss.dr.dk/A/A15H.mp3
+#EXTINF:-1 tvg-name="DR P4 Esbjerg (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 Esbjerg (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4esbjerg/playlist-320000.m3u8
+#EXTINF:-1 tvg-name="DR P4 Esbjerg 99.0 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s94970/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P4 Esbjerg 99.0 (Adult Hits)
+http://live-icy.dr.dk:80/A/A15L.mp3
+#EXTINF:-1 tvg-name="DR P4 FYN" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 FYN
+http://live-icy.dr.dk/A/A07H.mp3
+#EXTINF:-1 tvg-name="DR P4 Fyn (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 Fyn (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4fyn/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P4 Fyn 96.8 (News)" tvg-logo="http://cdn-profiles.tunein.com/s8330/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P4 Fyn 96.8 (News)
+http://live-icy.dr.dk:80/A/A07L.mp3
+#EXTINF:-1 tvg-name="DR P4 København" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 København
+http://live-icy.dr.dk/A/A08H.mp3
+#EXTINF:-1 tvg-name="DR p4 København" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" group-title="Denmark" tvg-country="DK",DR p4 København
+http://live-icy.gss.dr.dk/A/A08H.mp3
+#EXTINF:-1 tvg-name="DR P4 København (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 København (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4kobenhavn/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P4 København 96.5 (Euro Hits)" tvg-logo="http://cdn-profiles.tunein.com/s37309/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P4 København 96.5 (Euro Hits)
+http://live-icy.dr.dk:80/A/A08L.mp3
+#EXTINF:-1 tvg-name="DR P4 Midt & Vest" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 Midt & Vest
+http://live-icy.dr.dk/A/A09H.mp3
+#EXTINF:-1 tvg-name="DR P4 Midt & Vest" tvg-logo="" group-title="Denmark" tvg-country="DK",DR P4 Midt & Vest
+https://live-icy.dr.dk/A/A09L.mp3
+#EXTINF:-1 tvg-name="DR P4 Midt & Vest (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 Midt & Vest (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4midtvest/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P4 Midt & Vest 98.5 (World Talk)" tvg-logo="http://cdn-profiles.tunein.com/s49642/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P4 Midt & Vest 98.5 (World Talk)
+http://live-icy.dr.dk:80/A/A09L.mp3
+#EXTINF:-1 tvg-name="DR P4 Midt/Vest" tvg-logo="https://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 Midt/Vest
+http://live-icy.gss.dr.dk/A/A09H.mp3
+#EXTINF:-1 tvg-name="DR P4 Nordjylland" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 Nordjylland
+http://live-icy.dr.dk/A/A10H.mp3
+#EXTINF:-1 tvg-name="DR P4 Nordjylland (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 Nordjylland (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4nordjylland/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P4 Nordjylland 98.1 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s10135/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P4 Nordjylland 98.1 (Adult Hits)
+http://live-icy.dr.dk:80/A/A10L.mp3
+#EXTINF:-1 tvg-name="DR P4 Sjælland" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 Sjælland
+http://live-icy.dr.dk/A/A11H.mp3
+#EXTINF:-1 tvg-name="DR P4 Sjælland (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 Sjælland (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4sjaelland/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P4 Sjælland 97.5 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s49644/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P4 Sjælland 97.5 (Adult Hits)
+http://live-icy.dr.dk:80/A/A11L.mp3
+#EXTINF:-1 tvg-name="DR P4 Syd" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 Syd
+http://live-icy.dr.dk/A/A12H.mp3
+#EXTINF:-1 tvg-name="DR P4 Syd" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" group-title="Denmark" tvg-country="DK",DR P4 Syd
+http://live-icy.gss.dr.dk/A/A12H.mp3
+#EXTINF:-1 tvg-name="DR P4 Syd (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 Syd (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4syd/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P4 Syd 99.9 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s37368/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P4 Syd 99.9 (Adult Hits)
+http://live-icy.dr.dk:80/A/A12L.mp3
+#EXTINF:-1 tvg-name="DR P4 Trekanten (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 Trekanten (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4trekanten/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P4 Trekanten 94.0 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s55585/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P4 Trekanten 94.0 (Adult Hits)
+http://live-icy.dr.dk:80/A/A13L.mp3
+#EXTINF:-1 tvg-name="DR P4 Østjylland (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p4.a9a465ed.svg" group-title="Denmark" tvg-country="DK",DR P4 Østjylland (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p4ostjylland/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P4 Østjylland 95.9 (Local Music)" tvg-logo="http://cdn-profiles.tunein.com/s10136/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P4 Østjylland 95.9 (Local Music)
+http://live-icy.dr.dk:80/A/A14L.mp3
+#EXTINF:-1 tvg-name="DR P4 Østjyllands Radio" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P4 Østjyllands Radio
+http://live-icy.dr.dk/A/A14H.mp3
+#EXTINF:-1 tvg-name="DR P5" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P5
+http://live-icy.dr.dk/A/A25H.mp3
+#EXTINF:-1 tvg-name="DR P5 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s69060/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P5 (Adult Hits)
+http://live-icy.dr.dk:80/A/A25L.mp3
+#EXTINF:-1 tvg-name="DR P5 Bornholm" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" group-title="Denmark" tvg-country="DK",DR P5 Bornholm
+https://live-icy.dr.dk/A/A30H.mp3
+#EXTINF:-1 tvg-name="DR P5 Bornholm (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p5.1704bd78.svg" group-title="Denmark" tvg-country="DK",DR P5 Bornholm (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p5bornholm/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P5 Esbjerg" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" group-title="Denmark" tvg-country="DK",DR P5 Esbjerg
+https://live-icy.dr.dk/A/A26H.mp3
+#EXTINF:-1 tvg-name="DR P5 Esbjerg AAC 320 kbps" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/ba/DR_P5_2017_logo.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Denmark" tvg-country="DK",DR P5 Esbjerg AAC 320 kbps
+https://drliveradio2.akamaized.net/hls/live/2118698/p5esbjerg/playlist-320000.m3u8
+#EXTINF:-1 tvg-name="DR P5 Fyn" tvg-logo="https://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P5 Fyn
+https://live-icy.dr.dk/A/A02H.mp3
+#EXTINF:-1 tvg-name="DR P5 Fyn (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p5.1704bd78.svg" group-title="Denmark" tvg-country="DK",DR P5 Fyn (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p5fyn/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P5 København (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p5.1704bd78.svg" group-title="Denmark" tvg-country="DK",DR P5 København (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p5kobenhavn/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P5 Midt & Vest (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p5.1704bd78.svg" group-title="Denmark" tvg-country="DK",DR P5 Midt & Vest (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p5midtvest/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P5 Midt/Vest" tvg-logo="https://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P5 Midt/Vest
+https://live-icy.dr.dk/A/A17H.mp3
+#EXTINF:-1 tvg-name="DR P5 Nordjylland (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p5.1704bd78.svg" group-title="Denmark" tvg-country="DK",DR P5 Nordjylland (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p5nordjylland/masterab.m3u8
+#EXTINF:-1 tvg-name="dr p5 sjælland" tvg-logo="" group-title="Denmark" tvg-country="DK",dr p5 sjælland
+http://live-icy.dr.dk/A19H_master2.mp3
+#EXTINF:-1 tvg-name="DR P5 Sjælland (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p5.1704bd78.svg" group-title="Denmark" tvg-country="DK",DR P5 Sjælland (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p5sjaelland/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P5 Syd (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p5.1704bd78.svg" group-title="Denmark" tvg-country="DK",DR P5 Syd (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p5syd/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P5 Trekanten" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P5 Trekanten
+http://live-icy.dr.dk/A/A23H.mp3
+#EXTINF:-1 tvg-name="DR P5 Trekanten (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p5.1704bd78.svg" group-title="Denmark" tvg-country="DK",DR P5 Trekanten (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p5trekanten/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P5 Østjylland" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" group-title="Denmark" tvg-country="DK",DR P5 Østjylland
+https://live-icy.dr.dk/A/A24H.mp3
+#EXTINF:-1 tvg-name="DR P5 Østjylland (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p5.1704bd78.svg" group-title="Denmark" tvg-country="DK",DR P5 Østjylland (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p5ostjylland/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P6 BEAT" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P6 BEAT
+http://live-icy.dr.dk/A/A29H.mp3
+#EXTINF:-1 tvg-name="DR P6 Beat" tvg-logo="https://www.dr.dk/nyhedsbrev/images/drlyd.png" group-title="Denmark" tvg-country="DK",DR P6 Beat
+http://live-icy.gss.dr.dk/A/A29H.mp3
+#EXTINF:-1 tvg-name="DR P6 BEAT (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p6beat.4efb4634.svg" group-title="Denmark" tvg-country="DK",DR P6 BEAT (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p6/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P6 Beat (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s45455/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P6 Beat (Rock)
+http://live-icy.dr.dk:80/A/A29L.mp3
+#EXTINF:-1 tvg-name="DR P8 Jazz" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P8 Jazz
+http://live-icy.dr.dk/A/A22H.mp3
+#EXTINF:-1 tvg-name="DR P8 Jazz" tvg-logo="https://dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR P8 Jazz
+http://live-icy.gss.dr.dk/A/A22H.mp3
+#EXTINF:-1 tvg-name="DR P8 JAZZ (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p8jazz.3748d702.svg" group-title="Denmark" tvg-country="DK",DR P8 JAZZ (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p8/masterab.m3u8
+#EXTINF:-1 tvg-name="DR P8 Jazz (AAC)" tvg-logo="https://www.dr.dk/lyd/_next/static/media/p8jazz.3748d702.svg" group-title="Denmark" tvg-country="DK",DR P8 Jazz (AAC)
+https://drliveradio2.akamaized.net/hls/live/2118698/p8/playlist-320000.m3u8
+#EXTINF:-1 tvg-name="DR P8 Jazz (Jazz)" tvg-logo="http://cdn-profiles.tunein.com/s36105/images/logoq.png" group-title="Denmark" tvg-country="DK",DR P8 Jazz (Jazz)
+http://live-icy.dr.dk:80/A/A22L.mp3
+#EXTINF:-1 tvg-name="DR Ramasjang/Ultra Radio" tvg-logo="http://www.dr.dk/favicon.ico" group-title="Denmark" tvg-country="DK",DR Ramasjang/Ultra Radio
+http://live-icy.gss.dr.dk/A/A24H.mp3
+#EXTINF:-1 tvg-name="DRR" tvg-logo="https://radioabc.dk/wp-content/uploads/2020/05/ABC-logo.svg" group-title="Denmark" tvg-country="DK",DRR
+http://radioserver.dk/abc
+#EXTINF:-1 tvg-name="Embla SearXNG Ollama running metasearch b18ea9 P11434" tvg-logo="" group-title="Denmark" tvg-country="DK",Embla SearXNG Ollama running metasearch b18ea9 P11434
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P11434
+#EXTINF:-1 tvg-name="Embla SearXNG Ollama running metasearch b18ea9 P3000" tvg-logo="" group-title="Denmark" tvg-country="DK",Embla SearXNG Ollama running metasearch b18ea9 P3000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P3000
+#EXTINF:-1 tvg-name="Embla SearXNG Ollama running metasearch b18ea9 P4000" tvg-logo="" group-title="Denmark" tvg-country="DK",Embla SearXNG Ollama running metasearch b18ea9 P4000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P4000
+#EXTINF:-1 tvg-name="Embla SearXNG Ollama running metasearch b18ea9 P5000" tvg-logo="" group-title="Denmark" tvg-country="DK",Embla SearXNG Ollama running metasearch b18ea9 P5000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P5000
+#EXTINF:-1 tvg-name="Embla SearXNG Ollama running metasearch b18ea9 P8000" tvg-logo="" group-title="Denmark" tvg-country="DK",Embla SearXNG Ollama running metasearch b18ea9 P8000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P8000
+#EXTINF:-1 tvg-name="Embla SearXNG Ollama running metasearch b18ea9 P9000" tvg-logo="" group-title="Denmark" tvg-country="DK",Embla SearXNG Ollama running metasearch b18ea9 P9000
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9P9000
+#EXTINF:-1 tvg-name="Esbjerg Classic FM" tvg-logo="https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png" group-title="Denmark" tvg-country="DK",Esbjerg Classic FM
+https://webradio.classicfm.dk/classicvejle
+#EXTINF:-1 tvg-name="FLOW" tvg-logo="https://www.celsoazevedo.com/files/2026/flow-dk.jpg" group-title="Denmark" tvg-country="DK",FLOW
+https://live-bauerdk.sharp-stream.com/Flow_dk.mp3
+#EXTINF:-1 tvg-name="Folkets Radio" tvg-logo="https://ui-avatars.com/api/?name=Folkets+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Folkets Radio
+https://folketsradio.out.airtime.pro/folketsradio_a
+#EXTINF:-1 tvg-name="Free FM World - Denmark" tvg-logo="https://ui-avatars.com/api/?name=Free+FM+World+-+Denmark&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Free FM World - Denmark
+https://rocafmadrid.radioca.st/dk
+#EXTINF:-1 tvg-name="Funky Vibes FM" tvg-logo="https://ui-avatars.com/api/?name=Funky+Vibes+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Funky Vibes FM
+https://s4.radio.co/s4902de73b/listen
+#EXTINF:-1 tvg-name="Globus Guld" tvg-logo="" group-title="Denmark" tvg-country="DK",Globus Guld
+http://stream.wlmm.dk/;
+#EXTINF:-1 tvg-name="Globus Guld Country" tvg-logo="https://globusguld.dk/favicon.ico" group-title="Denmark" tvg-country="DK",Globus Guld Country
+https://stream.probroadcast.dk/guldcountrymp3
+#EXTINF:-1 tvg-name="Globus Guld Jul" tvg-logo="" group-title="Denmark" tvg-country="DK",Globus Guld Jul
+https://stream.probroadcast.dk/guldjul
+#EXTINF:-1 tvg-name="Globus Guld Tonder" tvg-logo="" group-title="Denmark" tvg-country="DK",Globus Guld Tonder
+http://media.wlmm.dk:8000/guldtoender
+#EXTINF:-1 tvg-name="Globus Guld Tønder" tvg-logo="https://globusguld.dk/wp-content/uploads/fbrfg/apple-touch-icon.png" group-title="Denmark" tvg-country="DK",Globus Guld Tønder
+https://stream.probroadcast.dk/guldtoender
+#EXTINF:-1 tvg-name="GLR - Gentofte Lokal Radio" tvg-logo="https://fmscan.org/favicon.ico" group-title="Denmark" tvg-country="DK",GLR - Gentofte Lokal Radio
+https://live-bauerdk.sharp-stream.com/thevoice_dk_mp3
+#EXTINF:-1 tvg-name="go!FM" tvg-logo="https://www.gofm.dk/wp-content/uploads/2017/08/cropped-gofm-logo-512-32x32.png" group-title="Denmark" tvg-country="DK",go!FM
+https://radioserver.dk/gofm
+#EXTINF:-1 tvg-name="GO'NOVA i døgndrift" tvg-logo="https://ui-avatars.com/api/?name=GO%27NOVA+i+d%C3%B8gndrift&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",GO'NOVA i døgndrift
+https://live-bauerdk.sharp-stream.com/RP21_premium_96.aac
+#EXTINF:-1 tvg-name="Historyradio.org low bandwidth" tvg-logo="https://cdn-profiles.tunein.com/s361016/images/logod.jpg?t=639246983870000000" group-title="Denmark" tvg-country="DK",Historyradio.org low bandwidth
+https://cast1.asurahosting.com/proxy/historyr/stream.mp3
+#EXTINF:-1 tvg-name="Hits 1 Danmark" tvg-logo="https://ui-avatars.com/api/?name=Hits+1+Danmark&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Hits 1 Danmark
+https://hits1-audiomediaradio.radioca.st/hits1?dk=
+#EXTINF:-1 tvg-name="Hnrfm (80's)" tvg-logo="http://cdn-profiles.tunein.com/s363961/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",Hnrfm (80's)
+https://artemis.streamerr.co/listen/radio_hnr/radio.mp3
+#EXTINF:-1 tvg-name="Holbæk Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/holbaek-radio.png" group-title="Denmark" tvg-country="DK",Holbæk Radio
+https://stream.radiojar.com/t70n46q7608uv
+#EXTINF:-1 tvg-name="Holbæk Radio - Hits For Alle 104.7 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s298919/images/logoq.jpg?t=161487" group-title="Denmark" tvg-country="DK",Holbæk Radio - Hits For Alle 104.7 (Adult Hits)
+http://stream.radiojar.com/t70n46q7608uv
+#EXTINF:-1 tvg-name="Hvidovre Nærradio" tvg-logo="https://h-n-r.dk/wp-content/uploads/hnr_favicon-300x300.png" group-title="Denmark" tvg-country="DK",Hvidovre Nærradio
+https://stream.probroadcast.dk/hnrmp3
+#EXTINF:-1 tvg-name="Italo Sound Radio (Disco Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s163334q.png" group-title="Denmark" tvg-country="DK",Italo Sound Radio (Disco Music)
+https://icecast.italosound.com/italosoundlow
+#EXTINF:-1 tvg-name="Jazzkanalen" tvg-logo="" group-title="Denmark" tvg-country="DK",Jazzkanalen
+http://ca6.rcast.net:4058/;stream
+#EXTINF:-1 tvg-name="Julekanalen (Classic FM Jul)" tvg-logo="https://classicfm.dk/wp-content/uploads/2024/08/cropped-favicon_classic_fm-180x180.png" group-title="Denmark" tvg-country="DK",Julekanalen (Classic FM Jul)
+https://netradio.julekanalen.dk/julekanalen
+#EXTINF:-1 tvg-name="Kalaallit Nunaata Radioa" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtWvtFr-XA9EV4Ca7g0LgobSq355ZOHKyWVo8i0WkQ8Q&s" group-title="Denmark" tvg-country="DK",Kalaallit Nunaata Radioa
+https://knr.gl/radiolivestream
+#EXTINF:-1 tvg-name="Kvaegtorv Parser b18ea9 ctl" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Parser b18ea9 ctl
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9Xctl
+#EXTINF:-1 tvg-name="Kvaegtorv Parser b18ea9 nest" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Parser b18ea9 nest
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9Xnest
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 A" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 A
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9A
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 B" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 B
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9B
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 C" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 C
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9C
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 D" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 D
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9D
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 E" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 E
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9E
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 F" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 F
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9F
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 G" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 G
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9G
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 H" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 H
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9H
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 I" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 I
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9I
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 J" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 J
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9J
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 K" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 K
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9K
+#EXTINF:-1 tvg-name="Kvaegtorv Probe b18ea9 L" tvg-logo="" group-title="Denmark" tvg-country="DK",Kvaegtorv Probe b18ea9 L
+http://shoutcast3.streamingmedia.it:3038/;?s=b18ea9L
+#EXTINF:-1 tvg-name="København Jazz Radio" tvg-logo="" group-title="Denmark" tvg-country="DK",København Jazz Radio
+https://asima.out.airtime.pro:8000/radiojazzcopenhagen_a
+#EXTINF:-1 tvg-name="La Salsa Del Tren Del Sabor (Salsa Music)" tvg-logo="http://cdn-profiles.tunein.com/s274777/images/logoq.jpg?t=1" group-title="Denmark" tvg-country="DK",La Salsa Del Tren Del Sabor (Salsa Music)
+https://pstnet5.shoutcastnet.com:10374/stream
+#EXTINF:-1 tvg-name="Limfjord Mix" tvg-logo="" group-title="Denmark" tvg-country="DK",Limfjord Mix
+https://media.limfjordnetradio.dk/limfjord128
+#EXTINF:-1 tvg-name="Limfjord Mix" tvg-logo="" group-title="Denmark" tvg-country="DK",Limfjord Mix
+https://media.limfjordnetradio.dk/mix128
+#EXTINF:-1 tvg-name="Limfjord Plus" tvg-logo="https://websitebuilder.one.com/favicon/favicon.ico" group-title="Denmark" tvg-country="DK",Limfjord Plus
+http://media.limfjordnetradio.dk/plus128
+#EXTINF:-1 tvg-name="Limfjord Plus Slager" tvg-logo="https://websitebuilder.one.com/favicon/favicon.ico" group-title="Denmark" tvg-country="DK",Limfjord Plus Slager
+http://media.limfjordnetradio.dk/plusslager128
+#EXTINF:-1 tvg-name="Limfjord Slager" tvg-logo="" group-title="Denmark" tvg-country="DK",Limfjord Slager
+https://media.limfjordnetradio.dk/plusslageraac
+#EXTINF:-1 tvg-name="Lumi Radio" tvg-logo="" group-title="Denmark" tvg-country="DK",Lumi Radio
+http://stream2.wlmm.dk/syddanmark.m3u
+#EXTINF:-1 tvg-name="M Jazz Radio (Jazz)" tvg-logo="http://cdn-profiles.tunein.com/s342451/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",M Jazz Radio (Jazz)
+https://bit.ly/3XtTTHJ
+#EXTINF:-1 tvg-name="M-Jazz Radio" tvg-logo="https://www.mjazzradio.com/wp-content/uploads/2026/04/MJazzRadio-Cropped.png" group-title="Denmark" tvg-country="DK",M-Jazz Radio
+https://fra-pioneer01.dedicateware.com:1465/stream
+#EXTINF:-1 tvg-name="Magic Lumora Radio" tvg-logo="https://magiclumora.com/assets/favicon.png" group-title="Denmark" tvg-country="DK",Magic Lumora Radio
+https://streaming.radio.co/sea3f7bae2/listen
+#EXTINF:-1 tvg-name="Max Pop" tvg-logo="https://www.celsoazevedo.com/files/2026/max-pop.png" group-title="Denmark" tvg-country="DK",Max Pop
+https://stream.maxpop.dk/stream
+#EXTINF:-1 tvg-name="Meditation" tvg-logo="https://ui-avatars.com/api/?name=Meditation&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Meditation
+https://live-bauerdk.sharp-stream.com/RP12_premium_96.aac
+#EXTINF:-1 tvg-name="Midtfjord Radio / Radio Nibenitten" tvg-logo="" group-title="Denmark" tvg-country="DK",Midtfjord Radio / Radio Nibenitten
+http://stream.midtfjordradio.dk/netradio
+#EXTINF:-1 tvg-name="Mix 7" tvg-logo="https://ui-avatars.com/api/?name=Mix+7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Mix 7
+https://live-bauerdk.sharp-stream.com/Mix7.mp3
+#EXTINF:-1 tvg-name="Mix FM" tvg-logo="" group-title="Denmark" tvg-country="DK",Mix FM
+https://hello.citrus3.com:2020/stream/mixfm
+#EXTINF:-1 tvg-name="Mix FM (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s303461/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",Mix FM (Top 40 & Pop Music)
+https://hello.citrus3.com:8498/stream
+#EXTINF:-1 tvg-name="Musaiko" tvg-logo="" group-title="Denmark" tvg-country="DK",Musaiko
+http://fluo.muzaiko.saluton.dk:8000/radio.mp3
+#EXTINF:-1 tvg-name="Music for Dreams Radio" tvg-logo="" group-title="Denmark" tvg-country="DK",Music for Dreams Radio
+http://s2.radio.co/s0f2948883/listen
+#EXTINF:-1 tvg-name="myROCK" tvg-logo="https://radioplay.dk/tesla/static/favicons/radioplay-dk/apple-touch-icon.png" group-title="Denmark" tvg-country="DK",myROCK
+https://live-bauerdk.sharp-stream.com/myrock_dk_mp3
+#EXTINF:-1 tvg-name="myROCK Legends Of Rock" tvg-logo="https://www.celsoazevedo.com/files/2026/myrock-legends-of-rock.jpg" group-title="Denmark" tvg-country="DK",myROCK Legends Of Rock
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP19.aac
+#EXTINF:-1 tvg-name="Naestved Lokalradio" tvg-logo="https://ui-avatars.com/api/?name=Naestved+Lokalradio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Naestved Lokalradio
+https://solid67.streamupsolutions.com/proxy/wcwmpntf?mp=%2Fstream
+#EXTINF:-1 tvg-name="NM Server" tvg-logo="https://ui-avatars.com/api/?name=NM+Server&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",NM Server
+https://nm-server.stream.laut.fm/nm-server
+#EXTINF:-1 tvg-name="NMRadio" tvg-logo="https://nmradio.dk/wp-content/uploads/2023/07/afspiller-bg.jpg" group-title="Denmark" tvg-country="DK",NMRadio
+http://5.56.158.246:8000/stream
+#EXTINF:-1 tvg-name="nordic lodge copenhagen" tvg-logo="" group-title="Denmark" tvg-country="DK",nordic lodge copenhagen
+http://radio.streemlion.com:1160/stream
+#EXTINF:-1 tvg-name="Norea DK (Christian Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s97219q.png" group-title="Denmark" tvg-country="DK",Norea DK (Christian Talk)
+http://radio.norea.dk:8080
+#EXTINF:-1 tvg-name="Norea Radio" tvg-logo="" group-title="Denmark" tvg-country="DK",Norea Radio
+http://radio.norea.dk:8080/;
+#EXTINF:-1 tvg-name="Northernsounds" tvg-logo="https://ui-avatars.com/api/?name=Northernsounds&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Northernsounds
+https://northernsounds.stream.laut.fm/northernsounds
+#EXTINF:-1 tvg-name="Nova" tvg-logo="https://radioplay.dk/tesla/static/favicons/radioplay-dk/apple-touch-icon.png" group-title="Denmark" tvg-country="DK",Nova
+http://live-bauerdk.sharp-stream.com/nova128.mp3
+#EXTINF:-1 tvg-name="NOVA - Horsens 103.6 FM" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebListenBarLogoImageUrl/174.jpg?ver=1490690222" group-title="Denmark" tvg-country="DK",NOVA - Horsens 103.6 FM
+https://live-bauerdk.sharp-stream.com/nova_dk_mp3
+#EXTINF:-1 tvg-name="Nova 100 Dansk" tvg-logo="https://listenapi.s3.amazonaws.com/img/ConfigWebListenBarLogoImageUrl/202.jpg?ver=1490698010" group-title="Denmark" tvg-country="DK",Nova 100 Dansk
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac
+#EXTINF:-1 tvg-name="NOVA Top 40" tvg-logo="https://www.celsoazevedo.com/files/2026/nova-top-40-dk.jpg" group-title="Denmark" tvg-country="DK",NOVA Top 40
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP22.aac
+#EXTINF:-1 tvg-name="Ny Dansk Musik (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-ny-dansk-musik.jpg" group-title="Denmark" tvg-country="DK",Ny Dansk Musik (Rayo)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP26.aac
+#EXTINF:-1 tvg-name="NyhedsTjek.dk" tvg-logo="https://nyhedstjek.dk/favicon-32x32.png" group-title="Denmark" tvg-country="DK",NyhedsTjek.dk
+https://a12.asurahosting.com/listen/nyhedstjek.dk/radio.mp3
+#EXTINF:-1 tvg-name="Oasis (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-oasis-dk.jpg" group-title="Denmark" tvg-country="DK",Oasis (Rayo)
+https://live-bauerdk.sharp-stream.com/RP39_premium_96.aac
+#EXTINF:-1 tvg-name="Old School Hiphop (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-old-school-hiphop.jpg" group-title="Denmark" tvg-country="DK",Old School Hiphop (Rayo)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP35.aac
+#EXTINF:-1 tvg-name="PartyFM" tvg-logo="" group-title="Denmark" tvg-country="DK",PartyFM
+http://stream.partyfm.dk/Party320/
+#EXTINF:-1 tvg-name="Partyfm" tvg-logo="" group-title="Denmark" tvg-country="DK",Partyfm
+http://stream1.partyfm.dk/Party320
+#EXTINF:-1 tvg-name="PartyFM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s199406/images/logoq.jpg?t=163310" group-title="Denmark" tvg-country="DK",PartyFM (Dance & Electronic)
+http://stream1.partyfm.dk/Tunein128
+#EXTINF:-1 tvg-name="PartyFM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s199406/images/logoq.jpg?t=163310" group-title="Denmark" tvg-country="DK",PartyFM (Dance & Electronic)
+http://stream1.partyfm.dk/Tunein320
+#EXTINF:-1 tvg-name="PartyFM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s199406/images/logoq.jpg?t=163310" group-title="Denmark" tvg-country="DK",PartyFM (Dance & Electronic)
+https://stream1.partyfm.dk/Tunein128
+#EXTINF:-1 tvg-name="PartyFM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s199406/images/logoq.jpg?t=163310" group-title="Denmark" tvg-country="DK",PartyFM (Dance & Electronic)
+https://stream1.partyfm.dk/Tunein320
+#EXTINF:-1 tvg-name="PartyRadio.pro" tvg-logo="https://stream.partyradio.pro/static/uploads/partyradio/album_art.1785776464.png" group-title="Denmark" tvg-country="DK",PartyRadio.pro
+https://stream.partyradio.pro/listen/partyradio/stream
+#EXTINF:-1 tvg-name="Planet Rock (Danmark)" tvg-logo="https://www.celsoazevedo.com/files/2026/planet-rock-dk.jpg" group-title="Denmark" tvg-country="DK",Planet Rock (Danmark)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP40.aac
+#EXTINF:-1 tvg-name="Plantland Radio" tvg-logo="https://www.plantlandradio.com/favicon.png" group-title="Denmark" tvg-country="DK",Plantland Radio
+https://radio.plantlandradio.com/listen/plantland_radio/radio.mp3
+#EXTINF:-1 tvg-name="Pop FM" tvg-logo="https://ui-avatars.com/api/?name=Pop+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Pop FM
+https://live-bauerdk.sharp-stream.com/popfm_dk_mp3
+#EXTINF:-1 tvg-name="Pop FM - Premium" tvg-logo="https://ui-avatars.com/api/?name=Pop+FM+-+Premium&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Pop FM - Premium
+https://live-bauerdk.sharp-stream.com/popfm-premium_96.aac
+#EXTINF:-1 tvg-name="POP FM 80er" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/hmpru8q4znst.jpg" group-title="Denmark" tvg-country="DK",POP FM 80er
+https://live-bauerdk.sharp-stream.com//popfm80.mp3
+#EXTINF:-1 tvg-name="Pop FM 90er" tvg-logo="https://ui-avatars.com/api/?name=Pop+FM+90er&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Pop FM 90er
+https://live-bauerdk.sharp-stream.com/popfm90_prem_aac
+#EXTINF:-1 tvg-name="POP FM DK" tvg-logo="https://radioplay.dk/tesla/static/favicons/radioplay-dk/favicon.ico" group-title="Denmark" tvg-country="DK",POP FM DK
+http://live-bauerdk.sharp-stream.com/popfm128.mp3
+#EXTINF:-1 tvg-name="Psyradio - Chillout" tvg-logo="" group-title="Denmark" tvg-country="DK",Psyradio - Chillout
+http://komplex2.psyradio.org:8020/chillout/;
+#EXTINF:-1 tvg-name="Pulse 95.7 – SBN (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s362430/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",Pulse 95.7 – SBN (Dance & Electronic)
+https://sbnradio.dk/stream/3?source=tunein
+#EXTINF:-1 tvg-name="QuantumFM - SBN (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s362390/images/logoq.png?t=2" group-title="Denmark" tvg-country="DK",QuantumFM - SBN (Top 40 & Pop Music)
+https://sbnradio.dk/stream/2?source=tunein
+#EXTINF:-1 tvg-name="R&B Classics" tvg-logo="https://ui-avatars.com/api/?name=R%26B+Classics&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",R&B Classics
+https://live-bauerdk.sharp-stream.com/RP33_premium_96.aac
+#EXTINF:-1 tvg-name="R&B Modern" tvg-logo="https://ui-avatars.com/api/?name=R%26B+Modern&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",R&B Modern
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP34.aac
+#EXTINF:-1 tvg-name="r8Dio" tvg-logo="https://r8dio.dk/build/assets/favico-192x192-B9_OMIwG.png" group-title="Denmark" tvg-country="DK",r8Dio
+https://radio1.jfmtech.dk/r8dio
+#EXTINF:-1 tvg-name="Radio 100 - Premium" tvg-logo="https://ui-avatars.com/api/?name=Radio+100+-+Premium&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio 100 - Premium
+https://live-bauerdk.sharp-stream.com/radio100-premium_96.aac
+#EXTINF:-1 tvg-name="Radio 10FM" tvg-logo="https://ui-avatars.com/api/?name=Radio+10FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio 10FM
+https://stream.radio10fm.dk/stream
+#EXTINF:-1 tvg-name="Radio 40plus" tvg-logo="https://radio40plus.dk/images/logo_rund_150.png" group-title="Denmark" tvg-country="DK",Radio 40plus
+http://stream.radiosolutions.dk/radio40plus
+#EXTINF:-1 tvg-name="Radio 7 Ravensburg" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio 7 Ravensburg
+https://streams.radio7.de/rv/mp3-192/web/
+#EXTINF:-1 tvg-name="Radio Aap ki Awaz" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Aap ki Awaz
+http://162.244.80.106:11332/stream
+#EXTINF:-1 tvg-name="Radio ABC" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio ABC
+http://netradio.radioabc.dk/
+#EXTINF:-1 tvg-name="Radio ABC" tvg-logo="http://cdn-radiotime-logos.tunein.com/s8926q.png" group-title="Denmark" tvg-country="DK",Radio ABC
+https://radioserver.dk/abc
+#EXTINF:-1 tvg-name="Radio Alfa" tvg-logo="https://www.radioalfa.dk/wp-content/uploads/goliath/Radio-Alfa_Logo%20%282%29.png" group-title="Denmark" tvg-country="DK",Radio Alfa
+https://radioserver.dk/alfa
+#EXTINF:-1 tvg-name="Radio Alfa - Gold" tvg-logo="https://www.radioalfa.dk/wp-content/uploads/2022/01/AlfaGold_HVID-810x488.png" group-title="Denmark" tvg-country="DK",Radio Alfa - Gold
+https://radioserver.dk/alfaevent
+#EXTINF:-1 tvg-name="Radio Alfa Aarhus" tvg-logo="http://www.radioalfa.dk/wp-content/uploads/goliath/Radio-Alfa_Logo%20%282%29.png" group-title="Denmark" tvg-country="DK",Radio Alfa Aarhus
+https://radioserver.dk/alfaaarhus
+#EXTINF:-1 tvg-name="Radio Alfa Midtjylland" tvg-logo="https://alfa.side-walk.dk/logos/xEEssAXlAQ8G3lsJEBO21sOH2bkrz0SoiG1ZroEs.png" group-title="Denmark" tvg-country="DK",Radio Alfa Midtjylland
+https://radioserver.dk/alfamidt
+#EXTINF:-1 tvg-name="Radio Alfa Silkeborg" tvg-logo="http://www.radioalfa.dk/wp-content/uploads/goliath/Radio-Alfa_Logo%20%282%29.png" group-title="Denmark" tvg-country="DK",Radio Alfa Silkeborg
+https://radioserver.dk/alfasilk
+#EXTINF:-1 tvg-name="Radio Alfa Skive" tvg-logo="http://www.radioalfa.dk/wp-content/uploads/goliath/Radio-Alfa_Logo%20%282%29.png" group-title="Denmark" tvg-country="DK",Radio Alfa Skive
+https://radioserver.dk/alfaskive
+#EXTINF:-1 tvg-name="Radio Alfa Viborg" tvg-logo="http://cdn-profiles.tunein.com/s334263/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",Radio Alfa Viborg
+https://radioserver.dk/alfaviborg
+#EXTINF:-1 tvg-name="Radio ALR" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio ALR
+http://streamer.radio.co/s6a9beb92e/listen
+#EXTINF:-1 tvg-name="Radio Als" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-als.png" group-title="Denmark" tvg-country="DK",Radio Als
+https://stream.maxpop.dk/radioals
+#EXTINF:-1 tvg-name="Radio Beat (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s336841/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",Radio Beat (Dance & Electronic)
+https://a8.asurahosting.com:8060/radio.mp3
+#EXTINF:-1 tvg-name="Radio Boost" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Boost
+http://6434.cloudrad.io:8066/;
+#EXTINF:-1 tvg-name="Radio Boost 104.5 (Local Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s260202q.png" group-title="Denmark" tvg-country="DK",Radio Boost 104.5 (Local Music)
+http://149.202.22.75:8066/
+#EXTINF:-1 tvg-name="Radio Cecilia" tvg-logo="https://www.radiocecilia.dk/media/402a9278-0f89-4aee-8569-936488193e4b-400x400_logo.png" group-title="Denmark" tvg-country="DK",Radio Cecilia
+https://listen.radioking.com/radio/946191/stream/1017786
+#EXTINF:-1 tvg-name="Radio Denmark FM" tvg-logo="https://radioplay.dk/tesla/static/favicons/radioplay-dk/apple-touch-icon.png" group-title="Denmark" tvg-country="DK",Radio Denmark FM
+https://live-bauerdk.sharp-stream.com/radio100_dk_mp3
+#EXTINF:-1 tvg-name="Radio Dexter" tvg-logo="https://ui-avatars.com/api/?name=Radio+Dexter&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Dexter
+https://stream-14.aiir.com/2wk6lwqi4aevv
+#EXTINF:-1 tvg-name="Radio Diablo" tvg-logo="https://radiodiablo.dk/wp-content/uploads/2024/05/Diablo-Logo-BLACK.png" group-title="Denmark" tvg-country="DK",Radio Diablo
+http://radio1.jfmtech.dk/diablo.aac
+#EXTINF:-1 tvg-name="Radio Diablo (AAC)" tvg-logo="https://radiodiablo.dk/wp-content/uploads/2024/05/Diablo-Logo-BLACK-768x241.png" group-title="Denmark" tvg-country="DK",Radio Diablo (AAC)
+https://radio1.jfmtech.dk/diablo.aac
+#EXTINF:-1 tvg-name="Radio Diablo 107.7 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s59261/images/logoq.jpg?t=1740654166000" group-title="Denmark" tvg-country="DK",Radio Diablo 107.7 (World Music)
+https://radiodab.jfmtech.dk/diablodab
+#EXTINF:-1 tvg-name="Radio Faaborg Classic 24/7" tvg-logo="https://ui-avatars.com/api/?name=Radio+Faaborg+Classic+24%2F7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Faaborg Classic 24/7
+https://solid41.streamupsolutions.com/proxy/wrchdupm?mp=%2F%3Btype%3Dmp3
+#EXTINF:-1 tvg-name="Radio Fasanen Frederiksberg" tvg-logo="https://www.radiokultur.dk/favicon.ico" group-title="Denmark" tvg-country="DK",Radio Fasanen Frederiksberg
+https://c14.radioboss.fm:18228/stream
+#EXTINF:-1 tvg-name="Radio Favrskov" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-favrskov.png" group-title="Denmark" tvg-country="DK",Radio Favrskov
+https://radioserver.dk/fm104
+#EXTINF:-1 tvg-name="Radio Femern Fm" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Femern Fm
+https://stream.aiir.com/vriqq4choxsvv
+#EXTINF:-1 tvg-name="Radio Fløde" tvg-logo="https://ui-avatars.com/api/?name=Radio+Fl%C3%B8de&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Fløde
+https://radio2.digidi.net/listen/radio_flode/radio.mp3
+#EXTINF:-1 tvg-name="Radio Folk" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Folk
+http://stream.radiojar.com/fqt2y0ds97zuv
+#EXTINF:-1 tvg-name="Radio Freja" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Freja
+http://solid67.streamupsolutions.com:15507/stream
+#EXTINF:-1 tvg-name="Radio Globus" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Globus
+https://stream.probroadcast.dk/radioglobus
+#EXTINF:-1 tvg-name="Radio Haderslev" tvg-logo="https://radiohaderslev.dk/wp-content/uploads/2018/12/RadioHaderslev_PNG.png" group-title="Denmark" tvg-country="DK",Radio Haderslev
+http://media.wlmm.dk/radiohaderslevmp3
+#EXTINF:-1 tvg-name="Radio Halsnæs 105.3 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s120424/images/logoq.jpg?t=155627" group-title="Denmark" tvg-country="DK",Radio Halsnæs 105.3 (Top 40 & Pop Music)
+http://15790.cloudrad.io:9146/live
+#EXTINF:-1 tvg-name="Radio Helsingør FM" tvg-logo="https://fmscan.org/favicon.ico" group-title="Denmark" tvg-country="DK",Radio Helsingør FM
+https://stream.radiohelsingor.dk/rh
+#EXTINF:-1 tvg-name="Radio Horsens 91.1 (Local Music)" tvg-logo="http://cdn-profiles.tunein.com/s10265/images/logoq.jpg?t=151699" group-title="Denmark" tvg-country="DK",Radio Horsens 91.1 (Local Music)
+http://webradio.vlr.dk/vlrhorsens
+#EXTINF:-1 tvg-name="Radio HSR" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio HSR
+https://a6.asurahosting.com:7680/radio.mp3
+#EXTINF:-1 tvg-name="Radio Humleborg" tvg-logo="https://humleborg.dk/templates/yootheme/packages/theme-joomla/assets/images/favicon.png" group-title="Denmark" tvg-country="DK",Radio Humleborg
+http://media.wlmm.dk/humleborg.m3u
+#EXTINF:-1 tvg-name="Radio Humleborg" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Humleborg
+https://stream2.rcast.net/64145
+#EXTINF:-1 tvg-name="Radio Humleborg / Jazzkanalen 104.3 (Jazz)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s10786q.png" group-title="Denmark" tvg-country="DK",Radio Humleborg / Jazzkanalen 104.3 (Jazz)
+http://ca6.rcast.net:4058/;stream.mp3
+#EXTINF:-1 tvg-name="Radio IIII" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio IIII
+https://netradio.radio4.dk/radio4
+#EXTINF:-1 tvg-name="Radio Jazz" tvg-logo="https://ui-avatars.com/api/?name=Radio+Jazz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Jazz
+https://radiojazzcopenhagen.out.airtime.pro/radiojazzcopenhagen_a
+#EXTINF:-1 tvg-name="Radio Karen" tvg-logo="https://radiokaren.dk/favicon-180.png" group-title="Denmark" tvg-country="DK",Radio Karen
+https://s4.ssl-stream.com/listen/radio_karen/stream1
+#EXTINF:-1 tvg-name="Radio Klitholm - Det Ny Kanal 1" tvg-logo="https://radioklitholm.dk/wp-content/uploads/2022/11/sortlogo.png" group-title="Denmark" tvg-country="DK",Radio Klitholm - Det Ny Kanal 1
+http://stream.radioklitholm.dk:8000/stream
+#EXTINF:-1 tvg-name="Radio Koge" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Koge
+http://stream.wlmm.dk/stream/53/;
+#EXTINF:-1 tvg-name="Radio Kolding" tvg-logo="https://ui-avatars.com/api/?name=Radio+Kolding&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Kolding
+https://s4.radio.co/sf3f766dec/listen
+#EXTINF:-1 tvg-name="Radio Kultur 97.7" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Kultur 97.7
+http://198.7.62.157:8278/;
+#EXTINF:-1 tvg-name="Radio Kultur 97.7 (Arabic Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s259956q.png" group-title="Denmark" tvg-country="DK",Radio Kultur 97.7 (Arabic Music)
+http://198.7.62.157:8278/
+#EXTINF:-1 tvg-name="Radio Limfjord" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Limfjord
+http://media.limfjordnetradio.dk/limfjord128
+#EXTINF:-1 tvg-name="Radio M" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio M
+https://radioserver.dk/radiom
+#EXTINF:-1 tvg-name="Radio Marlab" tvg-logo="https://ui-avatars.com/api/?name=Radio+Marlab&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Marlab
+https://marlab.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio MFK" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio MFK
+http://stream1.radiomfk.dk/radiomfk
+#EXTINF:-1 tvg-name="Radio Midtsjælland" tvg-logo="https://radiomidt.dk/img/radiomidt_logo.png" group-title="Denmark" tvg-country="DK",Radio Midtsjælland
+http://player.radiomidt.dk/broadwave.mp3
+#EXTINF:-1 tvg-name="Radio MidtSjælland (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s304064/images/logoq.png" group-title="Denmark" tvg-country="DK",Radio MidtSjælland (Top 40 & Pop Music)
+http://netradio.radiomidt.dk/
+#EXTINF:-1 tvg-name="Radio Mælkebøtten" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Mælkebøtten
+http://live2.rcast.net:8722/;stream
+#EXTINF:-1 tvg-name="Radio Nord" tvg-logo="http://cdn-radiotime-logos.tunein.com/s269114q.png" group-title="Denmark" tvg-country="DK",Radio Nord
+http://netradio.radionord.dk:8000/RadioNord
+#EXTINF:-1 tvg-name="Radio Nord 95.1 (80's)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s269114q.png" group-title="Denmark" tvg-country="DK",Radio Nord 95.1 (80's)
+https://netradio.radionord.dk:8443/RadioNord
+#EXTINF:-1 tvg-name="Radio Odsherred" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Odsherred
+http://87.104.40.139:88/broadwave.mp3
+#EXTINF:-1 tvg-name="Radio Odsherred 107.9 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s8725q.png" group-title="Denmark" tvg-country="DK",Radio Odsherred 107.9 (Top 40 & Pop Music)
+http://87.104.40.139:88/broadwave.mp3?src=1&rate=1
+#EXTINF:-1 tvg-name="Radio Panini" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Panini
+https://radi-panini.radiocult.fm/stream
+#EXTINF:-1 tvg-name="Radio Playback" tvg-logo="http://radioplayback.dk/favicon.ico" group-title="Denmark" tvg-country="DK",Radio Playback
+http://stream02.radioplayback.dk/stream
+#EXTINF:-1 tvg-name="Radio Playback" tvg-logo="https://radioplayback.dk/wp-content/uploads/2020/02/RPB-logo-e1581174186741.png" group-title="Denmark" tvg-country="DK",Radio Playback
+https://stream02.radioplayback.dk/stream
+#EXTINF:-1 tvg-name="Radio Retro" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Retro
+http://10336.cloudrad.io:9010/live
+#EXTINF:-1 tvg-name="Radio Retro DK 105.3 (80's)" tvg-logo="http://cdn-profiles.tunein.com/s354889/images/logoq.jpg?t=1" group-title="Denmark" tvg-country="DK",Radio Retro DK 105.3 (80's)
+https://audio.cloudrad.io/2154017e/live
+#EXTINF:-1 tvg-name="Radio Ringkøbing" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Ringkøbing
+http://netradio.radioringkobing.dk:8000/;
+#EXTINF:-1 tvg-name="Radio Sabur" tvg-logo="https://dzemat.sabur.dk/radio/logo.png" group-title="Denmark" tvg-country="DK",Radio Sabur
+https://dzemat.sabur.dk/radio/radio.mp3
+#EXTINF:-1 tvg-name="Radio Silkeborg" tvg-logo="https://ui-avatars.com/api/?name=Radio+Silkeborg&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Silkeborg
+https://radioserver.dk/silkeborg
+#EXTINF:-1 tvg-name="Radio Skive" tvg-logo="https://ui-avatars.com/api/?name=Radio+Skive&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Skive
+https://radioserver.dk/skive
+#EXTINF:-1 tvg-name="Radio SLR Holbæk" tvg-logo="https://netradio.radioslr.dk/player/images/cover.jpg" group-title="Denmark" tvg-country="DK",Radio SLR Holbæk
+https://stream.probroadcast.dk/holbaekmp3
+#EXTINF:-1 tvg-name="Radio SLR Kalundborg" tvg-logo="https://netradio.radioslr.dk/player/images/cover.jpg" group-title="Denmark" tvg-country="DK",Radio SLR Kalundborg
+https://stream.probroadcast.dk/kalundborgmp3
+#EXTINF:-1 tvg-name="Radio SLR Køge" tvg-logo="https://netradio.radioslr.dk/player/images/cover.jpg" group-title="Denmark" tvg-country="DK",Radio SLR Køge
+https://stream.probroadcast.dk/slrkoegemp3
+#EXTINF:-1 tvg-name="Radio SLR Ringsted" tvg-logo="https://netradio.radioslr.dk/player/images/cover.jpg" group-title="Denmark" tvg-country="DK",Radio SLR Ringsted
+https://stream.probroadcast.dk/ringstedmp3
+#EXTINF:-1 tvg-name="Radio SLR Slagelse" tvg-logo="https://ui-avatars.com/api/?name=Radio+SLR+Slagelse&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio SLR Slagelse
+https://stream.probroadcast.dk/slagelsemp3
+#EXTINF:-1 tvg-name="Radio SLR Vordingborg" tvg-logo="https://netradio.radioslr.dk/player/images/cover.jpg" group-title="Denmark" tvg-country="DK",Radio SLR Vordingborg
+https://stream.probroadcast.dk/vordingborgmp3
+#EXTINF:-1 tvg-name="Radio Soft" tvg-logo="https://ui-avatars.com/api/?name=Radio+Soft&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Soft
+https://live-bauerdk.sharp-stream.com/radiosoft_dk_mp3
+#EXTINF:-1 tvg-name="Radio Soft - Københavns NR - Bispebjerg LR - Bella Chr" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Soft - Københavns NR - Bispebjerg LR - Bella Chr
+https://live-bauerdk.sharp-stream.com/radiosoft_dk_tunein_mp3
+#EXTINF:-1 tvg-name="Radio Soft Classic" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-soft-classic.jpg" group-title="Denmark" tvg-country="DK",Radio Soft Classic
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP08.aac
+#EXTINF:-1 tvg-name="Radio Soft Modern" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-soft-modern.jpg" group-title="Denmark" tvg-country="DK",Radio Soft Modern
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP09.aac
+#EXTINF:-1 tvg-name="Radio Solo" tvg-logo="https://radiosolo.dk/wp-content/uploads/2021/06/radiosolo.svg" group-title="Denmark" tvg-country="DK",Radio Solo
+https://radioserver.dk/solo
+#EXTINF:-1 tvg-name="Radio Sonik - 80s and more" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sonik+-+80s+and+more&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Sonik - 80s and more
+https://str01.fluidstream.net/Fluid01_7210.aac
+#EXTINF:-1 tvg-name="Radio Stellar – SBN (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s362388/images/logoq.png?t=2" group-title="Denmark" tvg-country="DK",Radio Stellar – SBN (Adult Hits)
+https://sbnradio.dk/stream/1?source=tunein
+#EXTINF:-1 tvg-name="Radio Sydhavsoerne Lolland" tvg-logo="https://netradio.dk/img/rs.png" group-title="Denmark" tvg-country="DK",Radio Sydhavsoerne Lolland
+https://radio1.jfmtech.dk/sydhavlolland
+#EXTINF:-1 tvg-name="Radio SydhavsØerne" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sydhavs%C3%98erne&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio SydhavsØerne
+https://radio1.jfmtech.dk/sydhavfalster
+#EXTINF:-1 tvg-name="Radio Tønder" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-tonder.png" group-title="Denmark" tvg-country="DK",Radio Tønder
+https://listen.radioking.com/radio/741628/stream/808090
+#EXTINF:-1 tvg-name="Radio Varde" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Varde
+http://stream.wlmm.dk/radiovardemp3
+#EXTINF:-1 tvg-name="Radio Vesterbro" tvg-logo="https://player.radiovesterbro.dk/vesterbrofacebookshare.jpg" group-title="Denmark" tvg-country="DK",Radio Vesterbro
+https://sonic.mediacp.eu/8030/stream
+#EXTINF:-1 tvg-name="Radio Viborg" tvg-logo="https://radioviborg.dk/wp-content/uploads/2017/09/cropped-favicon-180x180.png" group-title="Denmark" tvg-country="DK",Radio Viborg
+https://webradio.radioviborg.dk/viborg
+#EXTINF:-1 tvg-name="Radio Viborg 105.0 (Trance)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s10055q.png" group-title="Denmark" tvg-country="DK",Radio Viborg 105.0 (Trance)
+http://netradio.radioviborg.dk/vib11d
+#EXTINF:-1 tvg-name="Radio Viborg Vestjylland" tvg-logo="https://radioviborg.dk/wp-content/uploads/sites/4/2026/10/cropped-Radio_Viborg_favicon-270x270.png" group-title="Denmark" tvg-country="DK",Radio Viborg Vestjylland
+https://netradio.radioviborg.dk/vib6d
+#EXTINF:-1 tvg-name="Radio Vinyl (Danmark)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-vinyl-dk.jpg" group-title="Denmark" tvg-country="DK",Radio Vinyl (Danmark)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP01.aac
+#EXTINF:-1 tvg-name="Radio Viva" tvg-logo="https://radioviva.dk/wp-content/themes/radioviva_dk/images/logo.svg" group-title="Denmark" tvg-country="DK",Radio Viva
+http://stream.wlmm.dk/radioviva
+#EXTINF:-1 tvg-name="Radio Viva - Kolding" tvg-logo="https://radioviva.dk/wp-content/themes/radioviva_dk/images/viva_logo.png" group-title="Denmark" tvg-country="DK",Radio Viva - Kolding
+https://stream.probroadcast.dk/radioviva
+#EXTINF:-1 tvg-name="Radio VLR" tvg-logo="https://vlr.dk/wp-content/uploads/sites/3/2024/08/cropped-favicon_vlr-1-180x180.png" group-title="Denmark" tvg-country="DK",Radio VLR
+https://netradio.vlr.dk/vlr8d
+#EXTINF:-1 tvg-name="Radio VLR - Classic Christmas" tvg-logo="https://vlr.dk/wp-content/uploads/sites/3/2024/08/cropped-favicon_vlr-1-180x180.png" group-title="Denmark" tvg-country="DK",Radio VLR - Classic Christmas
+https://netradio.vlr.dk/popup2
+#EXTINF:-1 tvg-name="Radio VLR 101.7 (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s73811/images/logoq.png?t=1651568589000" group-title="Denmark" tvg-country="DK",Radio VLR 101.7 (Dance & Electronic)
+http://webradio.vlr.dk/vlrvejle
+#EXTINF:-1 tvg-name="Radio VLR 107.0 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s10938/images/logoq.png?t=1699952316000" group-title="Denmark" tvg-country="DK",Radio VLR 107.0 (Adult Hits)
+http://webradio.vlr.dk/vlrfredericia
+#EXTINF:-1 tvg-name="Radio VLR 107.0 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s10938/images/logoq.png?t=1699952316000" group-title="Denmark" tvg-country="DK",Radio VLR 107.0 (Adult Hits)
+https://webradio.vlr.dk/vlrfredericia
+#EXTINF:-1 tvg-name="Radio Weekend" tvg-logo="https://ui-avatars.com/api/?name=Radio+Weekend&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radio Weekend
+https://usa2.fastcast4u.com/proxy/rolars00?mp=%2F1
+#EXTINF:-1 tvg-name="Radio Ådalen - Ødsted" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Ådalen - Ødsted
+http://stream2.radiosolutions.dk/radioaadalen
+#EXTINF:-1 tvg-name="Radio Øst FM" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Øst FM
+https://stream.probroadcast.dk/oestfmmp3
+#EXTINF:-1 tvg-name="Radio Østsjælland Rollo" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio Østsjælland Rollo
+http://stream.radiosolutions.dk/rollo
+#EXTINF:-1 tvg-name="Radio4" tvg-logo="" group-title="Denmark" tvg-country="DK",Radio4
+http://netradio.radio4.dk/radio4
+#EXTINF:-1 tvg-name="Radio4 103.0 (Music Talk)" tvg-logo="http://cdn-profiles.tunein.com/s323851/images/logoq.png?t=3" group-title="Denmark" tvg-country="DK",Radio4 103.0 (Music Talk)
+https://netradio.radio4.dk/radio4?dist=tunein
+#EXTINF:-1 tvg-name="RadioFLR" tvg-logo="" group-title="Denmark" tvg-country="DK",RadioFLR
+http://play.radioflr.dk:9000/stream
+#EXTINF:-1 tvg-name="RadioFLR (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s352807/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",RadioFLR (Top 40 & Pop Music)
+https://faxe.jtw.dk/stream
+#EXTINF:-1 tvg-name="Radiomb - Radio Mælkebøtten" tvg-logo="http://cdn-profiles.tunein.com/s334398/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",Radiomb - Radio Mælkebøtten
+https://stream.rcast.net/68445
+#EXTINF:-1 tvg-name="Radiomb - Radio Mælkebøtten" tvg-logo="http://cdn-profiles.tunein.com/s334398/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",Radiomb - Radio Mælkebøtten
+https://stream2.rcast.net/68445/
+#EXTINF:-1 tvg-name="Radiomojn-gold.dk" tvg-logo="https://ui-avatars.com/api/?name=Radiomojn-gold.dk&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Radiomojn-gold.dk
+https://listen.radioking.com/radio/698273/stream/763235
+#EXTINF:-1 tvg-name="Rar" tvg-logo="" group-title="Denmark" tvg-country="DK",Rar
+http://techno-low.rautemusik.fm/
+#EXTINF:-1 tvg-name="Reservatet.fm (Music)" tvg-logo="http://cdn-profiles.tunein.com/s339658/images/logoq.jpg?t=2" group-title="Denmark" tvg-country="DK",Reservatet.fm (Music)
+https://stream.reservatet.fm/live.mp3
+#EXTINF:-1 tvg-name="Retro Millennium" tvg-logo="" group-title="Denmark" tvg-country="DK",Retro Millennium
+https://tx-2.retro-radio.dk/TX-2
+#EXTINF:-1 tvg-name="Retro Radio - JUL" tvg-logo="" group-title="Denmark" tvg-country="DK",Retro Radio - JUL
+https://tx-1.retro-radio.dk/TX-1
+#EXTINF:-1 tvg-name="Retro-Radio" tvg-logo="" group-title="Denmark" tvg-country="DK",Retro-Radio
+http://stream128.retro-radio.dk/retro
+#EXTINF:-1 tvg-name="Retro-Radio Jul" tvg-logo="" group-title="Denmark" tvg-country="DK",Retro-Radio Jul
+http://isstream.kanalplus.fm/TX-1
+#EXTINF:-1 tvg-name="Retro-Radio Millennium" tvg-logo="http://cdn-profiles.tunein.com/s285057/images/logoq.jpg?t=1" group-title="Denmark" tvg-country="DK",Retro-Radio Millennium
+http://tx-2.retro-radio.dk/TX-2
+#EXTINF:-1 tvg-name="Retro1" tvg-logo="http://cdn-radiotime-logos.tunein.com/s113667q.png" group-title="Denmark" tvg-country="DK",Retro1
+http://streammp3.retro-radio.dk/retro-mp3
+#EXTINF:-1 tvg-name="Rockkanalen" tvg-logo="http://www.kanalplus.fm/favicon.ico" group-title="Denmark" tvg-country="DK",Rockkanalen
+http://stream.kanalplus.fm/kp96
+#EXTINF:-1 tvg-name="Rockkanalen (Rock)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s209245q.png" group-title="Denmark" tvg-country="DK",Rockkanalen (Rock)
+https://stream.kanalplus.fm/kp128
+#EXTINF:-1 tvg-name="Rockkanalen 128" tvg-logo="http://cdn-radiotime-logos.tunein.com/s209245q.png" group-title="Denmark" tvg-country="DK",Rockkanalen 128
+http://stream.kanalplus.fm/kp128
+#EXTINF:-1 tvg-name="Roskilde" tvg-logo="https://assets.laut.fm/bec1cba4151a0e717dc27f32c695b050?t=_120x120" group-title="Denmark" tvg-country="DK",Roskilde
+https://roskilde.stream.laut.fm/roskilde
+#EXTINF:-1 tvg-name="Skaga FM" tvg-logo="http://skagafm.dk/skagafm/wp-content/uploads/Logo.png" group-title="Denmark" tvg-country="DK",Skaga FM
+http://stream.wlmm.dk/skagafm.m3u
+#EXTINF:-1 tvg-name="SkagaFM" tvg-logo="https://skagafm.dk/skagafm/wp-content/uploads/2024/08/cropped-Skaermbillede-2024-08-29-kl.-14.20.49-180x180.png" group-title="Denmark" tvg-country="DK",SkagaFM
+https://stream.probroadcast.dk/skagafm
+#EXTINF:-1 tvg-name="Skala FM" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2024/08/cropped-favicon_skala-180x180.png" group-title="Denmark" tvg-country="DK",Skala FM
+http://webradio.skala.fm/kolding
+#EXTINF:-1 tvg-name="Skala FM" tvg-logo="https://skala.fm/wp-content/uploads/sites/2/2024/08/cropped-favicon_skala-180x180.png" group-title="Denmark" tvg-country="DK",Skala FM
+https://netradio.skala.fm/ska8d
+#EXTINF:-1 tvg-name="Skala FM 101.7 (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s59265/images/logoq.png?t=1732889981000" group-title="Denmark" tvg-country="DK",Skala FM 101.7 (00's Music)
+http://netradio.skala.fm/ska8d
+#EXTINF:-1 tvg-name="Skala FM Fyn" tvg-logo="https://classicpop.dk/wp-content/uploads/sites/6/2026/10/Skala.fm_logo_260x260_runde_hjoerner_med_pil_til_player.png" group-title="Denmark" tvg-country="DK",Skala FM Fyn
+https://netradio.skala.fm/ska12a
+#EXTINF:-1 tvg-name="Skala FM Midtjylland" tvg-logo="https://www.celsoazevedo.com/files/2026/skala-fm-dk.png" group-title="Denmark" tvg-country="DK",Skala FM Midtjylland
+https://dab.jfmedier.dk/11dskala
+#EXTINF:-1 tvg-name="Skala FM Sydvestjylland" tvg-logo="https://classicpop.dk/wp-content/uploads/sites/6/2026/10/Skala.fm_logo_260x260_runde_hjoerner_med_pil_til_player.png" group-title="Denmark" tvg-country="DK",Skala FM Sydvestjylland
+https://netradio.skala.fm/ska9d
+#EXTINF:-1 tvg-name="Skala FM Sønderjylland" tvg-logo="https://classicpop.dk/wp-content/uploads/sites/6/2026/10/Skala.fm_logo_260x260_runde_hjoerner_med_pil_til_player.png" group-title="Denmark" tvg-country="DK",Skala FM Sønderjylland
+https://netradio.skala.fm/ska9b
+#EXTINF:-1 tvg-name="Skala FM Vestjylland" tvg-logo="https://classicpop.dk/wp-content/uploads/sites/6/2026/10/Skala.fm_logo_260x260_runde_hjoerner_med_pil_til_player.png" group-title="Denmark" tvg-country="DK",Skala FM Vestjylland
+https://netradio.skala.fm/ska6d
+#EXTINF:-1 tvg-name="Skala FM Østjylland" tvg-logo="https://www.celsoazevedo.com/files/2026/skala-fm-dk.png" group-title="Denmark" tvg-country="DK",Skala FM Østjylland
+https://dab.jfmedier.dk/8askala
+#EXTINF:-1 tvg-name="Sommerhits" tvg-logo="https://ui-avatars.com/api/?name=Sommerhits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Sommerhits
+https://live-bauerdk.sharp-stream.com/RP02_premium_96.aac
+#EXTINF:-1 tvg-name="Sydhavnsbølgen" tvg-logo="https://sydhavnsboelgen.dk/favicon.ico" group-title="Denmark" tvg-country="DK",Sydhavnsbølgen
+https://sydhavnsblgen.radiocult.fm/stream
+#EXTINF:-1 tvg-name="Tango Copenhagen" tvg-logo="https://tangocopenhagen.radio/wp-content/uploads/2019/03/logo-square-large-2-comp.png" group-title="Denmark" tvg-country="DK",Tango Copenhagen
+https://tangocopenhagen.stream.laut.fm/tangocopenhagen
+#EXTINF:-1 tvg-name="Tango Copenhagen Radio" tvg-logo="" group-title="Denmark" tvg-country="DK",Tango Copenhagen Radio
+https://tangocopenhagen.stream.laut.fm/tangocopenhagen?t302=2021-01-15_18-47-40&uuid=64db9a91-4a6e-4bc8-ba24-26a2fa7f24d0
+#EXTINF:-1 tvg-name="TechnoBase.FM - AACplus 96k" tvg-logo="" group-title="Denmark" tvg-country="DK",TechnoBase.FM - AACplus 96k
+http://listen.technobase.fm/tunein-aacplus-pls
+#EXTINF:-1 tvg-name="TechnoBase.FM - MP3 192k" tvg-logo="" group-title="Denmark" tvg-country="DK",TechnoBase.FM - MP3 192k
+http://listen.technobase.fm/tunein-mp3-pls
+#EXTINF:-1 tvg-name="The Lake (Indie Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s229623q.png" group-title="Denmark" tvg-country="DK",The Lake (Indie Music)
+https://thelakeradio.radioca.st/;
+#EXTINF:-1 tvg-name="The Lake Radio" tvg-logo="http://thelakeradio.com/favicon.ico" group-title="Denmark" tvg-country="DK",The Lake Radio
+http://hyades.shoutca.st:8627/
+#EXTINF:-1 tvg-name="The Lake Radio" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_y-rKrhgLZlQQVkl_54LtwGcYktgPfmZyis3ZFzlcsQh00QJjQFKPDWXn&s=10" group-title="Denmark" tvg-country="DK",The Lake Radio
+http://hyades.shoutca.st:8627/stream
+#EXTINF:-1 tvg-name="The Voice" tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/173.svg?ver=1490628415" group-title="Denmark" tvg-country="DK",The Voice
+http://live-bauerdk.sharp-stream.com/voice128.mp3
+#EXTINF:-1 tvg-name="The Voice In The Mix" tvg-logo="https://www.celsoazevedo.com/files/2026/the-voice-in-the-mix-dk.jpg" group-title="Denmark" tvg-country="DK",The Voice In The Mix
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP16.aac
+#EXTINF:-1 tvg-name="The Voice K-Pop" tvg-logo="https://ui-avatars.com/api/?name=The+Voice+K-Pop&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",The Voice K-Pop
+https://live-bauerdk.sharp-stream.com/RP36_premium_96.aac
+#EXTINF:-1 tvg-name="The Voice Throwback" tvg-logo="https://www.celsoazevedo.com/files/2026/the-voice-throwback-dk.jpg" group-title="Denmark" tvg-country="DK",The Voice Throwback
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP17.aac
+#EXTINF:-1 tvg-name="The Voice Urban" tvg-logo="https://www.celsoazevedo.com/files/2026/the-voice-urban-dk.jpg" group-title="Denmark" tvg-country="DK",The Voice Urban
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP15.aac
+#EXTINF:-1 tvg-name="TNT Radio" tvg-logo="https://ui-avatars.com/api/?name=TNT+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",TNT Radio
+https://usa18.fastcast4u.com/proxy/tanderse2?mp=%2F1
+#EXTINF:-1 tvg-name="Top 100 Listen (Rayo)" tvg-logo="https://www.celsoazevedo.com/files/2026/rayo-top-100-listen.jpg" group-title="Denmark" tvg-country="DK",Top 100 Listen (Rayo)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP25.aac
+#EXTINF:-1 tvg-name="UMLANDO Radio" tvg-logo="http://cdn-profiles.tunein.com/s157120/images/logoq.jpg?t=154774" group-title="Denmark" tvg-country="DK",UMLANDO Radio
+https://a2.asurahosting.com:6520/radio.mp3
+#EXTINF:-1 tvg-name="Uniradioen (Indie Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1406q.png" group-title="Denmark" tvg-country="DK",Uniradioen (Indie Music)
+http://uniradio.out.airtime.pro:8000/uniradio_a
+#EXTINF:-1 tvg-name="Uniradioen (Indie Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1406q.png" group-title="Denmark" tvg-country="DK",Uniradioen (Indie Music)
+https://uniradio.out.airtime.pro:8000/uniradio_a
+#EXTINF:-1 tvg-name="Valentines Radio" tvg-logo="https://ui-avatars.com/api/?name=Valentines+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Valentines Radio
+https://live-bauerdk.sharp-stream.com/RP18_premium_96.aac
+#EXTINF:-1 tvg-name="VaporFM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s337494/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",VaporFM (Dance & Electronic)
+https://vaporfm.com/stream/128
+#EXTINF:-1 tvg-name="VaporFM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s337494/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",VaporFM (Dance & Electronic)
+https://vaporfm.com/stream/192
+#EXTINF:-1 tvg-name="VaporFM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s337494/images/logoq.png?t=1" group-title="Denmark" tvg-country="DK",VaporFM (Dance & Electronic)
+https://vaporfm.com/stream/320
+#EXTINF:-1 tvg-name="Varde-radio" tvg-logo="https://assets.laut.fm/23dc87aacdd5e3911ed3f2b0e716dcaa?t=_120x120" group-title="Denmark" tvg-country="DK",Varde-radio
+https://varde-radio.stream.laut.fm/varde-radio
+#EXTINF:-1 tvg-name="Vendsyssel FM" tvg-logo="" group-title="Denmark" tvg-country="DK",Vendsyssel FM
+http://voksenradio.dk:8002/
+#EXTINF:-1 tvg-name="Vendsyssel FM (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s257355/images/logoq.jpg?t=157668" group-title="Denmark" tvg-country="DK",Vendsyssel FM (World Music)
+http://voksenradio.dk:8002/;?sid=1
+#EXTINF:-1 tvg-name="Vinyl Hits" tvg-logo="" group-title="Denmark" tvg-country="DK",Vinyl Hits
+http://stream.vinylhits.dk/vinylaac
+#EXTINF:-1 tvg-name="Vinylhits" tvg-logo="https://ui-avatars.com/api/?name=Vinylhits&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",Vinylhits
+https://stream.vinylhits.dk/vinylmp3
+#EXTINF:-1 tvg-name="Vinylhits.dk" tvg-logo="http://cdn-profiles.tunein.com/s299628/images/logoq.jpg" group-title="Denmark" tvg-country="DK",Vinylhits.dk
+http://stream.vinylhits.dk/vinylmp3
+#EXTINF:-1 tvg-name="VIPradio Christmas" tvg-logo="" group-title="Denmark" tvg-country="DK",VIPradio Christmas
+http://149.56.175.167:5505//;stream.mp3
+#EXTINF:-1 tvg-name="VIPradio One World" tvg-logo="https://ui-avatars.com/api/?name=VIPradio+One+World&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Denmark" tvg-country="DK",VIPradio One World
+https://usa6.fastcast4u.com/proxy/vipradio_one?mp=%2F1
+#EXTINF:-1 tvg-name="VLR Fyn" tvg-logo="https://player.jfmradio.dk/wp-content/uploads/2026/12/vlr-logo.png" group-title="Denmark" tvg-country="DK",VLR Fyn
+https://netradio.vlr.dk/vlr12a
+#EXTINF:-1 tvg-name="VLR Midtjylland" tvg-logo="https://player.jfmradio.dk/wp-content/uploads/2026/12/vlr-logo.png" group-title="Denmark" tvg-country="DK",VLR Midtjylland
+https://netradio.vlr.dk/vlr11d
+#EXTINF:-1 tvg-name="VLR Sydvestjylland" tvg-logo="https://player.jfmradio.dk/wp-content/uploads/2026/12/vlr-logo.png" group-title="Denmark" tvg-country="DK",VLR Sydvestjylland
+https://netradio.vlr.dk/vlr9d
+#EXTINF:-1 tvg-name="VLR Sønderjylland" tvg-logo="https://player.jfmradio.dk/wp-content/uploads/2026/12/vlr-logo.png" group-title="Denmark" tvg-country="DK",VLR Sønderjylland
+https://netradio.vlr.dk/vlr9b
+#EXTINF:-1 tvg-name="VLR Vestjylland" tvg-logo="https://www.celsoazevedo.com/files/2026/vlr-dk.png" group-title="Denmark" tvg-country="DK",VLR Vestjylland
+https://netradio.vlr.dk/vlr6d
+#EXTINF:-1 tvg-name="VLR Østjylland" tvg-logo="https://www.celsoazevedo.com/files/2026/vlr-dk.png" group-title="Denmark" tvg-country="DK",VLR Østjylland
+https://dab.jfmedier.dk/8avlr
+#EXTINF:-1 tvg-name="Vox Pop" tvg-logo="" group-title="Denmark" tvg-country="DK",Vox Pop
+http://stream.midlar.fo/voxpop-128
+#EXTINF:-1 tvg-name="World Music Radio" tvg-logo="https://cdn.onlineradiobox.com/img/logo/2/87222.v2.png" group-title="Denmark" tvg-country="DK",World Music Radio
+http://stream.wlmm.dk:8010/wmr
+#EXTINF:-1 tvg-name="World Music Radio" tvg-logo="http://wmr.dk/logo.png" group-title="Denmark" tvg-country="DK",World Music Radio
+http://stream.wlmm.dk:8010/wmrmp3
+#EXTINF:-1 tvg-name="World Music Radio (WMR)" tvg-logo="https://elradioescucha.net/wp-content/uploads/2020/04/world-music-radio-logo-11-04-2020.jpg?w=768" group-title="Denmark" tvg-country="DK",World Music Radio (WMR)
+https://radioserver.dk/wmr
+#EXTINF:-1 tvg-name="X FM K" tvg-logo="" group-title="Denmark" tvg-country="DK",X FM K
+https://uniradio.out.airtime.pro/uniradio_a

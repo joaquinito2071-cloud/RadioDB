@@ -1,0 +1,267 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="101.8 Rocks" tvg-logo="https://1018.rocks/wp-content/uploads/2023/09/Rock165-250x250.png" group-title="Sri Lanka" tvg-country="LK",101.8 Rocks
+https://dc02.onlineradio.voaplus.com/tnlradio
+#EXTINF:-1 tvg-name="AfroGlobe Radio 24/7" tvg-logo="https://afro-music-world.web.app/icons/apple-touch-icon.png" group-title="Sri Lanka" tvg-country="LK",AfroGlobe Radio 24/7
+https://afro-radio.afroglobe.workers.dev/radio.mp3
+#EXTINF:-1 tvg-name="Alaiyoli (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s356084/images/logoq.png?t=1" group-title="Sri Lanka" tvg-country="LK",Alaiyoli (Indian Music)
+https://c25.radioboss.fm:8424/stream
+#EXTINF:-1 tvg-name="Arnuka Global Radio" tvg-logo="https://assets.laut.fm/e76eb12c37893c23c4f7f9905295c66c?t=_120x120" group-title="Sri Lanka" tvg-country="LK",Arnuka Global Radio
+https://arnuka-global-radio.stream.laut.fm/arnuka-global-radio
+#EXTINF:-1 tvg-name="Bathusha Radio" tvg-logo="http://cdn-profiles.tunein.com/s291220/images/logoq.png?t=158636" group-title="Sri Lanka" tvg-country="LK",Bathusha Radio
+https://eu10.fastcast4u.com:14610/stream
+#EXTINF:-1 tvg-name="Bathusha Radio Tamil (Tamil Music)" tvg-logo="http://cdn-profiles.tunein.com/s291220/images/logoq.png?t=158636" group-title="Sri Lanka" tvg-country="LK",Bathusha Radio Tamil (Tamil Music)
+http://eu10.fastcast4u.com:14550/stream
+#EXTINF:-1 tvg-name="bestcoast.fm" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",bestcoast.fm
+http://streams.radio.co/sea5dddd6b/listen
+#EXTINF:-1 tvg-name="Classic Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Classic Radio
+https://cp11.serverse.com/proxy/classic/stream
+#EXTINF:-1 tvg-name="Colour Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Colour Radio
+https://stream.zeno.fm/uo3gmts0ilivv
+#EXTINF:-1 tvg-name="Daham Gagana" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Daham Gagana
+https://cp12.serverse.com/proxy/fdcpgwaf?mp=/stream
+#EXTINF:-1 tvg-name="Damsaba Guwan Handa" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Damsaba Guwan Handa
+http://s6.voscast.com:8112/;
+#EXTINF:-1 tvg-name="DreamzLanka FM" tvg-logo="http://cdn-profiles.tunein.com/s356085/images/logoq.jpg?t=1" group-title="Sri Lanka" tvg-country="LK",DreamzLanka FM
+https://radio-station.hadawatha.lk/listen/dreamzlanka-fm/radio.mp3
+#EXTINF:-1 tvg-name="E7th FM" tvg-logo="https://saknada.lk/logos/e7th-fm.png" group-title="Sri Lanka" tvg-country="LK",E7th FM
+https://radio-station.widhura.lk/listen/e7th-fm/radio.mp3
+#EXTINF:-1 tvg-name="Fahada FM" tvg-logo="https://fahada.org/assets/fahada_fm-Bgvg4t7z.jpg" group-title="Sri Lanka" tvg-country="LK",Fahada FM
+https://fahada-tv.aktharcrash.workers.dev/fahada-fm.m3u8
+#EXTINF:-1 tvg-name="Fahada FM Sinhala" tvg-logo="https://pub-da0e4608b08647cb86ca971621e060aa.r2.dev/hls/channel_logos/fahada-fm-sinhala_1798048618719.png" group-title="Sri Lanka" tvg-country="LK",Fahada FM Sinhala
+https://fahada-tv.aktharcrash.workers.dev/fahada-fm-sinhala.m3u8
+#EXTINF:-1 tvg-name="FM Derana 92.2 (Asian Music)" tvg-logo="http://cdn-profiles.tunein.com/s102016/images/logoq.png?t=636384" group-title="Sri Lanka" tvg-country="LK",FM Derana 92.2 (Asian Music)
+http://168.119.10.136:7249/stream
+#EXTINF:-1 tvg-name="FM Derana 92.2 (Asian Music)" tvg-logo="http://cdn-profiles.tunein.com/s102016/images/logoq.png?t=636384" group-title="Sri Lanka" tvg-country="LK",FM Derana 92.2 (Asian Music)
+https://cp12.serverse.com/proxy/fmderana/stream
+#EXTINF:-1 tvg-name="FM Heart" tvg-logo="https://fmheart.lk/logo/fm-icon.png" group-title="Sri Lanka" tvg-country="LK",FM Heart
+https://cast3.my-control-panel.com/proxy/fmheartn/stream
+#EXTINF:-1 tvg-name="FOX 91.4 FM" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240707_162431630.jpg?alt=media&token=ad2dad52-2467-43d9-a13c-d97d4c840f4f" group-title="Sri Lanka" tvg-country="LK",FOX 91.4 FM
+http://142.132.250.174:7673/stream
+#EXTINF:-1 tvg-name="FOX 91.4 | (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s212868/images/logoq.jpg?t=163647" group-title="Sri Lanka" tvg-country="LK",FOX 91.4 | (Dance & Electronic)
+https://cp11.serverse.com/proxy/foxfm/stream/;stream.mp3
+#EXTINF:-1 tvg-name="freefm.lk" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",freefm.lk
+https://stream-49.zeno.fm/1tcs4fbw7rquv?zs=uMl9BSttRSuqxlf3fWqc8g
+#EXTINF:-1 tvg-name="Gee FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Gee FM
+https://stream.zeno.fm/jiylwkly3ufvv
+#EXTINF:-1 tvg-name="Gold FM - 93.2 Backup" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Gold FM - 93.2 Backup
+https://radio.lotustechnologieslk.net:8000/
+#EXTINF:-1 tvg-name="Gold FM - 93.2 Backup2" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Sri Lanka" tvg-country="LK",Gold FM - 93.2 Backup2
+https://radio.lotustechnologieslk.net:2020/stream/goldfmgarden
+#EXTINF:-1 tvg-name="Golden Maple Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Golden Maple Radio
+http://s46.myradiostream.com:11156/listen.mp3
+#EXTINF:-1 tvg-name="Good FM (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s292225/images/logoq.jpg?t=160735" group-title="Sri Lanka" tvg-country="LK",Good FM (World Music)
+https://stream.zeno.fm/8w7atxyh0k0uv
+#EXTINF:-1 tvg-name="Hadawatha FM" tvg-logo="http://cdn-profiles.tunein.com/s356050/images/logoq.png?t=1" group-title="Sri Lanka" tvg-country="LK",Hadawatha FM
+https://radio-station.hadawatha.lk/listen/hadawatha-fm/radio.mp3
+#EXTINF:-1 tvg-name="HelaDiwa Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",HelaDiwa Radio
+https://ec6.yesstreaming.net:1090/stream
+#EXTINF:-1 tvg-name="Hira FM Islamic Radio - Live from Canada (Religious Music)" tvg-logo="http://cdn-profiles.tunein.com/s352590/images/logoq.png?t=1" group-title="Sri Lanka" tvg-country="LK",Hira FM Islamic Radio - Live from Canada (Religious Music)
+https://hiramediacanada.radioca.st/stream
+#EXTINF:-1 tvg-name="Hiru FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s14427q.png" group-title="Sri Lanka" tvg-country="LK",Hiru FM
+https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden
+#EXTINF:-1 tvg-name="Hiru FM" tvg-logo="https://image.winudf.com/v2/image1/Y29tLmhpcnVmbS5yZWRyb3NlbWVkaWFfaWNvbl8xNjA0ODM4Njk0XzAyMg/icon.webp?w=280&fakeurl=1&type=.png" group-title="Sri Lanka" tvg-country="LK",Hiru FM
+https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1/
+#EXTINF:-1 tvg-name="Hiru FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Hiru FM
+https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden?1707015384
+#EXTINF:-1 tvg-name="HITZ fm 24" tvg-logo="http://cdn-profiles.tunein.com/s333337/images/logoq.png?t=2" group-title="Sri Lanka" tvg-country="LK",HITZ fm 24
+https://ec6.yesstreaming.net:4245/stream
+#EXTINF:-1 tvg-name="Ilayaraja (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s346008/images/logoq.jpg?t=3" group-title="Sri Lanka" tvg-country="LK",Ilayaraja (Indian Music)
+https://stream.vaanamfm.com/listen/ilayaraja/radio.mp3
+#EXTINF:-1 tvg-name="Isai FM Tamil" tvg-logo="https://tamilocean.com/uploads/1790057342268-01a0c7ba-cb4c-7235-adc4-ff4ca4f3fc36.webp" group-title="Sri Lanka" tvg-country="LK",Isai FM Tamil
+https://stream.tamilocean.com/isailive/
+#EXTINF:-1 tvg-name="isaifm (Tamil Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s152836q.png" group-title="Sri Lanka" tvg-country="LK",isaifm (Tamil Music)
+http://stream.zeno.fm/7b78sdv2x1zuv
+#EXTINF:-1 tvg-name="Isura Radio" tvg-logo="http://cdn-profiles.tunein.com/s357437/images/logoq.png?t=2" group-title="Sri Lanka" tvg-country="LK",Isura Radio
+https://centova32.instainternet.com/proxy/hbmedian?mp=/stream
+#EXTINF:-1 tvg-name="JaffnaZone FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",JaffnaZone FM
+https://halo.streamerr.co/listen/jztamilfm/radio.mp3
+#EXTINF:-1 tvg-name="Jothi FM" tvg-logo="http://cdn-profiles.tunein.com/s358542/images/logoq.png?t=1" group-title="Sri Lanka" tvg-country="LK",Jothi FM
+https://radio-station.hadawatha.lk/listen/jothi-fm/radio.mp3
+#EXTINF:-1 tvg-name="Jothi FM (80's)" tvg-logo="http://cdn-profiles.tunein.com/s358542/images/logoq.png?t=1" group-title="Sri Lanka" tvg-country="LK",Jothi FM (80's)
+https://radio-station.widhura.lk/listen/jothi-fm/radio.mp3
+#EXTINF:-1 tvg-name="Kandurata Sevaya Kandy" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Kandurata Sevaya Kandy
+http://220.247.227.20:8000/kandystream
+#EXTINF:-1 tvg-name="Kingfmtamil" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Kingfmtamil
+https://stream-175.surfernetwork.com/c3t0zfhxrkxvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjM3QwemZoeHJreHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJGb3FWbDdKb1JmaUdUUnM1VWFHSVl3IiwiaWF0IjoxNzk4MDQzODE4LCJleHAiOjE3OTgwNDM4Nzh9.bqyIyZNdLD6gk6D9Cw0mhGLxgJds2v9qT4OcnKD7h2g
+#EXTINF:-1 tvg-name="Kiss FM Sri Lanka" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Kiss FM Sri Lanka
+https://srv02.onlineradio.voaplus.com/kissfm
+#EXTINF:-1 tvg-name="Kothmale FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Kothmale FM
+https://s11.myradiostream.com:25116/listen.mp3
+#EXTINF:-1 tvg-name="Krushi Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Krushi Radio
+https://radioserver.krushiradio.lk:8000/radio.mp3
+#EXTINF:-1 tvg-name="Lakhanda" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Lakhanda
+https://cp12.serverse.com/proxy/itnfm?mp=/stream
+#EXTINF:-1 tvg-name="LAKHANDA RADIO" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",LAKHANDA RADIO
+https://cp12.serverse.com/proxy/itnfm?mp=/stream&1707017036
+#EXTINF:-1 tvg-name="Laksara" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Laksara
+https://5a1178b42cc03.streamlock.net/laksara/laksara/chunklist_w1617919055.m3u8
+#EXTINF:-1 tvg-name="Laksara" tvg-logo="https://www.laksara.com/wp-content/uploads/2020/01/laksaralogo.jpg" group-title="Sri Lanka" tvg-country="LK",Laksara
+https://dc2.serverse.com:8046/stream
+#EXTINF:-1 tvg-name="Lakviru Radio" tvg-logo="https://www.shraddha.lk/wp-content/uploads/2023/10/shradaha-live-logo-1-150x150.png" group-title="Sri Lanka" tvg-country="LK",Lakviru Radio
+http://cp11.serverse.com:7643/stream
+#EXTINF:-1 tvg-name="Lakviru Radio (Buddhist Talk)" tvg-logo="http://cdn-profiles.tunein.com/s193032/images/logoq.png" group-title="Sri Lanka" tvg-country="LK",Lakviru Radio (Buddhist Talk)
+https://cp11.serverse.com/proxy/kqxjpewq/stream
+#EXTINF:-1 tvg-name="Lankasri fm" tvg-logo="https://assets.ibcstack.com/web/bravo/rl/img/ico/apple-touch-icon-120x120.png" group-title="Sri Lanka" tvg-country="LK",Lankasri fm
+http://media2.lankasri.fm/;stream.mp3
+#EXTINF:-1 tvg-name="Legends 96.6 FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Legends 96.6 FM
+https://mbc.thestreamtech.com:8585/stream
+#EXTINF:-1 tvg-name="Life 87.8 Sri Lanka" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Life 87.8 Sri Lanka
+https://srv02.onlineradio.voaplus.com/lite878
+#EXTINF:-1 tvg-name="LiveFM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",LiveFM
+https://cp11.serverse.com/proxy/livefm/stream
+#EXTINF:-1 tvg-name="Mahima Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Mahima Radio
+https://mahimaradio.radioca.st/stream
+#EXTINF:-1 tvg-name="MDN Radio Sri Lanka" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",MDN Radio Sri Lanka
+https://eu2.fastcast4u.com/proxy/mapere00?mp=/1
+#EXTINF:-1 tvg-name="Music (Asian Music)" tvg-logo="http://cdn-profiles.tunein.com/s356890/images/logoq.png?t=2" group-title="Sri Lanka" tvg-country="LK",Music (Asian Music)
+https://stream.zeno.fm/fob6cnfxr5ytv
+#EXTINF:-1 tvg-name="Muslim Vanoli" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Muslim Vanoli
+https://stream.muslimvanoli.com:1035/stream
+#EXTINF:-1 tvg-name="My Radio 360 - Sinhala (Music)" tvg-logo="http://cdn-profiles.tunein.com/s336708/images/logoq.png?t=1" group-title="Sri Lanka" tvg-country="LK",My Radio 360 - Sinhala (Music)
+https://cast6.asurahosting.com/proxy/mmmedian/stream
+#EXTINF:-1 tvg-name="NETH FM" tvg-logo="https://nethfm.lk/radio/NETH%20FM%20Live%20Radio_files/neth1.jpg" group-title="Sri Lanka" tvg-country="LK",NETH FM
+https://cp11.serverse.com/proxy/nethfm/stream
+#EXTINF:-1 tvg-name="Parani Gee" tvg-logo="http://www.srilankanrecords.com/favicon.ico" group-title="Sri Lanka" tvg-country="LK",Parani Gee
+http://151.80.42.191:8288/stream
+#EXTINF:-1 tvg-name="Podthigai Internet Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Podthigai Internet Radio
+https://a9.asurahosting.com/listen/radio_pothikai/radio.mp3
+#EXTINF:-1 tvg-name="Pothikai FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Pothikai FM
+https://pothikaifm-unicast2u.radioca.st/stream.mp3
+#EXTINF:-1 tvg-name="Prince FM" tvg-logo="https://saknada.lk/logos/prince-fm.png" group-title="Sri Lanka" tvg-country="LK",Prince FM
+https://radio-station.widhura.lk/listen/prince-fm/radio.mp3
+#EXTINF:-1 tvg-name="Punnagai Radio" tvg-logo="https://punnagaivaanoli.com/img/logo.webp" group-title="Sri Lanka" tvg-country="LK",Punnagai Radio
+https://stream.punnagaivaanoli.com/live/
+#EXTINF:-1 tvg-name="Radio Conch Wave" tvg-logo="https://saknada.lk/logos/english-radio.png" group-title="Sri Lanka" tvg-country="LK",Radio Conch Wave
+https://radio-station.widhura.lk/listen/radio-conch-wave/radio.mp3
+#EXTINF:-1 tvg-name="Radio Gold" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Radio Gold
+https://cp11.radiotrn.com/listen/radiogold/live
+#EXTINF:-1 tvg-name="Radio Kalutara" tvg-logo="https://radiokalutara.lk/img/radiokalutara.png" group-title="Sri Lanka" tvg-country="LK",Radio Kalutara
+https://eu8.fastcast4u.com/proxy/radiokalutara/stream
+#EXTINF:-1 tvg-name="Radio Plus Evergreen" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Radio Plus Evergreen
+https://altair.streamerr.co/stream/8072
+#EXTINF:-1 tvg-name="Radio Plus Evergreen" tvg-logo="https://radioplus.lk/wp-content/uploads/2025/12/logo.png" group-title="Sri Lanka" tvg-country="LK",Radio Plus Evergreen
+https://altair.streamerr.co:8072/evergreenlive
+#EXTINF:-1 tvg-name="Radio Plus Hitz" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Radio Plus Hitz
+https://altair.streamerr.co/stream/8054
+#EXTINF:-1 tvg-name="Radio Plus Hitz" tvg-logo="https://radioplus.lk/wp-content/uploads/2025/06/hitz.png" group-title="Sri Lanka" tvg-country="LK",Radio Plus Hitz
+https://altair.streamerr.co:8054/hitzlive
+#EXTINF:-1 tvg-name="Radio Plus Sri Lanka" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Radio Plus Sri Lanka
+https://altair.streamerr.co/stream/8036
+#EXTINF:-1 tvg-name="Radio Plus Sri Lanka" tvg-logo="https://radioplus.lk/wp-content/uploads/2025/06/Radio-Plus-Logo--scaled.png" group-title="Sri Lanka" tvg-country="LK",Radio Plus Sri Lanka
+https://altair.streamerr.co:8036/live.
+#EXTINF:-1 tvg-name="Radio Tamizha FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Radio Tamizha FM
+https://c22.radioboss.fm/stream/832
+#EXTINF:-1 tvg-name="Radio Udugama" tvg-logo="https://saknada.lk/logos/radio-udugama.png" group-title="Sri Lanka" tvg-country="LK",Radio Udugama
+https://radio-station.widhura.lk/listen/radio-udugama/radio.mp3
+#EXTINF:-1 tvg-name="Radio.lk" tvg-logo="https://i.imgur.com/RWR11qb.png" group-title="Sri Lanka" tvg-country="LK",Radio.lk
+https://stream.zeno.fm/fz1quc2fzacuv
+#EXTINF:-1 tvg-name="Radioeka" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Radioeka
+https://stream.zeno.fm/n86me57rzv8uv
+#EXTINF:-1 tvg-name="Rajarata Sewaya" tvg-logo="https://www.mediayou.net/logo/radio/20318.png" group-title="Sri Lanka" tvg-country="LK",Rajarata Sewaya
+http://220.247.227.20:8000/rajaratastream
+#EXTINF:-1 tvg-name="Rangiri Sri Lanka" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Rangiri Sri Lanka
+https://rangiri.radioca.st/stream
+#EXTINF:-1 tvg-name="Rangiri Sri Lanka Radio 107.2 (Religious Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Sri Lanka" tvg-country="LK",Rangiri Sri Lanka Radio 107.2 (Religious Music)
+https://stream.streamgenial.stream/hwafmr3f4p8uv
+#EXTINF:-1 tvg-name="Rasa FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Rasa FM
+https://sonic01.instainternet.com/8084/stream
+#EXTINF:-1 tvg-name="Real Radio Sri Lanka 97.1" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Real Radio Sri Lanka 97.1
+https://srv02.onlineradio.voaplus.com/realfm
+#EXTINF:-1 tvg-name="Rhythm FM" tvg-logo="https://rhythmfm.lk/wp-content/uploads/2024/05/apple-touch-icon-1.png" group-title="Sri Lanka" tvg-country="LK",Rhythm FM
+https://dc02.onlineradio.voaplus.com/rhythmfm
+#EXTINF:-1 tvg-name="Ridma Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Ridma Radio
+https://usa3.fastcast4u.com/proxy/cbn1012?mp=/1
+#EXTINF:-1 tvg-name="Sabaragamuwa Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Sabaragamuwa Radio
+https://centova32.instainternet.com/proxy/ddtradio?mp=/stream
+#EXTINF:-1 tvg-name="SADISAA RADIO (00's Music)" tvg-logo="http://cdn-profiles.tunein.com/s356615/images/logoq.png?t=1" group-title="Sri Lanka" tvg-country="LK",SADISAA RADIO (00's Music)
+https://altair.streamerr.co/stream/8196
+#EXTINF:-1 tvg-name="Seth FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Seth FM
+https://listen.radioking.com/radio/384487/stream/435781
+#EXTINF:-1 tvg-name="Shaa FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s184924q.png" group-title="Sri Lanka" tvg-country="LK",Shaa FM
+https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden
+#EXTINF:-1 tvg-name="Shakthi Fm" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Shakthi Fm
+https://mbc.thestreamtech.com:8086/stream
+#EXTINF:-1 tvg-name="Sirasa FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Sirasa FM
+http://live.trusl.com:1170/;
+#EXTINF:-1 tvg-name="Sirilaka Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Sirilaka Radio
+https://servidor16.brlogic.com:7084/live
+#EXTINF:-1 tvg-name="Sitha FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Sitha FM
+http://shaincast.caster.fm:48148/listen.mp3
+#EXTINF:-1 tvg-name="Siyane Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Siyane Radio
+https://stream.zeno.fm/ct2mbna8azzuv.mp3
+#EXTINF:-1 tvg-name="Siyatha FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Siyatha FM
+http://live.trusl.com:1170/;?type=http&nocache=0
+#EXTINF:-1 tvg-name="siyathafm mine" tvg-logo="http://siyathafm.lk/apple-touch-icon.png" group-title="Sri Lanka" tvg-country="LK",siyathafm mine
+https://srv01.onlineradio.voaplus.com/siyathafm
+#EXTINF:-1 tvg-name="Sky Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Sky Radio
+https://cp11.radiotrn.com/listen/skyradio/live
+#EXTINF:-1 tvg-name="SLBC -City FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s44978q.png" group-title="Sri Lanka" tvg-country="LK",SLBC -City FM
+http://220.247.227.20:8000/citystream
+#EXTINF:-1 tvg-name="SLBC -Radio Sri Lanka" tvg-logo="http://cdn-radiotime-logos.tunein.com/s123883q.png" group-title="Sri Lanka" tvg-country="LK",SLBC -Radio Sri Lanka
+http://220.247.227.20:8000/RSLstream
+#EXTINF:-1 tvg-name="SLBC -Swadeshiya Sewaya" tvg-logo="http://cdn-profiles.tunein.com/s55288/images/logoq.jpg" group-title="Sri Lanka" tvg-country="LK",SLBC -Swadeshiya Sewaya
+http://220.247.227.6:8000/Snsstream
+#EXTINF:-1 tvg-name="SLBC -Welanda Sewaya" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",SLBC -Welanda Sewaya
+http://220.247.227.6:8000/Scomstream
+#EXTINF:-1 tvg-name="SLBC Tamil National Service" tvg-logo="https://radiosindia.com/images/favicon.ico" group-title="Sri Lanka" tvg-country="LK",SLBC Tamil National Service
+https://stream-32.zeno.fm/xekhrn4zetzuv?zs=KXT1gTNYSemcxyslV6-vdA
+#EXTINF:-1 tvg-name="SLBC Tamil National Service 102.3 (Tamil Music)" tvg-logo="http://cdn-profiles.tunein.com/s44977/images/logoq.jpg?t=1" group-title="Sri Lanka" tvg-country="LK",SLBC Tamil National Service 102.3 (Tamil Music)
+http://220.247.227.6:8000/Tnsstream
+#EXTINF:-1 tvg-name="SLBC Thendral FM" tvg-logo="https://onlineradiofm.in/assets/image/radio/180/photo.webp" group-title="Sri Lanka" tvg-country="LK",SLBC Thendral FM
+http://220.247.227.20:8000/Threndralstream
+#EXTINF:-1 tvg-name="Sooriyan FM 103.6 (Tamil Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Sri Lanka" tvg-country="LK",Sooriyan FM 103.6 (Tamil Music)
+https://radio.lotustechnologieslk.net:2020/stream/sooriyanfmgarden
+#EXTINF:-1 tvg-name="Sooriyan Fm Sri Lanka" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40bvCXRsbm7s4PsgviovVSUdInoLIyvZpCQvUCLRnv0OuOAyBko_Cv4k&s=10" group-title="Sri Lanka" tvg-country="LK",Sooriyan Fm Sri Lanka
+https://radio.lotustechnologieslk.net:8006/
+#EXTINF:-1 tvg-name="Star FM Srilanka" tvg-logo="https://www.starfm.lk/favicon.ico" group-title="Sri Lanka" tvg-country="LK",Star FM Srilanka
+https://stream.starfm.lk:12025/stream
+#EXTINF:-1 tvg-name="Sun FM" tvg-logo="https://www.sunfm.lk/assets/images/liveradio/logo.png" group-title="Sri Lanka" tvg-country="LK",Sun FM
+https://radio.lotustechnologieslk.net:2020/stream/sunfmgarden
+#EXTINF:-1 tvg-name="Surasa Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Surasa Radio
+http://surasa.top/radio/8000/;
+#EXTINF:-1 tvg-name="Swara Radio (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s356088/images/logoq.png?t=2" group-title="Sri Lanka" tvg-country="LK",Swara Radio (Top 40 & Pop Music)
+https://ec6.yesstreaming.net:1960/stream
+#EXTINF:-1 tvg-name="Tamil FM 99.5" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Tamil FM 99.5
+https://shaincast.caster.fm:47814/listen.mp3
+#EXTINF:-1 tvg-name="Tharu FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Tharu FM
+https://stream.starfm.lk:12265/stream
+#EXTINF:-1 tvg-name="The One Radio" tvg-logo="https://i.imgur.com/Tc5FMQs.jpeg" group-title="Sri Lanka" tvg-country="LK",The One Radio
+http://uk15freenew.listen2myradio.com:6122/stream
+#EXTINF:-1 tvg-name="Tikiri Radio" tvg-logo="https://tikiri-radio.widhura.lk/images/logo.png" group-title="Sri Lanka" tvg-country="LK",Tikiri Radio
+https://radio-station.widhura.lk/listen/tikiri-radio/radio.mp3
+#EXTINF:-1 tvg-name="TubeTamil FM (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s300565/images/logoq.jpg?t=1" group-title="Sri Lanka" tvg-country="LK",TubeTamil FM (Indian Music)
+http://s2.voscast.com:12084/.mp3
+#EXTINF:-1 tvg-name="V FM" tvg-logo="https://www.vfm.lk/assets/logo.png" group-title="Sri Lanka" tvg-country="LK",V FM
+http://dc1.serverse.com:7178/stream/1/
+#EXTINF:-1 tvg-name="Vaanam FM" tvg-logo="https://vaanamfm.com/logod.jpg" group-title="Sri Lanka" tvg-country="LK",Vaanam FM
+https://stream.vaanamfm.com/listen/vaanam_fm/radio.mp3
+#EXTINF:-1 tvg-name="Vibe Radio" tvg-logo="https://viberadio.lk/wp-content/uploads/2024/08/cropped-vibe-fav-192x192.png" group-title="Sri Lanka" tvg-country="LK",Vibe Radio
+https://centova32.instainternet.com/proxy/viberadio1?mp=/1
+#EXTINF:-1 tvg-name="Wellon Radio Cafe" tvg-logo="https://img1.wsimg.com/isteam/ip/f84e4b33-a496-40d5-9319-e88aaebb8c8a/logo%205.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:806,h:424" group-title="Sri Lanka" tvg-country="LK",Wellon Radio Cafe
+https://wellonradio.out.airtime.pro/wellonradio_a
+#EXTINF:-1 tvg-name="WIDE Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",WIDE Radio
+https://ec6.yesstreaming.net:1850/stream
+#EXTINF:-1 tvg-name="WoW Radio" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",WoW Radio
+https://cp11.radiotrn.com/listen/wowradio/live
+#EXTINF:-1 tvg-name="Y FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Y FM
+http://live.trusl.com:1180/;
+#EXTINF:-1 tvg-name="Y FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Y FM
+https://mbc.thestreamtech.com:7032/index.html
+#EXTINF:-1 tvg-name="Y FM - Hi-Res" tvg-logo="https://yfm.lk/liveradio/images/logo.png" group-title="Sri Lanka" tvg-country="LK",Y FM - Hi-Res
+https://mbc.thestreamtech.com:7032/
+#EXTINF:-1 tvg-name="Yaal FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Yaal FM
+http://220.247.227.6:8000/Yaalstream
+#EXTINF:-1 tvg-name="Yes FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Yes FM
+http://live.trusl.com:1150/
+#EXTINF:-1 tvg-name="Yes FM Online" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Yes FM Online
+http://live.trusl.com:1150/;
+#EXTINF:-1 tvg-name="Youth FM" tvg-logo="https://ik.imagekit.io/vbnradionetwork/youthfm.png?updatedAt=1794797253164" group-title="Sri Lanka" tvg-country="LK",Youth FM
+https://ec6.yesstreaming.net:1920/stream
+#EXTINF:-1 tvg-name="Zain Online FM" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",Zain Online FM
+https://stream.zeno.fm/kregdewc5nhvv
+#EXTINF:-1 tvg-name="சங்கு நாதம் - Sangu Naatham" tvg-logo="https://saknada.lk/logos/tamil-radio.png" group-title="Sri Lanka" tvg-country="LK",சங்கு நாதம் - Sangu Naatham
+https://radio-station.widhura.lk/listen/sangu-naatham/radio.mp3
+#EXTINF:-1 tvg-name="தமிழீழ வானொலி - Tamil Eelam Radio (North & East)" tvg-logo="" group-title="Sri Lanka" tvg-country="LK",தமிழீழ வானொலி - Tamil Eelam Radio (North & East)
+http://stream.zeno.fm/c6mgmtfg8e9uv
+#EXTINF:-1 tvg-name="සක්නද Radio" tvg-logo="https://saknada.lk/logos/sinhala-radio.png" group-title="Sri Lanka" tvg-country="LK",සක්නද Radio
+https://radio-station.widhura.lk/listen/saknada-radio/radio.mp3

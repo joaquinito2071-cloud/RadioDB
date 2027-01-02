@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="NRJ VOIRON" tvg-logo="https://www.nrj.fr/favicon.ico" group-title="French Southern Territories" tvg-country="TF",NRJ VOIRON
+http://cdn.nrjaudio.fm/adwz2/fr/30001/mp3_128.mp3
+#EXTINF:-1 tvg-name="sensuelle radio" tvg-logo="http://cdn-profiles.tunein.com/s298674/images/logoq.png?t=157348" group-title="French Southern Territories" tvg-country="TF",sensuelle radio
+https://forwardmystream.com/sensuelleradio

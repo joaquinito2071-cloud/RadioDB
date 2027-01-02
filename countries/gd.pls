@@ -1,0 +1,42 @@
+[playlist]
+File1=https://usa8.fastcast4u.com/proxy/bossfm2?mp=/1
+Title1=Boss FM 104.1-104.9 - Grenada
+Length1=-1
+File2=https://caribspy.com/proxy/dejavu/stream
+Title2=Dejavu HD Grenada
+Length2=-1
+File3=https://fire.doscast.com/8006/stream
+Title3=Fuzion 88.9 FM Grenada
+Length3=-1
+File4=https://stream.zeno.fm/8pbaase2w2quv
+Title4=Harbour Light Radio
+Length4=-1
+File5=http://usa1.fastcast4u.com:3292/stream
+Title5=Hot Shotz Radio - Grenada
+Length5=-1
+File6=https://caribspy.com/proxy/livewire/stream
+Title6=LIve Wire HD Grenada
+Length6=-1
+File7=https://stream.zeno.fm/1d022fxdvreuv
+Title7=Power 95 FM
+Length7=-1
+File8=https://stream.zeno.fm/s3s0z4qv4f0uv
+Title8=Pulse Radio
+Length8=-1
+File9=http://148.251.43.214:8288/stream
+Title9=Star FM 101.9 Grenada
+Length9=-1
+File10=https://auds1.intacs.com/citysoundfm
+Title10=The All New Citysound 97.5 FM
+Length10=-1
+File11=http://s2.viastreaming.net:6395/;
+Title11=Vibes 101.3 FM
+Length11=-1
+File12=https://s19.myradiostream.com/:18234/listen.mp3
+Title12=We Hide Out FM
+Length12=-1
+File13=https://usa8.fastcast4u.com/proxy/weefm2?mp=/1
+Title13=Wee FM 93.3/93.9 - Grenada
+Length13=-1
+NumberOfEntries=13
+Version=2

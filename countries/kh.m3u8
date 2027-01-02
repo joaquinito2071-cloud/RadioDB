@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Family FM 99.5 (Witthyu Krousar)" tvg-logo="" group-title="Cambodia" tvg-country="KH",Family FM 99.5 (Witthyu Krousar)
+https://s14.myradiostream.com/10064/;.mp3
+#EXTINF:-1 tvg-name="Hang Meas FM 104.5" tvg-logo="" group-title="Cambodia" tvg-country="KH",Hang Meas FM 104.5
+http://malisresidences.com:89/broadwave.mp3
+#EXTINF:-1 tvg-name="LDP Radio" tvg-logo="" group-title="Cambodia" tvg-country="KH",LDP Radio
+https://streaming.radio.co/sd48fd711d/listen
+#EXTINF:-1 tvg-name="Love FM 97.5 Phnom Penh" tvg-logo="" group-title="Cambodia" tvg-country="KH",Love FM 97.5 Phnom Penh
+https://radio10.plathong.net/7072/;
+#EXTINF:-1 tvg-name="National Radio of Kampuchea" tvg-logo="https://storage.googleapis.com/rnk/notification-icon-150x150.png" group-title="Cambodia" tvg-country="KH",National Radio of Kampuchea
+http://119.82.252.6:8080/broadwave.mp3
+#EXTINF:-1 tvg-name="OperaBlast" tvg-logo="" group-title="Cambodia" tvg-country="KH",OperaBlast
+https://stream.zeno.fm/7a23mebptnhvv
+#EXTINF:-1 tvg-name="Phnom Penh Classical Radio" tvg-logo="" group-title="Cambodia" tvg-country="KH",Phnom Penh Classical Radio
+https://stream.zeno.fm/d4aa7tcxfkhvv
+#EXTINF:-1 tvg-name="Phnom Penh Radio FM 103" tvg-logo="" group-title="Cambodia" tvg-country="KH",Phnom Penh Radio FM 103
+http://radio99.servradio.com:9294/
+#EXTINF:-1 tvg-name="Pop Radio 21" tvg-logo="" group-title="Cambodia" tvg-country="KH",Pop Radio 21
+https://listen.radioking.com/radio/318317/stream/365846
+#EXTINF:-1 tvg-name="Radio Samleng Khemara" tvg-logo="" group-title="Cambodia" tvg-country="KH",Radio Samleng Khemara
+http://radio.khemaranet.com:7580/;
+#EXTINF:-1 tvg-name="Radio Samleng Khemara (70's)" tvg-logo="http://cdn-profiles.tunein.com/s189898/images/logoq.jpg?t=1" group-title="Cambodia" tvg-country="KH",Radio Samleng Khemara (70's)
+https://a10.asurahosting.com:7030/radio.mp3
+#EXTINF:-1 tvg-name="RNK FM 96 (Radio National Kampuchea)" tvg-logo="" group-title="Cambodia" tvg-country="KH",RNK FM 96 (Radio National Kampuchea)
+http://119.82.252.6:8181/broadwave.mp3
+#EXTINF:-1 tvg-name="Sangkem Pleng Radio" tvg-logo="https://archive.org/download/radiostationlogos/Cambodia/sangkem-pleng-radio.png" group-title="Cambodia" tvg-country="KH",Sangkem Pleng Radio
+https://live.sangkemtv.com/music.mp3
+#EXTINF:-1 tvg-name="Sangkem Radio" tvg-logo="" group-title="Cambodia" tvg-country="KH",Sangkem Radio
+https://live.sangkemtv.com/radio.mp3
+#EXTINF:-1 tvg-name="Sangkem Radio" tvg-logo="" group-title="Cambodia" tvg-country="KH",Sangkem Radio
+https://live.sangkemtv.com/radio.mp3?src=radiobrowser
+#EXTINF:-1 tvg-name="Sweet FM 88 (Siem Reap)" tvg-logo="" group-title="Cambodia" tvg-country="KH",Sweet FM 88 (Siem Reap)
+https://n12.rcs.revma.com/whn9hqwstk3vv
+#EXTINF:-1 tvg-name="VAYO FM" tvg-logo="https://vayofm.com/images/vayo.png" group-title="Cambodia" tvg-country="KH",VAYO FM
+https://radio.vayofm.com/vayofm
+#EXTINF:-1 tvg-name="វិទ្យុសម្លេងជីវិតថ្មី ភ្នំពេញ" tvg-logo="" group-title="Cambodia" tvg-country="KH",វិទ្យុសម្លេងជីវិតថ្មី ភ្នំពេញ
+https://stream.zeno.fm/psk8mbnpn8quv

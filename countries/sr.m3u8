@@ -1,0 +1,95 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ACME / Rapar 91.3 (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s100650/images/logoq.jpg?t=153876" group-title="Suriname" tvg-country="SR",ACME / Rapar 91.3 (Indian Music)
+https://audio-edge-es6pf.mia.g.radiomast.io/d7e8093b-6a7e-4442-a096-37f259cb7092
+#EXTINF:-1 tvg-name="ACME / Rapar 91.3 (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s100650/images/logoq.jpg?t=153876" group-title="Suriname" tvg-country="SR",ACME / Rapar 91.3 (Indian Music)
+https://streams.radiomast.io/d7e8093b-6a7e-4442-a096-37f259cb7092
+#EXTINF:-1 tvg-name="Baithak Radio" tvg-logo="https://archive.org/download/radiostationlogos/Suriname/baithak-radio.jpg" group-title="Suriname" tvg-country="SR",Baithak Radio
+https://surilive.com:8340/;
+#EXTINF:-1 tvg-name="Color Radio 102.5 - Powered by SuriLive.com" tvg-logo="https://ui-avatars.com/api/?name=Color+Radio+102.5+-+Powered+by+SuriLive.&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",Color Radio 102.5 - Powered by SuriLive.com
+https://surilive.com:8070/
+#EXTINF:-1 tvg-name="De Banier Global Radio" tvg-logo="https://archive.org/download/radiostationlogos/Suriname/de-banier-global-radio.jpg" group-title="Suriname" tvg-country="SR",De Banier Global Radio
+https://listen.radioking.com/radio/802216/stream/870771
+#EXTINF:-1 tvg-name="Ek Sitara Q Radio 90.1 (Classical Indian)" tvg-logo="http://cdn-profiles.tunein.com/s361808/images/logoq.png?t=1" group-title="Suriname" tvg-country="SR",Ek Sitara Q Radio 90.1 (Classical Indian)
+https://rs.surihost.com/listen/ek_sitara_q_radio/radio.mp3
+#EXTINF:-1 tvg-name="FM.sr Christmas Radio" tvg-logo="https://ui-avatars.com/api/?name=FM.sr+Christmas+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",FM.sr Christmas Radio
+https://surilive.com/xmas/stream
+#EXTINF:-1 tvg-name="FM.sr Sranan Radio - 100% Suriname" tvg-logo="https://ui-avatars.com/api/?name=FM.sr+Sranan+Radio+-+100%25+Suriname&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",FM.sr Sranan Radio - 100% Suriname
+https://my.surilive.com/listen/sr/stream
+#EXTINF:-1 tvg-name="Ishara" tvg-logo="" group-title="Suriname" tvg-country="SR",Ishara
+https://a8.asurahosting.com:7030/radio.mp3
+#EXTINF:-1 tvg-name="Mma Paanza Radio (African Music)" tvg-logo="http://cdn-profiles.tunein.com/s358498/images/logoq.jpg?t=1" group-title="Suriname" tvg-country="SR",Mma Paanza Radio (African Music)
+https://play.radioking.io/mma-paanza-radio
+#EXTINF:-1 tvg-name="NIO FM 107.5 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s118729/images/logoq.png?t=2" group-title="Suriname" tvg-country="SR",NIO FM 107.5 (Adult Hits)
+http://niofm.beheerstream.nl:8060/stream
+#EXTINF:-1 tvg-name="NIO FM 107.5 - Feel The Music" tvg-logo="https://ui-avatars.com/api/?name=NIO+FM+107.5+-+Feel+The+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",NIO FM 107.5 - Feel The Music
+https://niofm.beheerstream.nl:8060/stream
+#EXTINF:-1 tvg-name="PIPEL FM" tvg-logo="https://ui-avatars.com/api/?name=PIPEL+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",PIPEL FM
+https://rs.suricloud.com/radio/8010/radio.mp3
+#EXTINF:-1 tvg-name="Pipel FM 94 (Easy Listening)" tvg-logo="http://cdn-profiles.tunein.com/s85877/images/logoq.png?t=3" group-title="Suriname" tvg-country="SR",Pipel FM 94 (Easy Listening)
+https://rs.suricloud.com/listen/pipel_fm/radio.mp3
+#EXTINF:-1 tvg-name="Pleasure.sr" tvg-logo="https://ui-avatars.com/api/?name=Pleasure.sr&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",Pleasure.sr
+https://my.surilive.com/listen/pleasure/stream
+#EXTINF:-1 tvg-name="Radio 10 Magic FM" tvg-logo="https://images.radio.co/station_logos/s85a633f73.20220705111511.jpg" group-title="Suriname" tvg-country="SR",Radio 10 Magic FM
+https://s5.radio.co/s85a633f73/listen
+#EXTINF:-1 tvg-name="Radio 9 Suriname" tvg-logo="https://ui-avatars.com/api/?name=Radio+9+Suriname&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",Radio 9 Suriname
+https://rs.suricloud.com/radio/8060/radio.mp3
+#EXTINF:-1 tvg-name="Radio 9 Suriname 98 (Easy Listening)" tvg-logo="http://cdn-profiles.tunein.com/s262310/images/logoq.jpg?t=158510" group-title="Suriname" tvg-country="SR",Radio 9 Suriname 98 (Easy Listening)
+https://rs.suricloud.com/listen/radio_9/radio.mp3
+#EXTINF:-1 tvg-name="Radio ABC Suriname 101.7 - Powered by Bombelman.com" tvg-logo="https://ui-avatars.com/api/?name=Radio+ABC+Suriname+101.7+-+Powered+by+Bo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",Radio ABC Suriname 101.7 - Powered by Bombelman.com
+https://surilive.com:8020/
+#EXTINF:-1 tvg-name="Radio Akeema" tvg-logo="https://archive.org/download/radiostationlogos/Suriname/radio-akeema.jpg" group-title="Suriname" tvg-country="SR",Radio Akeema
+https://stream.radioakeema.dpdns.org/radio.mp3
+#EXTINF:-1 tvg-name="Radio Apintie" tvg-logo="" group-title="Suriname" tvg-country="SR",Radio Apintie
+http://surilive.com:8000/str
+#EXTINF:-1 tvg-name="Radio Apintie" tvg-logo="https://fm.sr/assets/apt.avif" group-title="Suriname" tvg-country="SR",Radio Apintie
+https://surilive.com:8000/;
+#EXTINF:-1 tvg-name="Radio Chutney 100.1 (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s247931/images/logoq.png?t=158767" group-title="Suriname" tvg-country="SR",Radio Chutney 100.1 (Indian Music)
+https://rs.cloudsr.net/listen/radio_chutney/radio.mp3
+#EXTINF:-1 tvg-name="Radio Immanuel 95.9" tvg-logo="https://archive.org/download/radiostationlogos/Suriname/radio-immanuel-95-9.png" group-title="Suriname" tvg-country="SR",Radio Immanuel 95.9
+https://surilive.com:8030/;
+#EXTINF:-1 tvg-name="Radio Katolica 93 (Christian Contemporary)" tvg-logo="http://cdn-profiles.tunein.com/s121180/images/logoq.jpg?t=1715015715000" group-title="Suriname" tvg-country="SR",Radio Katolica 93 (Christian Contemporary)
+https://sr.radiokatolica.com/rk/stream
+#EXTINF:-1 tvg-name="Radio Koyeba" tvg-logo="" group-title="Suriname" tvg-country="SR",Radio Koyeba
+https://beta.surilive.com/koyeba/
+#EXTINF:-1 tvg-name="Radio LPM A SUA Radio" tvg-logo="https://radiolpm.com/wp-content/uploads/2018/07/NOVO-LOGO-R%C3%81DIO-LPM-97.5-FM-1.png" group-title="Suriname" tvg-country="SR",Radio LPM A SUA Radio
+https://surilive.com:8050/stream
+#EXTINF:-1 tvg-name="radio Rapar" tvg-logo="" group-title="Suriname" tvg-country="SR",radio Rapar
+https://audio-edge-ey5nr.ams.s.radiomast.io/d7e8093b-6a7e-4442-a096-37f259cb7092
+#EXTINF:-1 tvg-name="Radio Sangeetmala 100 (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s121212/images/logoq.png?t=2" group-title="Suriname" tvg-country="SR",Radio Sangeetmala 100 (Indian Music)
+https://rs.cloudsr.net/listen/radio_sangeetmala/radio.mp3
+#EXTINF:-1 tvg-name="Radio Shalom Suriname" tvg-logo="https://ui-avatars.com/api/?name=Radio+Shalom+Suriname&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",Radio Shalom Suriname
+https://worldstreaminglive.com/proxy/radioshalom/stream
+#EXTINF:-1 tvg-name="Radio Shruti" tvg-logo="" group-title="Suriname" tvg-country="SR",Radio Shruti
+https://rs.suricloud.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Radio Shruti (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s229117/images/logoq.png?t=1" group-title="Suriname" tvg-country="SR",Radio Shruti (Indian Music)
+https://rs.suricloud.com/listen/radio_shruti/radio.mp3
+#EXTINF:-1 tvg-name="Radio SRS Suriname - Powered by SuriLive.com" tvg-logo="https://ui-avatars.com/api/?name=Radio+SRS+Suriname+-+Powered+by+SuriLive&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",Radio SRS Suriname - Powered by SuriLive.com
+https://surilive.com:8060/
+#EXTINF:-1 tvg-name="RP ACME" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiomast.io&size=128" group-title="Suriname" tvg-country="SR",RP ACME
+https://streams.radiomast.io/d7e8093b-6a7e-4442-a096-37f259cb7092?referer=onlinetingfm
+#EXTINF:-1 tvg-name="Rp The Hot one 89.7 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s103120/images/logoq.png?t=153876" group-title="Suriname" tvg-country="SR",Rp The Hot one 89.7 (World Music)
+https://streams.radiomast.io/2ce0ffa5-dd88-491e-9f9f-925a7ce36b13
+#EXTINF:-1 tvg-name="Shalom Radio 94.5 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s142811/images/logoq.png?t=155508" group-title="Suriname" tvg-country="SR",Shalom Radio 94.5 (Variety)
+http://162.244.80.245:8014/
+#EXTINF:-1 tvg-name="Shalom Radio 94.5 (Variety)" tvg-logo="http://cdn-profiles.tunein.com/s142811/images/logoq.png?t=155508" group-title="Suriname" tvg-country="SR",Shalom Radio 94.5 (Variety)
+http://162.244.80.245:8014/stream
+#EXTINF:-1 tvg-name="ShammahTalk radio Sr" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Suriname" tvg-country="SR",ShammahTalk radio Sr
+https://listen.radioking.com/radio/603214/stream/664585
+#EXTINF:-1 tvg-name="SLAM! Anthems SR" tvg-logo="https://radios.rmaisbr.com/assets/brand-pack/slam-anthems-sr/slam-anthems-sr-diretorios-600x600.png" group-title="Suriname" tvg-country="SR",SLAM! Anthems SR
+https://mais-tuner-replay-production.up.railway.app/live/slamanthems
+#EXTINF:-1 tvg-name="SLAM! Suriname" tvg-logo="https://radios.rmaisbr.com/assets/brand-pack/slam-suriname/slam-suriname-diretorios-600x600.png" group-title="Suriname" tvg-country="SR",SLAM! Suriname
+https://mais-tuner-replay-production.up.railway.app/live/slam
+#EXTINF:-1 tvg-name="SMOOTH FM" tvg-logo="https://ui-avatars.com/api/?name=SMOOTH+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",SMOOTH FM
+https://video1.getstreamhosting.com:8340/stream
+#EXTINF:-1 tvg-name="Suri-Lite Online Radio" tvg-logo="https://ui-avatars.com/api/?name=Suri-Lite+Online+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",Suri-Lite Online Radio
+https://cast.surilite.net/lite/stream
+#EXTINF:-1 tvg-name="Suripop Radio" tvg-logo="https://archive.org/download/radiostationlogos/Suriname/suripop-radio.jpg" group-title="Suriname" tvg-country="SR",Suripop Radio
+https://my.surilive.com/listen/suripop/stream
+#EXTINF:-1 tvg-name="Surja Vibes" tvg-logo="https://ui-avatars.com/api/?name=Surja+Vibes&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",Surja Vibes
+https://s5.radio.co/s1735f3c1d/listen
+#EXTINF:-1 tvg-name="Trending FM 89.3" tvg-logo="" group-title="Suriname" tvg-country="SR",Trending FM 89.3
+https://skurebce.beheerstream.nl/8144/stream
+#EXTINF:-1 tvg-name="TRISHUL BROADCASTING NETWORK" tvg-logo="https://ui-avatars.com/api/?name=TRISHUL+BROADCASTING+NETWORK&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname" tvg-country="SR",TRISHUL BROADCASTING NETWORK
+https://rs.suricloud.com/radio/8050/radio.mp3
+#EXTINF:-1 tvg-name="Trishul Broadcasting Network 90 (Indian Music)" tvg-logo="http://cdn-profiles.tunein.com/s7190/images/logoq.jpg?t=2" group-title="Suriname" tvg-country="SR",Trishul Broadcasting Network 90 (Indian Music)
+https://rs.suricloud.com/listen/radio_trishul/radio.mp3

@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Duma FM" tvg-logo="" group-title="Botswana" tvg-country="BW",Duma FM
+http://s3.voscast.com:10076/stream
+#EXTINF:-1 tvg-name="Duma FM" tvg-logo="http://cdn-profiles.tunein.com/s138245/images/logoq.jpg?t=1664783776000" group-title="Botswana" tvg-country="BW",Duma FM
+https://stream.streamgenial.stream/16ve08sfy4zuv
+#EXTINF:-1 tvg-name="DumaFM" tvg-logo="" group-title="Botswana" tvg-country="BW",DumaFM
+http://s3.voscast.com:10076/;
+#EXTINF:-1 tvg-name="Gabz FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s47666q.png" group-title="Botswana" tvg-country="BW",Gabz FM
+https://stream.streamgenial.stream/y4fgv9tfy4zuv
+#EXTINF:-1 tvg-name="JazzySoul Radio Nata" tvg-logo="https://ui-avatars.com/api/?name=JazzySoul+Radio+Nata&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Botswana" tvg-country="BW",JazzySoul Radio Nata
+https://az13.yesstreaming.net:8360/radio.mp3
+#EXTINF:-1 tvg-name="Moagi Sharp FM" tvg-logo="http://cdn-profiles.tunein.com/s365460/images/logoq.png?t=1" group-title="Botswana" tvg-country="BW",Moagi Sharp FM
+https://play.radioking.io/moagi-sharp-fm/917321
+#EXTINF:-1 tvg-name="The Cross FM" tvg-logo="https://ui-avatars.com/api/?name=The+Cross+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Botswana" tvg-country="BW",The Cross FM
+https://stream.radiojar.com/pwd30v5rv98uv
+#EXTINF:-1 tvg-name="UB Radio" tvg-logo="http://cdn-profiles.tunein.com/s340110/images/logoq.jpg?t=1" group-title="Botswana" tvg-country="BW",UB Radio
+https://stream.rcs.revma.com/63tt2c7su8hvv
+#EXTINF:-1 tvg-name="Yarona FM" tvg-logo="https://yaronafm.co.bw/wp-content/uploads/2020/05/logo-yarona.png" group-title="Botswana" tvg-country="BW",Yarona FM
+http://capeant.antfarm.co.za:8000/yarona

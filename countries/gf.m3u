@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Alcatraz Radio FM (Classic Rock)" tvg-logo="http://cdn-profiles.tunein.com/s334635/images/logoq.jpg?t=4" group-title="French Guiana" tvg-country="GF",Alcatraz Radio FM (Classic Rock)
+https://stream.zeno.fm/n8e4rnpe5uhvv
+#EXTINF:-1 tvg-name="Chérie FM" tvg-logo="" group-title="French Guiana" tvg-country="GF",Chérie FM
+http://cheriefmguyane.ice.infomaniak.ch/cheriefmguyane-64.aac
+#EXTINF:-1 tvg-name="Djmxiradio (Eclectic Music)" tvg-logo="http://cdn-profiles.tunein.com/s348114/images/logoq.png?t=1" group-title="French Guiana" tvg-country="GF",Djmxiradio (Eclectic Music)
+https://radio4.pro-fhi.net/listen-rjwfxyhz-stream.mp3
+#EXTINF:-1 tvg-name="Guyane 1ère" tvg-logo="" group-title="French Guiana" tvg-country="GF",Guyane 1ère
+https://guyane.ice.infomaniak.ch/guyane-128.mp3
+#EXTINF:-1 tvg-name="Guyane la 1ère 92.0 (Music News)" tvg-logo="http://cdn-profiles.tunein.com/s24892/images/logoq.png?t=1" group-title="French Guiana" tvg-country="GF",Guyane la 1ère 92.0 (Music News)
+http://guyane.ice.infomaniak.ch/guyane-128.mp3
+#EXTINF:-1 tvg-name="Métis FM" tvg-logo="" group-title="French Guiana" tvg-country="GF",Métis FM
+https://str0.creacast.com/metisfm.mp3
+#EXTINF:-1 tvg-name="Nostalgie" tvg-logo="http://www.nostalgiedom.fr/upload/favicon.ico" group-title="French Guiana" tvg-country="GF",Nostalgie
+http://2stream.dyndns.org:8000/nostalgieguy
+#EXTINF:-1 tvg-name="Ouest FM Guyane 89.4 (French Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s107479q.png" group-title="French Guiana" tvg-country="GF",Ouest FM Guyane 89.4 (French Music)
+http://163.172.96.134:8162
+#EXTINF:-1 tvg-name="Radio Lumiere Guyane" tvg-logo="https://radiolumiereguyane.fr/uploads/690b58c55b8e1/site/1762357181_b1129e1f44aa2229b413.jpg" group-title="French Guiana" tvg-country="GF",Radio Lumiere Guyane
+https://listen.radioking.com/radio/762866/stream/829913
+#EXTINF:-1 tvg-name="Radio Péyi" tvg-logo="" group-title="French Guiana" tvg-country="GF",Radio Péyi
+http://radiopeyiguyane.ice.infomaniak.ch/radiopeyiguyane-64.aac
+#EXTINF:-1 tvg-name="RFM GUADELOUPE 106.2 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s107480/images/logoq.png?t=1649366016000" group-title="French Guiana" tvg-country="GF",RFM GUADELOUPE 106.2 (Top 40 & Pop Music)
+http://163.172.96.134:8090
+#EXTINF:-1 tvg-name="Vibes Radio Caraibes (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s340798/images/logoq.png?t=1" group-title="French Guiana" tvg-country="GF",Vibes Radio Caraibes (World Music)
+https://ecmanager6.pro-fhi.net:1195/stream
+#EXTINF:-1 tvg-name="yanasalam" tvg-logo="https://yanasalam.fr/upload/players/686ae149961c19.75349642.png" group-title="French Guiana" tvg-country="GF",yanasalam
+https://listen.radioking.com/radio/213058/stream/256153

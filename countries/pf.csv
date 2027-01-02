@@ -1,0 +1,8 @@
+name,url,country_code,country,categories,tags,sources,language,homepage,logo,codec,bitrate,source_id
+HITI FM,http://n0a.radiojar.com/u0yz7p0mb.mp3,PF,French Polynesia,Other,,Radio Browser,"french,tahitian",http://hitifm.fr/,,MP3,,97daf697-6aec-48cd-8aa0-d300ecc3885d
+Hiti FM,https://n01.radiojar.com/u0yz7p0mb.mp3,PF,French Polynesia,Pop,pop,Radio Browser,"english,french",https://hiti-fm.com/,,MP3,,c06d6586-9fa8-49cf-9731-7c582430a588
+Polynesie Première,https://polynesie.ice.infomaniak.ch/polynesie-128.mp3,PF,French Polynesia,News,,Radio Browser; TuneIn,"french,polynesia",https://la1ere.francetvinfo.fr/polynesie/,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Polyn%C3%A9sie_La_1%C3%A8re_-_Logo_2018.svg/langfr-200px-Polyn%C3%A9sie_La_1%C3%A8re_-_Logo_2018.svg.png,MP3,128,e1e860be-ffd2-4509-8e32-89e97e3513c3
+Polynésie la 1ère,http://polynesie.ice.infomaniak.ch/polynesie-128.mp3,PF,French Polynesia,News,Australasia French Polynesia By Genre Music News,TuneIn,,,http://cdn-profiles.tunein.com/s25632/images/logoq.png?t=160459,mp3,128,s25632
+Radio 1 PF,https://live.radio1.pf:8443/radio1,PF,French Polynesia,Other,,Radio Browser,french,https://www.radio1.pf/,,AAC+,320,11f87095-84e8-48cd-8060-554f6d9ca526
+Radio 1 Tahiti,http://live.radio1.pf:8001/radio1,PF,French Polynesia,Pop; Community,"local information,local music,pop",Radio Browser,french,https://www.radio1.pf/,,AAC+,320,605e7007-4427-486d-8d30-48545df6ecde
+Tiare FM,https://live.tiarefm.pf:8443/tiarefm,PF,French Polynesia,Other,,Radio Browser,,https://www.tiarefm.pf/,https://www.tiarefm.pf/favicon.ico,MP3,128,1c07a1b8-b380-4403-a985-53948874b763

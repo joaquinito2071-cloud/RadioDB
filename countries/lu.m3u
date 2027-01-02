@@ -1,0 +1,189 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="24-7" tvg-logo="http://cdn-profiles.tunein.com/s357580/images/logoq.png?t=6" group-title="Luxembourg" tvg-country="LU",24-7
+https://cast5.asurahosting.com/proxy/peter112/stream
+#EXTINF:-1 tvg-name="AfrikaLux Radio" tvg-logo="https://afrikaluxradio.com/wp-content/uploads/2025/06/cropped-cropped-Africalux.png" group-title="Luxembourg" tvg-country="LU",AfrikaLux Radio
+https://s11.citrus3.com:8742/stream
+#EXTINF:-1 tvg-name="Angelina" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Luxembourg" tvg-country="LU",Angelina
+https://listen.radioking.com/radio/543839/stream/602933
+#EXTINF:-1 tvg-name="Antena Mais" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Luxembourg" tvg-country="LU",Antena Mais
+https://sp0.redeaudio.com/8084/stream
+#EXTINF:-1 tvg-name="Beschdrefer" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Beschdrefer
+https://beschdrefer.stream.laut.fm/beschdrefer
+#EXTINF:-1 tvg-name="Braintrip Radio" tvg-logo="https://assets.laut.fm/3e5e39b59b48da2d4d07f5fb8eecd8d3?t=_640x640" group-title="Luxembourg" tvg-country="LU",Braintrip Radio
+https://stream.laut.fm/braintrip-radio
+#EXTINF:-1 tvg-name="Country Radio Gilsdorf 103.9" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Country Radio Gilsdorf 103.9
+http://streaming.aoip.international:8000/cr-gilsdorf
+#EXTINF:-1 tvg-name="Crooner Radio Luxembourg" tvg-logo="https://www.croonerradio.fr/datas/logos/512w/LOGO-CROONER-RADIO-LU.jpg" group-title="Luxembourg" tvg-country="LU",Crooner Radio Luxembourg
+https://croonerradioluxembourg.ice.infomaniak.ch/croonerradio-lu-midfi.mp3
+#EXTINF:-1 tvg-name="dimension brasilien netzwerk live" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream2.svrdedicado.org&size=128" group-title="Luxembourg" tvg-country="LU",dimension brasilien netzwerk live
+https://stream2.svrdedicado.org/8182/stream
+#EXTINF:-1 tvg-name="DJmaffy" tvg-logo="https://assets.laut.fm/ad2cceff603671f2cf66dad083519c21?t=_120x120" group-title="Luxembourg" tvg-country="LU",DJmaffy
+https://djmaffy.stream.laut.fm/djmaffy
+#EXTINF:-1 tvg-name="Eldo Radio Chill" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Eldo Radio Chill
+https://stream.rtl.lu/live/hls/radio/eldochill
+#EXTINF:-1 tvg-name="Eldoradio" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Eldoradio
+http://81.92.238.33/
+#EXTINF:-1 tvg-name="Eldoradio" tvg-logo="https://www.eldo.lu/apple-touch-icon.png" group-title="Luxembourg" tvg-country="LU",Eldoradio
+https://stream.rtl.lu/live/mp3/eldo
+#EXTINF:-1 tvg-name="ELDORADIO - Alternative Channel" tvg-logo="https://www.eldo.lu/assets/img/logo.png" group-title="Luxembourg" tvg-country="LU",ELDORADIO - Alternative Channel
+http://sc.bce.lu/eldoalt
+#EXTINF:-1 tvg-name="ELDORADIO - Chill Channel" tvg-logo="https://www.eldo.lu/assets/img/logo.png" group-title="Luxembourg" tvg-country="LU",ELDORADIO - Chill Channel
+http://sc.bce.lu/eldochill
+#EXTINF:-1 tvg-name="Eldoradio 30 Joer Chartbreaker" tvg-logo="https://www.eldo.lu/apple-touch-icon.png" group-title="Luxembourg" tvg-country="LU",Eldoradio 30 Joer Chartbreaker
+https://stream.rtl.lu/live/mp3/eldo30years
+#EXTINF:-1 tvg-name="Eldoradio 80s" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Eldoradio 80s
+http://shoutcast.rtl.lu/eldo80s
+#EXTINF:-1 tvg-name="Eldoradio 90s" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Eldoradio 90s
+http://shoutcast.rtl.lu/eldo90s
+#EXTINF:-1 tvg-name="Eldoradio Top 25" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Eldoradio Top 25
+http://shoutcast.rtl.lu/eldotop25
+#EXTINF:-1 tvg-name="Espressivo" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Espressivo
+https://stream.laut.fm/espressivo
+#EXTINF:-1 tvg-name="FCE Continuo" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Luxembourg" tvg-country="LU",FCE Continuo
+https://listen.radioking.com/radio/551009/stream/610262
+#EXTINF:-1 tvg-name="FCE-CONTINUO Webradio" tvg-logo="" group-title="Luxembourg" tvg-country="LU",FCE-CONTINUO Webradio
+https://www.radioking.com/play/fce-continuo
+#EXTINF:-1 tvg-name="Free Radio Luxembourg FRL" tvg-logo="http://cdn-profiles.tunein.com/s294928/images/logoq.jpg?t=154894" group-title="Luxembourg" tvg-country="LU",Free Radio Luxembourg FRL
+https://www.radioking.com/play/rfm-luxembourg/137599
+#EXTINF:-1 tvg-name="Generation Dance" tvg-logo="http://cdn-profiles.tunein.com/s337781/images/logoq.png?t=2" group-title="Luxembourg" tvg-country="LU",Generation Dance
+https://radio.gen.dance/listen/gdr/hd
+#EXTINF:-1 tvg-name="Generation Dance Radio" tvg-logo="https://generation.dance/logo_500x500.png" group-title="Luxembourg" tvg-country="LU",Generation Dance Radio
+http://generationdance.lu/radio/8030/mobile
+#EXTINF:-1 tvg-name="Groovetime" tvg-logo="https://groovetime.lu/favicon.ico" group-title="Luxembourg" tvg-country="LU",Groovetime
+http://kotdt.com:8000/groovetime
+#EXTINF:-1 tvg-name="Jeremylegtlauf" tvg-logo="https://assets.laut.fm/5330ec3d023fc7cc2e5a3d8ca3d85b61?t=_120x120" group-title="Luxembourg" tvg-country="LU",Jeremylegtlauf
+https://jeremylegtlauf.stream.laut.fm/jeremylegtlauf
+#EXTINF:-1 tvg-name="JOKE FM" tvg-logo="https://www.jokefm.de/wp-content/uploads/2022/01/JOKE_FM_Logo_600x600.png" group-title="Luxembourg" tvg-country="LU",JOKE FM
+https://stream.bigfm.de/jokefm/mp3-128/jokefm
+#EXTINF:-1 tvg-name="L'essentiel" tvg-logo="https://www.lessentielradio.lu/upload/players/6ac8c557684752.43906836.png" group-title="Luxembourg" tvg-country="LU",L'essentiel
+https://n08-eu1.rcs.revma.com/rfwscbz9tepwv
+#EXTINF:-1 tvg-name="L'essentiel 2" tvg-logo="http://cdn-profiles.tunein.com/s361513/images/logoq.png?t=1" group-title="Luxembourg" tvg-country="LU",L'essentiel 2
+https://n02-eu.rcs.revma.com/rfwscbz9tepwv?rj-ttl=5&rj-tok=AAABoM1HiUwAemhTF0WK1EbDPA
+#EXTINF:-1 tvg-name="L'essentiel Radio" tvg-logo="http://cdn-profiles.tunein.com/s15160/images/logoq.png?t=151678" group-title="Luxembourg" tvg-country="LU",L'essentiel Radio
+http://lessentielradio.ice.infomaniak.ch/lessentielradio-128.mp3
+#EXTINF:-1 tvg-name="Luxembourg Global Radio" tvg-logo="https://globalradio.lu/wp-content/uploads/2025/03/Mask-Group-1.jpg" group-title="Luxembourg" tvg-country="LU",Luxembourg Global Radio
+https://radio.globalradio.lu:8000/radio.mp3
+#EXTINF:-1 tvg-name="MAIN EXPERIENCE LIVE" tvg-logo="http://cdn-profiles.tunein.com/s366054/images/logoq.png?t=2" group-title="Luxembourg" tvg-country="LU",MAIN EXPERIENCE LIVE
+https://ec5.yesstreaming.net:3060/stream
+#EXTINF:-1 tvg-name="mfm-lu" tvg-logo="" group-title="Luxembourg" tvg-country="LU",mfm-lu
+https://mfm-lu.stream.laut.fm/mfm-lu
+#EXTINF:-1 tvg-name="New-Poetry-Pops" tvg-logo="https://studio10.vestaradio.com/uploads/user-music/3045/covers/cover_3045_1797276475_ff6336.jpg" group-title="Luxembourg" tvg-country="LU",New-Poetry-Pops
+https://stream10.vestaradio.com/New-Poetry-Pops
+#EXTINF:-1 tvg-name="Ni Haody" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Luxembourg" tvg-country="LU",Ni Haody
+https://stream.laut.fm/ni_haody
+#EXTINF:-1 tvg-name="opus 100,7" tvg-logo="http://cdn-profiles.tunein.com/s323774/images/logoq.jpg?t=1" group-title="Luxembourg" tvg-country="LU",opus 100,7
+https://stream.opus.radio/100komma7/opus/mp3/320/stream.mp3?ar-distributor=f0a1
+#EXTINF:-1 tvg-name="Panachee" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Luxembourg" tvg-country="LU",Panachee
+https://stream.laut.fm/panachee
+#EXTINF:-1 tvg-name="Radio 100,7" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Radio 100,7
+http://100komma7.cast.addradio.de/100komma7/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-name="Radio 100,7" tvg-logo="http://cdn-profiles.tunein.com/s6693/images/logoq.jpg?t=1758306390000" group-title="Luxembourg" tvg-country="LU",Radio 100,7
+https://listen.100komma7.lu/100komma7-100komma7/mp3-128?ref=tunein
+#EXTINF:-1 tvg-name="Radio 100,7" tvg-logo="http://cdn-profiles.tunein.com/s6693/images/logoq.jpg?t=1758306390000" group-title="Luxembourg" tvg-country="LU",Radio 100,7
+https://listen.100komma7.lu/100komma7-100komma7/mp3-320?ref=tunein
+#EXTINF:-1 tvg-name="Radio 100,7 (320k)" tvg-logo="https://100komma7.lu/static/images/meta/radio/apple-icon-180x180.png" group-title="Luxembourg" tvg-country="LU",Radio 100,7 (320k)
+https://listen.100komma7.lu/100komma7-100komma7/mp3-320/
+#EXTINF:-1 tvg-name="Radio 100komma7" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Radio 100komma7
+http://100komma7.cast.addradio.de/100komma7/live/mp3/320/stream.mp3
+#EXTINF:-1 tvg-name="Radio 100komma7" tvg-logo="https://100komma7.lu/static/logo-radio.png" group-title="Luxembourg" tvg-country="LU",Radio 100komma7
+https://stream.100komma7.lu/100komma7/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-name="Radio Aktiv" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-aktiv-echternach.png" group-title="Luxembourg" tvg-country="LU",Radio Aktiv
+https://stream.lrb.lu:8001/radioaktiv
+#EXTINF:-1 tvg-name="Radio ARA" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-ara.png" group-title="Luxembourg" tvg-country="LU",Radio ARA
+http://213.135.227.181:8014/RadioPlayer.mp3
+#EXTINF:-1 tvg-name="Radio ARA (AAC)" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-ara.png" group-title="Luxembourg" tvg-country="LU",Radio ARA (AAC)
+http://s1.voscast.com:11186/RadioARA.mp3
+#EXTINF:-1 tvg-name="Radio Belle Vallée" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Frbv.lu&size=128" group-title="Luxembourg" tvg-country="LU",Radio Belle Vallée
+https://stream.rbv.lu/index.html
+#EXTINF:-1 tvg-name="Radio C Luxembourg" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Radio C Luxembourg
+https://edge01.streamonkey.net/radioc-live
+#EXTINF:-1 tvg-name="Radio Cents" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-cents.png" group-title="Luxembourg" tvg-country="LU",Radio Cents
+https://securestreams.autopo.st:2455/stream
+#EXTINF:-1 tvg-name="Radio Cor Dos Teus Olhos" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsslradio.servsonic.com&size=128" group-title="Luxembourg" tvg-country="LU",Radio Cor Dos Teus Olhos
+https://sslradio.servsonic.com/8008/stream
+#EXTINF:-1 tvg-name="Radio Diddeleng" tvg-logo="https://ui-avatars.com/api/?name=Radio+Diddeleng&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Luxembourg" tvg-country="LU",Radio Diddeleng
+https://radiodudelange.ice.infomaniak.ch/radiodudelange-128.mp3
+#EXTINF:-1 tvg-name="Radio Dudelange" tvg-logo="http://cdn-radiotime-logos.tunein.com/s15153q.png" group-title="Luxembourg" tvg-country="LU",Radio Dudelange
+http://radiodudelange.ice.infomaniak.ch/radiodudelange-128.mp3
+#EXTINF:-1 tvg-name="Radio Gutt Laun" tvg-logo="http://cdn-profiles.tunein.com/s87641/images/logoq.png?t=154895" group-title="Luxembourg" tvg-country="LU",Radio Gutt Laun
+https://streams.radio.co/sa631ff66a/listen
+#EXTINF:-1 tvg-name="Radio Jeansgeneration" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Luxembourg" tvg-country="LU",Radio Jeansgeneration
+https://listen.radioking.com/radio/301645/stream/348328
+#EXTINF:-1 tvg-name="Radio Latina" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-latina-luxembourg.png" group-title="Luxembourg" tvg-country="LU",Radio Latina
+https://stream.rcs.revma.com/8b6yqgx1w68uv
+#EXTINF:-1 tvg-name="Radio LNW" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-lnw.png" group-title="Luxembourg" tvg-country="LU",Radio LNW
+https://stream.radio-lnw.lu/
+#EXTINF:-1 tvg-name="Radio LRB" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-lrb.png" group-title="Luxembourg" tvg-country="LU",Radio LRB
+https://stream.lrb.lu:8001/lrb.live
+#EXTINF:-1 tvg-name="Radio LRB" tvg-logo="http://cdn-profiles.tunein.com/s15154/images/logoq.png?t=1696023040000" group-title="Luxembourg" tvg-country="LU",Radio LRB
+https://zeus.lrb.lu:8001/lrb.live
+#EXTINF:-1 tvg-name="Radio Lusa" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Luxembourg" tvg-country="LU",Radio Lusa
+https://sp0.redeaudio.com/8232/stream
+#EXTINF:-1 tvg-name="Radio Lux" tvg-logo="https://ui-avatars.com/api/?name=Radio+Lux&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Luxembourg" tvg-country="LU",Radio Lux
+https://lux.stream.laut.fm/lux
+#EXTINF:-1 tvg-name="Radio Peiteng on Air" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Radio Peiteng on Air
+http://stream.peitengonair.lu:9000/live
+#EXTINF:-1 tvg-name="Radio Positive Luxembourg" tvg-logo="https://radiopositiva.lu/logo_fr.png" group-title="Luxembourg" tvg-country="LU",Radio Positive Luxembourg
+https://nl.digitalrm.pt:8078/stream
+#EXTINF:-1 tvg-name="Radio R.O.M." tvg-logo="https://www.celsoazevedo.com/files/2026/radio-rom-luxembourg.png" group-title="Luxembourg" tvg-country="LU",Radio R.O.M.
+https://radio5.pro-fhi.net/radio/9034/stream
+#EXTINF:-1 tvg-name="Radio RADIJACIJA" tvg-logo="http://cdn-profiles.tunein.com/s353745/images/logoq.png?t=1" group-title="Luxembourg" tvg-country="LU",Radio RADIJACIJA
+https://a12.asurahosting.com/listen/radio_radijacija/radio.mp3
+#EXTINF:-1 tvg-name="Radio Rujnica Zavidovici" tvg-logo="http://cdn-profiles.tunein.com/s256012/images/logoq.jpg?t=161064" group-title="Luxembourg" tvg-country="LU",Radio Rujnica Zavidovici
+https://r.name.ba:7115/
+#EXTINF:-1 tvg-name="Radio Tom" tvg-logo="https://assets.laut.fm/70c84825988f5a167d0248b10228f3af?t=_120x120" group-title="Luxembourg" tvg-country="LU",Radio Tom
+https://radiotom.stream.laut.fm/radiotom
+#EXTINF:-1 tvg-name="RadioPuls" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fcmr-hosting.com&size=128" group-title="Luxembourg" tvg-country="LU",RadioPuls
+https://cmr-hosting.com/8312/stream
+#EXTINF:-1 tvg-name="Reddrockradio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Luxembourg" tvg-country="LU",Reddrockradio
+https://stream.laut.fm/reddrock
+#EXTINF:-1 tvg-name="RetroSonic 100% Pure 80s" tvg-logo="https://www.liveradio.ie/media/images/retrosonic_100_pure_80s.max-256x256.format-webp.webp" group-title="Luxembourg" tvg-country="LU",RetroSonic 100% Pure 80s
+https://retrosonic.online:8000/hits.ogg
+#EXTINF:-1 tvg-name="RTL +80er" tvg-logo="https://www.celsoazevedo.com/files/2026/rtl-plus-80er.jpg" group-title="Luxembourg" tvg-country="LU",RTL +80er
+https://sc.rtl.lu/rtlplus80er
+#EXTINF:-1 tvg-name="RTL +90er" tvg-logo="https://www.celsoazevedo.com/files/2026/rtl-plus-90er.jpg" group-title="Luxembourg" tvg-country="LU",RTL +90er
+https://sc.rtl.lu/rtlplus90er
+#EXTINF:-1 tvg-name="RTL +Rock" tvg-logo="https://www.celsoazevedo.com/files/2026/rtl-plus-rock.jpg" group-title="Luxembourg" tvg-country="LU",RTL +Rock
+https://sc.rtl.lu/rtlplusrock
+#EXTINF:-1 tvg-name="RTL Die besten Hits aller Zeiten" tvg-logo="" group-title="Luxembourg" tvg-country="LU",RTL Die besten Hits aller Zeiten
+http://stream.rtlradio.de/rtl-de-beste-hits/aac-64
+#EXTINF:-1 tvg-name="RTL Gold" tvg-logo="" group-title="Luxembourg" tvg-country="LU",RTL Gold
+https://live-edge.rtl.lu/radio/rtlgold/playlist.m3u8
+#EXTINF:-1 tvg-name="RTL Gold" tvg-logo="" group-title="Luxembourg" tvg-country="LU",RTL Gold
+https://shoutcast.rtl.lu/rtlgold
+#EXTINF:-1 tvg-name="RTL LX" tvg-logo="https://static.rtl.lu/play/united/streamicon_rtl-lx.png" group-title="Luxembourg" tvg-country="LU",RTL LX
+https://stream.rtl.lu/live/mp3/rtllx
+#EXTINF:-1 tvg-name="RTL Radio - Deutschlands Hit-Radio" tvg-logo="https://www.rtlradio.de/assets/fallback/fallback_1x1.jpg" group-title="Luxembourg" tvg-country="LU",RTL Radio - Deutschlands Hit-Radio
+http://stream.rtlradio.de/rtl-de-national/mp3-192/
+#EXTINF:-1 tvg-name="RTL Radio - Die besten Hits aller Zeiten" tvg-logo="" group-title="Luxembourg" tvg-country="LU",RTL Radio - Die besten Hits aller Zeiten
+http://stream.rtlradio.de/rtl-de-beste-hits/mp3-192
+#EXTINF:-1 tvg-name="RTL Radio Letzebuerg" tvg-logo="" group-title="Luxembourg" tvg-country="LU",RTL Radio Letzebuerg
+http://sc-rtllive.newmedia.lu/
+#EXTINF:-1 tvg-name="RTL Radio Lëtzebuerg" tvg-logo="" group-title="Luxembourg" tvg-country="LU",RTL Radio Lëtzebuerg
+https://live-edge.rtl.lu/rtlradiowebtv/smil:rtlradiowebtv/playlist.m3u8
+#EXTINF:-1 tvg-name="RTL Radio Lëtzebuerg" tvg-logo="https://static.rtl.lu/play/united/streamicon_rtl.png" group-title="Luxembourg" tvg-country="LU",RTL Radio Lëtzebuerg
+https://stream.rtl.lu/live/mp3/rtl
+#EXTINF:-1 tvg-name="RTL Radio UKW 97.0" tvg-logo="https://www.celsoazevedo.com/files/2026/rtl-radio-ukw.png" group-title="Luxembourg" tvg-country="LU",RTL Radio UKW 97.0
+https://stream.rtlradio.de/rtl-de-ukw/mp3-192/
+#EXTINF:-1 tvg-name="RTL Schlagerliebe" tvg-logo="" group-title="Luxembourg" tvg-country="LU",RTL Schlagerliebe
+http://stream.rtlradio.de/schlagerliebe/mp3-192/
+#EXTINF:-1 tvg-name="RTL Today" tvg-logo="" group-title="Luxembourg" tvg-country="LU",RTL Today
+https://shoutcast.rtl.lu/rtltodayradio
+#EXTINF:-1 tvg-name="Rádio Larochete Portuguesa" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-larochette.png" group-title="Luxembourg" tvg-country="LU",Rádio Larochete Portuguesa
+https://stream.zeno.fm/kt7mee5z71zuv
+#EXTINF:-1 tvg-name="Rádio Larochete Romantic" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-larochette.png" group-title="Luxembourg" tvg-country="LU",Rádio Larochete Romantic
+https://stream.zeno.fm/we3uuwraf2zuv
+#EXTINF:-1 tvg-name="Rádio Lusíada" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-lusiada.png" group-title="Luxembourg" tvg-country="LU",Rádio Lusíada
+https://rs2.ptservidor.com/proxy/atmediac/live
+#EXTINF:-1 tvg-name="Rádio MCJ" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mcj.jpg" group-title="Luxembourg" tvg-country="LU",Rádio MCJ
+https://stm5.painelcast.com:7462/stream
+#EXTINF:-1 tvg-name="Rádio Positiva FM" tvg-logo="https://radiopositivafm.lu/logo.png" group-title="Luxembourg" tvg-country="LU",Rádio Positiva FM
+https://nl.digitalrm.pt:8152/stream
+#EXTINF:-1 tvg-name="Rádio Positiva Luxemburgo" tvg-logo="" group-title="Luxembourg" tvg-country="LU",Rádio Positiva Luxemburgo
+https://nl.digitalrm.pt:8076/stream
+#EXTINF:-1 tvg-name="Superclub" tvg-logo="https://assets.laut.fm/7688327edc6a71c07552a5b1893e404f?t=_120x120" group-title="Luxembourg" tvg-country="LU",Superclub
+https://superclub.stream.laut.fm/superclub
+#EXTINF:-1 tvg-name="Technolo FM" tvg-logo="https://assets.laut.fm/35aba9038279b0b5497b4e54b9f4a67e?t=_120x120" group-title="Luxembourg" tvg-country="LU",Technolo FM
+https://technolofm.stream.laut.fm/technolofm
+#EXTINF:-1 tvg-name="WAKY Classic Gold" tvg-logo="http://cdn-profiles.tunein.com/s367018/images/logoq.png?t=1" group-title="Luxembourg" tvg-country="LU",WAKY Classic Gold
+https://hello.citrus3.com:2020/stream/radiowaky

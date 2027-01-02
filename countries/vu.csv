@@ -1,0 +1,4 @@
+name,url,country_code,country,categories,tags,sources,language,homepage,logo,codec,bitrate,source_id
+BUZZ FM 96.3,https://streamer.dailypost.vu/live,VU,Vanuatu,Pop; Rock; News,"news,pop rock",Radio Browser,english,https://www.buzzfm.vu/,,MP3,128,c6cc3db2-1a5f-4c81-bdb0-9637f51ab2a2
+Femme Pawa FM,https://radio.vbtc.vu/femmefm,VU,Vanuatu,Other,variety,Radio Browser,"bislama,english,french",https://vbtc.vu/radio,https://vbtc.vu/wp-content/uploads/2025/01/femme-fm-FINAL-Logo_Trans.png,MP3,90,faf5374c-ce55-40ff-bc81-8c2c286bf8b8
+Paradise 98FM,https://radio.vbtc.vu/paradisefm,VU,Vanuatu,Other,variety,Radio Browser,"bislama,english",https://vbtc.vu/radio-2,https://vbtc.vu/wp-content/uploads/2025/01/Paradise-FM-Logo.png,MP3,128,c5e9eb71-9b7d-44c0-9cdd-9a1c8a520a26

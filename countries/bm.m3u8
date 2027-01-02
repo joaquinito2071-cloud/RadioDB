@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CRCB Internet Radio" tvg-logo="https://ui-avatars.com/api/?name=CRCB+Internet+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bermuda" tvg-country="BM",CRCB Internet Radio
+https://or.mysonicserver.com/8042/stream
+#EXTINF:-1 tvg-name="Dr Dick's Dub Shack" tvg-logo="" group-title="Bermuda" tvg-country="BM",Dr Dick's Dub Shack
+http://streamer.radio.co/s0635c8b0d/listen
+#EXTINF:-1 tvg-name="Dr. Dick's Dub Shack" tvg-logo="" group-title="Bermuda" tvg-country="BM",Dr. Dick's Dub Shack
+https://streamer.radio.co/s0635c8b0d/listen
+#EXTINF:-1 tvg-name="Dr. Dick’s Dub Shack" tvg-logo="" group-title="Bermuda" tvg-country="BM",Dr. Dick’s Dub Shack
+http://streamer.radio.co/s0635c8b0d/listen?fbclid=IwAR16t5mC5UFT9Fp8pbWe0dvYn9VEI3FYJTogE5AJtUF3G1dJi38lwLgD9as
+#EXTINF:-1 tvg-name="Hott 107.5 | (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s47638q.png" group-title="Bermuda" tvg-country="BM",Hott 107.5 | (Adult Hits)
+http://iic.streamguys1.com/HOTT?source=TuneIn&gdpr=0
+#EXTINF:-1 tvg-name="Hott FM" tvg-logo="https://ui-avatars.com/api/?name=Hott+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bermuda" tvg-country="BM",Hott FM
+https://iic.streamguys1.com/HOTT?starttime=1586769753
+#EXTINF:-1 tvg-name="Irie 98 FM" tvg-logo="https://static.wixstatic.com/media/53b8c6_80e2a0310f5b49c38f0b36fae1ca8a6b~mv2.jpg/v1/fill/w_140,h_140,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/53b8c6_80e2a0310f5b49c38f0b36fae1ca8a6b~mv2.jpg" group-title="Bermuda" tvg-country="BM",Irie 98 FM
+https://usa19.fastcast4u.com:7430/;?type=http&nocache=1711133099
+#EXTINF:-1 tvg-name="Irie 98 FM 98.3 (Reggae)" tvg-logo="http://cdn-profiles.tunein.com/s158175/images/logoq.jpg?t=1" group-title="Bermuda" tvg-country="BM",Irie 98 FM 98.3 (Reggae)
+https://usa19.fastcast4u.com:7430/;?type=http&nocache=1716135247
+#EXTINF:-1 tvg-name="Irie FM" tvg-logo="https://ui-avatars.com/api/?name=Irie+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bermuda" tvg-country="BM",Irie FM
+https://usa19.fastcast4u.com:7430/
+#EXTINF:-1 tvg-name="Magic 102.7 FM" tvg-logo="https://ui-avatars.com/api/?name=Magic+102.7+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bermuda" tvg-country="BM",Magic 102.7 FM
+https://iic.streamguys1.com/MAGIC
+#EXTINF:-1 tvg-name="Magic 102.7 | (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s222592q.png" group-title="Bermuda" tvg-country="BM",Magic 102.7 | (Adult Hits)
+http://iic.streamguys1.com/MAGIC?source=TuneIn&gdpr=0
+#EXTINF:-1 tvg-name="Magic 102.7 | (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s222592q.png" group-title="Bermuda" tvg-country="BM",Magic 102.7 | (Adult Hits)
+https://iic.streamguys1.com/MAGIC?source=TuneIn&gdpr=0
+#EXTINF:-1 tvg-name="Mix 106 Bermuda 106.1 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Bermuda" tvg-country="BM",Mix 106 Bermuda 106.1 (Adult Hits)
+https://edward-gecko.radioca.st/stream
+#EXTINF:-1 tvg-name="Seductive Vibes Radio (R&B Music)" tvg-logo="http://cdn-profiles.tunein.com/s298887/images/logoq.png?t=1" group-title="Bermuda" tvg-country="BM",Seductive Vibes Radio (R&B Music)
+https://www.streamvortex.com:8444/s/10890/
+#EXTINF:-1 tvg-name="Slow Radio" tvg-logo="https://nl.slowradio.be/img/favicons/favicon-32x32.png" group-title="Bermuda" tvg-country="BM",Slow Radio
+http://stream1.slowradio.com/
+#EXTINF:-1 tvg-name="Vibe 103 FM" tvg-logo="https://ui-avatars.com/api/?name=Vibe+103+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bermuda" tvg-country="BM",Vibe 103 FM
+https://cp11.serverse.com/proxy/fwincknq/stream
+#EXTINF:-1 tvg-name="Vibe 103 FM 103.3 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s156854q.png" group-title="Bermuda" tvg-country="BM",Vibe 103 FM 103.3 (Top 40 & Pop Music)
+http://cp11.serverse.com:7099/live
+#EXTINF:-1 tvg-name="Vogue Play | Bermuda" tvg-logo="https://ui-avatars.com/api/?name=Vogue+Play+%7C+Bermuda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bermuda" tvg-country="BM",Vogue Play | Bermuda
+https://stream.zeno.fm/gtvdg7xqc18uv

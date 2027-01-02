@@ -1,0 +1,765 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="103.2 Dublin City FM" tvg-logo="http://cdn-profiles.tunein.com/s9123/images/logoq.jpg?t=1692428972000" group-title="Ireland" tvg-country="IE",103.2 Dublin City FM
+https://listen-dublincity.sharp-stream.com/dublin_city.mp3
+#EXTINF:-1 tvg-name="1MUSIC" tvg-logo="http://cdn-profiles.tunein.com/s110966/images/logoq.png?t=22" group-title="Ireland" tvg-country="IE",1MUSIC
+https://stream.radio.co/s06671f094/listen
+#EXTINF:-1 tvg-name="3FM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s123480/images/logoq.png?t=56" group-title="Ireland" tvg-country="IE",3FM (Dance & Electronic)
+https://strm112.1.fm/ibizachill_mobile_mp3
+#EXTINF:-1 tvg-name="3FM Ireland (Bray)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/3fm-ireland.png" group-title="Ireland" tvg-country="IE",3FM Ireland (Bray)
+https://3fm-seanashmore.radioca.st/stream
+#EXTINF:-1 tvg-name="80s Rewind (80's)" tvg-logo="http://cdn-profiles.tunein.com/s359322/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",80s Rewind (80's)
+https://a8.my-control-panel.com:7170/radio.mp3
+#EXTINF:-1 tvg-name="80sFM" tvg-logo="" group-title="Ireland" tvg-country="IE",80sFM
+https://uksoutha.streaming.broadcast.radio/eightiesfm
+#EXTINF:-1 tvg-name="8radio" tvg-logo="http://cdn-profiles.tunein.com/s162354/images/logoq.png?t=157714" group-title="Ireland" tvg-country="IE",8radio
+https://edge4.audioxi.com/8RADIO
+#EXTINF:-1 tvg-name="8Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",8Radio
+https://stream.rcast.net/66127
+#EXTINF:-1 tvg-name="8Radio.com" tvg-logo="https://ui-avatars.com/api/?name=8Radio.com&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",8Radio.com
+https://securestreams.autopo.st:1035/
+#EXTINF:-1 tvg-name="92.5 Phoenix FM" tvg-logo="https://www.phoenixfm.ie/wp-content/uploads/2023/07/cropped-favicon-270x270.png" group-title="Ireland" tvg-country="IE",92.5 Phoenix FM
+https://audio-edge-5r6yd.cdg.o.radiomast.io/cfee4afe-9f7e-4902-84bd-807f6b5d1c02
+#EXTINF:-1 tvg-name="98fm Dance" tvg-logo="" group-title="Ireland" tvg-country="IE",98fm Dance
+https://edge.audioxi.com/98DANCE
+#EXTINF:-1 tvg-name="98FM OldSkool" tvg-logo="" group-title="Ireland" tvg-country="IE",98FM OldSkool
+https://live-bauerie.sharp-stream.com/98RNB
+#EXTINF:-1 tvg-name="98FM | (R&B Music)" tvg-logo="http://cdn-profiles.tunein.com/s6493/images/logoq.jpg?t=2" group-title="Ireland" tvg-country="IE",98FM | (R&B Music)
+https://live-bauerie.sharp-stream.com/98?aw_0_1st.playerId=BMIE_TuneIn&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODY3OTQ3MiwiaXNzIjoidGlzcnYifQ.gV_fd7zlVYXr2x-ytshsQVk9tqgdN9swN98WHlMXSTE
+#EXTINF:-1 tvg-name="[ vinyl stacks ]" tvg-logo="" group-title="Ireland" tvg-country="IE",[ vinyl stacks ]
+https://vinylstacks.uncool.club/vinyl-stacks.mp3
+#EXTINF:-1 tvg-name="ABC 80s Dublin - Neuer Stream" tvg-logo="" group-title="Ireland" tvg-country="IE",ABC 80s Dublin - Neuer Stream
+https://cast3.torontocast.com:1750/stream
+#EXTINF:-1 tvg-name="Absolute Irish Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/absolute-irish-radio.png" group-title="Ireland" tvg-country="IE",Absolute Irish Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/ABSOLUTE_IRELAND.mp3
+#EXTINF:-1 tvg-name="AfterHours FM on MixLive.ie" tvg-logo="https://ui-avatars.com/api/?name=AfterHours+FM+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",AfterHours FM on MixLive.ie
+http://fr.ah.fm:8000/192k/stream/1
+#EXTINF:-1 tvg-name="All 80s" tvg-logo="https://ui-avatars.com/api/?name=All+80s&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",All 80s
+https://all80s.radioca.st/stream
+#EXTINF:-1 tvg-name="All Irish (Today FM)" tvg-logo="" group-title="Ireland" tvg-country="IE",All Irish (Today FM)
+https://live-bauerie.sharp-stream.com/TDIRISH
+#EXTINF:-1 tvg-name="All80s (80's)" tvg-logo="http://cdn-profiles.tunein.com/s94781/images/logoq.png?t=151819" group-title="Ireland" tvg-country="IE",All80s (80's)
+http://all80s.radioca.st:8016/;
+#EXTINF:-1 tvg-name="Ambient Lounge on MixLive.ie" tvg-logo="https://ui-avatars.com/api/?name=Ambient+Lounge+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Ambient Lounge on MixLive.ie
+https://listen.openstream.co/6273/audio
+#EXTINF:-1 tvg-name="Ambient Lounge on MixLive.net" tvg-logo="" group-title="Ireland" tvg-country="IE",Ambient Lounge on MixLive.net
+https://free.rcast.net/200707
+#EXTINF:-1 tvg-name="Athlone Community Radio 88.4" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/athlone-community-radio.jpg" group-title="Ireland" tvg-country="IE",Athlone Community Radio 88.4
+http://89.101.31.98:88/broadwave.mp3
+#EXTINF:-1 tvg-name="Atlantic Shore Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/atlantic-shore-radio.jpg" group-title="Ireland" tvg-country="IE",Atlantic Shore Radio
+https://atlanticshoreradio.out.airtime.pro/atlanticshoreradio_a
+#EXTINF:-1 tvg-name="Ballina Killaloe Local" tvg-logo="https://ui-avatars.com/api/?name=Ballina+Killaloe+Local&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Ballina Killaloe Local
+https://streaming.live365.com/a89412
+#EXTINF:-1 tvg-name="Bass FM (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s357396/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Bass FM (Dance & Electronic)
+https://c40.radioboss.fm:8253/stream?_ic2=1780763805351
+#EXTINF:-1 tvg-name="Bass FM Ireland" tvg-logo="" group-title="Ireland" tvg-country="IE",Bass FM Ireland
+https://c40.radioboss.fm:8253/stream
+#EXTINF:-1 tvg-name="Bass Station DnB on MixLive.ie" tvg-logo="https://ui-avatars.com/api/?name=Bass+Station+DnB+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Bass Station DnB on MixLive.ie
+https://listen.openstream.co/6518/audio
+#EXTINF:-1 tvg-name="Beat 102 103" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/PodcastSource122/v4/d0/c0/db/d0c0dbf6-cbee-ed1f-7a47-f7ae868d87f9/70aabc5c-2d63-43ab-ad31-12d2592c7c32.png/1200x1200bf-60.jpg" group-title="Ireland" tvg-country="IE",Beat 102 103
+https://stream.audioxi.com/BEAT
+#EXTINF:-1 tvg-name="Beat 102-103" tvg-logo="" group-title="Ireland" tvg-country="IE",Beat 102-103
+http://stream.audioxi.com/BEATAAC
+#EXTINF:-1 tvg-name="Beat 102-103" tvg-logo="https://www.beat102103.com/images/ico/android-icon-192x192.png" group-title="Ireland" tvg-country="IE",Beat 102-103
+https://live-bauerie.sharp-stream.com/BEAT
+#EXTINF:-1 tvg-name="Beat 102-103 102.0 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s67838q.png" group-title="Ireland" tvg-country="IE",Beat 102-103 102.0 (Top 40 & Pop Music)
+https://live-bauerie.sharp-stream.com/BEAT?aw_0_1st.playerId=BMIE_TuneIn
+#EXTINF:-1 tvg-name="BFBS Northern Ireland" tvg-logo="" group-title="Ireland" tvg-country="IE",BFBS Northern Ireland
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs4.aac
+#EXTINF:-1 tvg-name="Big Buzz Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/big-buzz-radio.jpg" group-title="Ireland" tvg-country="IE",Big Buzz Radio
+https://listen.radioking.com/radio/758195/stream/825131
+#EXTINF:-1 tvg-name="Biggest Disco Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/biggest-disco-radio.jpg" group-title="Ireland" tvg-country="IE",Biggest Disco Radio
+https://s5.radio.co/s823d25743/listen
+#EXTINF:-1 tvg-name="Biggest Disco Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",Biggest Disco Radio
+https://s5.radio.co/s823d25743/low
+#EXTINF:-1 tvg-name="Birdhill Radio" tvg-logo="https://birdhillradio.com/bhr_logo_splash.png" group-title="Ireland" tvg-country="IE",Birdhill Radio
+https://w42pfn4y.hostingenergy.com/
+#EXTINF:-1 tvg-name="Bob fm" tvg-logo="" group-title="Ireland" tvg-country="IE",Bob fm
+https://bobfm-seanashmore.radioca.st/stream
+#EXTINF:-1 tvg-name="BRIAN DALY" tvg-logo="" group-title="Ireland" tvg-country="IE",BRIAN DALY
+https://uksoutha.streaming.broadcast.radio:28140/lifefm
+#EXTINF:-1 tvg-name="Carlow FM" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/carlow-fm.jpg" group-title="Ireland" tvg-country="IE",Carlow FM
+https://s21.myradiostream.com/:14706/listen.mp3
+#EXTINF:-1 tvg-name="Ceol FM" tvg-logo="" group-title="Ireland" tvg-country="IE",Ceol FM
+http://ceol.fm:8000/live
+#EXTINF:-1 tvg-name="Ceol FM Energetic" tvg-logo="" group-title="Ireland" tvg-country="IE",Ceol FM Energetic
+http://ceol.fm:8000/energetic.mp3
+#EXTINF:-1 tvg-name="Ceol FM Songs" tvg-logo="" group-title="Ireland" tvg-country="IE",Ceol FM Songs
+http://ceol.fm:8000/songs.mp3
+#EXTINF:-1 tvg-name="Ceol FM Soothing" tvg-logo="" group-title="Ireland" tvg-country="IE",Ceol FM Soothing
+http://ceol.fm:8000/soothing.mp3
+#EXTINF:-1 tvg-name="ceol.fm Fiddle" tvg-logo="" group-title="Ireland" tvg-country="IE",ceol.fm Fiddle
+http://ceol.fm:8000/fiddle.mp3
+#EXTINF:-1 tvg-name="Chilled Beats (Ireland)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/chilled-beats.png" group-title="Ireland" tvg-country="IE",Chilled Beats (Ireland)
+https://chilledbeats.radioca.st/stream
+#EXTINF:-1 tvg-name="Chillout Essentials on MixLive.ie" tvg-logo="https://ui-avatars.com/api/?name=Chillout+Essentials+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Chillout Essentials on MixLive.ie
+https://listen.openstream.co/6516/audio
+#EXTINF:-1 tvg-name="Chillout Essentials on MixLive.net" tvg-logo="" group-title="Ireland" tvg-country="IE",Chillout Essentials on MixLive.net
+https://free.rcast.net/200704
+#EXTINF:-1 tvg-name="Christmas FM" tvg-logo="http://cdn-profiles.tunein.com/s117270/images/logoq.png?t=160556" group-title="Ireland" tvg-country="IE",Christmas FM
+https://christmasfm.cdnstream1.com/2547_128.mp3
+#EXTINF:-1 tvg-name="Christmas FM" tvg-logo="https://christmasfm.com/wp-content/uploads/2021/07/generic_CFM_web.png" group-title="Ireland" tvg-country="IE",Christmas FM
+https://christmasfm.cdnstream1.com/2547_128.mp3?listenerId=esAdblock0724411&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1671316064&aw_0_req.gdpr=false
+#EXTINF:-1 tvg-name="Christmas FM Classical" tvg-logo="https://christmasfm.com/wp-content/uploads/cropped-cfm-hat-512x512-1-180x180.png" group-title="Ireland" tvg-country="IE",Christmas FM Classical
+https://christmasfm.cdnstream1.com/2549_128.mp3?listenerId=94d1ac3bf877b65e4e17cd7e9bfec132&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448390
+#EXTINF:-1 tvg-name="Christmas FM Classical & Carols" tvg-logo="https://live.mystreamplayer.com/configs/images/northpole_web-icon.png" group-title="Ireland" tvg-country="IE",Christmas FM Classical & Carols
+https://christmasfm.cdnstream1.com/2549_128.mp3?
+#EXTINF:-1 tvg-name="Christmas FM Classical & Carols" tvg-logo="https://christmasfm.com/wp-content/uploads/cropped-cfm-hat-512x512-1-180x180.png" group-title="Ireland" tvg-country="IE",Christmas FM Classical & Carols
+https://christmasfm.cdnstream1.com/2549_64.aac
+#EXTINF:-1 tvg-name="Christmas FM Classics" tvg-logo="https://christmasfm.com/wp-content/uploads/cropped-cfm-hat-512x512-1-192x192.png" group-title="Ireland" tvg-country="IE",Christmas FM Classics
+https://christmasfm.cdnstream1.com/2550_128.mp3?listenerId=94d1ac3bf877b65e4e17cd7e9bfec132&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448283
+#EXTINF:-1 tvg-name="Christmas FM Classics (Holiday Music)" tvg-logo="http://cdn-profiles.tunein.com/s212791/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",Christmas FM Classics (Holiday Music)
+https://christmasfm.cdnstream1.com/2550_128.mp3
+#EXTINF:-1 tvg-name="Christmas FM Ireland" tvg-logo="https://christmasfm.com/wp-content/uploads/cropped-cfm-hat-512x512-1-192x192.png" group-title="Ireland" tvg-country="IE",Christmas FM Ireland
+https://christmasfm.cdnstream1.com/2547_128.mp3?listenerId=esTrackblock097016&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448019
+#EXTINF:-1 tvg-name="Circle Of White Light Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",Circle Of White Light Radio
+https://eu4.fastcast4u.com/proxy/cowlradio?mp=/1
+#EXTINF:-1 tvg-name="Clare FM" tvg-logo="https://www.clare.fm/wp-content/uploads/2024/09/CLARE-FM-LOGO-HEADER-TRANS-272x90-1.png" group-title="Ireland" tvg-country="IE",Clare FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/CLARE_FM.mp3?dist=web
+#EXTINF:-1 tvg-name="Clare FM 96.4 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s24966/images/logoq.jpg?t=161109" group-title="Ireland" tvg-country="IE",Clare FM 96.4 (Adult Hits)
+https://playerservices.streamtheworld.com/api/livestream-redirect/CLARE_FM.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Claremorris Community" tvg-logo="https://ui-avatars.com/api/?name=Claremorris+Community&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Claremorris Community
+https://s2.radio.co/sddd96b52a/listen
+#EXTINF:-1 tvg-name="Classic Dance Hitz Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/classic-dance-hitz.jpg" group-title="Ireland" tvg-country="IE",Classic Dance Hitz Radio
+https://cast1.asurahosting.com/proxy/classic4/stream
+#EXTINF:-1 tvg-name="Classic Hits 4FM" tvg-logo="https://mmo.aiircdn.com/286/650a94ce36fd7.png" group-title="Ireland" tvg-country="IE",Classic Hits 4FM
+http://stream.audioxi.com/CLASSIC
+#EXTINF:-1 tvg-name="Classic Hits 80s" tvg-logo="" group-title="Ireland" tvg-country="IE",Classic Hits 80s
+https://edge7.audioxi.com/CH80S
+#EXTINF:-1 tvg-name="Clonmellon Community Radio" tvg-logo="https://www.liveradio.ie/files/images/344781/resized/180x172c/clonmellon_community_radio.jpg" group-title="Ireland" tvg-country="IE",Clonmellon Community Radio
+https://eu8.fastcast4u.com/proxy/ccr?mp=/1
+#EXTINF:-1 tvg-name="Club FM Dublin" tvg-logo="https://www.liveradio.ie/files/images/491331/resized/180x172c/screenshot_20211216_030436_instagram.jpg" group-title="Ireland" tvg-country="IE",Club FM Dublin
+https://c6.radioboss.fm:8225/stream
+#EXTINF:-1 tvg-name="Club FM Dublin (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s104040/images/logoq.png?t=158386" group-title="Ireland" tvg-country="IE",Club FM Dublin (Dance & Electronic)
+http://c6.radioboss.fm:8225/stream
+#EXTINF:-1 tvg-name="Club FM Dublin Dublins hottest dance mix" tvg-logo="" group-title="Ireland" tvg-country="IE",Club FM Dublin Dublins hottest dance mix
+https://c6.radioboss.fm:8225/autodj
+#EXTINF:-1 tvg-name="Community Radio Cobh" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/community-radio-cobh.png" group-title="Ireland" tvg-country="IE",Community Radio Cobh
+https://s2.citrus3.com:8044/stream
+#EXTINF:-1 tvg-name="Community Radio Kilkenny City 88.7" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/community-radio-kilkenny-city.png" group-title="Ireland" tvg-country="IE",Community Radio Kilkenny City 88.7
+https://rsstreaming.com/proxy/crkc?mp=/stream
+#EXTINF:-1 tvg-name="Community Radio Youghal" tvg-logo="https://www.cry104fm.com/wp-content/uploads/2021/07/cropped-cropped-cry104fm-logo-official-youghal-radio-cork-ireland-square--192x192.png" group-title="Ireland" tvg-country="IE",Community Radio Youghal
+http://142.132.158.102:8221/stream
+#EXTINF:-1 tvg-name="Cool FM Belfast" tvg-logo="" group-title="Ireland" tvg-country="IE",Cool FM Belfast
+https://stream-al.hellorayo.co.uk/coolfm.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+#EXTINF:-1 tvg-name="Cork Music Station" tvg-logo="https://corkmusicstation.com/favicon.ico" group-title="Ireland" tvg-country="IE",Cork Music Station
+https://stream.radiojar.com/tv0hdvbuntpwv
+#EXTINF:-1 tvg-name="Cork's RedFM" tvg-logo="https://www.redfm.ie/i/android-chrome-192x192.png" group-title="Ireland" tvg-country="IE",Cork's RedFM
+https://live-bauerie.sharp-stream.com/RED
+#EXTINF:-1 tvg-name="Country Hits - 90s To Now" tvg-logo="http://cdn-profiles.tunein.com/s219202/images/logoq.png?t=5" group-title="Ireland" tvg-country="IE",Country Hits - 90s To Now
+https://c17.radioboss.fm:8641/stream
+#EXTINF:-1 tvg-name="CRC FM" tvg-logo="https://ui-avatars.com/api/?name=CRC+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",CRC FM
+https://ascella.streamerr.co/radio/8140/radio.mp3
+#EXTINF:-1 tvg-name="CRC FM 102.9" tvg-logo="https://crcfm.ie/uploads/1/4/7/7/147722784/published/crcfm-3d-logo.png?1713432061" group-title="Ireland" tvg-country="IE",CRC FM 102.9
+https://visual.shoutca.st/stream/crcfm
+#EXTINF:-1 tvg-name="Cruize Radio Online" tvg-logo="https://ui-avatars.com/api/?name=Cruize+Radio+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Cruize Radio Online
+http://centauri.shoutca.st:8965/stream.nsv
+#EXTINF:-1 tvg-name="Cruize Radio Online" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/cruize-radio-online.png" group-title="Ireland" tvg-country="IE",Cruize Radio Online
+https://chris201912.radioca.st/stream
+#EXTINF:-1 tvg-name="CRY 104FM (Community Radio Youghal)" tvg-logo="https://www.cry104fm.com/wp-content/uploads/2021/07/cropped-cropped-cry104fm-logo-official-youghal-radio-cork-ireland-square--192x192.png" group-title="Ireland" tvg-country="IE",CRY 104FM (Community Radio Youghal)
+https://cry104fmtech.radioca.st/stream
+#EXTINF:-1 tvg-name="CUH FM Hospital Radio (Cork)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/cuh-fm.png" group-title="Ireland" tvg-country="IE",CUH FM Hospital Radio (Cork)
+http://radio.dnw.ie:8003/stream
+#EXTINF:-1 tvg-name="Dance Nation Radio" tvg-logo="https://dancenationradio.ie/api/image/77596c2b-b8f8-47a5-a169-61cfc6f938ea.png?g=center&h=200" group-title="Ireland" tvg-country="IE",Dance Nation Radio
+https://uksoutha.streaming.broadcast.radio/dancenationradio?1786022890575=
+#EXTINF:-1 tvg-name="DDM RADIO IRELAND" tvg-logo="" group-title="Ireland" tvg-country="IE",DDM RADIO IRELAND
+http://93.107.98.107:8000/;stream.nsv
+#EXTINF:-1 tvg-name="DDM Radio Ireland" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/ddm-radio-ireland.png" group-title="Ireland" tvg-country="IE",DDM Radio Ireland
+https://stream.ddmradio.com/stream
+#EXTINF:-1 tvg-name="DDM Radio Ireland 99.4 (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s161453/images/logoq.jpg?t=1709291857000" group-title="Ireland" tvg-country="IE",DDM Radio Ireland 99.4 (Dance & Electronic)
+http://93.107.98.107:8000/
+#EXTINF:-1 tvg-name="Deep House Radio" tvg-logo="https://deephouse-radio.com/dhr-logo-bg.png" group-title="Ireland" tvg-country="IE",Deep House Radio
+https://deephouse-radio.com/api/stream/free
+#EXTINF:-1 tvg-name="Deephouse radio" tvg-logo="" group-title="Ireland" tvg-country="IE",Deephouse radio
+http://ec1.everestcast.host:1490/stream?xi1amefeqvksbquhue3jidp6boikushz
+#EXTINF:-1 tvg-name="Downda Road" tvg-logo="https://ui-avatars.com/api/?name=Downda+Road&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Downda Road
+https://downdaroad.out.airtime.pro/downdaroad_b
+#EXTINF:-1 tvg-name="Dream Radio (Galway)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/dream-radio-galway.jpg" group-title="Ireland" tvg-country="IE",Dream Radio (Galway)
+https://broadcast.shoutstream.co.uk/stream/8120
+#EXTINF:-1 tvg-name="Dublin Digital Radio" tvg-logo="https://play-lh.googleusercontent.com/mVz6RPCPV4vBX875xKk8tiBJ-z-A2hqbf3QO2SSSYxe_RtyPUumEXlxmETuYbsXHsUw" group-title="Ireland" tvg-country="IE",Dublin Digital Radio
+https://dublin-digital-radio.radiocult.fm/stream
+#EXTINF:-1 tvg-name="Dublin South" tvg-logo="https://ui-avatars.com/api/?name=Dublin+South&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Dublin South
+https://dublinsouthfm.radioca.st/live
+#EXTINF:-1 tvg-name="Dublin South FM 93.9 (Local News)" tvg-logo="http://cdn-profiles.tunein.com/s135815/images/logoq.jpg?t=164409" group-title="Ireland" tvg-country="IE",Dublin South FM 93.9 (Local News)
+http://pollux.shoutca.st:8057/stream
+#EXTINF:-1 tvg-name="Dublin's 98FM" tvg-logo="https://www.98fm.com/i/android-icon-192x192.png" group-title="Ireland" tvg-country="IE",Dublin's 98FM
+https://live-bauerie.sharp-stream.com/98
+#EXTINF:-1 tvg-name="Dublin's 98FM" tvg-logo="https://www.98fm.com/favicon.ico?v=11" group-title="Ireland" tvg-country="IE",Dublin's 98FM
+https://stream.audioxi.com/98
+#EXTINF:-1 tvg-name="Dundalk FM" tvg-logo="http://www.liveradio.ie/files/images/101415/resized/140x134c/dundalk_fm.jpg" group-title="Ireland" tvg-country="IE",Dundalk FM
+http://80.249.249.245:8000/;?1485109331489
+#EXTINF:-1 tvg-name="Dundalk FM" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/dundalk-fm.png" group-title="Ireland" tvg-country="IE",Dundalk FM
+https://securestreams5.autopo.st:1894/mp3
+#EXTINF:-1 tvg-name="Dusty Vinyl Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/dusty-vinyl-radio.jpg" group-title="Ireland" tvg-country="IE",Dusty Vinyl Radio
+https://xt.stream.ie/dustyvinyl
+#EXTINF:-1 tvg-name="East Coast FM" tvg-logo="" group-title="Ireland" tvg-country="IE",East Coast FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/EAST_COAST_FM.mp3
+#EXTINF:-1 tvg-name="East Coast FM 103.0 (Irish Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s10895q.png" group-title="Ireland" tvg-country="IE",East Coast FM 103.0 (Irish Talk)
+https://playerservices.streamtheworld.com/api/livestream-redirect/EAST_COAST_FM.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Easy Radio Ireland" tvg-logo="http://cdn-profiles.tunein.com/s202290/images/logoq.jpg?t=1681134335000" group-title="Ireland" tvg-country="IE",Easy Radio Ireland
+https://live.btsstream.com/stream/easyradio
+#EXTINF:-1 tvg-name="Eden FM (Music)" tvg-logo="http://cdn-profiles.tunein.com/s285259/images/logoq.jpg?t=156336" group-title="Ireland" tvg-country="IE",Eden FM (Music)
+http://cast5.magicstreams.gr:8017/;
+#EXTINF:-1 tvg-name="Eden FM (Music)" tvg-logo="http://cdn-profiles.tunein.com/s285259/images/logoq.jpg?t=156336" group-title="Ireland" tvg-country="IE",Eden FM (Music)
+http://cast5.magicstreams.gr:8026/stream
+#EXTINF:-1 tvg-name="Eden FM 102.5 (Edenderry)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/eden-fm-edenderry.png" group-title="Ireland" tvg-country="IE",Eden FM 102.5 (Edenderry)
+http://cast5.magicstreams.gr:8026/stream2
+#EXTINF:-1 tvg-name="eist" tvg-logo="" group-title="Ireland" tvg-country="IE",eist
+https://eist-radio.radiocult.fm/stream
+#EXTINF:-1 tvg-name="Elvis Radio (Ireland)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/elvis-radio-ireland.jpg" group-title="Ireland" tvg-country="IE",Elvis Radio (Ireland)
+https://smartstream.myautodj.com/listen/70/icecast/stream
+#EXTINF:-1 tvg-name="Energy (Ratoath)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/energy-ratoath.png" group-title="Ireland" tvg-country="IE",Energy (Ratoath)
+https://cast1.torontocast.com:2025/stream
+#EXTINF:-1 tvg-name="Energy 106 Belfast Northern Ireland" tvg-logo="" group-title="Ireland" tvg-country="IE",Energy 106 Belfast Northern Ireland
+https://stream1.hippynet.co.uk:8189/Studio
+#EXTINF:-1 tvg-name="Energy Dance (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s352316/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Energy Dance (Dance & Electronic)
+https://play.digitalaudio.ie/listen/energy/ENERGY?dist=tunein
+#EXTINF:-1 tvg-name="Energy Dance (Dublin)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/energy-dance-dublin.png" group-title="Ireland" tvg-country="IE",Energy Dance (Dublin)
+https://play.digitalaudio.ie/listen/energy/ENERGY
+#EXTINF:-1 tvg-name="Event FM (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s168170/images/logoq.jpg?t=1757602335000" group-title="Ireland" tvg-country="IE",Event FM (Adult Hits)
+https://uk6.internet-radio.com/proxy/eventfm?mp=/stream
+#EXTINF:-1 tvg-name="Fermoy Community Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/fermoy-community-radio.png" group-title="Ireland" tvg-country="IE",Fermoy Community Radio
+https://streams.radio.co/scf8f30898/listen
+#EXTINF:-1 tvg-name="Finn Valley FM" tvg-logo="" group-title="Ireland" tvg-country="IE",Finn Valley FM
+http://visual.shoutca.st:8000/;
+#EXTINF:-1 tvg-name="Finn Valley FM 95.8" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/finn-valley-fm.jpg" group-title="Ireland" tvg-country="IE",Finn Valley FM 95.8
+https://visual.shoutca.st/stream/finnvalleyfm
+#EXTINF:-1 tvg-name="Fitmusic Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/fitmusic-radio.png" group-title="Ireland" tvg-country="IE",Fitmusic Radio
+https://artemis.streamerr.co/listen/fitmusic_radio/radio.mp3
+#EXTINF:-1 tvg-name="Flirt FM" tvg-logo="https://ui-avatars.com/api/?name=Flirt+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Flirt FM
+https://audio-edge-3mayu.fra.h.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
+#EXTINF:-1 tvg-name="Flirt FM 101.3" tvg-logo="" group-title="Ireland" tvg-country="IE",Flirt FM 101.3
+http://streams.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
+#EXTINF:-1 tvg-name="Flirt FM 101.3" tvg-logo="https://flirtfm.ie/wp-content/uploads/2021/12/Flirt-speech-bubble-1.png" group-title="Ireland" tvg-country="IE",Flirt FM 101.3
+https://streams.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
+#EXTINF:-1 tvg-name="Frankie Beats (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s14259/images/logoq.png?t=151273" group-title="Ireland" tvg-country="IE",Frankie Beats (Dance & Electronic)
+https://stream.radio.co:80/s06671f094/listen
+#EXTINF:-1 tvg-name="Free FM Ireland" tvg-logo="https://3.bp.blogspot.com/-BTWauI1ML7o/XZOklz5WuRI/AAAAAAAAAeA/R8qBxhme8UEELRogqYOhtWG4p0BVhiwVgCK4BGAYYCw/s752/free%2Bancho.jpg" group-title="Ireland" tvg-country="IE",Free FM Ireland
+https://rocafmadrid.radioca.st/stream
+#EXTINF:-1 tvg-name="Freedom Country (Galway)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/freedom-country-ireland.png" group-title="Ireland" tvg-country="IE",Freedom Country (Galway)
+https://stream.zeno.fm/8v1mfy1qgzzuv
+#EXTINF:-1 tvg-name="Freedom FM" tvg-logo="https://mmo.aiircdn.com/606/655bcddbaa77f.png" group-title="Ireland" tvg-country="IE",Freedom FM
+https://edge3.audioxi.com/FREEDOMFM
+#EXTINF:-1 tvg-name="Full Access (UCB Ireland)" tvg-logo="" group-title="Ireland" tvg-country="IE",Full Access (UCB Ireland)
+https://stream.btsstream.com:8016/fullaccess.mp3
+#EXTINF:-1 tvg-name="Funky Ass Tunes" tvg-logo="https://www.funkyasstunes.com/public_3a05_aceb1777f3554a7da05b8a52cb676132.png" group-title="Ireland" tvg-country="IE",Funky Ass Tunes
+https://ams1.reliastream.com/proxy/john12/stream
+#EXTINF:-1 tvg-name="FusionRadio Ireland" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/fusionradio-ireland.png" group-title="Ireland" tvg-country="IE",FusionRadio Ireland
+https://c38.radioboss.fm:8408/stream
+#EXTINF:-1 tvg-name="Galaxy FM Limerick" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/galaxy-fm-limerick.png" group-title="Ireland" tvg-country="IE",Galaxy FM Limerick
+https://stream.zeno.fm/gyxx6juo6p7tv
+#EXTINF:-1 tvg-name="Galway Bay FM" tvg-logo="https://www.galwaybayfm.ie/favicon.ico" group-title="Ireland" tvg-country="IE",Galway Bay FM
+https://gbfm.tibus.stream/stream1-aac
+#EXTINF:-1 tvg-name="GEM New Wave Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",GEM New Wave Radio
+http://95.217.34.48:8928/stream
+#EXTINF:-1 tvg-name="Gem New Wave Radio" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/vJZNMZAyy6.png" group-title="Ireland" tvg-country="IE",Gem New Wave Radio
+https://gemradionw.radioca.st/;stream.nsv
+#EXTINF:-1 tvg-name="Gem Radio Gold" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/gem-radio-gold.jpg" group-title="Ireland" tvg-country="IE",Gem Radio Gold
+https://gemradio.radioca.st/stream
+#EXTINF:-1 tvg-name="Gem Radio Gold (Classic Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s262813q.png" group-title="Ireland" tvg-country="IE",Gem Radio Gold (Classic Hits)
+https://gemradio.radioca.st/
+#EXTINF:-1 tvg-name="Gem Radio New Wave (New Wave)" tvg-logo="http://cdn-profiles.tunein.com/s183330/images/logoq.png?t=1774485367000" group-title="Ireland" tvg-country="IE",Gem Radio New Wave (New Wave)
+https://gemradionw.radioca.st/
+#EXTINF:-1 tvg-name="GHR Ireland" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/ghr-ireland.png" group-title="Ireland" tvg-country="IE",GHR Ireland
+https://live-bauerie.sharp-stream.com/GHRLIVE
+#EXTINF:-1 tvg-name="Global Irish" tvg-logo="https://ui-avatars.com/api/?name=Global+Irish&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Global Irish
+https://s3.radio.co:80/s05b500bb8/listen
+#EXTINF:-1 tvg-name="GOCOM Radio" tvg-logo="https://www.gocomradio.ie/wp-content/uploads/2022/09/favicon-113x113.png" group-title="Ireland" tvg-country="IE",GOCOM Radio
+https://stream-57.zeno.fm/6rx2z8u2um0uv?zs=1dODRfWFRzyrlJXub0Ru6Q
+#EXTINF:-1 tvg-name="Graceministry Radio" tvg-logo="https://assets.laut.fm/fc2872fc4c0db7d21558b28c772ddd81?t=_120x120" group-title="Ireland" tvg-country="IE",Graceministry Radio
+https://graceministryradio.stream.laut.fm/graceministryradio
+#EXTINF:-1 tvg-name="Gravity Hits" tvg-logo="https://gravityhits.ie/wp-content/uploads/2024/10/ghmobile.png" group-title="Ireland" tvg-country="IE",Gravity Hits
+https://live.btsstream.com/stream/gravityhits
+#EXTINF:-1 tvg-name="Greatest Hits - Feel Good Flashbacks" tvg-logo="http://cdn-profiles.tunein.com/s304741/images/logoq.png?t=1774045288000" group-title="Ireland" tvg-country="IE",Greatest Hits - Feel Good Flashbacks
+https://c16.radioboss.fm:8267/stream
+#EXTINF:-1 tvg-name="Halloween FM" tvg-logo="https://ui-avatars.com/api/?name=Halloween+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Halloween FM
+https://christmasfm.cdnstream1.com/2552_64.aac
+#EXTINF:-1 tvg-name="Healer Radio (Tamil Music)" tvg-logo="http://cdn-profiles.tunein.com/s283777/images/logoq.png?t=158103" group-title="Ireland" tvg-country="IE",Healer Radio (Tamil Music)
+https://c13.radioboss.fm/stream/552
+#EXTINF:-1 tvg-name="Heartbeat FM" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/KpTMbhCTjy.png" group-title="Ireland" tvg-country="IE",Heartbeat FM
+http://cast5.magicstreams.gr:8010/stream
+#EXTINF:-1 tvg-name="Highland Radio" tvg-logo="https://highlandradio.com/wp-content/uploads/2022/01/cropped-highland-favicon-01-180x180.png" group-title="Ireland" tvg-country="IE",Highland Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/HIGHLAND_RADIO.mp3
+#EXTINF:-1 tvg-name="Highland Radio 103.3 (Pop Country)" tvg-logo="http://cdn-profiles.tunein.com/s25015/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",Highland Radio 103.3 (Pop Country)
+https://live-bauerie.sharp-stream.com/HIGHLAND
+#EXTINF:-1 tvg-name="HITMIX RADIO IRELAND" tvg-logo="" group-title="Ireland" tvg-country="IE",HITMIX RADIO IRELAND
+https://a8.asurahosting.com:7180/radio.mp3
+#EXTINF:-1 tvg-name="Hits Radio Ireland" tvg-logo="http://cdn-profiles.tunein.com/s172788/images/logoq.png?t=1719669503000" group-title="Ireland" tvg-country="IE",Hits Radio Ireland
+https://uk7.internet-radio.com/proxy/hitsradioireland?mp=/stream
+#EXTINF:-1 tvg-name="Hope Radio Ireland" tvg-logo="" group-title="Ireland" tvg-country="IE",Hope Radio Ireland
+https://cast3.asurahosting.com/proxy/alg/stream
+#EXTINF:-1 tvg-name="Hot FM Dance (Dublin)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/hot-fm-dublin.jpg" group-title="Ireland" tvg-country="IE",Hot FM Dance (Dublin)
+https://s3.radio.co/s5e2a9c54b/listen
+#EXTINF:-1 tvg-name="HR Country" tvg-logo="http://cdn-profiles.tunein.com/s344969/images/logoq.png?t=2" group-title="Ireland" tvg-country="IE",HR Country
+https://de4.streamingpulse.com/ssl/7047
+#EXTINF:-1 tvg-name="i105107 105.0 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s100680/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",i105107 105.0 (Top 40 & Pop Music)
+https://live-bauerie.sharp-stream.com/IRADNW?aw_0_1st.playerId=BMIE_TuneIn
+#EXTINF:-1 tvg-name="iFusion Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",iFusion Radio
+https://listen.radioking.com/radio/523747/stream/582004
+#EXTINF:-1 tvg-name="Ignoreradio Shoegaze" tvg-logo="http://cdn-profiles.tunein.com/s353126/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Ignoreradio Shoegaze
+https://sp1.autopo.st/8026/stream
+#EXTINF:-1 tvg-name="iRadio" tvg-logo="https://pbs.twimg.com/profile_images/1425495497410818050/btb4eQjn_400x400.jpg" group-title="Ireland" tvg-country="IE",iRadio
+https://live-bauerie.sharp-stream.com/IRADNWAAC
+#EXTINF:-1 tvg-name="iRadio (North East & Midlands)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/iradio.png" group-title="Ireland" tvg-country="IE",iRadio (North East & Midlands)
+https://live-bauerie.sharp-stream.com/IRADNEAAC
+#EXTINF:-1 tvg-name="Ireland's Classic Hits" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudioxi.com&size=128" group-title="Ireland" tvg-country="IE",Ireland's Classic Hits
+https://stream.audioxi.com/CLASSIC
+#EXTINF:-1 tvg-name="Ireland's Love Radio" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/414/irelands-love-radio.43bea26a.png" group-title="Ireland" tvg-country="IE",Ireland's Love Radio
+https://stream.btsstream.com:8092/loveradio.aac
+#EXTINF:-1 tvg-name="Irish Bangla FM" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/irish-bangla-fm.png" group-title="Ireland" tvg-country="IE",Irish Bangla FM
+https://stream.zeno.fm/2c5twybvfzzuv
+#EXTINF:-1 tvg-name="Irish Country Music Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",Irish Country Music Radio
+http://streaming.galaxywebsolutions.com:7502/stream
+#EXTINF:-1 tvg-name="Irish Country Music Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",Irish Country Music Radio
+https://streaming.galaxywebsolutions.com/stream/irishcountry
+#EXTINF:-1 tvg-name="Irish Pub Radio" tvg-logo="https://www.irishpubradio.com/images/logo.png" group-title="Ireland" tvg-country="IE",Irish Pub Radio
+http://23.81.35.187:8026/stream
+#EXTINF:-1 tvg-name="Irish Pub Radio" tvg-logo="http://cdn-profiles.tunein.com/s116266/images/logoq.jpg?t=154402" group-title="Ireland" tvg-country="IE",Irish Pub Radio
+http://solid24.streamupsolutions.com:8026/live
+#EXTINF:-1 tvg-name="Irish Pub Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",Irish Pub Radio
+http://solid24.streamupsolutions.com:8026/stream
+#EXTINF:-1 tvg-name="Jazz Radio Ireland" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fcarina.streamerr.co&size=128" group-title="Ireland" tvg-country="IE",Jazz Radio Ireland
+https://carina.streamerr.co:8116/stream
+#EXTINF:-1 tvg-name="Juice Cork" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/juice-cork.png" group-title="Ireland" tvg-country="IE",Juice Cork
+https://stream.rcs.revma.com/a8mqrmhcyy8uv
+#EXTINF:-1 tvg-name="KCLR Carlow" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/kclr.png" group-title="Ireland" tvg-country="IE",KCLR Carlow
+https://live-bauerie.sharp-stream.com/KCLRCAR
+#EXTINF:-1 tvg-name="KCLR Kilkenny" tvg-logo="" group-title="Ireland" tvg-country="IE",KCLR Kilkenny
+https://live-bauerie.sharp-stream.com/KCLRKIL
+#EXTINF:-1 tvg-name="Kfm" tvg-logo="https://ui-avatars.com/api/?name=Kfm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Kfm
+http://sirius.shoutca.st:9307/stream
+#EXTINF:-1 tvg-name="Kfm 97.6" tvg-logo="https://mmo.aiircdn.com/516/607824528e9c8.png" group-title="Ireland" tvg-country="IE",Kfm 97.6
+https://live-bauerie.sharp-stream.com/KFM?_=668840
+#EXTINF:-1 tvg-name="Kfm Radio 97.6 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s80451/images/logoq.jpg" group-title="Ireland" tvg-country="IE",Kfm Radio 97.6 (Adult Hits)
+https://playerservices.streamtheworld.com/api/livestream-redirect/K_FM.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Lazer Hits" tvg-logo="http://cdn-profiles.tunein.com/s351632/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",Lazer Hits
+https://stream.btsstream.com/stream/lazerhits
+#EXTINF:-1 tvg-name="Legends Radio Ireland" tvg-logo="" group-title="Ireland" tvg-country="IE",Legends Radio Ireland
+https://az11.yesstreaming.net:8050/aac
+#EXTINF:-1 tvg-name="Life FM 93.1 (Cork)" tvg-logo="" group-title="Ireland" tvg-country="IE",Life FM 93.1 (Cork)
+https://uksoutha.streaming.broadcast.radio/lifefm
+#EXTINF:-1 tvg-name="Liffey Sound 96.4 FM" tvg-logo="https://liffeysoundfm.ie/wp-content/uploads/2017/01/Logo_edit-300x239.jpg" group-title="Ireland" tvg-country="IE",Liffey Sound 96.4 FM
+http://stream.liffeysoundfm.ie:8000/listen.pls.mp3
+#EXTINF:-1 tvg-name="Liffey Sound FM 96.4 (Local News)" tvg-logo="http://cdn-profiles.tunein.com/s117947/images/logoq.jpg?t=636222" group-title="Ireland" tvg-country="IE",Liffey Sound FM 96.4 (Local News)
+http://stream.liffeysoundfm.ie:8000/
+#EXTINF:-1 tvg-name="Limerick City Community Radio (LCCR)" tvg-logo="" group-title="Ireland" tvg-country="IE",Limerick City Community Radio (LCCR)
+https://stream.lccr.ie/high
+#EXTINF:-1 tvg-name="Live Ireland" tvg-logo="http://cdn-profiles.tunein.com/s17895/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",Live Ireland
+https://lynx.prostreaming.net/proxy/liveireland/stream
+#EXTINF:-1 tvg-name="LiveIreland" tvg-logo="" group-title="Ireland" tvg-country="IE",LiveIreland
+http://lynx.prostreaming.net:8058/;
+#EXTINF:-1 tvg-name="Longwave Music Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/longwave-music-radio.png" group-title="Ireland" tvg-country="IE",Longwave Music Radio
+https://s4.radio.co/s84f8d0d49/listen
+#EXTINF:-1 tvg-name="Midlands 103" tvg-logo="" group-title="Ireland" tvg-country="IE",Midlands 103
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIDLANDS_103.mp3
+#EXTINF:-1 tvg-name="Midlands 103 103.5 (Music News)" tvg-logo="http://cdn-profiles.tunein.com/s80566/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Midlands 103 103.5 (Music News)
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIDLANDS_103.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Midwest Radio" tvg-logo="https://www.midwestradio.ie/wp-content/uploads/2024/11/Midwest_Radio.jpg" group-title="Ireland" tvg-country="IE",Midwest Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIOAAC.m3u8
+#EXTINF:-1 tvg-name="Midwest Radio [AAC]" tvg-logo="https://www.midwestradio.ie/wp-content/uploads/2024/11/Midwest_Radio.jpg" group-title="Ireland" tvg-country="IE",Midwest Radio [AAC]
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIOAAC.aac
+#EXTINF:-1 tvg-name="Midwest Radio [MP3]" tvg-logo="https://www.midwestradio.ie/wp-content/uploads/2024/10/cropped-favicon-180x180.webp" group-title="Ireland" tvg-country="IE",Midwest Radio [MP3]
+http://direct.sharp-stream.com/midwestfmie.mp3
+#EXTINF:-1 tvg-name="Midwest Radio [MP3]" tvg-logo="https://www.midwestradio.ie/wp-content/uploads/2024/11/Midwest_Radio.jpg" group-title="Ireland" tvg-country="IE",Midwest Radio [MP3]
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIO.mp3
+#EXTINF:-1 tvg-name="Mild Havok" tvg-logo="" group-title="Ireland" tvg-country="IE",Mild Havok
+https://live.86x.uk/stream
+#EXTINF:-1 tvg-name="Minimal & Deep-tech on MixLive.net" tvg-logo="" group-title="Ireland" tvg-country="IE",Minimal & Deep-tech on MixLive.net
+https://free.rcast.net/200710
+#EXTINF:-1 tvg-name="Minimal & Techno on MixLive.ie" tvg-logo="https://ui-avatars.com/api/?name=Minimal+%26+Techno+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Minimal & Techno on MixLive.ie
+https://listen.openstream.co/6521/audio
+#EXTINF:-1 tvg-name="Minimal & Techno on MixLive.net" tvg-logo="" group-title="Ireland" tvg-country="IE",Minimal & Techno on MixLive.net
+https://free.rcast.net/200701
+#EXTINF:-1 tvg-name="Mix Pulse FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128" group-title="Ireland" tvg-country="IE",Mix Pulse FM
+https://stream.zenolive.com/zh3zvrzszwzuv.aac
+#EXTINF:-1 tvg-name="MixLive - Deep Planet" tvg-logo="https://mixlive.net/wp-content/uploads/2024/11/cropped-m-192x192.png" group-title="Ireland" tvg-country="IE",MixLive - Deep Planet
+https://listen.openstream.co/6524/audio
+#EXTINF:-1 tvg-name="MixLive - House & Techno Classics" tvg-logo="https://mixlive.net/wp-content/uploads/2024/11/cropped-m-192x192.png" group-title="Ireland" tvg-country="IE",MixLive - House & Techno Classics
+https://listen.openstream.co/6519/audio
+#EXTINF:-1 tvg-name="MixLive - Progressive & Tech-house" tvg-logo="https://mixlive.net/wp-content/uploads/2025/12/cropped-sound-mixer-192x192.png" group-title="Ireland" tvg-country="IE",MixLive - Progressive & Tech-house
+https://strw3.openstream.co/939
+#EXTINF:-1 tvg-name="MixLive - Trance Illusion" tvg-logo="https://mixlive.net/wp-content/uploads/2024/11/cropped-m-192x192.png" group-title="Ireland" tvg-country="IE",MixLive - Trance Illusion
+https://listen.openstream.co/6522/audio
+#EXTINF:-1 tvg-name="MixLive - Transit Underground" tvg-logo="https://mixlive.net/wp-content/uploads/2024/11/cropped-m-192x192.png" group-title="Ireland" tvg-country="IE",MixLive - Transit Underground
+https://listen.openstream.co/6523/audio
+#EXTINF:-1 tvg-name="MixLive.ie - InsomniaFM" tvg-logo="" group-title="Ireland" tvg-country="IE",MixLive.ie - InsomniaFM
+http://635.cloudrad.io:8092/;stream
+#EXTINF:-1 tvg-name="MixLive.net - Psybient Sunset" tvg-logo="http://cdn-profiles.tunein.com/s158099/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",MixLive.net - Psybient Sunset
+https://listen.openstream.co/6517/audio
+#EXTINF:-1 tvg-name="Mixlive.net - Psybient Sunset" tvg-logo="" group-title="Ireland" tvg-country="IE",Mixlive.net - Psybient Sunset
+https://strw3.openstream.co/932?aw_0_1st.collectionid%3D6517%26stationId%3D6517%26publisherId%3D956%26k%3D1789010429
+#EXTINF:-1 tvg-name="MPB Radio 1" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/mpb-radio-1.png" group-title="Ireland" tvg-country="IE",MPB Radio 1
+https://streaming.mpbnl.nl/mpbnl/mpb_radio_1/hi.aac
+#EXTINF:-1 tvg-name="MPB Radio 2" tvg-logo="https://radiodns.mpbnl.nl/logos/mpb/radio2.png" group-title="Ireland" tvg-country="IE",MPB Radio 2
+https://sc.mpbnl.nl/radio2.mp3
+#EXTINF:-1 tvg-name="Naas Town Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/naas-town-radio.jpg" group-title="Ireland" tvg-country="IE",Naas Town Radio
+https://listen.radioking.com/radio/848836/stream/918421
+#EXTINF:-1 tvg-name="NEAR FM" tvg-logo="https://nearfm.ie/favicon.ico" group-title="Ireland" tvg-country="IE",NEAR FM
+http://stream11.shoutcastsolutions.com:8114/stream
+#EXTINF:-1 tvg-name="Near FM" tvg-logo="https://nearfm.ie/wp-content/uploads/2014/05/near-top-logo-long-1.png" group-title="Ireland" tvg-country="IE",Near FM
+https://nearfm-radiohosting.radioca.st/stream.mp3
+#EXTINF:-1 tvg-name="Near FM (webcam)" tvg-logo="https://nearfm.ie/wp-content/uploads/2014/05/near-top-logo-long-1.png" group-title="Ireland" tvg-country="IE",Near FM (webcam)
+https://vdo.ssl-stream.com:3550/live/nearfmlive.m3u8
+#EXTINF:-1 tvg-name="Nearfm" tvg-logo="https://ui-avatars.com/api/?name=Nearfm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Nearfm
+http://stream11.shoutcastsolutions.com:8114/
+#EXTINF:-1 tvg-name="NearFM 90.3 (Talk)" tvg-logo="http://cdn-profiles.tunein.com/s46967/images/logoq.jpg?t=154227" group-title="Ireland" tvg-country="IE",NearFM 90.3 (Talk)
+http://proxima.shoutca.st:8114/
+#EXTINF:-1 tvg-name="Newstalk" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faudioxi.com&size=128" group-title="Ireland" tvg-country="IE",Newstalk
+https://stream.audioxi.com/NT
+#EXTINF:-1 tvg-name="Newstalk 106 (News)" tvg-logo="http://cdn-profiles.tunein.com/s15123/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Newstalk 106 (News)
+https://live-bauerie.sharp-stream.com/NT?aw_0_1st.playerId=BMIE_TuneIn&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODY3OTU0NCwiaXNzIjoidGlzcnYifQ.YcvclOIjmj7dPA1IIFO9BCOOsO45EgZf5AWYiSQM1do
+#EXTINF:-1 tvg-name="Newstalk Ireland" tvg-logo="https://www.newstalk.com/i/android-icon-192x192.png?v=6" group-title="Ireland" tvg-country="IE",Newstalk Ireland
+https://edge.audioxi.com/NT
+#EXTINF:-1 tvg-name="Newstalk Ireland AAC" tvg-logo="https://www.newstalk.com/i/android-icon-192x192.png" group-title="Ireland" tvg-country="IE",Newstalk Ireland AAC
+https://live-bauerie.sharp-stream.com/NTAAC
+#EXTINF:-1 tvg-name="Northern Sound" tvg-logo="https://assets.radioplayer.org/372/37235/600/600/la1azzs4.png" group-title="Ireland" tvg-country="IE",Northern Sound
+http://19983.live.streamtheworld.com/NORTHERN_SOUND_SC
+#EXTINF:-1 tvg-name="Northern Sound" tvg-logo="https://assets.radioplayer.org/372/37235/600/600/la1azzs4.png" group-title="Ireland" tvg-country="IE",Northern Sound
+https://playerservices.streamtheworld.com/api/livestream-redirect/NORTHERN_SOUND.mp3
+#EXTINF:-1 tvg-name="Northern Sound 96.3 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s87423/images/logoq.png?t=157012" group-title="Ireland" tvg-country="IE",Northern Sound 96.3 (Adult Hits)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NORTHERN_SOUND.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODY3OTQ2NiwiaXNzIjoidGlzcnYifQ.xDj5Ll5X3qwV9DmUxcq1hC02snW0B0eNGQPARHYkk3k
+#EXTINF:-1 tvg-name="Noughty (Dublin)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/noughty-dublin.jpg" group-title="Ireland" tvg-country="IE",Noughty (Dublin)
+https://uk3.internet-radio.com/proxy/noughtymusic?mp=/live
+#EXTINF:-1 tvg-name="Nova 80s" tvg-logo="" group-title="Ireland" tvg-country="IE",Nova 80s
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_80S.mp3
+#EXTINF:-1 tvg-name="Nova 80s (80's)" tvg-logo="http://cdn-profiles.tunein.com/s352317/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",Nova 80s (80's)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_80S.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Nova Chill" tvg-logo="" group-title="Ireland" tvg-country="IE",Nova Chill
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_CHILL.mp3
+#EXTINF:-1 tvg-name="Nova Chill (192k)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/nova-chill.png" group-title="Ireland" tvg-country="IE",Nova Chill (192k)
+https://play.digitalaudio.ie/listen/novachill/NOVACHILL
+#EXTINF:-1 tvg-name="Nova Chill (Music)" tvg-logo="http://cdn-profiles.tunein.com/s352318/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Nova Chill (Music)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_CHILL.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Nova Classic Rock" tvg-logo="" group-title="Ireland" tvg-country="IE",Nova Classic Rock
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_CLASSIC_ROCK.mp3
+#EXTINF:-1 tvg-name="Nova Classic Rock (Classic Rock)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s199175q.png" group-title="Ireland" tvg-country="IE",Nova Classic Rock (Classic Rock)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_CLASSIC_ROCK.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Ocean FM" tvg-logo="https://ui-avatars.com/api/?name=Ocean+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Ocean FM
+https://securestreams.autopo.st:1209/sligo
+#EXTINF:-1 tvg-name="Ocean FM (Donegal)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/ocean-fm.png" group-title="Ireland" tvg-country="IE",Ocean FM (Donegal)
+https://playerservices.streamtheworld.com/api/livestream-redirect/OCEAN_FM_DONEGAL.mp3
+#EXTINF:-1 tvg-name="Ocean FM (Sligo)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/ocean-fm.png" group-title="Ireland" tvg-country="IE",Ocean FM (Sligo)
+https://playerservices.streamtheworld.com/api/livestream-redirect/OCEAN_FM_SLIGO.mp3
+#EXTINF:-1 tvg-name="Off The Ball" tvg-logo="" group-title="Ireland" tvg-country="IE",Off The Ball
+https://live-bauerie.sharp-stream.com/OTB
+#EXTINF:-1 tvg-name="Off The Ball (Golf)" tvg-logo="http://cdn-profiles.tunein.com/s356672/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Off The Ball (Golf)
+https://live-bauerie.sharp-stream.com/OTB?aw_0_1st.playerId=BMIE_TuneIn
+#EXTINF:-1 tvg-name="Open-Stage Project on MixLive.ie" tvg-logo="https://ui-avatars.com/api/?name=Open-Stage+Project+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Open-Stage Project on MixLive.ie
+https://listen.openstream.co/6525/audio
+#EXTINF:-1 tvg-name="Over the West Online Radio" tvg-logo="https://irishradiolive.com/public/uploads/radio_img/over-the-west-online-radio/play_250_250.webp" group-title="Ireland" tvg-country="IE",Over the West Online Radio
+https://fast.citrus3.com:8302/stream
+#EXTINF:-1 tvg-name="Phantom Radio Ireland" tvg-logo="" group-title="Ireland" tvg-country="IE",Phantom Radio Ireland
+https://streaming05.liveboxstream.uk/proxy/prienter?mp=/stream&_=1739569292206
+#EXTINF:-1 tvg-name="Phantom Radio Ireland (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s351388/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",Phantom Radio Ireland (Dance & Electronic)
+https://streaming05.liveboxstream.uk/proxy/prienter?mp=/stream
+#EXTINF:-1 tvg-name="Phever Dublin" tvg-logo="http://cdn-profiles.tunein.com/s239273/images/logoq.jpg?t=155869" group-title="Ireland" tvg-country="IE",Phever Dublin
+http://uk1.internet-radio.com:8200/live
+#EXTINF:-1 tvg-name="PHEVER Radio" tvg-logo="https://www.phever.ie/images/placeholder.png" group-title="Ireland" tvg-country="IE",PHEVER Radio
+https://uk1.internet-radio.com/proxy/phever?mp=/live
+#EXTINF:-1 tvg-name="Phoenix FM 92.5 (Music News)" tvg-logo="http://cdn-profiles.tunein.com/s148315/images/logoq.png?t=158256" group-title="Ireland" tvg-country="IE",Phoenix FM 92.5 (Music News)
+https://streams.radiomast.io/cfee4afe-9f7e-4902-84bd-807f6b5d1c02
+#EXTINF:-1 tvg-name="Planet Radio ACC" tvg-logo="https://planetradio.ie/wp-content/uploads/2020/06/PR-1800-x-1720-PNG.png" group-title="Ireland" tvg-country="IE",Planet Radio ACC
+https://media.planetradio.ie/radio/8000/ACC
+#EXTINF:-1 tvg-name="Planet Radio Cork" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/planet-radio-cork.png" group-title="Ireland" tvg-country="IE",Planet Radio Cork
+https://s1.myradiostream.com/8438/listen.mp3
+#EXTINF:-1 tvg-name="PlanetCountry.ie" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/planetcountry-ie.jpg" group-title="Ireland" tvg-country="IE",PlanetCountry.ie
+https://media.planetradio.ie/radio/8010/Country
+#EXTINF:-1 tvg-name="PlanetRadioie" tvg-logo="" group-title="Ireland" tvg-country="IE",PlanetRadioie
+https://media.planetradio.ie/radio/8000/OnAir
+#EXTINF:-1 tvg-name="PlayFm Dublin" tvg-logo="" group-title="Ireland" tvg-country="IE",PlayFm Dublin
+https://stream.playfmdublin.com/radio192.mp3
+#EXTINF:-1 tvg-name="Power FM" tvg-logo="https://ui-avatars.com/api/?name=Power+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Power FM
+http://war.powerfm.org:8000/powerfm.mp3
+#EXTINF:-1 tvg-name="PowerFM Dublin 320Kbps Ogg/Vorbis" tvg-logo="https://powerfm.org/favicon.ico" group-title="Ireland" tvg-country="IE",PowerFM Dublin 320Kbps Ogg/Vorbis
+https://www.powerfm.org:8443/powerfm.ogg
+#EXTINF:-1 tvg-name="Premier Radio International" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/premier-radio-international.png" group-title="Ireland" tvg-country="IE",Premier Radio International
+http://188.165.222.198:8018/stream
+#EXTINF:-1 tvg-name="PRI Classical (Melody Classical)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/pri-classical.png" group-title="Ireland" tvg-country="IE",PRI Classical (Melody Classical)
+https://xt.stream.ie/classical
+#EXTINF:-1 tvg-name="Progressive & Tech-house on MixLive.ie" tvg-logo="https://ui-avatars.com/api/?name=Progressive+%26+Tech-house+on+MixLive.ie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Progressive & Tech-house on MixLive.ie
+https://listen.openstream.co/6520/audio
+#EXTINF:-1 tvg-name="Psybient Sunset on MixLive.net" tvg-logo="" group-title="Ireland" tvg-country="IE",Psybient Sunset on MixLive.net
+https://free.rcast.net/64142
+#EXTINF:-1 tvg-name="Pure Country (Ireland)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/pure-country-ireland.png" group-title="Ireland" tvg-country="IE",Pure Country (Ireland)
+https://play.digitalaudio.ie/listen/pure_country/PURECOUNTRY
+#EXTINF:-1 tvg-name="Pure Radio (Cork)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/pure-radio-cork.png" group-title="Ireland" tvg-country="IE",Pure Radio (Cork)
+https://c18.radioboss.fm:8808/stream
+#EXTINF:-1 tvg-name="RabbitHole Radio" tvg-logo="https://scontent-ord5-3.xx.fbcdn.net/v/t39.30808-1/436440440_970042031791081_1555864966190315055_n.jpg?stp=cp0_dst-jpg_s40x40_tt6&_nc_cat=106&ccb=1-7&_nc_sid=f4b9fd&_nc_ohc=VOS4bnUf8uAQ7kNvgFCWn0t&_nc_zt=24&_nc_ht=scontent-ord5-3.xx&_nc_gid=ACDBfq4x0451vwpJ3N_UoIL&oh=00_AYCp0eS4BeH0Gz0LZgSFMgjLoIfWeWp9UuAy5As-TIWP6w&oe=675D2DE1" group-title="Ireland" tvg-country="IE",RabbitHole Radio
+http://stream.zeno.fm/c88dha3fmzzuv
+#EXTINF:-1 tvg-name="Radio Ajay" tvg-logo="https://ajayradio.com/favicon.ico" group-title="Ireland" tvg-country="IE",Radio Ajay
+https://ajayradio.com/stream/radioajay.m3u8
+#EXTINF:-1 tvg-name="Radio AURI (Радіо АУРІ)" tvg-logo="https://www.ukrainians.ie/wp-content/uploads/2022/03/logo-lines-300x300.png" group-title="Ireland" tvg-country="IE",Radio AURI (Радіо АУРІ)
+https://globalic.stream:1400/;
+#EXTINF:-1 tvg-name="Radio Cenzura" tvg-logo="https://radiocenzura.pl/wp-content/uploads/2020/06/RC-LOGO-long-white.png" group-title="Ireland" tvg-country="IE",Radio Cenzura
+http://live.radiocenzura.pl:8000/radio.mp3
+#EXTINF:-1 tvg-name="Radio Corca Baiscinn" tvg-logo="https://ui-avatars.com/api/?name=Radio+Corca+Baiscinn&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Radio Corca Baiscinn
+http://178.33.135.245:3074/stream?1586883419361
+#EXTINF:-1 tvg-name="Radio Hy" tvg-logo="http://cdn-profiles.tunein.com/s354849/images/logoq.jpg?t=2" group-title="Ireland" tvg-country="IE",Radio Hy
+https://www.radiohy.info/live.mp3
+#EXTINF:-1 tvg-name="Radio Kerry" tvg-logo="https://i.resized.co/radiokerry-ie/eyJkYXRhIjoie1widXJsXCI6XCJodHRwOlxcXC9cXFwvaW1nLnJhZGlva2VycnkuaWVcXFwvcHJvZFxcXC91cGxvYWRzXFxcL3JhZGlvLWtlcnJ5LWxvZ28uanBnXCIsXCJ3aWR0aFwiOjEyMDAsXCJoZWlnaHRcIjo5MDAsXCJkZWZhdWx0XCI6XCJodHRwczpcXFwvXFxcL3d3dy5yYWRpb2tlcnJ5LmllXFxcL2ltYWdlc1xcXC9uby1pbWFnZS5wbmdcIixcIm9wdGlvbnNcIjpbXX0iLCJoYXNoIjoiYjM3MWY1NTQ3MzEzMDdiYzcyYmIyMzYwMmNiZDFkMDA1NDY3OTRlNSJ9/radio-kerry-logo.jpg" group-title="Ireland" tvg-country="IE",Radio Kerry
+https://27743.live.streamtheworld.com/RADIO_KERRY_SC
+#EXTINF:-1 tvg-name="Radio Kerry 98.0 (Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s9634q.png" group-title="Ireland" tvg-country="IE",Radio Kerry 98.0 (Talk)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KERRY.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODY3OTQ3NiwiaXNzIjoidGlzcnYifQ.3KT4Hsli82QqurvPhs1DZYsEPFb8ltiQSM9arDObOaQ
+#EXTINF:-1 tvg-name="Radio Leinster" tvg-logo="https://pri.ie/wp-content/uploads/2025/01/abb5e732-a0f9-4881-b587-3ac1201eb889_200x200.jpg" group-title="Ireland" tvg-country="IE",Radio Leinster
+http://xt.stream.ie/leinster
+#EXTINF:-1 tvg-name="Radio Leinster" tvg-logo="https://pri.ie/wp-content/uploads/2025/01/abb5e732-a0f9-4881-b587-3ac1201eb889_200x200.jpg" group-title="Ireland" tvg-country="IE",Radio Leinster
+https://xt.stream.ie/leinster
+#EXTINF:-1 tvg-name="Radio Maria" tvg-logo="https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Radio Maria
+https://dreamsiteradiocp2.com/proxy/rmirlanda2?mp=/stream
+#EXTINF:-1 tvg-name="Radio Maria Ireland" tvg-logo="" group-title="Ireland" tvg-country="IE",Radio Maria Ireland
+http://dreamsiteradiocp2.com:8014/live
+#EXTINF:-1 tvg-name="Radio North 846 AM Redcastle, Ireland" tvg-logo="https://fastcast4u.com/player/ljohns03/_user/cover/l/ljohns03/various.artists.jpg" group-title="Ireland" tvg-country="IE",Radio North 846 AM Redcastle, Ireland
+https://usa6.fastcast4u.com/proxy/ljohns03?mp=/stream
+#EXTINF:-1 tvg-name="Radio Nova 100" tvg-logo="https://www.nova.ie/wp-content/uploads/2024/11/color-logo.png" group-title="Ireland" tvg-country="IE",Radio Nova 100
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3
+#EXTINF:-1 tvg-name="Radio NOVA 100 100.3 (Classic Rock)" tvg-logo="http://cdn-profiles.tunein.com/s117268/images/logoq.png?t=1742318682000" group-title="Ireland" tvg-country="IE",Radio NOVA 100 100.3 (Classic Rock)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Radio Nova International" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/radio-nova-international.jpg" group-title="Ireland" tvg-country="IE",Radio Nova International
+https://novainternational.out.airtime.pro/novainternational_a
+#EXTINF:-1 tvg-name="Radio Psychobilly" tvg-logo="https://assets.laut.fm/ab112c237fd76ec3e2a43ad3ac46f8e9?t=_120x120" group-title="Ireland" tvg-country="IE",Radio Psychobilly
+http://radio-psychobilly.stream.laut.fm/radio-psychobilly
+#EXTINF:-1 tvg-name="Radio Saint Ita (Oldies Music)" tvg-logo="http://cdn-profiles.tunein.com/s354115/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",Radio Saint Ita (Oldies Music)
+https://de4.streamingpulse.com/stream/thomas
+#EXTINF:-1 tvg-name="Radio Siamsa" tvg-logo="https://siamsa.ie/favicon.ico" group-title="Ireland" tvg-country="IE",Radio Siamsa
+https://cast02.siamsa.ie/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Radio Siamsa" tvg-logo="https://siamsa.ie/wp-content/uploads/2022/07/radiosiamsa.ico" group-title="Ireland" tvg-country="IE",Radio Siamsa
+https://main.siamsa.ie:8000/radio.mp3
+#EXTINF:-1 tvg-name="Radio Valerie Ireland 92 (60's Music)" tvg-logo="http://cdn-profiles.tunein.com/s260338/images/logoq.jpg?t=164392" group-title="Ireland" tvg-country="IE",Radio Valerie Ireland 92 (60's Music)
+https://radiovalleri.radioca.st
+#EXTINF:-1 tvg-name="Radio Valleri" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/radio-valleri.jpg" group-title="Ireland" tvg-country="IE",Radio Valleri
+https://radiovalleri.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Zodiac Ireland" tvg-logo="" group-title="Ireland" tvg-country="IE",Radio Zodiac Ireland
+http://www.radioking.com/play/radio-zodiac-ireland
+#EXTINF:-1 tvg-name="Radio Zodiac Ireland" tvg-logo="" group-title="Ireland" tvg-country="IE",Radio Zodiac Ireland
+https://listen.radioking.com/radio/124966/stream/164656
+#EXTINF:-1 tvg-name="RadioCrackle" tvg-logo="" group-title="Ireland" tvg-country="IE",RadioCrackle
+https://radio.fi-x.ie/stream.mp3
+#EXTINF:-1 tvg-name="radiokeltmagic (Celtic Music)" tvg-logo="http://cdn-profiles.tunein.com/s245991/images/logoq.png?t=164453" group-title="Ireland" tvg-country="IE",radiokeltmagic (Celtic Music)
+http://misato.ru-hoster.com:8049/radiokeltmagic
+#EXTINF:-1 tvg-name="radiokeltmagic (Celtic Music)" tvg-logo="http://cdn-profiles.tunein.com/s245991/images/logoq.png?t=164453" group-title="Ireland" tvg-country="IE",radiokeltmagic (Celtic Music)
+https://misato.ru-hoster.com:8049/radiokeltmagic
+#EXTINF:-1 tvg-name="Raidió Dearg" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/raidio-dearg.jpg" group-title="Ireland" tvg-country="IE",Raidió Dearg
+https://altair.streamerr.co/stream/raidio-dearg
+#EXTINF:-1 tvg-name="Raidió na Gaeltachta" tvg-logo="" group-title="Ireland" tvg-country="IE",Raidió na Gaeltachta
+https://liveaudio.rte.ie/hls-radio/rnag/chunklist.m3u8
+#EXTINF:-1 tvg-name="Raidió na Life" tvg-logo="https://www.raidionalife.ie/wp-content/uploads/cropped-favicon-180x180.png" group-title="Ireland" tvg-country="IE",Raidió na Life
+http://beryl.streamguys.com:5010/live
+#EXTINF:-1 tvg-name="Raidió na Life 106.4FM | (Irish Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s15124q.png" group-title="Ireland" tvg-country="IE",Raidió na Life 106.4FM | (Irish Music)
+https://streams.radiomast.io/71dd35ef-0299-44b5-a2dd-c35ca277d388
+#EXTINF:-1 tvg-name="Raidió Rí-Rá (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s100720q.png" group-title="Ireland" tvg-country="IE",Raidió Rí-Rá (Top 40 & Pop Music)
+https://streaming.broadcast.radio/ri-ra
+#EXTINF:-1 tvg-name="Raídío Rí-Rá" tvg-logo="" group-title="Ireland" tvg-country="IE",Raídío Rí-Rá
+https://uksoutha.streaming.broadcast.radio/ri-ra?1728850589472=
+#EXTINF:-1 tvg-name="Redrock" tvg-logo="https://ui-avatars.com/api/?name=Redrock&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Redrock
+https://stream.zeno.fm/6wkae5vugtzuv
+#EXTINF:-1 tvg-name="Retro FM 80s (Drogheda)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/retro-fm-80s-ireland.jpg" group-title="Ireland" tvg-country="IE",Retro FM 80s (Drogheda)
+https://server1.shoutcasthosting.ie:1410/stream
+#EXTINF:-1 tvg-name="Retro FM 90s & 00s (Vibe Central)" tvg-logo="" group-title="Ireland" tvg-country="IE",Retro FM 90s & 00s (Vibe Central)
+https://server1.shoutcasthosting.ie:1390/stream
+#EXTINF:-1 tvg-name="Retro Radio Ireland" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/retro-radio-ireland.png" group-title="Ireland" tvg-country="IE",Retro Radio Ireland
+https://kissfmdublin.radioca.st/;
+#EXTINF:-1 tvg-name="Retro Radio Ireland (60's Music)" tvg-logo="http://cdn-profiles.tunein.com/s173783/images/logoq.png?t=1704871656000" group-title="Ireland" tvg-country="IE",Retro Radio Ireland (60's Music)
+https://kissfmdublin.radioca.st/
+#EXTINF:-1 tvg-name="RetroNow" tvg-logo="https://irp.cdn-website.com/af95f693/site_favicon_16_1676457849374.ico" group-title="Ireland" tvg-country="IE",RetroNow
+http://retronow.radioca.st/stream
+#EXTINF:-1 tvg-name="RetroNow" tvg-logo="http://cdn-profiles.tunein.com/s301851/images/logoq.jpg?t=151307" group-title="Ireland" tvg-country="IE",RetroNow
+https://retronow.radioca.st/stream
+#EXTINF:-1 tvg-name="Rewind" tvg-logo="" group-title="Ireland" tvg-country="IE",Rewind
+https://christmasfm.cdnstream1.com/2551_128.mp3
+#EXTINF:-1 tvg-name="Rhythm FM (Dublin)" tvg-logo="https://rhythmfm247.com/wp-content/themes/rhythm-fm/assets/images/logo.png" group-title="Ireland" tvg-country="IE",Rhythm FM (Dublin)
+https://server1.shoutcasthosting.ie:1310/stream
+#EXTINF:-1 tvg-name="RTE 2 FM" tvg-logo="http://cdn-profiles.tunein.com/s15065/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",RTE 2 FM
+https://icecast.rte.ie/2fm
+#EXTINF:-1 tvg-name="RTE Radio 1>" tvg-logo="" group-title="Ireland" tvg-country="IE",RTE Radio 1>
+http://icecast.rte.ie/ieradio1
+#EXTINF:-1 tvg-name="RTÉ 2FM" tvg-logo="" group-title="Ireland" tvg-country="IE",RTÉ 2FM
+https://liveaudio.rte.ie/hls-radio/2fm/chunklist.m3u8
+#EXTINF:-1 tvg-name="RTÉ Gold" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkpv5QGqTeO65-SMY9Mte-0WjFqq_NoLv-DjO2GqI9IK_2T9jPYapE2coC&s=10" group-title="Ireland" tvg-country="IE",RTÉ Gold
+http://icecast.rte.ie/gold
+#EXTINF:-1 tvg-name="RTÉ Gold" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/rte-gold.png" group-title="Ireland" tvg-country="IE",RTÉ Gold
+https://icecast.rte.ie/gold
+#EXTINF:-1 tvg-name="RTÉ Gold" tvg-logo="" group-title="Ireland" tvg-country="IE",RTÉ Gold
+https://liveaudio.rte.ie/hls-radio/gold/chunklist.m3u8
+#EXTINF:-1 tvg-name="RTÉ lyric fm" tvg-logo="https://www.liveradio.ie/files/images/101096/resized/140x134c/rte_lyric_fm.png" group-title="Ireland" tvg-country="IE",RTÉ lyric fm
+http://icecast.rte.ie/lyric
+#EXTINF:-1 tvg-name="RTÉ lyric fm" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/rte-lyric-fm.png" group-title="Ireland" tvg-country="IE",RTÉ lyric fm
+https://icecast.rte.ie/lyric
+#EXTINF:-1 tvg-name="RTÉ lyric fm" tvg-logo="" group-title="Ireland" tvg-country="IE",RTÉ lyric fm
+https://liveaudio.rte.ie/hls-radio/lyric/chunklist.m3u8
+#EXTINF:-1 tvg-name="RTÉ Radio 1" tvg-logo="" group-title="Ireland" tvg-country="IE",RTÉ Radio 1
+http://icecast.rte.ie/radio1
+#EXTINF:-1 tvg-name="RTÉ Radio 1" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/rte-radio-1.png" group-title="Ireland" tvg-country="IE",RTÉ Radio 1
+https://icecast.rte.ie/radio1
+#EXTINF:-1 tvg-name="RTÉ Radio 1" tvg-logo="" group-title="Ireland" tvg-country="IE",RTÉ Radio 1
+https://liveaudio.rte.ie/hls-radio/radio1/chunklist.m3u8
+#EXTINF:-1 tvg-name="RTÉ Raidio na Gaeltachta" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/RT%C3%89_RnaG_2010.svg/1280px-RT%C3%89_RnaG_2010.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Ireland" tvg-country="IE",RTÉ Raidio na Gaeltachta
+https://25553.live.streamtheworld.com/RTE_RAIDIO_NA_GAELTACHTA.mp3?tdsdk=rte
+#EXTINF:-1 tvg-name="RTÉ Raidió na Gaeltachta 92.9 (Irish Music)" tvg-logo="http://cdn-profiles.tunein.com/s25665/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",RTÉ Raidió na Gaeltachta 92.9 (Irish Music)
+https://icecast.rte.ie/rnag
+#EXTINF:-1 tvg-name="Rádio Ponte Brasil" tvg-logo="https://pontebrasil.eu/wp-content/uploads/2027/01/PonteBrasil_logo_png.png" group-title="Ireland" tvg-country="IE",Rádio Ponte Brasil
+https://stm4.srvif.com:8876/
+#EXTINF:-1 tvg-name="Scariff Bay Community Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",Scariff Bay Community Radio
+https://s4.radio.co/s87ac5cf5a/listen
+#EXTINF:-1 tvg-name="Shannon Side FM" tvg-logo="" group-title="Ireland" tvg-country="IE",Shannon Side FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SHANNONSIDE_FM.mp3
+#EXTINF:-1 tvg-name="Shannonside FM 104.1 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s80570/images/logoq.png?t=1767810700000" group-title="Ireland" tvg-country="IE",Shannonside FM 104.1 (Adult Hits)
+https://playerservices.streamtheworld.com/api/livestream-redirect/SHANNONSIDE_FM.mp3?dist=tunein&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODY3OTQ2OSwiaXNzIjoidGlzcnYifQ._5A9OztHVD5wnYkujltiSRUltcBEkkTH6ek1QGiPZiE
+#EXTINF:-1 tvg-name="Shuffle Radio" tvg-logo="https://www.shuffleradio.ie/wp-content/uploads/2022/09/shuffle-logo-500-500.png" group-title="Ireland" tvg-country="IE",Shuffle Radio
+https://artemis.streamerr.co/listen/shuffleradio/radio.mp3
+#EXTINF:-1 tvg-name="Shuffle Radio (320k)" tvg-logo="https://www.shuffleradio.ie/wp-content/uploads/2022/09/shuffle-logo-500-500.png" group-title="Ireland" tvg-country="IE",Shuffle Radio (320k)
+https://artemis.streamerr.co/listen/shuffleradio/stream
+#EXTINF:-1 tvg-name="Smooth Gold Hits Radio Ireland" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/smooth-gold-hits-ireland.png" group-title="Ireland" tvg-country="IE",Smooth Gold Hits Radio Ireland
+https://az10.yesstreaming.net:8140/radio.mp3
+#EXTINF:-1 tvg-name="SMOOTH GOLD RADIO IRELAND" tvg-logo="https://ui-avatars.com/api/?name=Smooth+Gold+Radio+Ireland&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true'," group-title="Ireland" tvg-country="IE",SMOOTH GOLD RADIO IRELAND
+https://az10.yesstreaming.net:8000/radio.mp3
+#EXTINF:-1 tvg-name="Solid Gold - Ireland's Radio Network" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/solid-gold-radio-ireland.jpg" group-title="Ireland" tvg-country="IE",Solid Gold - Ireland's Radio Network
+https://az10.yesstreaming.net:8320/radio.mp3
+#EXTINF:-1 tvg-name="SOLID GOLD RADIO IRELAND" tvg-logo="" group-title="Ireland" tvg-country="IE",SOLID GOLD RADIO IRELAND
+https://a1.asurahosting.com:10000/radio.mp3
+#EXTINF:-1 tvg-name="SOLID GOLD RADIO IRELAND" tvg-logo="https://az11.yesstreaming.net/api/station/solid_gold_radio_ireland_1/art/dd67ea0ed1b8a5e9822f8af8" group-title="Ireland" tvg-country="IE",SOLID GOLD RADIO IRELAND
+https://az11.yesstreaming.net:8020/radio.mp3
+#EXTINF:-1 tvg-name="Solid Gold Radio Ireland 2" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/solid-gold-radio-ireland.jpg" group-title="Ireland" tvg-country="IE",Solid Gold Radio Ireland 2
+https://az10.yesstreaming.net:8620/radio.mp3
+#EXTINF:-1 tvg-name="Solid Gold Radio Ireland 3" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/solid-gold-radio-ireland.jpg" group-title="Ireland" tvg-country="IE",Solid Gold Radio Ireland 3
+https://az10.yesstreaming.net:8580/radio.mp3
+#EXTINF:-1 tvg-name="Song Garden Radio" tvg-logo="" group-title="Ireland" tvg-country="IE",Song Garden Radio
+https://hello.citrus3.com:8692/stream
+#EXTINF:-1 tvg-name="South East Radio" tvg-logo="https://mmo.aiircdn.com/277/697b460932735.jpg" group-title="Ireland" tvg-country="IE",South East Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/SOUTH_EAST_RADIO.mp3
+#EXTINF:-1 tvg-name="Spektrum Radio (Dublin)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/spektrum-radio.jpg" group-title="Ireland" tvg-country="IE",Spektrum Radio (Dublin)
+https://c46.radioboss.fm/stream/421
+#EXTINF:-1 tvg-name="SPIN 00s" tvg-logo="" group-title="Ireland" tvg-country="IE",SPIN 00s
+https://live-bauerie.sharp-stream.com/SPINNAUGHTY
+#EXTINF:-1 tvg-name="SPIN 00s (192k)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/spin-00s.jpg" group-title="Ireland" tvg-country="IE",SPIN 00s (192k)
+https://live-bauerie.sharp-stream.com/00SDUB
+#EXTINF:-1 tvg-name="Spin 103.8" tvg-logo="https://img.resized.co/shuffle/eyJkYXRhIjoie1widXJsXCI6XCJodHRwczovL21lZGlhLmdvbG91ZG5vdy5jb20vdXBsb2Fkcy8xNzIxMTQzOTg4L1NwaW4xMDM4XzUwMC5wbmdcIixcIndpZHRoXCI6MjEwLFwiaGVpZ2h0XCI6MjEwLFwiZGVmYXVsdFwiOlwiaHR0cHM6Ly93d3cuZ29sb3Vkbm93LmNvbS9pbWFnZXMvbG9nby5zdmdcIn0iLCJoYXNoIjoiMDBiNmNmNTFlNWVmMWEzOThlMTY5Y2I3NDc1MDIzODE4OThjODYyNyJ9/Spin1038_500.png" group-title="Ireland" tvg-country="IE",Spin 103.8
+https://live-bauerie.sharp-stream.com/SP?aw_0_1st.playerId=BMIE_GoLoudWeb&aw_0_1st.premium=false&aw_0_1st.bauerie_covatic=9999
+#EXTINF:-1 tvg-name="SPIN 1038 | (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s6530/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",SPIN 1038 | (Dance & Electronic)
+https://live-bauerie.sharp-stream.com/SP?aw_0_1st.playerId=BMIE_TuneIn&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTc5ODY3OTQ3MCwiaXNzIjoidGlzcnYifQ.x8x5lw8e4_aJIGqqtzpWbxtwi802XIbzs8mhL8Bs9aU
+#EXTINF:-1 tvg-name="SPIN Fresh" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/spin-fresh.png" group-title="Ireland" tvg-country="IE",SPIN Fresh
+https://live-bauerie.sharp-stream.com/XTRAAAC
+#EXTINF:-1 tvg-name="SPIN K-Pop" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/spin-k-pop.jpg" group-title="Ireland" tvg-country="IE",SPIN K-Pop
+https://live-bauerie.sharp-stream.com/KPOPAAC
+#EXTINF:-1 tvg-name="SPIN South West" tvg-logo="https://www.spinsouthwest.com/images/logo.svg" group-title="Ireland" tvg-country="IE",SPIN South West
+https://edge.audioxi.com/SW
+#EXTINF:-1 tvg-name="SPIN South West" tvg-logo="https://www.spinsouthwest.com/i/android-icon-192x192.png" group-title="Ireland" tvg-country="IE",SPIN South West
+https://live-bauerie.sharp-stream.com/SW
+#EXTINF:-1 tvg-name="Spin1038" tvg-logo="https://www.spin1038.com/i/android-icon-192x192.png" group-title="Ireland" tvg-country="IE",Spin1038
+https://live-bauerie.sharp-stream.com/SP
+#EXTINF:-1 tvg-name="St. Ita's Hospital Radio" tvg-logo="http://www.hospitalradio.ie/images/logo.png" group-title="Ireland" tvg-country="IE",St. Ita's Hospital Radio
+http://uk2.streamingpulse.com:8042/stream
+#EXTINF:-1 tvg-name="St. Itas Hospital Radio" tvg-logo="https://cdn.instant.audio/images/logos/ieradio-org/saint-ita-s-hospital.png" group-title="Ireland" tvg-country="IE",St. Itas Hospital Radio
+http://uk1.streamingpulse.com:7022/stream
+#EXTINF:-1 tvg-name="St. Ita’s Hospital Radio" tvg-logo="https://us7.streamingpulse.com/1962/tmp/images/default.png" group-title="Ireland" tvg-country="IE",St. Ita’s Hospital Radio
+https://de2.streamingpulse.com/ssl/8042
+#EXTINF:-1 tvg-name="Storm (Cork)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/storm-irl.jpg" group-title="Ireland" tvg-country="IE",Storm (Cork)
+https://c22.radioboss.fm:8478/stream
+#EXTINF:-1 tvg-name="Storm North East" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/storm-north-east.png" group-title="Ireland" tvg-country="IE",Storm North East
+https://stormnortheast.com:8443/storm
+#EXTINF:-1 tvg-name="Studio 15 - Stradbally" tvg-logo="https://ui-avatars.com/api/?name=Studio+15+-+Stradbally&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Studio 15 - Stradbally
+https://stream.zeno.fm/ny52cgqpdg8uv
+#EXTINF:-1 tvg-name="SUGUD RADIO – The Frequency of Life" tvg-logo="https://sugud.org/wp-content/uploads/2025/12/11.jpg" group-title="Ireland" tvg-country="IE",SUGUD RADIO – The Frequency of Life
+https://a4.asurahosting.com:8650/radio.mp3
+#EXTINF:-1 tvg-name="Sunshine 106.8" tvg-logo="https://mm.aiircdn.com/529/5e1463a7c9707.png" group-title="Ireland" tvg-country="IE",Sunshine 106.8
+https://live-bauerie.sharp-stream.com/SUN?_=808250
+#EXTINF:-1 tvg-name="Sunshine 106.8 | (Easy Listening)" tvg-logo="http://cdn-profiles.tunein.com/s67859/images/logoq.png" group-title="Ireland" tvg-country="IE",Sunshine 106.8 | (Easy Listening)
+https://playerservices.streamtheworld.com/api/livestream-redirect/SUNSHINE_106_8.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Sunshine Country" tvg-logo="http://cdn-profiles.tunein.com/s295217/images/logoq.png?t=1675698969000" group-title="Ireland" tvg-country="IE",Sunshine Country
+https://countrymix2-seanashmore.radioca.st/stream
+#EXTINF:-1 tvg-name="sunshine soul" tvg-logo="" group-title="Ireland" tvg-country="IE",sunshine soul
+https://live-bauerie.sharp-stream.com/SSOULAAC
+#EXTINF:-1 tvg-name="Sunshine Soul (Soul)" tvg-logo="http://cdn-profiles.tunein.com/s295080/images/logoq.png?t=153243" group-title="Ireland" tvg-country="IE",Sunshine Soul (Soul)
+https://playerservices.streamtheworld.com/api/livestream-redirect/SUNSHINE_SOUL.mp3?dist=tunein
+#EXTINF:-1 tvg-name="The 90s Network" tvg-logo="http://cdn-profiles.tunein.com/s125365/images/logoq.jpg?t=164417" group-title="Ireland" tvg-country="IE",The 90s Network
+http://uk1.streamingpulse.com:7020/stream
+#EXTINF:-1 tvg-name="The Arrow (Dublin)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/the-arrow-dublin.png" group-title="Ireland" tvg-country="IE",The Arrow (Dublin)
+https://play.digitalaudio.ie/listen/the_arrow/ARROWMP3
+#EXTINF:-1 tvg-name="The Best Mix WNSR" tvg-logo="" group-title="Ireland" tvg-country="IE",The Best Mix WNSR
+https://streams.radiomast.io/7b61283b-ea0b-49d1-8045-1680591e8558
+#EXTINF:-1 tvg-name="The Wave (Dublin)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/the-wave-ireland.png" group-title="Ireland" tvg-country="IE",The Wave (Dublin)
+https://visual.shoutca.st:8092/
+#EXTINF:-1 tvg-name="The Zone - Dublin" tvg-logo="" group-title="Ireland" tvg-country="IE",The Zone - Dublin
+https://uk1.internet-radio.com/proxy/thezone/stream
+#EXTINF:-1 tvg-name="This-is-Dungeon" tvg-logo="https://this-is-dungeon.com/favicon.ico" group-title="Ireland" tvg-country="IE",This-is-Dungeon
+https://radio.this-is-dungeon.com/dungeon.mp3
+#EXTINF:-1 tvg-name="Timewarp Ireland" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/110200.v3.png" group-title="Ireland" tvg-country="IE",Timewarp Ireland
+https://broadcast.shoutstream.co.uk:8052/stream
+#EXTINF:-1 tvg-name="Tipp FM" tvg-logo="https://tippfm.com/player/data/images/whatsapp.png" group-title="Ireland" tvg-country="IE",Tipp FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/TIPP_FM.mp3
+#EXTINF:-1 tvg-name="Tipp FM 97.1 (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s8053q.png" group-title="Ireland" tvg-country="IE",Tipp FM 97.1 (Adult Hits)
+https://playerservices.streamtheworld.com/api/livestream-redirect/TIPP_FM.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Tipperary Hospital Radio Clonmel" tvg-logo="https://www.thrcl.com/assets/images/thrcl-fm-logo-128x128.png" group-title="Ireland" tvg-country="IE",Tipperary Hospital Radio Clonmel
+https://de2.streamingpulse.com/ssl/THRCL
+#EXTINF:-1 tvg-name="Tipperary Mid West Community Radio" tvg-logo="https://www.tippmidwestradio.com/player/images/tmwr-logo-272x90.png" group-title="Ireland" tvg-country="IE",Tipperary Mid West Community Radio
+https://rsstreaming.com/proxy/tippmwr/stream?type=.mp3
+#EXTINF:-1 tvg-name="Tjops and Tunes" tvg-logo="http://cdn-profiles.tunein.com/s367072/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",Tjops and Tunes
+https://stream.zeno.fm/fkm6iv6dn2wuv
+#EXTINF:-1 tvg-name="today evangelho line online" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream2.svrdedicado.org&size=128" group-title="Ireland" tvg-country="IE",today evangelho line online
+https://stream2.svrdedicado.org/8474/stream
+#EXTINF:-1 tvg-name="Today FM" tvg-logo="https://www.todayfm.com/i/android-icon-192x192.png" group-title="Ireland" tvg-country="IE",Today FM
+https://live-bauerie.sharp-stream.com/TDAAC
+#EXTINF:-1 tvg-name="Today FM" tvg-logo="https://www.todayfm.com/favicon.ico" group-title="Ireland" tvg-country="IE",Today FM
+https://stream.audioxi.com/TD
+#EXTINF:-1 tvg-name="Today FM 00s" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/today-fm-00s.jpg" group-title="Ireland" tvg-country="IE",Today FM 00s
+https://live-bauerie.sharp-stream.com/TD00
+#EXTINF:-1 tvg-name="Today FM 101 (Entertainment)" tvg-logo="http://cdn-profiles.tunein.com/s15099/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Today FM 101 (Entertainment)
+https://edge3.audioxi.com/TD?aw_0_1st.playerId=BMIE_TuneIn&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImxhdCI6IjMzLjQ1MzIiLCJsb25nIjoiLTExMi4wNzQ4IiwiaWF0IjoxNzk4Njc5NDg3LCJpc3MiOiJ0aXNydiJ9.jTwkK8Y80xE3rKhnADi9OXczUgJYkdzAVzR_xghUQm0
+#EXTINF:-1 tvg-name="Today FM 101 (Entertainment)" tvg-logo="http://cdn-profiles.tunein.com/s15099/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Today FM 101 (Entertainment)
+https://edge3.audioxi.com/TD?aw_0_1st.playerId=BMIE_TuneIn&DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImxhdCI6IjMzLjQ1MzIiLCJsb25nIjoiLTExMi4wNzQ4IiwiaWF0IjoxNzk4Njc5NTAwLCJpc3MiOiJ0aXNydiJ9.ZOXKWX9bYOM0C5q0Z8PaCoSL8d02ujDZjNZKRljK8sc
+#EXTINF:-1 tvg-name="Today FM 80's" tvg-logo="https://www.todayfm.com/favicon.ico?v=11" group-title="Ireland" tvg-country="IE",Today FM 80's
+https://edge3.audioxi.com/T80
+#EXTINF:-1 tvg-name="Today FM 80s" tvg-logo="https://www.todayfm.com/i/android-icon-192x192.png" group-title="Ireland" tvg-country="IE",Today FM 80s
+https://live-bauerie.sharp-stream.com/T80
+#EXTINF:-1 tvg-name="Today FM 90s" tvg-logo="https://www.todayfm.com/i/android-icon-192x192.png" group-title="Ireland" tvg-country="IE",Today FM 90s
+https://live-bauerie.sharp-stream.com/T90
+#EXTINF:-1 tvg-name="Today FM Block Rockin' Beats" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/today-fm-block-rockin-beats.jpg" group-title="Ireland" tvg-country="IE",Today FM Block Rockin' Beats
+https://live-bauerie.sharp-stream.com/TDBLOCK
+#EXTINF:-1 tvg-name="Today FM Country Hits" tvg-logo="" group-title="Ireland" tvg-country="IE",Today FM Country Hits
+https://live-bauerie.sharp-stream.com/GLSCOUNTRY
+#EXTINF:-1 tvg-name="Today FM Country Hits (Country)" tvg-logo="http://cdn-profiles.tunein.com/s356678/images/logoq.png?t=1" group-title="Ireland" tvg-country="IE",Today FM Country Hits (Country)
+https://live-bauerie.sharp-stream.com/GLSCOUNTRY?aw_0_1st.playerId=BMIE_TuneIn
+#EXTINF:-1 tvg-name="Today FM Rocks" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/today-fm-rocks.jpg" group-title="Ireland" tvg-country="IE",Today FM Rocks
+https://live-bauerie.sharp-stream.com/TDROCK
+#EXTINF:-1 tvg-name="TodayFm" tvg-logo="https://www.todayfm.com/i/android-icon-192x192.png?v=6" group-title="Ireland" tvg-country="IE",TodayFm
+https://edge.audioxi.com/TDAAC
+#EXTINF:-1 tvg-name="TodayFm" tvg-logo="https://www.todayfm.com/i/apple-touch-icon.png?v=6" group-title="Ireland" tvg-country="IE",TodayFm
+https://pri.gocaster.net/td
+#EXTINF:-1 tvg-name="Together FM (Dublin)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/together-fm.png" group-title="Ireland" tvg-country="IE",Together FM (Dublin)
+https://togetherfmradio.radioca.st/stream
+#EXTINF:-1 tvg-name="Together FM (Local News)" tvg-logo="http://cdn-profiles.tunein.com/s246982/images/logoq.jpg?t=1" group-title="Ireland" tvg-country="IE",Together FM (Local News)
+https://togetherfmradio.radioca.st/
+#EXTINF:-1 tvg-name="Total Country Inchicore" tvg-logo="" group-title="Ireland" tvg-country="IE",Total Country Inchicore
+https://totalcountry.radioca.st/stream
+#EXTINF:-1 tvg-name="Total Country Inchicore (Country)" tvg-logo="http://cdn-profiles.tunein.com/s304160/images/logoq.png?t=151756" group-title="Ireland" tvg-country="IE",Total Country Inchicore (Country)
+http://sirius.shoutca.st:8180/stream
+#EXTINF:-1 tvg-name="TrancePulse" tvg-logo="" group-title="Ireland" tvg-country="IE",TrancePulse
+https://stream.trance.ie/aac256
+#EXTINF:-1 tvg-name="TrancePulse (FLAC)" tvg-logo="" group-title="Ireland" tvg-country="IE",TrancePulse (FLAC)
+https://stream.trance.ie:8443/tpmixes
+#EXTINF:-1 tvg-name="TrancePulse [FLAC]" tvg-logo="" group-title="Ireland" tvg-country="IE",TrancePulse [FLAC]
+http://stream.trance.ie:8000/tpmixes
+#EXTINF:-1 tvg-name="TrancePulse Dublin" tvg-logo="" group-title="Ireland" tvg-country="IE",TrancePulse Dublin
+https://stream.trance.ie:8443/stream
+#EXTINF:-1 tvg-name="UCB Ireland" tvg-logo="http://cdn-profiles.tunein.com/s119399/images/logoq.png" group-title="Ireland" tvg-country="IE",UCB Ireland
+https://stream.btsstream.com:8022/ucbireland.mp3
+#EXTINF:-1 tvg-name="UCBI WORSHIP" tvg-logo="" group-title="Ireland" tvg-country="IE",UCBI WORSHIP
+https://stream.btsstream.com/stream/iworship
+#EXTINF:-1 tvg-name="University College Cork" tvg-logo="" group-title="Ireland" tvg-country="IE",University College Cork
+https://stream.btsstream.com:8060/ucc.mp3
+#EXTINF:-1 tvg-name="Velvet Sounds (Dublin)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/velvet-sounds.jpg" group-title="Ireland" tvg-country="IE",Velvet Sounds (Dublin)
+https://live.btsstream.com/stream/velvetsounds
+#EXTINF:-1 tvg-name="Vibe FM (Dublin)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/vibe-fm-dublin.png" group-title="Ireland" tvg-country="IE",Vibe FM (Dublin)
+https://uk2.internet-radio.com/proxy/vibefm?mp=/live
+#EXTINF:-1 tvg-name="West Cork FM" tvg-logo="" group-title="Ireland" tvg-country="IE",West Cork FM
+http://lyra.shoutca.st:8147/live
+#EXTINF:-1 tvg-name="WLR FM" tvg-logo="" group-title="Ireland" tvg-country="IE",WLR FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/WLR_FM.mp3
+#EXTINF:-1 tvg-name="WLR FM 97.5 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s16511/images/logoq.png?t=1706593637000" group-title="Ireland" tvg-country="IE",WLR FM 97.5 (Adult Hits)
+https://playerservices.streamtheworld.com/api/livestream-redirect/WLR_FM.mp3?dist=tunein
+#EXTINF:-1 tvg-name="Wmr Radio Online" tvg-logo="https://ui-avatars.com/api/?name=Wmr+Radio+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Ireland" tvg-country="IE",Wmr Radio Online
+https://c2.radioboss.fm:18291/stream
+#EXTINF:-1 tvg-name="XT (Independent Alternative Radio)" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/xt-ireland.jpg" group-title="Ireland" tvg-country="IE",XT (Independent Alternative Radio)
+https://xt.stream.ie/xt
+#EXTINF:-1 tvg-name="XT independent alternate" tvg-logo="" group-title="Ireland" tvg-country="IE",XT independent alternate
+http://xt.stream.ie/xt
+#EXTINF:-1 tvg-name="Zenith Classic Rock" tvg-logo="https://www.celsoazevedo.com/files/2026/ireland/zenith-classic-rock.jpg" group-title="Ireland" tvg-country="IE",Zenith Classic Rock
+https://streams.zenithclassicrock.com/128.aac

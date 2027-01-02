@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Kalaallit Nunaata Radioa 90.5 (Local News)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s12620q.png" group-title="Greenland" tvg-country="GL",Kalaallit Nunaata Radioa 90.5 (Local News)
+https://rrr.sz.xlcdn.com/?account=knr&file=audio192&type=live&service=icecast&port=8000&output=pls&protocol=https
+#EXTINF:-1 tvg-name="Nanoq FM" tvg-logo="https://nanoqmedia.gl/apple-touch-icon.png" group-title="Greenland" tvg-country="GL",Nanoq FM
+http://getnanoq.retro-radio.dk/Nanoq-TX-1
+#EXTINF:-1 tvg-name="Nanoq FM" tvg-logo="https://www.celsoazevedo.com/files/2026/nanoq-fm.png" group-title="Greenland" tvg-country="GL",Nanoq FM
+https://getnanoq.retro-radio.dk/Nanoq-TX-1
+#EXTINF:-1 tvg-name="Original Laikos" tvg-logo="" group-title="Greenland" tvg-country="GL",Original Laikos
+https://play.streams.gr:22035/stream
+#EXTINF:-1 tvg-name="Radio Fusión Alternativa" tvg-logo="https://ui-avatars.com/api/?name=Radio+Fusi%C3%B3n+Alternativa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Greenland" tvg-country="GL",Radio Fusión Alternativa
+https://stream.zeno.fm/t1ry4xkmzk8uv

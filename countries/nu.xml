@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<stations count="1"><station><name>MaXXima</name><url>http://maxxima.mine.nu:8000/maxx.ogg</url><country_code>NU</country_code><country>Niue</country><categories><item>Other</item></categories><tags /><source>Radio Browser</source><language /><homepage>https://www.maxxima.org/</homepage><logo /><codec>OGG</codec><bitrate>700</bitrate><source_id>0a1e2c11-4bac-4042-9a65-40c9bfde50b9</source_id><sources><item>Radio Browser</item></sources></station></stations>

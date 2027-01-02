@@ -1,0 +1,343 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="AM Original 1180 Veraguas" tvg-logo="https://amoriginal.net/wp-content/uploads/2024/03/cropped-logo_am_original_v2_512x512-180x180.png" group-title="Panama" tvg-country="PA",AM Original 1180 Veraguas
+http://rosetta.shoutca.st:9264/stream
+#EXTINF:-1 tvg-name="Antena 8" tvg-logo="https://ui-avatars.com/api/?name=Antena+8&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Antena 8
+https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8AAC_SC
+#EXTINF:-1 tvg-name="Antena 8 100.1 (MP3)" tvg-logo="https://www.antena8.com/wp-content/uploads/2020/05/cropped-favicom-02.png" group-title="Panama" tvg-country="PA",Antena 8 100.1 (MP3)
+https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8.mp3
+#EXTINF:-1 tvg-name="Antena 8 100.1 FM" tvg-logo="" group-title="Panama" tvg-country="PA",Antena 8 100.1 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8AAC.aac
+#EXTINF:-1 tvg-name="ARCA Media 97.7" tvg-logo="https://www.celsoazevedo.com/files/2026/arca-media.png" group-title="Panama" tvg-country="PA",ARCA Media 97.7
+https://stream.panamaendirecto.com/stream
+#EXTINF:-1 tvg-name="Bautista" tvg-logo="https://ui-avatars.com/api/?name=Bautista&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Bautista
+https://stream.zeno.fm/ptduhpdcd2zuv
+#EXTINF:-1 tvg-name="Beat Life Panama" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/MypDp5LTEv.png" group-title="Panama" tvg-country="PA",Beat Life Panama
+https://cast4.asurahosting.com/proxy/ondabra2/stream
+#EXTINF:-1 tvg-name="Bethel Radio Panamá" tvg-logo="https://www.celsoazevedo.com/files/2026/bethel-radio-panama.jpg" group-title="Panama" tvg-country="PA",Bethel Radio Panamá
+https://vox.nexlive.io:20010/stream
+#EXTINF:-1 tvg-name="Blast Radio Urbana 104.1" tvg-logo="https://horizons-cdn.hostinger.com/b0374cc0-6afd-4abf-847f-905fac7ac368/a5deede0dc3f53771d7c6316dcb691cd.png" group-title="Panama" tvg-country="PA",Blast Radio Urbana 104.1
+https://stream.mixesurbanospty.com:8070/mix
+#EXTINF:-1 tvg-name="Brava Radio 507" tvg-logo="https://i.imgur.com/xAIF7eX.jpeg" group-title="Panama" tvg-country="PA",Brava Radio 507
+https://laradiossl.online:10660/
+#EXTINF:-1 tvg-name="Caliente 96.9" tvg-logo="https://www.celsoazevedo.com/files/2026/caliente-96-9.png" group-title="Panama" tvg-country="PA",Caliente 96.9
+https://s9.stweb.tv/thinkindot-fast-2/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Chispa Stereo" tvg-logo="https://www.celsoazevedo.com/files/2026/chispa-stereo.jpg" group-title="Panama" tvg-country="PA",Chispa Stereo
+https://radios0790.vegamultimedioshn.com:8090/;
+#EXTINF:-1 tvg-name="Clima Tropical" tvg-logo="https://www.celsoazevedo.com/files/2026/clima-tropical.jpg" group-title="Panama" tvg-country="PA",Clima Tropical
+https://a8.asurahosting.com:6720/radio.mp3
+#EXTINF:-1 tvg-name="Conexión Mix 507" tvg-logo="https://www.celsoazevedo.com/files/2026/conexion-mix-507.png" group-title="Panama" tvg-country="PA",Conexión Mix 507
+https://radios0790.vegamultimedioshn.com:7149/;
+#EXTINF:-1 tvg-name="CPR La Primera 101.1" tvg-logo="https://www.celsoazevedo.com/files/2026/cpr-la-primera.png" group-title="Panama" tvg-country="PA",CPR La Primera 101.1
+https://sp2.servidorrprivado.com:10940/stream
+#EXTINF:-1 tvg-name="Cristianísima Radio" tvg-logo="https://cristianisimaradio.com/icon-512x512.png" group-title="Panama" tvg-country="PA",Cristianísima Radio
+https://cast4.my-control-panel.com/proxy/cristiana?mp=/1
+#EXTINF:-1 tvg-name="CUMBRE STEREO 92.8 (Caribbean Music)" tvg-logo="http://cdn-profiles.tunein.com/s268154/images/logoq.png?t=1720360916000" group-title="Panama" tvg-country="PA",CUMBRE STEREO 92.8 (Caribbean Music)
+https://a10.asurahosting.com:7160/radio.mp3
+#EXTINF:-1 tvg-name="Decadas Solo Baladas" tvg-logo="https://ui-avatars.com/api/?name=Decadas+Solo+Baladas&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Decadas Solo Baladas
+https://stream.zeno.fm/5t7f63sd0rhvv
+#EXTINF:-1 tvg-name="Dinamix fm" tvg-logo="" group-title="Panama" tvg-country="PA",Dinamix fm
+https://jcbroadcast.org:8000/dinamixfm
+#EXTINF:-1 tvg-name="Dj. NuN Radio" tvg-logo="https://ui-avatars.com/api/?name=Dj.+NuN+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Dj. NuN Radio
+https://servidor17.brlogic.com:7946/live
+#EXTINF:-1 tvg-name="Ecos Azuero" tvg-logo="https://www.celsoazevedo.com/files/2026/ecos-azuero.png" group-title="Panama" tvg-country="PA",Ecos Azuero
+https://radios0790.vegamultimedioshn.com:8150/;
+#EXTINF:-1 tvg-name="Ekis Radio" tvg-logo="https://ekisradio.com/wp-content/uploads/2026/09/cropped-favicon-ekis-2025-6.png" group-title="Panama" tvg-country="PA",Ekis Radio
+https://app0102.sonicpanelradio.com:8070/stream
+#EXTINF:-1 tvg-name="EsenciaUrbana.net (Public Radio)" tvg-logo="http://cdn-profiles.tunein.com/s330226/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",EsenciaUrbana.net (Public Radio)
+http://ec5.yesstreaming.net:2840/stream
+#EXTINF:-1 tvg-name="Estereo Azul" tvg-logo="https://ui-avatars.com/api/?name=Estereo+Azul&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Estereo Azul
+https://playerservices.streamtheworld.com/api/livestream-redirect/ESTEREOAZULAAC_SC
+#EXTINF:-1 tvg-name="ESTEREO VIDA 105.1 (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s16630/images/logoq.jpg" group-title="Panama" tvg-country="PA",ESTEREO VIDA 105.1 (Christian Spanish)
+https://stream.zeno.fm/avsumfd1x1zuv
+#EXTINF:-1 tvg-name="Estéreo Azul 100.9 FM" tvg-logo="https://www.estereoazul.com/wp-content/uploads/2019/03/logo-azul-1.png" group-title="Panama" tvg-country="PA",Estéreo Azul 100.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/ESTEREOAZULAAC.aac
+#EXTINF:-1 tvg-name="Fabulosa Estéreo 100.5 FM" tvg-logo="" group-title="Panama" tvg-country="PA",Fabulosa Estéreo 100.5 FM
+https://www.streaming507.net:8130/stream
+#EXTINF:-1 tvg-name="Festival 1540 AM" tvg-logo="" group-title="Panama" tvg-country="PA",Festival 1540 AM
+http://streaming507.net:8128/stream
+#EXTINF:-1 tvg-name="Festival 1540 AM" tvg-logo="https://www.celsoazevedo.com/files/2026/festival-1540-am.jpg" group-title="Panama" tvg-country="PA",Festival 1540 AM
+https://www.streaming507.net:8128/stream
+#EXTINF:-1 tvg-name="Flow 92.7" tvg-logo="https://flow927fm.com/icons/icon-512x512.png" group-title="Panama" tvg-country="PA",Flow 92.7
+https://streaming.flow927fm.com:8000/stream
+#EXTINF:-1 tvg-name="FM Corazón (Romántica)" tvg-logo="http://cdn-profiles.tunein.com/s363611/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",FM Corazón (Romántica)
+https://sp4.colombiatelecom.com.co:8004/stream
+#EXTINF:-1 tvg-name="FM Corazón (Romántica)" tvg-logo="http://cdn-profiles.tunein.com/s363611/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",FM Corazón (Romántica)
+https://sp4.colombiatelecom.com.co:8010/stream
+#EXTINF:-1 tvg-name="FM Corazón (Romántica)" tvg-logo="http://cdn-profiles.tunein.com/s363611/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",FM Corazón (Romántica)
+https://sp4.colombiatelecom.com.co:8022/stream
+#EXTINF:-1 tvg-name="FM Corazón 102.5" tvg-logo="" group-title="Panama" tvg-country="PA",FM Corazón 102.5
+https://sp4.colombiatelecom.com.co/8006/stream
+#EXTINF:-1 tvg-name="FM Lo Nuestro 102.1" tvg-logo="https://www.celsoazevedo.com/files/2026/fm-lo-nuestro.jpg" group-title="Panama" tvg-country="PA",FM Lo Nuestro 102.1
+https://www.streaming507.net:8136/stream
+#EXTINF:-1 tvg-name="FM99" tvg-logo="https://ui-avatars.com/api/?name=FM99&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",FM99
+https://c34.radioboss.fm/stream/969
+#EXTINF:-1 tvg-name="Forever Virtual Radio" tvg-logo="https://forevervirtual.net/wp-content/uploads/2021/11/cropped-Logo_Radio-Forever-Virtual-Radio.png" group-title="Panama" tvg-country="PA",Forever Virtual Radio
+http://s5.voscast.com:9884/stream
+#EXTINF:-1 tvg-name="Frecuencia Amiga Panamá" tvg-logo="https://www.celsoazevedo.com/files/2026/frecuencia-amiga.png" group-title="Panama" tvg-country="PA",Frecuencia Amiga Panamá
+https://cast6.my-control-panel.com/proxy/ondabra4/stream
+#EXTINF:-1 tvg-name="Fusion Music" tvg-logo="https://ui-avatars.com/api/?name=Fusion+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Fusion Music
+https://stream.zeno.fm/idsj4jxw49ouv
+#EXTINF:-1 tvg-name="GSRN-F&S (Funk & Soul)" tvg-logo="http://cdn-profiles.tunein.com/s365647/images/logoq.jpg?t=1" group-title="Panama" tvg-country="PA",GSRN-F&S (Funk & Soul)
+https://ams-pioneer02.dedicateware.com:1425/stream
+#EXTINF:-1 tvg-name="GSRN-Faithful (Gospel)" tvg-logo="http://cdn-profiles.tunein.com/s365669/images/logoq.jpg?t=1" group-title="Panama" tvg-country="PA",GSRN-Faithful (Gospel)
+https://ams-pioneer02.dedicateware.com:1435/stream
+#EXTINF:-1 tvg-name="GSRN-Jazz" tvg-logo="" group-title="Panama" tvg-country="PA",GSRN-Jazz
+https://ams-pioneer02.dedicateware.com:1285/stream
+#EXTINF:-1 tvg-name="GSRN-Popular" tvg-logo="http://cdn-profiles.tunein.com/s365670/images/logoq.jpg?t=1" group-title="Panama" tvg-country="PA",GSRN-Popular
+https://ams-pioneer02.dedicateware.com:1445/stream
+#EXTINF:-1 tvg-name="HIT FM Latinoamerica" tvg-logo="https://ui-avatars.com/api/?name=HIT+FM+Latinoamerica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",HIT FM Latinoamerica
+https://laradiossl.online:10429/
+#EXTINF:-1 tvg-name="Hola Panama" tvg-logo="https://ui-avatars.com/api/?name=Hola+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Hola Panama
+https://www.streaming507.net:8124/stream
+#EXTINF:-1 tvg-name="Hosanna Capital 94.9 (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s143121/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",Hosanna Capital 94.9 (Christian Spanish)
+http://radios.host-pa.com:8044/;stream/
+#EXTINF:-1 tvg-name="Hosanna Carismatica 94.9 (Music Podcasts)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s212343q.png" group-title="Panama" tvg-country="PA",Hosanna Carismatica 94.9 (Music Podcasts)
+http://radios.host-pa.com:8002/;stream.mp3
+#EXTINF:-1 tvg-name="HotMusic507" tvg-logo="https://www.celsoazevedo.com/files/2026/hotmusic507.png" group-title="Panama" tvg-country="PA",HotMusic507
+https://stream.zeno.fm/9zn8c484ry8uv
+#EXTINF:-1 tvg-name="Impacto Pentecostal Radio" tvg-logo="" group-title="Panama" tvg-country="PA",Impacto Pentecostal Radio
+https://stream.zeno.fm/rqtrhx94xuhvv
+#EXTINF:-1 tvg-name="Imperial Muzik FM" tvg-logo="https://www.celsoazevedo.com/files/2026/imperial-muzik-fm.png" group-title="Panama" tvg-country="PA",Imperial Muzik FM
+https://a9.asurahosting.com:8360/radio.mp3
+#EXTINF:-1 tvg-name="Infinity Panama (Local Music)" tvg-logo="http://cdn-profiles.tunein.com/s142524/images/logoq.png?t=151507" group-title="Panama" tvg-country="PA",Infinity Panama (Local Music)
+https://s2.mexside.net:7051/
+#EXTINF:-1 tvg-name="Infinity Radio Panamá" tvg-logo="https://infinitypanama.com/favicon.png" group-title="Panama" tvg-country="PA",Infinity Radio Panamá
+https://s2.mexside.net/8048/stream
+#EXTINF:-1 tvg-name="INFORMATE FM (News)" tvg-logo="http://cdn-profiles.tunein.com/s348201/images/logoq.jpg?t=2" group-title="Panama" tvg-country="PA",INFORMATE FM (News)
+https://radios0790.vegamultimedioshn.com:8500
+#EXTINF:-1 tvg-name="Infórmate FM" tvg-logo="https://www.celsoazevedo.com/files/2026/informate-fm.png" group-title="Panama" tvg-country="PA",Infórmate FM
+https://radios0790.vegamultimedioshn.com:8500/;
+#EXTINF:-1 tvg-name="Jumbo Market (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s347518/images/logoq.jpg?t=4" group-title="Panama" tvg-country="PA",Jumbo Market (World Music)
+https://stream.zeno.fm/4b6ti2v50pnvv
+#EXTINF:-1 tvg-name="KW Continente 95.7" tvg-logo="https://www.celsoazevedo.com/files/2026/kw-continente.png" group-title="Panama" tvg-country="PA",KW Continente 95.7
+http://s1.voscast.com:11354/stream
+#EXTINF:-1 tvg-name="La Buena Radio Panama" tvg-logo="https://ui-avatars.com/api/?name=La+Buena+Radio+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",La Buena Radio Panama
+https://stream.zeno.fm/qtmws4x8qmzuv
+#EXTINF:-1 tvg-name="La Buena Radio Panamá" tvg-logo="https://www.celsoazevedo.com/files/2026/la-buena-radio-panama.jpg" group-title="Panama" tvg-country="PA",La Buena Radio Panamá
+http://s3.voscast.com:8606/live
+#EXTINF:-1 tvg-name="LA EXITOSA 95.3 FM" tvg-logo="https://ui-avatars.com/api/?name=LA+EXITOSA+95.3+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",LA EXITOSA 95.3 FM
+https://stream.zeno.fm/nvpr0uec8e9uv
+#EXTINF:-1 tvg-name="La KY 92.5" tvg-logo="https://strapi-aws-s3-images-laky-bucket.s3.us-east-1.amazonaws.com/la_ky_icon_250x250_0e6e3324b9.png" group-title="Panama" tvg-country="PA",La KY 92.5
+https://playerservices.streamtheworld.com/api/livestream-redirect/LAKY_PANAMAAAC.aac
+#EXTINF:-1 tvg-name="La Ky 92.5 FM" tvg-logo="https://ui-avatars.com/api/?name=La+Ky+92.5+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",La Ky 92.5 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LAKY_PANAMAAAC_SC
+#EXTINF:-1 tvg-name="la mega" tvg-logo="" group-title="Panama" tvg-country="PA",la mega
+https://usest-sp1.golivestream.net/8022/stream
+#EXTINF:-1 tvg-name="La Nueva 887 | (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s346329/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",La Nueva 887 | (World Music)
+https://azura5.bitstreaming.net/listen/la_nueva/radio.mp3
+#EXTINF:-1 tvg-name="LA TIPIK" tvg-logo="https://pbs.twimg.com/profile_images/1233402500671250437/lEGH0-Yd_400x400.jpg" group-title="Panama" tvg-country="PA",LA TIPIK
+https://stream.mixesurbanospty.com:8090/tipik.mp3
+#EXTINF:-1 tvg-name="La Voz del Manito" tvg-logo="https://www.celsoazevedo.com/files/2026/la-voz-del-manito.png" group-title="Panama" tvg-country="PA",La Voz del Manito
+https://radios0790.vegamultimedioshn.com:8182/;
+#EXTINF:-1 tvg-name="La Voz del Nazareno" tvg-logo="https://www.celsoazevedo.com/files/2026/la-voz-del-nazareno.jpg" group-title="Panama" tvg-country="PA",La Voz del Nazareno
+https://www.streaming507.net:8122/stream
+#EXTINF:-1 tvg-name="La X 95.3" tvg-logo="https://www.celsoazevedo.com/files/2026/la-x-95-3.jpg" group-title="Panama" tvg-country="PA",La X 95.3
+https://stream.zeno.fm/k7qfxuec8e9uv
+#EXTINF:-1 tvg-name="Latin Music PTY" tvg-logo="https://c14.radioboss.fm/stationlogo/381.jpg" group-title="Panama" tvg-country="PA",Latin Music PTY
+https://c14.radioboss.fm:8381/stream
+#EXTINF:-1 tvg-name="Letal Radio Panama (Music)" tvg-logo="http://cdn-profiles.tunein.com/s346330/images/logoq.jpg?t=1" group-title="Panama" tvg-country="PA",Letal Radio Panama (Music)
+https://azura5.bitstreaming.net/listen/letal_radio_panam%C3%A1/radio.mp3
+#EXTINF:-1 tvg-name="Like 105.7 FM Panamá" tvg-logo="" group-title="Panama" tvg-country="PA",Like 105.7 FM Panamá
+https://usest-sp1.golivestream.net/8024/stream
+#EXTINF:-1 tvg-name="Los 40 Panamá" tvg-logo="https://www.celsoazevedo.com/files/2026/los-40-panama.png" group-title="Panama" tvg-country="PA",Los 40 Panamá
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_PANAAC.aac
+#EXTINF:-1 tvg-name="Los 40 Panamá" tvg-logo="https://ui-avatars.com/api/?name=Los+40+Panam%C3%A1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Los 40 Panamá
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_PANAAC_SC
+#EXTINF:-1 tvg-name="Los 40 Principales PA" tvg-logo="https://ui-avatars.com/api/?name=Los+40+Principales+PA&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Los 40 Principales PA
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_PAN_SC
+#EXTINF:-1 tvg-name="LP Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/lp-radio.png" group-title="Panama" tvg-country="PA",LP Radio
+https://a9.asurahosting.com:8190/radio.mp3
+#EXTINF:-1 tvg-name="LXC Radio Internacional" tvg-logo="https://www.celsoazevedo.com/files/2026/lxc-radio.jpg" group-title="Panama" tvg-country="PA",LXC Radio Internacional
+https://stream.zeno.fm/wa9ftdsgfg8uv
+#EXTINF:-1 tvg-name="Magic FM" tvg-logo="https://radioparallevar.com/wp-content/uploads/2020/08/magic_hd-e1695935759999.png" group-title="Panama" tvg-country="PA",Magic FM
+https://laradio.stream/proxy/magicfm/stream
+#EXTINF:-1 tvg-name="Marbella Stereo 104.3" tvg-logo="https://www.marbellastereo.net/wp-content/uploads/2019/07/icon-png512.png" group-title="Panama" tvg-country="PA",Marbella Stereo 104.3
+https://sonic.host-live.com/8318/stream
+#EXTINF:-1 tvg-name="Mega Mix 90.5" tvg-logo="https://www.celsoazevedo.com/files/2026/mega-mix-905.png" group-title="Panama" tvg-country="PA",Mega Mix 90.5
+https://sonic.cloudstreaming.eu:8078/stream
+#EXTINF:-1 tvg-name="Mia Panama" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.globalstream.pro&size=128" group-title="Panama" tvg-country="PA",Mia Panama
+https://sonic.globalstream.pro/8036/stream
+#EXTINF:-1 tvg-name="Mixes Azuero Radio Panama" tvg-logo="https://ui-avatars.com/api/?name=Mixes+Azuero+Radio+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Mixes Azuero Radio Panama
+https://stream.zeno.fm/zpft5vns4tzuv
+#EXTINF:-1 tvg-name="MQV Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/mqv-radio.png" group-title="Panama" tvg-country="PA",MQV Radio
+https://a5.asurahosting.com:9120/radio.mp3
+#EXTINF:-1 tvg-name="Muma Radio" tvg-logo="https://www.celsoazevedo.com/files/2026/muma-radio.jpg" group-title="Panama" tvg-country="PA",Muma Radio
+https://cast5.asurahosting.com/proxy/rafaelan/stream
+#EXTINF:-1 tvg-name="MUMA Radio (Classic Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s153849q.png" group-title="Panama" tvg-country="PA",MUMA Radio (Classic Hits)
+https://colombiawebs.com.co/proxy/musicmas?mp=/stream
+#EXTINF:-1 tvg-name="Mundo Osha" tvg-logo="" group-title="Panama" tvg-country="PA",Mundo Osha
+https://stream.zeno.fm/z5rsvrx9s7zuv
+#EXTINF:-1 tvg-name="Music Box Panama" tvg-logo="https://www.celsoazevedo.com/files/2026/music-box-panama.jpg" group-title="Panama" tvg-country="PA",Music Box Panama
+https://stream.zeno.fm/zkgxehtd0rhvv
+#EXTINF:-1 tvg-name="Musica Cristiana Juvenil (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s291827/images/logoq.jpg?t=157843" group-title="Panama" tvg-country="PA",Musica Cristiana Juvenil (Christian Spanish)
+http://sp.oyotunstream.com:8108/
+#EXTINF:-1 tvg-name="Musica Cristiana Juvenil (Christian Spanish)" tvg-logo="http://cdn-profiles.tunein.com/s291827/images/logoq.jpg?t=157843" group-title="Panama" tvg-country="PA",Musica Cristiana Juvenil (Christian Spanish)
+http://stream.zeno.fm/8vvmvkmbxzzuv
+#EXTINF:-1 tvg-name="Musical Venture Radio" tvg-logo="https://ui-avatars.com/api/?name=Musical+Venture+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Musical Venture Radio
+https://cast6.my-control-panel.com/proxy/musicalv/stream
+#EXTINF:-1 tvg-name="Network Radio Panamá" tvg-logo="https://www.celsoazevedo.com/files/2026/network-radio.jpg" group-title="Panama" tvg-country="PA",Network Radio Panamá
+https://stream.zeno.fm/xq7wmkdtvrhvv
+#EXTINF:-1 tvg-name="NSR LIVE" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fnsrlive.vip&size=128" group-title="Panama" tvg-country="PA",NSR LIVE
+https://stream.nsrlive.vip/listen/nsrlive.vip/radio.mp3
+#EXTINF:-1 tvg-name="Okey 96.3 FM" tvg-logo="https://assets.clrd.net/uploads/logos/autodj/019d92d3-969b-7071-a2df-da5a5b3fc6b1/b1b5469d-3920-4f6b-a07d-2edc8faae2bf-master-384x512.png" group-title="Panama" tvg-country="PA",Okey 96.3 FM
+https://icy.cloudrad.io/5b3fc6b1
+#EXTINF:-1 tvg-name="Omega Stereo" tvg-logo="" group-title="Panama" tvg-country="PA",Omega Stereo
+https://www.streaming507.net:8048/stream
+#EXTINF:-1 tvg-name="Ondas Centrales 970 AM" tvg-logo="https://www.celsoazevedo.com/files/2026/ondas-centrales.png" group-title="Panama" tvg-country="PA",Ondas Centrales 970 AM
+https://audio.cloudrad.io/62207688/live
+#EXTINF:-1 tvg-name="Original Stereo 90.7 FM" tvg-logo="" group-title="Panama" tvg-country="PA",Original Stereo 90.7 FM
+http://rosetta.shoutca.st:8931/;
+#EXTINF:-1 tvg-name="Original Stereo 90.7 FM" tvg-logo="https://www.originalstereo.net/wp-content/uploads/2023/07/LOGO_ORIGINAL_STEREO.png" group-title="Panama" tvg-country="PA",Original Stereo 90.7 FM
+https://original.radioca.st/;
+#EXTINF:-1 tvg-name="Original Stereo 90.7 | (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s100901/images/logoq.png?t=151860" group-title="Panama" tvg-country="PA",Original Stereo 90.7 | (Latin Music)
+http://rosetta.shoutca.st:8931/stream
+#EXTINF:-1 tvg-name="Panama Flow Music" tvg-logo="https://archive.org/download/radiostationlogos/Panama/panama-flow-music.png" group-title="Panama" tvg-country="PA",Panama Flow Music
+https://az.xat507.com/listen/panamaflowmusic/radio.mp3
+#EXTINF:-1 tvg-name="Panama Hit Radio" tvg-logo="https://ui-avatars.com/api/?name=Panama+Hit+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Panama Hit Radio
+https://www.streaming507.net:8024/stream
+#EXTINF:-1 tvg-name="Planet 100.9" tvg-logo="https://www.celsoazevedo.com/files/2026/planet-100-9.jpg" group-title="Panama" tvg-country="PA",Planet 100.9
+https://stream.mixesurbanospty.com:8030/live
+#EXTINF:-1 tvg-name="Play 103.7" tvg-logo="https://strapi-aws-s3-images-play-bucket.s3.us-east-1.amazonaws.com/play_icon_8e83275bba.png" group-title="Panama" tvg-country="PA",Play 103.7
+https://playerservices.streamtheworld.com/api/livestream-redirect/PLAY_PANAMAAAC.aac
+#EXTINF:-1 tvg-name="Presidente 98.3" tvg-logo="https://www.celsoazevedo.com/files/2026/presidente-98-3.png" group-title="Panama" tvg-country="PA",Presidente 98.3
+https://www.streaming507.net:8126/stream
+#EXTINF:-1 tvg-name="Que Buena 88.7" tvg-logo="https://www.celsoazevedo.com/files/2026/que-buena-887.jpg" group-title="Panama" tvg-country="PA",Que Buena 88.7
+https://www.streaming507.net:9998/stream
+#EXTINF:-1 tvg-name="Quiubo Estéreo 103.3" tvg-logo="https://www.celsoazevedo.com/files/2026/quiubo-estereo.png" group-title="Panama" tvg-country="PA",Quiubo Estéreo 103.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/QUBOAAC.aac
+#EXTINF:-1 tvg-name="Radio Adoración Internacional" tvg-logo="https://ui-avatars.com/api/?name=Radio+Adoraci%C3%B3n+Internacional&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Radio Adoración Internacional
+https://studio20.radiolize.com/radio/8050/radio.mp3
+#EXTINF:-1 tvg-name="Radio Amor Panama" tvg-logo="https://ui-avatars.com/api/?name=Radio+Amor+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Radio Amor Panama
+https://stream.zeno.fm/y2u27kg5138uv
+#EXTINF:-1 tvg-name="Radio Ancon" tvg-logo="https://platform-upload.cdn-brlogic.com/253166/logo-horizontal/c58e9bf5473040817b5c350cd0f8561d.png" group-title="Panama" tvg-country="PA",Radio Ancon
+https://servidor40-3.brlogic.com:7074/live?source=website
+#EXTINF:-1 tvg-name="Radio Ancón 92.1" tvg-logo="https://platform-upload.cdn-brlogic.com/253166/favicon/ec339c7a464f11d1c11916759c17d090.png" group-title="Panama" tvg-country="PA",Radio Ancón 92.1
+https://www.streaming507.net:8144/stream
+#EXTINF:-1 tvg-name="RADIO BAUTISTA DE PANAMA (Baptist Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s209952q.png" group-title="Panama" tvg-country="PA",RADIO BAUTISTA DE PANAMA (Baptist Talk)
+https://stream.zeno.fm/6brwspdcd2zuv
+#EXTINF:-1 tvg-name="Radio Chiriqui" tvg-logo="https://ui-avatars.com/api/?name=Radio+Chiriqui&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Radio Chiriqui
+https://stream.zeno.fm/jdakxvgm30ptv
+#EXTINF:-1 tvg-name="Radio Chiriquí 103.3" tvg-logo="https://radiochiriqui.com/wp-content/uploads/2023/09/cropped-logo-rch-chiriqui-app.png" group-title="Panama" tvg-country="PA",Radio Chiriquí 103.3
+https://colombiawebs.com.co/proxy/radiochi/stream
+#EXTINF:-1 tvg-name="Radio Chiriquí 103.3 FM | (80's)" tvg-logo="http://cdn-profiles.tunein.com/s353330/images/logoq.jpg?t=1" group-title="Panama" tvg-country="PA",Radio Chiriquí 103.3 FM | (80's)
+http://149.56.22.27:8234/stream
+#EXTINF:-1 tvg-name="Radio Chiriquí 106.9 | (Pop Latino)" tvg-logo="http://cdn-profiles.tunein.com/s2430/images/logoq.png" group-title="Panama" tvg-country="PA",Radio Chiriquí 106.9 | (Pop Latino)
+https://radiolatina.info/8180/stream
+#EXTINF:-1 tvg-name="Radio Ciudadana (Easy Listening)" tvg-logo="http://cdn-profiles.tunein.com/s350605/images/logoq.jpg?t=2" group-title="Panama" tvg-country="PA",Radio Ciudadana (Easy Listening)
+https://hd.streamingfullhd.net/8168/stream
+#EXTINF:-1 tvg-name="Radio Claret Digital (Catholic Talk)" tvg-logo="http://cdn-profiles.tunein.com/s366080/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",Radio Claret Digital (Catholic Talk)
+https://uk16freenew.listen2myradio.com/stream.mp3?ipport=78.129.237.51:6541
+#EXTINF:-1 tvg-name="Radio Cristiana Panamá" tvg-logo="http://cdn-profiles.tunein.com/s366343/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",Radio Cristiana Panamá
+https://stream.zeno.fm/3a7ker5xcfhvv
+#EXTINF:-1 tvg-name="Radio Cristiana YouthForChrist" tvg-logo="https://ui-avatars.com/api/?name=Radio+Cristiana+YouthForChrist&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Radio Cristiana YouthForChrist
+https://stream.zeno.fm/0vw3q18eytzuv
+#EXTINF:-1 tvg-name="Radio Evangelio Vivo 690 AM" tvg-logo="" group-title="Panama" tvg-country="PA",Radio Evangelio Vivo 690 AM
+http://streaming507.net:8016/stream
+#EXTINF:-1 tvg-name="Radio Hogar" tvg-logo="https://ui-avatars.com/api/?name=Radio+Hogar&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Radio Hogar
+https://www.streaming507.net:9222/stream
+#EXTINF:-1 tvg-name="RADIO MARIA PANAMA" tvg-logo="" group-title="Panama" tvg-country="PA",RADIO MARIA PANAMA
+http://dreamsiteradiocp.com:8082/stream
+#EXTINF:-1 tvg-name="RADIO MARIA PANAMA" tvg-logo="https://radiomaria.pa/wp-content/themes/radiomaria/img/logo-chiaro.png" group-title="Panama" tvg-country="PA",RADIO MARIA PANAMA
+https://dreamsiteradiocp2.com/proxy/rmpanama2?mp=/stream
+#EXTINF:-1 tvg-name="Radio Mia - Los Santos" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.globalstream.pro&size=128" group-title="Panama" tvg-country="PA",Radio Mia - Los Santos
+https://sonic.globalstream.pro/8042/stream
+#EXTINF:-1 tvg-name="Radio Mundo de Dios" tvg-logo="https://www.radiomundodedios.com/wp-content/uploads/2020/12/cropped-android-chrome-512x512-1.png" group-title="Panama" tvg-country="PA",Radio Mundo de Dios
+https://www.televinterserver.com:2020/stream/radiomundodediosinolvidable
+#EXTINF:-1 tvg-name="RADIO MUNDO DE DIOS PANAMA (Religious Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Panama" tvg-country="PA",RADIO MUNDO DE DIOS PANAMA (Religious Music)
+https://sonic.sistemahost.es/8074/stream
+#EXTINF:-1 tvg-name="Radio Onda Éxitos Panamá" tvg-logo="http://cdn-profiles.tunein.com/s352535/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",Radio Onda Éxitos Panamá
+https://mediastreamm.com/8254/stream
+#EXTINF:-1 tvg-name="Radio PalabraViva" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-palabraviva.png" group-title="Panama" tvg-country="PA",Radio PalabraViva
+https://stream.zeno.fm/hgv6r3mx2zquv
+#EXTINF:-1 tvg-name="Radio Panama" tvg-logo="https://ui-avatars.com/api/?name=Radio+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Radio Panama
+https://streaming.radiopanama.com.pa/stream
+#EXTINF:-1 tvg-name="Radio Península" tvg-logo="https://ui-avatars.com/api/?name=Radio+Pen%C3%ADnsula&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Radio Península
+https://radio11.servidorderadio.net/8136/stream
+#EXTINF:-1 tvg-name="Radio Poderosa 99.9" tvg-logo="https://www.poderosa99.com/img/poderosa.jpg" group-title="Panama" tvg-country="PA",Radio Poderosa 99.9
+https://www.streaming507.net:8174/stream
+#EXTINF:-1 tvg-name="Radio Reforma 102.7" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-reforma.jpg" group-title="Panama" tvg-country="PA",Radio Reforma 102.7
+https://www.streaming507.net:8072/stream
+#EXTINF:-1 tvg-name="Radio Romántica Panamá" tvg-logo="https://ui-avatars.com/api/?name=Radio+Rom%C3%A1ntica+Panam%C3%A1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Radio Romántica Panamá
+https://stream.zeno.fm/q84q9ffcswzuv
+#EXTINF:-1 tvg-name="Radio Sonora" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sonora&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Radio Sonora
+https://s30.myradiostream.com:20827/stream
+#EXTINF:-1 tvg-name="Radio Sonora (Music News)" tvg-logo="http://cdn-profiles.tunein.com/s243783/images/logoq.jpg?t=1" group-title="Panama" tvg-country="PA",Radio Sonora (Music News)
+http://s30.myradiostream.com:20826/;
+#EXTINF:-1 tvg-name="Radio Temblor (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s213825/images/logoq.jpg?t=164367" group-title="Panama" tvg-country="PA",Radio Temblor (World Music)
+http://maple.radiotemblor.org:8000/_a
+#EXTINF:-1 tvg-name="Radio Tortuga (Music)" tvg-logo="http://cdn-profiles.tunein.com/s348634/images/logoq.jpg?t=1" group-title="Panama" tvg-country="PA",Radio Tortuga (Music)
+https://servidor30.brlogic.com:7120/live
+#EXTINF:-1 tvg-name="Radio UNO Panamá" tvg-logo="http://cdn-profiles.tunein.com/s352392/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",Radio UNO Panamá
+https://streaming.conecta-la.com/radio-uno-panama.mp3
+#EXTINF:-1 tvg-name="Radio Veraguas 101.9" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-veraguas.png" group-title="Panama" tvg-country="PA",Radio Veraguas 101.9
+https://www.streaming507.net:8000/stream
+#EXTINF:-1 tvg-name="Retro Hits Panamá" tvg-logo="https://retrohitspanama.com/wp-content/uploads/2026/09/cropped-cover_retro.jpeg" group-title="Panama" tvg-country="PA",Retro Hits Panamá
+https://live.nexostreaming.com/8044/stream
+#EXTINF:-1 tvg-name="Ritmo 890 Am" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.tmcreativos.com&size=128" group-title="Panama" tvg-country="PA",Ritmo 890 Am
+https://sonicpanel.tmcreativos.com/8046/stream
+#EXTINF:-1 tvg-name="RPC Radio" tvg-logo="https://www.rpcradio.com/site/assets/files/others/2018/02/28/MEDGEN/1034/dummylogo.768x461.jpg" group-title="Panama" tvg-country="PA",RPC Radio
+https://s9.stweb.tv/thinkindot-fast-3/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Rumba FM" tvg-logo="" group-title="Panama" tvg-country="PA",Rumba FM
+https://laradiossl.online:10355/;stream.nsv
+#EXTINF:-1 tvg-name="Rumba FM — La Potencia Típica de Panamá" tvg-logo="" group-title="Panama" tvg-country="PA",Rumba FM — La Potencia Típica de Panamá
+https://sonic.sistemahost.es/8090/stream
+#EXTINF:-1 tvg-name="Salsa 106" tvg-logo="https://www.celsoazevedo.com/files/2026/salsa-106.jpg" group-title="Panama" tvg-country="PA",Salsa 106
+https://radio.tropicalmoonmedia.com:7002/stream
+#EXTINF:-1 tvg-name="Scrap Radio Mix (Latin Music)" tvg-logo="http://cdn-profiles.tunein.com/s287694/images/logoq.jpg?t=164546" group-title="Panama" tvg-country="PA",Scrap Radio Mix (Latin Music)
+https://radio.chatarrarecords.com/listen/scrapradiomix.net/radio.mp3
+#EXTINF:-1 tvg-name="Sol 88.9 (Tropical)" tvg-logo="http://cdn-profiles.tunein.com/s363617/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",Sol 88.9 (Tropical)
+https://sp4.colombiatelecom.com.co:8008/stream
+#EXTINF:-1 tvg-name="Sol 88.9 (Tropical)" tvg-logo="http://cdn-profiles.tunein.com/s363617/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",Sol 88.9 (Tropical)
+https://sp4.colombiatelecom.com.co:8016/stream
+#EXTINF:-1 tvg-name="Sol 88.9 (Tropical)" tvg-logo="http://cdn-profiles.tunein.com/s363617/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",Sol 88.9 (Tropical)
+https://sp4.colombiatelecom.com.co:8044/stream
+#EXTINF:-1 tvg-name="Stereo Fe Radio" tvg-logo="https://ui-avatars.com/api/?name=Stereo+Fe+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Stereo Fe Radio
+https://www.streaming507.net:8016/stream
+#EXTINF:-1 tvg-name="Stereo Mar 101.7" tvg-logo="https://www.celsoazevedo.com/files/2026/stereo-mar.jpg" group-title="Panama" tvg-country="PA",Stereo Mar 101.7
+https://azura1.bitstreaming.net:8300/live
+#EXTINF:-1 tvg-name="Stereo Oeste 98.5" tvg-logo="https://www.celsoazevedo.com/files/2026/stereo-oeste.png" group-title="Panama" tvg-country="PA",Stereo Oeste 98.5
+https://us4new.listen2myradio.com:2199/listen.php?port=10061&type=s2&mount=/stream
+#EXTINF:-1 tvg-name="Stereo Vida Panama" tvg-logo="https://stereovida.org/mt-content/uploads/2023/05/stereo-vida.jpg" group-title="Panama" tvg-country="PA",Stereo Vida Panama
+https://stream.zeno.fm/fz1rcfd1x1zuv
+#EXTINF:-1 tvg-name="Super Q Panama" tvg-logo="" group-title="Panama" tvg-country="PA",Super Q Panama
+https://sqserver.superqpanama.net:8005/superqpanama
+#EXTINF:-1 tvg-name="SUPER Q PANAMA 90.5 (Urbano Latino)" tvg-logo="http://cdn-profiles.tunein.com/s17614/images/logoq.png?t=1692699338000" group-title="Panama" tvg-country="PA",SUPER Q PANAMA 90.5 (Urbano Latino)
+https://sqserver.superqpanama.net:8005/itune.mp3
+#EXTINF:-1 tvg-name="Super Stereo 99.5" tvg-logo="https://www.celsoazevedo.com/files/2026/super-stereo-99-5.png" group-title="Panama" tvg-country="PA",Super Stereo 99.5
+https://audio.cloudrad.io/8d1a1738/live
+#EXTINF:-1 tvg-name="Telemetro Radio" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/103/telemetro-radio.d78fb02c.png" group-title="Panama" tvg-country="PA",Telemetro Radio
+https://s9.stweb.tv/thinkindot-fast-1/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Theurbanflow507" tvg-logo="https://theurbanflow507.net/wp-content/uploads/2020/08/cropped-THEURBANFLOW.png" group-title="Panama" tvg-country="PA",Theurbanflow507
+https://radio.chatarrarecords.com/listen/theurbanflow507.net/radio.mp3
+#EXTINF:-1 tvg-name="Top Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fapp.sonicpanelradio.com&size=128" group-title="Panama" tvg-country="PA",Top Radio
+https://app.sonicpanelradio.com/8054/stream
+#EXTINF:-1 tvg-name="TrendingStill Radio" tvg-logo="http://cdn-profiles.tunein.com/s335263/images/logoq.jpg?t=1" group-title="Panama" tvg-country="PA",TrendingStill Radio
+https://a1.asurahosting.com/listen/trendingstill_radio/radio.mp3
+#EXTINF:-1 tvg-name="Tropical 800 AM" tvg-logo="https://www.celsoazevedo.com/files/2026/tropical-800-am.jpg" group-title="Panama" tvg-country="PA",Tropical 800 AM
+https://stream.zeno.fm/vjiql91og9ouv
+#EXTINF:-1 tvg-name="TropiQ" tvg-logo="https://www.tropiq.com/wp-content/uploads/2018/06/Logo-Tropi-Q.png" group-title="Panama" tvg-country="PA",TropiQ
+https://www.streaming507.net:8140/stream
+#EXTINF:-1 tvg-name="TVN Radio" tvg-logo="https://cdn-profiles.tunein.com/s186597/images/logod.png" group-title="Panama" tvg-country="PA",TVN Radio
+https://mdstrm.com/audio/654a5c9f40fd924d7ba3cd41/live.m3u8?_=1742584558819&dnt=true&player=6652918b0895f378e25e2728&uid=bd4OLrAP9gIxbw92y28cJBSUgVhCxWFY&sid=XbHbf3SdW8OPynroe95JSyz2nfB3iN5C&pid=coEcFUo064cTG0feq0zr1KKM5touhYMQ&an=tvn-pass-app-web&at=web-app&av=v1.0.18&sc=0&ref=tvn-especiales-editorial-comercial.s3.us-east-2.amazonaws.com&res=1536x864
+#EXTINF:-1 tvg-name="TVN Radio 96.5" tvg-logo="https://www.celsoazevedo.com/files/2026/tvn-radio.png" group-title="Panama" tvg-country="PA",TVN Radio 96.5
+https://mdstrm.com/audio/654a5c9f40fd924d7ba3cd41/icecast.audio
+#EXTINF:-1 tvg-name="Ultra Stereo 98.9 FM" tvg-logo="https://www.fmultrastereo.com/assets/images/logo-ultrastereo.png" group-title="Panama" tvg-country="PA",Ultra Stereo 98.9 FM
+https://www.streaming507.net:8134/stream
+#EXTINF:-1 tvg-name="Visión Global Radio" tvg-logo="https://visionglobalplus.com/wp-content/uploads/2022/04/cropped-logo.png" group-title="Panama" tvg-country="PA",Visión Global Radio
+http://190.34.203.178:8000/tnt
+#EXTINF:-1 tvg-name="Vox Panamá Radio 103.5 FM" tvg-logo="" group-title="Panama" tvg-country="PA",Vox Panamá Radio 103.5 FM
+https://cast1.my-control-panel.com/proxy/voxlarad/stream
+#EXTINF:-1 tvg-name="Wakala Radio" tvg-logo="https://ui-avatars.com/api/?name=Wakala+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama" tvg-country="PA",Wakala Radio
+https://wakalaradio.radioca.st/stream
+#EXTINF:-1 tvg-name="Wao" tvg-logo="" group-title="Panama" tvg-country="PA",Wao
+https://a.tunzilla.com/http://62.72.189.146:4441/stream/52/
+#EXTINF:-1 tvg-name="WHFF 2 Across Every Time Zone. (80's)" tvg-logo="http://cdn-profiles.tunein.com/s360230/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",WHFF 2 Across Every Time Zone. (80's)
+https://streamtunein.whff.radio/8084/stream
+#EXTINF:-1 tvg-name="Xona 102.3" tvg-logo="https://www.celsoazevedo.com/files/2026/xona-102-3.png" group-title="Panama" tvg-country="PA",Xona 102.3
+https://sh4.radioonlinehd.com:8504/stream
+#EXTINF:-1 tvg-name="YXY" tvg-logo="http://cdn-profiles.tunein.com/s363616/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",YXY
+https://sp4.colombiatelecom.com.co:8006/stream
+#EXTINF:-1 tvg-name="YXY Tu Mundo (Music)" tvg-logo="http://cdn-profiles.tunein.com/s363616/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",YXY Tu Mundo (Music)
+https://sp4.colombiatelecom.com.co:8012/stream
+#EXTINF:-1 tvg-name="YXY Tu Mundo (Music)" tvg-logo="http://cdn-profiles.tunein.com/s363616/images/logoq.png?t=1" group-title="Panama" tvg-country="PA",YXY Tu Mundo (Music)
+https://sp4.colombiatelecom.com.co:8038/stream

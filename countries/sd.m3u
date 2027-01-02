@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Al-Mogran Radio - Sudan (Culture)" tvg-logo="http://cdn-profiles.tunein.com/s346016/images/logoq.png?t=3" group-title="Sudan" tvg-country="SD",Al-Mogran Radio - Sudan (Culture)
+https://tijaniyyah.asuscomm.com:8000/stream/5/
+#EXTINF:-1 tvg-name="Almasaa FM 101" tvg-logo="" group-title="Sudan" tvg-country="SD",Almasaa FM 101
+https://a13.asurahosting.com/listen/al_masaa_fm_101/radio.mp3
+#EXTINF:-1 tvg-name="Alsiyada (Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s271861q.png" group-title="Sudan" tvg-country="SD",Alsiyada (Music)
+http://tijaniyyah.asuscomm.com:8000/stream/6/
+#EXTINF:-1 tvg-name="AYWA FM" tvg-logo="https://ui-avatars.com/api/?name=AYWA+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sudan" tvg-country="SD",AYWA FM
+https://cast4.asurahosting.com/proxy/aywafm/stream
+#EXTINF:-1 tvg-name="Dabanga Radio" tvg-logo="https://www.dabangasudan.org/wp-content/uploads/2022/12/dabanga-logo-x2.png" group-title="Sudan" tvg-country="SD",Dabanga Radio
+https://stream.dabangasudan.org/
+#EXTINF:-1 tvg-name="HAWA al Sudan" tvg-logo="" group-title="Sudan" tvg-country="SD",HAWA al Sudan
+https://stream.zeno.fm/mqctx1bfd8zuv
+#EXTINF:-1 tvg-name="Hero Radio (Sudan)" tvg-logo="https://ui-avatars.com/api/?name=Hero+Radio+%28Sudan%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sudan" tvg-country="SD",Hero Radio (Sudan)
+https://a2.asurahosting.com:6790/sudan.mp3
+#EXTINF:-1 tvg-name="Kosh Radio اذاعة كوش" tvg-logo="https://images.zeno.fm/4ppBcJVHCTHpAkd-qGDo9ekn-vD8ZlccCstYijXnV4g/rs:fill:304:304/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRGdpOXEydlFnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHdtYjNKbndvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTcwMjU2Mzk0OTAwMA" group-title="Sudan" tvg-country="SD",Kosh Radio اذاعة كوش
+https://stream-177.surfernetwork.com/72w4utpg2c9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3Mnc0dXRwZzJjOXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJMTW9SN1BMSVJObXpfYVJ0MWFrZkl3IiwiaWF0IjoxNzk0OTQ5MjM0LCJleHAiOjE3OTQ5NDkyOTR9.jFsAWKG15ZKKHIyDKiX319dKC14uWqu1uuBjW8p6aQU
+#EXTINF:-1 tvg-name="Madeeh Radio - Sudan (Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s272001q.png" group-title="Sudan" tvg-country="SD",Madeeh Radio - Sudan (Music)
+http://tijaniyyah.asuscomm.com:8000/stream/3/
+#EXTINF:-1 tvg-name="Quran Radio - Sudan (Arabic Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s272003q.png" group-title="Sudan" tvg-country="SD",Quran Radio - Sudan (Arabic Music)
+http://tijaniyyah.asuscomm.com:8000/stream/2/
+#EXTINF:-1 tvg-name="Radio DeeShaK!- Sudan" tvg-logo="https://ui-avatars.com/api/?name=Radio+DeeShaK%21-+Sudan&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sudan" tvg-country="SD",Radio DeeShaK!- Sudan
+https://s7.reliastream.com/proxy/osmmal01?mp=%2Fstream
+#EXTINF:-1 tvg-name="RADIO SAMAR" tvg-logo="https://ui-avatars.com/api/?name=RADIO+SAMAR&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sudan" tvg-country="SD",RADIO SAMAR
+https://radio.radiosamar.org/samar_64
+#EXTINF:-1 tvg-name="SECRET OF FUTURE" tvg-logo="https://www.secretoffuture.com/favicon.ico" group-title="Sudan" tvg-country="SD",SECRET OF FUTURE
+https://panel.radiocast.net/listen/secret_of_future/radio.mp3
+#EXTINF:-1 tvg-name="Tijaniyyah Corner - Sudan (Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s269623q.png" group-title="Sudan" tvg-country="SD",Tijaniyyah Corner - Sudan (Music)
+http://tijaniyyah.asuscomm.com:8000/stream/1/
+#EXTINF:-1 tvg-name="۞ إذاعة القرآن ۞" tvg-logo="https://ui-avatars.com/api/?name=%DB%9E+%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9+%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86+%DB%9E&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sudan" tvg-country="SD",۞ إذاعة القرآن ۞
+https://tijaniyyah.asuscomm.com:8000/stream/2/
+#EXTINF:-1 tvg-name="۩ الزاوية التجانية ۩" tvg-logo="https://ui-avatars.com/api/?name=%DB%A9+%D8%A7%D9%84%D8%B2%D8%A7%D9%88%D9%8A%D8%A9+%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D9%86%D9%8A%D8%A9+%DB%A9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sudan" tvg-country="SD",۩ الزاوية التجانية ۩
+https://tijaniyyah.asuscomm.com:8000/stream/1/
+#EXTINF:-1 tvg-name="۩ السيادة ۩" tvg-logo="https://ui-avatars.com/api/?name=%DB%A9+%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9+%DB%A9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sudan" tvg-country="SD",۩ السيادة ۩
+https://tijaniyyah.asuscomm.com:8000/stream/6/
+#EXTINF:-1 tvg-name="❦ أهل الصفا ❦" tvg-logo="https://ui-avatars.com/api/?name=%E2%9D%A6+%D8%A3%D9%87%D9%84+%D8%A7%D9%84%D8%B5%D9%81%D8%A7+%E2%9D%A6&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Sudan" tvg-country="SD",❦ أهل الصفا ❦
+https://tijaniyyah.asuscomm.com:8000/stream/4/

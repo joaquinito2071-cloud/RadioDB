@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<stations count="1"><station><name>Radio Kiribati 1440 kHz</name><url>https://streamer5.rightclickitservices.com:19790/stream</url><country_code>KI</country_code><country>Kiribati</country><categories><item>News</item></categories><tags>news</tags><source>Radio Browser</source><language /><homepage>https://en.wikipedia.org/wiki/Radio_Kiribati</homepage><logo /><codec>MP3</codec><bitrate>32</bitrate><source_id>a4335dd7-4b89-449d-ba05-8d4ca9df4a98</source_id><sources><item>Radio Browser</item></sources></station></stations>

@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Horizon FM 104.4 Ouagadougou" tvg-logo="https://www.facebook.com/favicon.ico" group-title="Burkina Faso" tvg-country="BF",Horizon FM 104.4 Ouagadougou
+https://stream.zeno.fm/0945crn4bf9uv
+#EXTINF:-1 tvg-name="Horizon FM Koudougou" tvg-logo="https://zeno.fm/favicon.ico" group-title="Burkina Faso" tvg-country="BF",Horizon FM Koudougou
+https://stream.zeno.fm/s2ypmeg0cf9uv
+#EXTINF:-1 tvg-name="Radio Balafon 102.7 Bobo-Dioulasso" tvg-logo="https://www.facebook.com/favicon.ico" group-title="Burkina Faso" tvg-country="BF",Radio Balafon 102.7 Bobo-Dioulasso
+https://stream.zeno.fm/v3ddfda0cf9uv
+#EXTINF:-1 tvg-name="Radio Biwi Inter" tvg-logo="https://www.radiobizi.com/templates/radiowave/includes/images/ios/icon@2x.png" group-title="Burkina Faso" tvg-country="BF",Radio Biwi Inter
+https://sonic.mediacp.eu/8040/;
+#EXTINF:-1 tvg-name="Radio Ouro Minas (Sertanejo Pop)" tvg-logo="http://cdn-profiles.tunein.com/s357932/images/logoq.jpg?t=1" group-title="Burkina Faso" tvg-country="BF",Radio Ouro Minas (Sertanejo Pop)
+https://s46.maxcast.com.br:8170/live
+#EXTINF:-1 tvg-name="Radio Pulsar 94.8 FM" tvg-logo="" group-title="Burkina Faso" tvg-country="BF",Radio Pulsar 94.8 FM
+https://pulsarouagadougou.ice.infomaniak.ch/pulsarouagadougou-128.mp3
+#EXTINF:-1 tvg-name="Savane FM 103.4" tvg-logo="" group-title="Burkina Faso" tvg-country="BF",Savane FM 103.4
+https://stream.zeno.fm/97fyu5a10bruv
+#EXTINF:-1 tvg-name="Savane FM 103.4 (News)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s50143q.png" group-title="Burkina Faso" tvg-country="BF",Savane FM 103.4 (News)
+http://stream.zenolive.com/rfhpc7y9grquv
+#EXTINF:-1 tvg-name="Savane FM 103.4 (News)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s50143q.png" group-title="Burkina Faso" tvg-country="BF",Savane FM 103.4 (News)
+https://stream.zenolive.com/rfhpc7y9grquv

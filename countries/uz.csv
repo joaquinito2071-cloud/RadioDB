@@ -1,0 +1,12 @@
+name,url,country_code,country,categories,tags,sources,language,homepage,logo,codec,bitrate,source_id
+alghad FM,http://s10.voscast.com:9410/,UZ,Uzbekistan,Other,,Radio Browser,arabic,https://alghad.fm/,,AAC+,64,15155f4c-8021-4776-8132-8ccc791026c2
+Mars FM Uzbekistan,https://marsfm.uz/stream.php,UZ,Uzbekistan,Pop,"online radio,pop,uzbek",Radio Browser,uzbek,https://marsfm.uz/,https://marsfm.uz/storage/covers/689eefb109b71c.jpg,MP3,192,5f23a96a-afda-40b4-881f-fef95d0328e5
+Oriat FM,http://194.5.152.248:8000/fm,UZ,Uzbekistan,Pop,"hits,russian hits",Radio Browser,"english,uzbek",http://www.oriatfm.uz/,,MP3,320,b6b8719c-3a94-402e-b56e-901f6c2f4d87
+Qalbim navosi,http://213.230.109.7:9000/alo_low,UZ,Uzbekistan,Pop,pop,Radio Browser,uzbek,http://qalbimnavosi.uz/,https://topradio.mobi/screen/1651641776_qalbim_navosi_tashkent_uzbekistan.jpg,AAC+,96,91b14aa0-321e-4abc-9410-a40abb606330
+Qalbim navosi,http://live.qalbimnavosi.uz/qalbimnavosi,UZ,Uzbekistan,Other,,Radio Browser,,https://qalbimnavosi.uz/,https://qalbimnavosi.uz/tmp/images/default.jpg,AAC+,96,ca301e89-3d37-4768-b436-f4a58fc44111
+Radio Markaz,http://mediamarkaz.com:8000/radiomarkaz,UZ,Uzbekistan,Other,,Radio Browser,,http://mediamarkaz.com/,http://mediamarkaz.com/assets/css/images/logo-radiomarkaz.png,AAC,96,d8b36bbb-b316-4c69-be75-3187a4a983b0
+Radio Tabassum,http://tabassum.uz:9000/alo_low,UZ,Uzbekistan,Pop,"classic hits,hits,russian hits",Radio Browser,russian,https://tabassum.uz/,,AAC+,96,a627187a-272f-4d81-b9e9-2ca7a52c66d7
+Rytmabad Radio,https://dashboard.rytmabad.radio/listen/radio.mp3,UZ,Uzbekistan,Electronic; Community,"community radio,electronic,underground",Radio Browser,,https://rytmabad.radio/,,MP3,192,32eacf48-a25e-4842-8161-337fb42bee39
+Sezam FM,https://stream.zeno.fm/70r1uhccrchvv,UZ,Uzbekistan,Other,,Radio Browser,"russian,uzbek",,https://ui-avatars.com/api/?name=Sezam+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,MP3,128,d8a49cdb-1fb0-47ed-b9f4-140e288c144a
+Temp FM,https://tempradio-live.uz/streamaac,UZ,Uzbekistan,Other,,Radio Browser,"russian,uzbek",https://tempradio-live.uz/,https://ui-avatars.com/api/?name=Temp+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,AAC,192,13d27c32-f5b1-48b7-b66e-51d38ac8f93a
+Yoshlar Ovozi,http://ns10.jethost.uz:8000/yoshlarovoziaac,UZ,Uzbekistan,Other,,Radio Browser,uzbek,http://muz.uz/,http://muz.uz/favicon.ico,AAC+,128,13d416ec-2884-427d-a0dc-056f7927ce02

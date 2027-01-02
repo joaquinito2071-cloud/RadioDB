@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="RFI Afrique" tvg-logo="http://cdn-profiles.tunein.com/s44233/images/logoq.png?t=1" group-title="Guinea-Bissau" tvg-country="GW",RFI Afrique
+https://rfiafrique32k.ice.infomaniak.ch/rfiafrique-32.mp3
+#EXTINF:-1 tvg-name="RFI Afrique" tvg-logo="http://cdn-profiles.tunein.com/s44233/images/logoq.png?t=1" group-title="Guinea-Bissau" tvg-country="GW",RFI Afrique
+https://rfiafrique96k.ice.infomaniak.ch/rfiafrique-96k.mp3
+#EXTINF:-1 tvg-name="Rádio BETEGB" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-betegb.png" group-title="Guinea-Bissau" tvg-country="GW",Rádio BETEGB
+https://stream.zeno.fm/7h4wwugh4zhvv
+#EXTINF:-1 tvg-name="Rádio Diáspora Guiné-Bissau" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-diaspora-guine-bissau.jpg" group-title="Guinea-Bissau" tvg-country="GW",Rádio Diáspora Guiné-Bissau
+https://stream.zeno.fm/vaj45oyf0eduv
+#EXTINF:-1 tvg-name="Rádio Evangélica FM Gabú 92.4" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQyLK3zAkMCxIOU3RhdGlvblByb2ZpbGUYgICQ6NvZ_AgMogEEemVubw/image/?u=1663267524000" group-title="Guinea-Bissau" tvg-country="GW",Rádio Evangélica FM Gabú 92.4
+https://stream.zeno.fm/q9h6pz6agwzuv
+#EXTINF:-1 tvg-name="Rádio Voz da Guiné" tvg-logo="" group-title="Guinea-Bissau" tvg-country="GW",Rádio Voz da Guiné
+https://stream.zeno.fm/iwioelqe6qwtv

@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="95.0 Oceane FM New Caledonia" tvg-logo="" group-title="New Caledonia" tvg-country="NC",95.0 Oceane FM New Caledonia
+https://manager11.streamradio.fr:2040/stream
+#EXTINF:-1 tvg-name="Café'in" tvg-logo="https://www.cafein.nc/icons/icon-512.png" group-title="New Caledonia" tvg-country="NC",Café'in
+https://radio.cafein.nc/cafein
+#EXTINF:-1 tvg-name="NIA Lo-Fi" tvg-logo="https://nia.nc/static/icons/apple-touch-icon.png" group-title="New Caledonia" tvg-country="NC",NIA Lo-Fi
+https://radio.nia.nc/radio/8020/lofi-hq-stream.aac?1734100301
+#EXTINF:-1 tvg-name="NIA Pacifique" tvg-logo="https://nia.nc/static/icons/apple-touch-icon.png" group-title="New Caledonia" tvg-country="NC",NIA Pacifique
+https://radio.nia.nc/radio/8000/pacific-hq-stream.aac?1734100041
+#EXTINF:-1 tvg-name="NIA Radio - Pacifique" tvg-logo="https://nia.nc/static/icons/apple-touch-icon.png" group-title="New Caledonia" tvg-country="NC",NIA Radio - Pacifique
+https://radio.nia.nc/radio/8000/pacific-hq-stream.aac
+#EXTINF:-1 tvg-name="NIA Radio Lo-Fi" tvg-logo="" group-title="New Caledonia" tvg-country="NC",NIA Radio Lo-Fi
+https://radio.nia.nc/radio/8020/lofi-hq-stream.aac
+#EXTINF:-1 tvg-name="Nouvelle-Calédonie la 1ère" tvg-logo="http://cdn-profiles.tunein.com/s25631/images/logoq.png?t=160460" group-title="New Caledonia" tvg-country="NC",Nouvelle-Calédonie la 1ère
+http://nouvelle-caledonie.ice.infomaniak.ch/nouvelle-caledonie-128.mp3
+#EXTINF:-1 tvg-name="Nouvelle-Calédonie La Première" tvg-logo="http://cdn-profiles.tunein.com/s25631/images/logoq.png?t=160460" group-title="New Caledonia" tvg-country="NC",Nouvelle-Calédonie La Première
+https://nouvelle-caledonie.ice.infomaniak.ch/nouvelle-caledonie-128.mp3
+#EXTINF:-1 tvg-name="NRJ Nouvelle-Calédonie 93.5" tvg-logo="" group-title="New Caledonia" tvg-country="NC",NRJ Nouvelle-Calédonie 93.5
+https://testradio01.ice.infomaniak.ch/testradio01-192.mp3
+#EXTINF:-1 tvg-name="Radio Djiido" tvg-logo="http://cdn-radiotime-logos.tunein.com/s89294q.png" group-title="New Caledonia" tvg-country="NC",Radio Djiido
+http://radiodjiido.nc:8000
+#EXTINF:-1 tvg-name="Radio Djiido" tvg-logo="" group-title="New Caledonia" tvg-country="NC",Radio Djiido
+http://radiodjiido.nc:8002/
+#EXTINF:-1 tvg-name="Radio Djiido" tvg-logo="http://cdn-radiotime-logos.tunein.com/s89294q.png" group-title="New Caledonia" tvg-country="NC",Radio Djiido
+http://radiodjiido.nc:8004
+#EXTINF:-1 tvg-name="Radio Djiido 97.4" tvg-logo="" group-title="New Caledonia" tvg-country="NC",Radio Djiido 97.4
+https://djiido.nc/proxy/stream/96k
+#EXTINF:-1 tvg-name="Radio Rythme Bleu" tvg-logo="https://www.rrb.nc/favicon.ico" group-title="New Caledonia" tvg-country="NC",Radio Rythme Bleu
+https://webradio.lagoon.nc/rrb

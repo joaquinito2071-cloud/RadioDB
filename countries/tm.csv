@@ -1,0 +1,4 @@
+name,url,country_code,country,categories,tags,sources,language,homepage,logo,codec,bitrate,source_id
+Hayatmix,http://hayatmix.net/;yayin.mp3/;,TM,Turkmenistan,Other,,Radio Browser,,https://www.hayatmix.com/remix/,https://www.hayatmix.com/png/hayatmix.png,MP3,192,d5b40b49-b53b-43ce-b310-457182a6cf90
+Radio Watan 102.7 FM,https://radio.telecom.tm:8010/radio.mp3,TM,Turkmenistan,News; Talk,"news,talk,variety",Radio Browser,turkmen,,,MP3,128,5b28298e-acc8-4af6-97b7-3fe15b20adf3
+Uğur Öztürk,https://eu8.fastcast4u.com/proxy/ugur4129?mp=/1,TM,Turkmenistan,Country & Folk,"greek folk music,türk halk müziği",Radio Browser,,https://www.turkuradyo.info/,,MP3,96,6e5eaddc-0afa-4e20-817d-3802475d7c07

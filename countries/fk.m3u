@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BFBS Falklands" tvg-logo="" group-title="Falkland Islands (Malvinas)" tvg-country="FK",BFBS Falklands
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs6.aac
+#EXTINF:-1 tvg-name="Falklands Radio" tvg-logo="http://cdn-profiles.tunein.com/s111551/images/logoq.png?t=152995" group-title="Falkland Islands (Malvinas)" tvg-country="FK",Falklands Radio
+http://streaming.broadcastradio.com:8330/flklnd
+#EXTINF:-1 tvg-name="Falklands Radio" tvg-logo="https://api.broadcast.radio/api/image/464937d5-67d8-42e7-886c-426239fa26dd.png?g=center" group-title="Falkland Islands (Malvinas)" tvg-country="FK",Falklands Radio
+https://streaming.broadcastradio.com:8332/flklnd?1721893143541=
+#EXTINF:-1 tvg-name="Falklands Radio 530 Stanley" tvg-logo="" group-title="Falkland Islands (Malvinas)" tvg-country="FK",Falklands Radio 530 Stanley
+https://streaming.broadcastradio.com:8332/flklnd

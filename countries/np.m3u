@@ -1,0 +1,149 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="24 Asal Sathi Radio 98.9 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s328510/images/logoq.png?t=1713796722000" group-title="Nepal" tvg-country="NP",24 Asal Sathi Radio 98.9 (World Music)
+https://stream.zeno.fm/0whuy4nsfa1uv
+#EXTINF:-1 tvg-name="Afno FM 104.8 (Nepali Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s181041q.png" group-title="Nepal" tvg-country="NP",Afno FM 104.8 (Nepali Talk)
+http://streaming.softnep.net:8103/
+#EXTINF:-1 tvg-name="Baideshik Rojgar Radio (Music News)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Nepal" tvg-country="NP",Baideshik Rojgar Radio (Music News)
+http://stream.zeno.fm/m514em6c27zuv
+#EXTINF:-1 tvg-name="BBC Nepali 103 MHz" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/nepali/images/icons/icon-128x128.png" group-title="Nepal" tvg-country="NP",BBC Nepali 103 MHz
+https://stream.live.vc.bbcmedia.co.uk/bbc_nepali_radio
+#EXTINF:-1 tvg-name="BFBS Gurkha Radio" tvg-logo="" group-title="Nepal" tvg-country="NP",BFBS Gurkha Radio
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs3.aac
+#EXTINF:-1 tvg-name="BFBS Gurkha Radio" tvg-logo="" group-title="Nepal" tvg-country="NP",BFBS Gurkha Radio
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs3.mp3
+#EXTINF:-1 tvg-name="Bhojpuriya FM 92.8" tvg-logo="" group-title="Nepal" tvg-country="NP",Bhojpuriya FM 92.8
+http://streaming.softnep.net:8143/;stream.nsv&type=mp3&volume=60
+#EXTINF:-1 tvg-name="Bhojpuriya FM 92.8 (Asian Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s124427q.png" group-title="Nepal" tvg-country="NP",Bhojpuriya FM 92.8 (Asian Music)
+http://streaming.softnep.net:8143
+#EXTINF:-1 tvg-name="Butwal FM" tvg-logo="" group-title="Nepal" tvg-country="NP",Butwal FM
+https://streaming.softnep.net:10994/;stream.nsv
+#EXTINF:-1 tvg-name="Butwal FM 94.4 (Nepali Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s48020q.png" group-title="Nepal" tvg-country="NP",Butwal FM 94.4 (Nepali Talk)
+http://streaming.softnep.net:8003/
+#EXTINF:-1 tvg-name="Capital FM" tvg-logo="https://ui-avatars.com/api/?name=Capital+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nepal" tvg-country="NP",Capital FM
+https://streaming.softnep.net:10982/stream.nsv&type=mp3&volume=10
+#EXTINF:-1 tvg-name="Capital FM 92.4" tvg-logo="" group-title="Nepal" tvg-country="NP",Capital FM 92.4
+http://streaming.softnep.net:8037/;
+#EXTINF:-1 tvg-name="Capital FM 92.4 (Nepali Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s139846q.png" group-title="Nepal" tvg-country="NP",Capital FM 92.4 (Nepali Talk)
+http://streaming.softnep.net:8037
+#EXTINF:-1 tvg-name="CIN Khabar" tvg-logo="https://www.cinkhabar.com/themes/cinkhabar/images/favicon.png" group-title="Nepal" tvg-country="NP",CIN Khabar
+https://streaming.softnep.net:10996/;stream.nsv&type=mp3&volume=60
+#EXTINF:-1 tvg-name="Galyang FM" tvg-logo="https://ui-avatars.com/api/?name=Galyang+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nepal" tvg-country="NP",Galyang FM
+https://live.itech.host:9107/stream
+#EXTINF:-1 tvg-name="Grace FM" tvg-logo="https://archive.org/download/radiostationlogos/Nepal/grace-fm.png" group-title="Nepal" tvg-country="NP",Grace FM
+http://live.itechnepal.com:9413/stream
+#EXTINF:-1 tvg-name="Gurung Radio" tvg-logo="" group-title="Nepal" tvg-country="NP",Gurung Radio
+https://stream.zeno.fm/rb5qq2tfhfhvv
+#EXTINF:-1 tvg-name="Hammar Online Redu" tvg-logo="" group-title="Nepal" tvg-country="NP",Hammar Online Redu
+https://stream.zeno.fm/fweeggw3ybiuv
+#EXTINF:-1 tvg-name="Hare Krsna FM 98.5" tvg-logo="" group-title="Nepal" tvg-country="NP",Hare Krsna FM 98.5
+https://stream.zeno.fm/bbb97ycywd0uv
+#EXTINF:-1 tvg-name="Himal Radio - Nepali Filmy" tvg-logo="" group-title="Nepal" tvg-country="NP",Himal Radio - Nepali Filmy
+https://streaming.webhostnepal.com/8022/stream/;
+#EXTINF:-1 tvg-name="Hits FM 91.2" tvg-logo="http://cdn-radiotime-logos.tunein.com/s2973q.png" group-title="Nepal" tvg-country="NP",Hits FM 91.2
+https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1
+#EXTINF:-1 tvg-name="Jayaprithvi F.M." tvg-logo="https://cdn-profiles.tunein.com/s343823/images/logod.jpg?t=638841604500000000" group-title="Nepal" tvg-country="NP",Jayaprithvi F.M.
+https://streaming.softnep.net:10824/
+#EXTINF:-1 tvg-name="Jayaprithvi FM 96.3" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Nepal" tvg-country="NP",Jayaprithvi FM 96.3
+http://streaming.softnep.net:8349/
+#EXTINF:-1 tvg-name="Kalika FM" tvg-logo="https://www.kalikanews.com/themes/kalikanews/images/favicon.png" group-title="Nepal" tvg-country="NP",Kalika FM
+http://kalika-stream.softnep.com:7740/;
+#EXTINF:-1 tvg-name="Kalika FM 95.2 FM" tvg-logo="https://www.kalikanews.com/themes/kalikanews/images/favicon.png" group-title="Nepal" tvg-country="NP",Kalika FM 95.2 FM
+https://streaming.softnep.net:10828/stream
+#EXTINF:-1 tvg-name="Kalinchowk FM 106.4 (Nepali Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s173204q.png" group-title="Nepal" tvg-country="NP",Kalinchowk FM 106.4 (Nepali Talk)
+http://streaming.softnep.net:8109
+#EXTINF:-1 tvg-name="Khozee Radio" tvg-logo="https://www.hamropatro.com/favicon.ico" group-title="Nepal" tvg-country="NP",Khozee Radio
+http://216.55.141.189:8060/stream/1/
+#EXTINF:-1 tvg-name="KOOL FM 90.3" tvg-logo="https://www.kool903.com/themes/kool903/images/logo.png?v=1.1" group-title="Nepal" tvg-country="NP",KOOL FM 90.3
+https://streaming.softnep.net:10944/;stream.nsv&type=mp3&volume=70
+#EXTINF:-1 tvg-name="Krishnasar FM" tvg-logo="https://ui-avatars.com/api/?name=Krishnasar+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nepal" tvg-country="NP",Krishnasar FM
+https://live.itech.host:8434/stream
+#EXTINF:-1 tvg-name="Metro Traffic FM 95.5 | (Police, Fire, Aviation, Rail Scanners)" tvg-logo="http://cdn-profiles.tunein.com/s324505/images/logoq.jpg?t=1692061380000" group-title="Nepal" tvg-country="NP",Metro Traffic FM 95.5 | (Police, Fire, Aviation, Rail Scanners)
+https://centova1.toofancom.com/proxy/trafficradio?mp=/stream
+#EXTINF:-1 tvg-name="Napho Radio FM 88.25" tvg-logo="" group-title="Nepal" tvg-country="NP",Napho Radio FM 88.25
+https://radio11.plathong.net/7136/;stream.mp3
+#EXTINF:-1 tvg-name="Naya Radio" tvg-logo="https://www.nayafm.com.np/style/icon2.png" group-title="Nepal" tvg-country="NP",Naya Radio
+http://live.itech.host:1110/;
+#EXTINF:-1 tvg-name="Nepal Prabas Radio" tvg-logo="https://archive.org/download/radiostationlogos/Nepal/nepal-prabas-radio.jpg" group-title="Nepal" tvg-country="NP",Nepal Prabas Radio
+https://stream.hamropatro.com/8779
+#EXTINF:-1 tvg-name="Nepaliko Radio" tvg-logo="http://cdn-profiles.tunein.com/s139657/images/logoq.png?t=1" group-title="Nepal" tvg-country="NP",Nepaliko Radio
+https://stream.hamropatro.com/8673
+#EXTINF:-1 tvg-name="Radio Amargadhi" tvg-logo="https://ui-avatars.com/api/?name=Radio+Amargadhi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nepal" tvg-country="NP",Radio Amargadhi
+https://live.itech.host:8927/stream
+#EXTINF:-1 tvg-name="Radio Audio" tvg-logo="" group-title="Nepal" tvg-country="NP",Radio Audio
+https://stream.zeno.fm/fvrx47wpg0quv
+#EXTINF:-1 tvg-name="Radio Audio 106.3 (Comedy)" tvg-logo="http://cdn-profiles.tunein.com/s105813/images/logoq.png" group-title="Nepal" tvg-country="NP",Radio Audio 106.3 (Comedy)
+http://stream.zenolive.com/2w81t82wx3duv
+#EXTINF:-1 tvg-name="Radio Audio 106.3 (Comedy)" tvg-logo="http://cdn-profiles.tunein.com/s105813/images/logoq.png" group-title="Nepal" tvg-country="NP",Radio Audio 106.3 (Comedy)
+https://stream.zenolive.com/2w81t82wx3duv
+#EXTINF:-1 tvg-name="Radio Betana" tvg-logo="" group-title="Nepal" tvg-country="NP",Radio Betana
+https://onlineradio.websoftitnepal.com/8070/stream
+#EXTINF:-1 tvg-name="Radio Buddha Awaaz" tvg-logo="https://ui-avatars.com/api/?name=Radio+Buddha+Awaaz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nepal" tvg-country="NP",Radio Buddha Awaaz
+https://live.itech.host:9358/stream
+#EXTINF:-1 tvg-name="Radio Chhahari" tvg-logo="" group-title="Nepal" tvg-country="NP",Radio Chhahari
+https://astream.nepalipatro.com.np:8524/index.html
+#EXTINF:-1 tvg-name="Radio Deshbyapi" tvg-logo="https://archive.org/download/radiostationlogos/Nepal/radio-deshbyapi.png" group-title="Nepal" tvg-country="NP",Radio Deshbyapi
+https://stream.zeno.fm/8ams0dku538uv
+#EXTINF:-1 tvg-name="Radio Fulariya" tvg-logo="https://archive.org/download/radiostationlogos/Nepal/radio-fulariya.png" group-title="Nepal" tvg-country="NP",Radio Fulariya
+https://stream.zeno.fm/mvbhjec8w9pvv
+#EXTINF:-1 tvg-name="Radio Harpal 90.9 MHz" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fonline.net.np&size=128" group-title="Nepal" tvg-country="NP",Radio Harpal 90.9 MHz
+https://online.net.np/8040/stream
+#EXTINF:-1 tvg-name="Radio Himalaya" tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" group-title="Nepal" tvg-country="NP",Radio Himalaya
+https://live.itech.host/himalayaradio?1588276425741
+#EXTINF:-1 tvg-name="Radio Kantipur FM 96.1 MHz" tvg-logo="http://cdn-radiotime-logos.tunein.com/s8654q.png" group-title="Nepal" tvg-country="NP",Radio Kantipur FM 96.1 MHz
+https://radio-broadcast.ekantipur.com/stream
+#EXTINF:-1 tvg-name="Radio Madhuban" tvg-logo="https://archive.org/download/radiostationlogos/Nepal/radio-madhuban.jpg" group-title="Nepal" tvg-country="NP",Radio Madhuban
+https://stream.zeno.fm/fng8829fqd0uv
+#EXTINF:-1 tvg-name="Radio Makwanpur 101.3 (Nepali Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s139347q.png" group-title="Nepal" tvg-country="NP",Radio Makwanpur 101.3 (Nepali Talk)
+http://streaming.softnep.net:8057
+#EXTINF:-1 tvg-name="Radio Nepal" tvg-logo="" group-title="Nepal" tvg-country="NP",Radio Nepal
+https://stream1.radionepal.gov.np/live/
+#EXTINF:-1 tvg-name="Radio Resunga" tvg-logo="https://ui-avatars.com/api/?name=Radio+Resunga&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nepal" tvg-country="NP",Radio Resunga
+https://live.itech.host:3260/stream
+#EXTINF:-1 tvg-name="Radio Rodhi" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhamropatro.com&size=128" group-title="Nepal" tvg-country="NP",Radio Rodhi
+https://stream.hamropatro.com/8661
+#EXTINF:-1 tvg-name="Radio Thaha Sanchar" tvg-logo="" group-title="Nepal" tvg-country="NP",Radio Thaha Sanchar
+https://streaming.softnep.net:10988/;stream.nsv&type=mp3
+#EXTINF:-1 tvg-name="Radio Thaha Sanchar 99.6 (Nepali Talk)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s136387q.png" group-title="Nepal" tvg-country="NP",Radio Thaha Sanchar 99.6 (Nepali Talk)
+http://streaming.softnep.net:8025
+#EXTINF:-1 tvg-name="Radio Tharuhat" tvg-logo="https://archive.org/download/radiostationlogos/Nepal/radio-tharuhat.jpg" group-title="Nepal" tvg-country="NP",Radio Tharuhat
+https://streaming.webhostnepal.com:8014/stream
+#EXTINF:-1 tvg-name="Radio Upatyaka" tvg-logo="" group-title="Nepal" tvg-country="NP",Radio Upatyaka
+https://onlinebroadcast.com.np/8g5vbvllzz8tv
+#EXTINF:-1 tvg-name="RadioSagar" tvg-logo="" group-title="Nepal" tvg-country="NP",RadioSagar
+https://eu1.fastcast4u.com/proxy/radiosag?mp=/stream/1/
+#EXTINF:-1 tvg-name="Saptakoshi FM" tvg-logo="https://ui-avatars.com/api/?name=Saptakoshi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nepal" tvg-country="NP",Saptakoshi FM
+https://live.itech.host:4535/stream
+#EXTINF:-1 tvg-name="Sky FM 106.6" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fonlineradio.websoftitnepal.com&size=128" group-title="Nepal" tvg-country="NP",Sky FM 106.6
+https://onlineradio.websoftitnepal.com/8002/stream
+#EXTINF:-1 tvg-name="Swadesh 93.2 FM" tvg-logo="" group-title="Nepal" tvg-country="NP",Swadesh 93.2 FM
+http://216.55.141.189:8653/stream?type=http&nocache=66846
+#EXTINF:-1 tvg-name="Swadesh FM" tvg-logo="https://www.hamropatro.com/favicon.ico" group-title="Nepal" tvg-country="NP",Swadesh FM
+https://radio.garden/api/ara/content/listen/ApPqIXdm/channel.mp3?1700834587158
+#EXTINF:-1 tvg-name="Swadesh FM 93.2 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s306044/images/logoq.jpg?t=152216" group-title="Nepal" tvg-country="NP",Swadesh FM 93.2 (Music)
+http://216.55.141.189:8653/1
+#EXTINF:-1 tvg-name="Swadesh FM 93.2 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s306044/images/logoq.jpg?t=152216" group-title="Nepal" tvg-country="NP",Swadesh FM 93.2 (Music)
+http://216.55.141.189:8653/live
+#EXTINF:-1 tvg-name="Swadesh FM 93.2 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s306044/images/logoq.jpg?t=152216" group-title="Nepal" tvg-country="NP",Swadesh FM 93.2 (Music)
+http://streaming.hamropatro.com:8653/1
+#EXTINF:-1 tvg-name="Swadesh FM 93.2 (Music)" tvg-logo="http://cdn-profiles.tunein.com/s306044/images/logoq.jpg?t=152216" group-title="Nepal" tvg-country="NP",Swadesh FM 93.2 (Music)
+https://stream-43.zeno.fm/xm2babvnephvv?zs=c0KKajQIT4CuuoAFEfqU3A
+#EXTINF:-1 tvg-name="Times FM" tvg-logo="https://ui-avatars.com/api/?name=Times+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nepal" tvg-country="NP",Times FM
+https://astream.nepalipatro.com.np:8119/index.html
+#EXTINF:-1 tvg-name="Tinau FM" tvg-logo="" group-title="Nepal" tvg-country="NP",Tinau FM
+https://streaming.softnep.net:10854/;stream.nsv;type=mp3&volume=70
+#EXTINF:-1 tvg-name="True Life in God Radio Nepali" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftligradio.org&size=128" group-title="Nepal" tvg-country="NP",True Life in God Radio Nepali
+https://stream.tligradio.org/listen/nepali/radio.mp3
+#EXTINF:-1 tvg-name="Ujyaalo 90 Network" tvg-logo="http://cdn-profiles.tunein.com/s110215/images/logoq.jpg?t=152345" group-title="Nepal" tvg-country="NP",Ujyaalo 90 Network
+http://stream.zenolive.com/wtuvp08xq1duv
+#EXTINF:-1 tvg-name="Ujyaalo Radio Network 90.0 (News)" tvg-logo="http://cdn-profiles.tunein.com/s110215/images/logoq.jpg?t=152345" group-title="Nepal" tvg-country="NP",Ujyaalo Radio Network 90.0 (News)
+https://stream.zenolive.com/wtuvp08xq1duv
+#EXTINF:-1 tvg-name="Ultimaě radio" tvg-logo="" group-title="Nepal" tvg-country="NP",Ultimaě radio
+https://ultimae-bofaradio.radioca.st/
+#EXTINF:-1 tvg-name="Unique FM" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fonlineradio.websoftitnepal.com&size=128" group-title="Nepal" tvg-country="NP",Unique FM
+https://onlineradio.websoftitnepal.com/8054/stream
+#EXTINF:-1 tvg-name="Universal Health Radio (नेपाली)" tvg-logo="" group-title="Nepal" tvg-country="NP",Universal Health Radio (नेपाली)
+https://radio.universalhealthradio.org/uhr-ne.mp3
+#EXTINF:-1 tvg-name="Vijaya FM" tvg-logo="https://ui-avatars.com/api/?name=Vijaya+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nepal" tvg-country="NP",Vijaya FM
+https://live.itech.host:3320/stream?1747030952956=
+#EXTINF:-1 tvg-name="रेडियो हिमालय" tvg-logo="" group-title="Nepal" tvg-country="NP",रेडियो हिमालय
+https://live.itech.host/himalayaradio

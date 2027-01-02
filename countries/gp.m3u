@@ -1,0 +1,55 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Antilles Média - Kompa Gold" tvg-logo="https://ca.radio.net/175/antillesmediakompa.jpeg?version=d9d3a147b4e152f7ee65935d214fa0b8e0878527" group-title="Guadeloupe" tvg-country="GP",Antilles Média - Kompa Gold
+https://antillesmedia.pro-fhi.net/antillesmediakompa
+#EXTINF:-1 tvg-name="Bel Radio Guadeloupe" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Bel Radio Guadeloupe
+http://n06a-eu.rcs.revma.com/a7qacprtpwzuv?
+#EXTINF:-1 tvg-name="Blue Melody School Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Guadeloupe" tvg-country="GP",Blue Melody School Radio
+https://listen.radioking.com/radio/593/stream/2162
+#EXTINF:-1 tvg-name="Chante Zouk Guadeloupe" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Chante Zouk Guadeloupe
+https://webradiostream.eu:8400/stream
+#EXTINF:-1 tvg-name="Chérie FM Guadeloupe" tvg-logo="https://cheriefmantilles.fr/icons/icon-512x512.png" group-title="Guadeloupe" tvg-country="GP",Chérie FM Guadeloupe
+https://maxxi.studio/listen/cheriefmgp/radio.mp3
+#EXTINF:-1 tvg-name="Dj Patos Radio" tvg-logo="https://ui-avatars.com/api/?name=Dj+Patos+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Guadeloupe" tvg-country="GP",Dj Patos Radio
+https://radio10.pro-fhi.net/radio/9067/stream.mp3
+#EXTINF:-1 tvg-name="Haute Tension" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Haute Tension
+https://haute-tension.ice.infomaniak.ch/haute-tension-high.mp3
+#EXTINF:-1 tvg-name="Hits 1 Antilles" tvg-logo="https://ui-avatars.com/api/?name=Hits+1+Antilles&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Guadeloupe" tvg-country="GP",Hits 1 Antilles
+https://stream.hd1.hits1radio.com/?13=
+#EXTINF:-1 tvg-name="Jobs & Musik Antilles 99.4 FM" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Jobs & Musik Antilles 99.4 FM
+https://radio.dabcast.fr/jobsweb
+#EXTINF:-1 tvg-name="Kapest" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Guadeloupe" tvg-country="GP",Kapest
+https://listen.radioking.com/radio/310886/stream/357983
+#EXTINF:-1 tvg-name="Karib'Urban Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Guadeloupe" tvg-country="GP",Karib'Urban Radio
+https://listen.radioking.com/radio/251689/stream/296080
+#EXTINF:-1 tvg-name="Ksi Lindo" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Guadeloupe" tvg-country="GP",Ksi Lindo
+https://listen.radioking.com/radio/378022/stream/428665
+#EXTINF:-1 tvg-name="L Fm" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Guadeloupe" tvg-country="GP",L Fm
+https://listen.radioking.com/radio/168556/stream/209845
+#EXTINF:-1 tvg-name="Madras" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Madras
+https://2stream.net/mfmradio-128
+#EXTINF:-1 tvg-name="Massabielle" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Massabielle
+https://radio.catholique-guadeloupe.org/radio-massabielle.mp3
+#EXTINF:-1 tvg-name="MAXXI Guadeloupe" tvg-logo="https://maxxi.fm/icons/icon-512x512.png" group-title="Guadeloupe" tvg-country="GP",MAXXI Guadeloupe
+https://maxxi.studio/listen/maxxigp/radio.mp3
+#EXTINF:-1 tvg-name="Nostalgie Guadeloupe" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Nostalgie Guadeloupe
+http://go.2stream.net/nostalgiegp
+#EXTINF:-1 tvg-name="Open Groove Radio" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Guadeloupe" tvg-country="GP",Open Groove Radio
+https://listen.radioking.com/radio/716966/stream/782657
+#EXTINF:-1 tvg-name="Radio Inter S'cool" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Guadeloupe" tvg-country="GP",Radio Inter S'cool
+https://listen.radioking.com/radio/459185/stream/514376
+#EXTINF:-1 tvg-name="Radio pacifik nou 971" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Radio pacifik nou 971
+https://listen.radioking.com/radio/520615/stream/578776
+#EXTINF:-1 tvg-name="Radio Souffle de vie" tvg-logo="https://ui-avatars.com/api/?name=Radio+Souffle+de+vie&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Guadeloupe" tvg-country="GP",Radio Souffle de vie
+https://radio.rsv-gpe.info/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="Radio Transat" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Radio Transat
+https://stream.rcs.revma.com/dy09pqzctwzuv
+#EXTINF:-1 tvg-name="Radyo Kotkarayib" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Guadeloupe" tvg-country="GP",Radyo Kotkarayib
+https://listen.radioking.com/radio/378136/stream/428791
+#EXTINF:-1 tvg-name="RCI guadeloupe" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",RCI guadeloupe
+https://n10-eu.rcs.revma.com/v4hf7bwspwzuv
+#EXTINF:-1 tvg-name="Sofaia Altitude" tvg-logo="" group-title="Guadeloupe" tvg-country="GP",Sofaia Altitude
+http://radiosofaia.ice.infomaniak.ch/radiosofaia-high.aac
+#EXTINF:-1 tvg-name="Steevy FM - Guadeloupe" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Guadeloupe" tvg-country="GP",Steevy FM - Guadeloupe
+https://listen.radioking.com/radio/561305/stream/620924
+#EXTINF:-1 tvg-name="TRACE FM" tvg-logo="https://ui-avatars.com/api/?name=TRACE+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Guadeloupe" tvg-country="GP",TRACE FM
+https://stream.rcs.revma.com/nv1hu7644k0uv

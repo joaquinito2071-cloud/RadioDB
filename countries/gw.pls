@@ -1,0 +1,21 @@
+[playlist]
+File1=https://rfiafrique32k.ice.infomaniak.ch/rfiafrique-32.mp3
+Title1=RFI Afrique
+Length1=-1
+File2=https://rfiafrique96k.ice.infomaniak.ch/rfiafrique-96k.mp3
+Title2=RFI Afrique
+Length2=-1
+File3=https://stream.zeno.fm/7h4wwugh4zhvv
+Title3=Rádio BETEGB
+Length3=-1
+File4=https://stream.zeno.fm/vaj45oyf0eduv
+Title4=Rádio Diáspora Guiné-Bissau
+Length4=-1
+File5=https://stream.zeno.fm/q9h6pz6agwzuv
+Title5=Rádio Evangélica FM Gabú 92.4
+Length5=-1
+File6=https://stream.zeno.fm/iwioelqe6qwtv
+Title6=Rádio Voz da Guiné
+Length6=-1
+NumberOfEntries=6
+Version=2

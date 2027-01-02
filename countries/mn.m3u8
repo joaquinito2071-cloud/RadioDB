@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Ehlelradio" tvg-logo="" group-title="Mongolia" tvg-country="MN",Ehlelradio
+https://stream.zeno.fm/c6cvywws538uv
+#EXTINF:-1 tvg-name="Elgen Nutag" tvg-logo="" group-title="Mongolia" tvg-country="MN",Elgen Nutag
+https://a6.asurahosting.com:7210/radio.mp3
+#EXTINF:-1 tvg-name="Khukh Tenger Radio (MNB Radio 2)" tvg-logo="" group-title="Mongolia" tvg-country="MN",Khukh Tenger Radio (MNB Radio 2)
+https://live.mnb.mn/hls/radio2.stream.m3u8
+#EXTINF:-1 tvg-name="MGL Radio" tvg-logo="" group-title="Mongolia" tvg-country="MN",MGL Radio
+http://stream17.shoutcastsolutions.com:8096/
+#EXTINF:-1 tvg-name="MGL Radio 88.3" tvg-logo="https://back.ww-cdn.com/superstatic/version/3413147/iphone/13/photo/meta_images_touchIcon@2x.png?v=1678321389" group-title="Mongolia" tvg-country="MN",MGL Radio 88.3
+https://s4.ssl-stream.com/listen/mgl_radio/stream
+#EXTINF:-1 tvg-name="MGLRADIO 102.1 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s188449/images/logoq.png" group-title="Mongolia" tvg-country="MN",MGLRADIO 102.1 (World Music)
+http://74.91.125.187:8096/stream
+#EXTINF:-1 tvg-name="MGLRADIO 102.1 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s188449/images/logoq.png" group-title="Mongolia" tvg-country="MN",MGLRADIO 102.1 (World Music)
+http://stream17.shoutcastsolutions.com:8096/mountpoint
+#EXTINF:-1 tvg-name="Mongolian Music Radio" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/hgBdpd39Rk.png" group-title="Mongolia" tvg-country="MN",Mongolian Music Radio
+http://65.108.143.81:7700/1
+#EXTINF:-1 tvg-name="Mongolyn radio (MNB Radio 1)" tvg-logo="" group-title="Mongolia" tvg-country="MN",Mongolyn radio (MNB Radio 1)
+https://live.mnb.mn/hls/radio1.stream.m3u8
+#EXTINF:-1 tvg-name="Radiosons" tvg-logo="https://ui-avatars.com/api/?name=Radiosons&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Mongolia" tvg-country="MN",Radiosons
+https://a6.asurahosting.com:7700/radio.mp3
+#EXTINF:-1 tvg-name="Xadun 107.5" tvg-logo="" group-title="Mongolia" tvg-country="MN",Xadun 107.5
+https://stream.zeno.fm/z3sbdspshrhvv
+#EXTINF:-1 tvg-name="Гэр бүлийн радио 104.5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJc5-ql9EF8iTlZNwePtu7WkuZHhgyiCSp6A&s" group-title="Mongolia" tvg-country="MN",Гэр бүлийн радио 104.5
+https://c2.radioboss.fm/stream/394
+#EXTINF:-1 tvg-name="Олон улсын радио 92.1 (National Radio)" tvg-logo="https://nationalradio.mn/icon-512.png" group-title="Mongolia" tvg-country="MN",Олон улсын радио 92.1 (National Radio)
+https://nationalradio.mn/live
+#EXTINF:-1 tvg-name="Русское радио Монголия 90.5 (Russkoe Radio)" tvg-logo="https://www.celsoazevedo.com/files/2026/russkoe-radio-mongolia.jpg" group-title="Mongolia" tvg-country="MN",Русское радио Монголия 90.5 (Russkoe Radio)
+https://myradio24.org/45127
+#EXTINF:-1 tvg-name="Хүүхэд радио 107.5 (Huuhed Radio)" tvg-logo="https://www.celsoazevedo.com/files/2026/huuhed-radio.jpg" group-title="Mongolia" tvg-country="MN",Хүүхэд радио 107.5 (Huuhed Radio)
+https://radio1075.online/stream

@@ -1,0 +1,54 @@
+[playlist]
+File1=https://icecast1.sere.plus/2Day
+Title1=2Day FM
+Length1=-1
+File2=https://icecast1.sere.plus/Bula
+Title2=Bula FM
+Length2=-1
+File3=https://n03-us2.rcs.revma.com/q8txpfyyay3vv?rj-ttl=5&rj-tok=AAABoYdWCpMAnffnvaD4Mp_VUw
+Title3=FM 96
+Length3=-1
+File4=https://stream.rcs.revma.com/q8txpfyyay3vv
+Title4=FM96
+Length4=-1
+File5=https://icecast1.sere.plus/Gold
+Title5=Gold FM
+Length5=-1
+File6=https://stream.rcs.revma.com/7wnnz47a303vv?ver=864684
+Title6=Legend FM
+Length6=-1
+File7=https://streams3.vision.org.au/fiji.aac
+Title7=Life FM
+Length7=-1
+File8=https://streams3.vision.org.au/worshipap.aac
+Title8=Life Worship
+Length8=-1
+File9=https://stream.zeno.fm/7681nkdb0rhvv
+Title9=Radio Andaaz Fiji
+Length9=-1
+File10=https://icecast1.sere.plus/RFOne
+Title10=Radio Fiji One
+Length10=-1
+File11=https://icecast1.sere.plus/RFTwo
+Title11=Radio Fiji Two
+Length11=-1
+File12=https://icecast1.sere.plus/MirchiFiji
+Title12=Radio mirchi Fiji
+Length12=-1
+File13=https://stream.rcs.revma.com/5f56gd8a303vv
+Title13=Radio Navtarang
+Length13=-1
+File14=https://stream.rcs.revma.com/8a38ru8a303vv?ver=531608
+Title14=Radio Sargam
+Length14=-1
+File15=https://s5.radio.co/s9ccc1e3bd/listen
+Title15=The Vox Populi - Unifiji Campus Radio
+Length15=-1
+File16=https://stream.rcs.revma.com/3c11kc9a303vv
+Title16=Viti FM
+Length16=-1
+File17=https://streamtunein.whff.radio:8078/stream
+Title17=WHFF 2 AmericanTraditional Blues Music
+Length17=-1
+NumberOfEntries=17
+Version=2

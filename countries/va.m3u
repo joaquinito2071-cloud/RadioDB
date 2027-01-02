@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Radio Vaticana Bulgaria" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/android-icon-192x192.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Bulgaria
+https://radio.vaticannews.va/stream-bg
+#EXTINF:-1 tvg-name="Radio Vaticana Deutsch" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/android-icon-192x192.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Deutsch
+https://radio.vaticannews.va/stream-de
+#EXTINF:-1 tvg-name="Radio Vaticana English" tvg-logo="https://media.vaticannews.va/media/content/dam-archive/vaticannews/multimedia/2021/02/09/2021.02.09-Logo-Radio-Vaticana.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.1000.563.jpeg" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana English
+https://radio.vaticannews.va/stream-en
+#EXTINF:-1 tvg-name="Radio Vaticana Español spanish" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/android-icon-192x192.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Español spanish
+https://radio.vaticannews.va/stream-es
+#EXTINF:-1 tvg-name="Radio Vaticana Hrvatski" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/apple-icon-120x120.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Hrvatski
+https://radio.vaticannews.va/stream-hr
+#EXTINF:-1 tvg-name="Radio Vaticana Italia" tvg-logo="" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Italia
+https://radio.vaticannews.va/stream-it
+#EXTINF:-1 tvg-name="Radio Vaticana Polska" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/apple-icon-120x120.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Polska
+https://radio.vaticannews.va/stream-pl
+#EXTINF:-1 tvg-name="Radio Vaticana Portuguese" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/apple-icon-180x180.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Portuguese
+https://radio.vaticannews.va/stream-pt
+#EXTINF:-1 tvg-name="Radio Vaticana România" tvg-logo="https://www.vaticannews.va/favicon.ico" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana România
+https://radio.vaticannews.va/stream-ro
+#EXTINF:-1 tvg-name="Radio Vaticana Slovenščina" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/apple-icon-120x120.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Slovenščina
+https://radio.vaticannews.va/stream-sl
+#EXTINF:-1 tvg-name="Radio Vaticana Solvenčina" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/apple-icon-120x120.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Solvenčina
+https://radio.vaticannews.va/stream-sk
+#EXTINF:-1 tvg-name="Radio Vaticana Ukraine" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/android-icon-192x192.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Ukraine
+https://radio.vaticannews.va/stream-uk
+#EXTINF:-1 tvg-name="Radio Vaticana Čeština" tvg-logo="https://www.vaticannews.va/etc/designs/vatican-news/release/library/main/images/favicons/apple-icon-120x120.png" group-title="Holy See (Vatican City State)" tvg-country="VA",Radio Vaticana Čeština
+https://radio.vaticannews.va/stream-cs

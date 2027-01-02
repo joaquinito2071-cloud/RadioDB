@@ -1,0 +1,391 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="AKTUAL KUM" tvg-logo="" group-title="Slovenia" tvg-country="SI",AKTUAL KUM
+http://stream.radioaktual.si/AktualK
+#EXTINF:-1 tvg-name="Ambiland" tvg-logo="https://ambiland.space/icon-512.png" group-title="Slovenia" tvg-country="SI",Ambiland
+https://radio.ambiland.space/live.mp3?src=radio-browser
+#EXTINF:-1 tvg-name="Ambiland Spatial" tvg-logo="https://ambiland.space/icon-spatial-512.png" group-title="Slovenia" tvg-country="SI",Ambiland Spatial
+https://radio.ambiland.space/spatial.mp3?src=radio-browser
+#EXTINF:-1 tvg-name="Ars Tretji program" tvg-logo="" group-title="Slovenia" tvg-country="SI",Ars Tretji program
+http://mp3.rtvslo.si/ars
+#EXTINF:-1 tvg-name="bAm BaM RADIO - All shades of house" tvg-logo="https://www.bambamradio.com/img/favicon.png" group-title="Slovenia" tvg-country="SI",bAm BaM RADIO - All shades of house
+https://stream.laidbackvib.es/bambam-320.mp3
+#EXTINF:-1 tvg-name="Best FM Ljubljana" tvg-logo="" group-title="Slovenia" tvg-country="SI",Best FM Ljubljana
+https://live.radio.si/BestFM
+#EXTINF:-1 tvg-name="BestFM Slovenija" tvg-logo="http://cdn-profiles.tunein.com/s106426/images/logoq.png?t=1689332870000" group-title="Slovenia" tvg-country="SI",BestFM Slovenija
+http://live.radio.si/BestFM
+#EXTINF:-1 tvg-name="Bumradio.live" tvg-logo="" group-title="Slovenia" tvg-country="SI",Bumradio.live
+https://cast4.my-control-panel.com/proxy/ekogeado/stream
+#EXTINF:-1 tvg-name="Capital Radio SL" tvg-logo="https://www.capitalradio.sl/wp/wp-content/uploads/2021/01/cropped-caplogo.gif" group-title="Slovenia" tvg-country="SI",Capital Radio SL
+http://live.capitalradio.sl/
+#EXTINF:-1 tvg-name="CENTER HIT (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s233206q.png" group-title="Slovenia" tvg-country="SI",CENTER HIT (Top 40 & Pop Music)
+http://stream.radiocenter.si:9020/
+#EXTINF:-1 tvg-name="CENTER LOVE (Adult Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s233203q.png" group-title="Slovenia" tvg-country="SI",CENTER LOVE (Adult Hits)
+http://stream.radiocenter.si:8060/
+#EXTINF:-1 tvg-name="CENTER POP (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s233202q.png" group-title="Slovenia" tvg-country="SI",CENTER POP (World Music)
+http://stream.radiocenter.si:8058/
+#EXTINF:-1 tvg-name="CENTER YU (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s233207q.png" group-title="Slovenia" tvg-country="SI",CENTER YU (World Music)
+http://stream.radiocenter.si:8100/
+#EXTINF:-1 tvg-name="CYBER RUSH MUSIC" tvg-logo="" group-title="Slovenia" tvg-country="SI",CYBER RUSH MUSIC
+https://radio.sonicpanel.ro:8116/stream
+#EXTINF:-1 tvg-name="Dalmacija Radio Capris" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" group-title="Slovenia" tvg-country="SI",Dalmacija Radio Capris
+http://stream02.exit.si:8000/DALMACIJA
+#EXTINF:-1 tvg-name="ENTER.RADIO" tvg-logo="https://www.datocms-assets.com/91953/1748623411-radio-enter-logo.svg" group-title="Slovenia" tvg-country="SI",ENTER.RADIO
+https://stream.nextmedia.si/proxy/enter_1?mp=/enter
+#EXTINF:-1 tvg-name="EX-YU Radio Capris" tvg-logo="" group-title="Slovenia" tvg-country="SI",EX-YU Radio Capris
+http://stream02.exit.si:8000/EXYU
+#EXTINF:-1 tvg-name="FRAJER RADIO" tvg-logo="https://api.lemon-radio.com/public/logos/19410.png" group-title="Slovenia" tvg-country="SI",FRAJER RADIO
+https://stream.nextmedia.si/proxy/frajer_1?mp=/frajer?uid=frjweb;
+#EXTINF:-1 tvg-name="Grom Radio (80's)" tvg-logo="http://cdn-profiles.tunein.com/s364926/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Grom Radio (80's)
+https://prisluhni1.gromradio.si/listen/grom/mp3
+#EXTINF:-1 tvg-name="Grom Radio (80's)" tvg-logo="http://cdn-profiles.tunein.com/s364926/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Grom Radio (80's)
+https://prisluhni2.gromradio.si/listen/grom/mp3
+#EXTINF:-1 tvg-name="Hit Radio Center (Ljubljana - 102.4MHz)" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hit Radio Center (Ljubljana - 102.4MHz)
+http://stream3.radiocenter.si:8000/;center/1
+#EXTINF:-1 tvg-name="Hitradio Center" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio Center
+http://stream2.radiocenter.si:8058/stream
+#EXTINF:-1 tvg-name="Hitradio Center" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio Center
+http://stream3.radiocenter.si:8000/center
+#EXTINF:-1 tvg-name="HITRADIO CENTER 103.7 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s9916/images/logoq.png?t=1750871047000" group-title="Slovenia" tvg-country="SI",HITRADIO CENTER 103.7 (Top 40 & Pop Music)
+https://stream.nextmedia.si/proxy/center2?mp=/center
+#EXTINF:-1 tvg-name="Hitradio center 80's" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio center 80's
+http://stream3.radiocenter.si:8064/;stream/1
+#EXTINF:-1 tvg-name="Hitradio center fresh pop" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio center fresh pop
+http://stream3.radiocenter.si:8058/;stream/1
+#EXTINF:-1 tvg-name="Hitradio center latin" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio center latin
+http://stream3.radiocenter.si:8200/;stream/1
+#EXTINF:-1 tvg-name="Hitradio center love" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio center love
+http://stream3.radiocenter.si:8060/;stream/1
+#EXTINF:-1 tvg-name="Hitradio center megamix" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio center megamix
+http://stream3.radiocenter.si:8066/;stream/1
+#EXTINF:-1 tvg-name="Hitradio center rock" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio center rock
+http://stream.rockradio.si:9034/;stream/1
+#EXTINF:-1 tvg-name="Hitradio center top 100" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio center top 100
+http://stream3.radiocenter.si:9020/;stream/1
+#EXTINF:-1 tvg-name="Hitradio center yu" tvg-logo="" group-title="Slovenia" tvg-country="SI",Hitradio center yu
+http://stream3.radiocenter.si:8100/;stream/1
+#EXTINF:-1 tvg-name="infire" tvg-logo="https://infire.si/favicon.png" group-title="Slovenia" tvg-country="SI",infire
+https://vmi1571066.contaboserver.net:8000/radio.mp3
+#EXTINF:-1 tvg-name="Kaef FM" tvg-logo="http://cdn-profiles.tunein.com/s362829/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Kaef FM
+https://stream.kaef.fun/stream
+#EXTINF:-1 tvg-name="Katoliski radio MIR Slovenija (Christian Contemporary)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Slovenia" tvg-country="SI",Katoliski radio MIR Slovenija (Christian Contemporary)
+https://www.radioking.com/play/radio-mir-slovenija
+#EXTINF:-1 tvg-name="Klasik radio (Classical)" tvg-logo="http://cdn-profiles.tunein.com/s349433/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Klasik radio (Classical)
+https://live.radio.si/Klasik
+#EXTINF:-1 tvg-name="Koroški radio" tvg-logo="http://cdn-profiles.tunein.com/s10160/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Koroški radio
+https://live.radio.si/Koroski
+#EXTINF:-1 tvg-name="MARŠ 95,9 MHz" tvg-logo="http://radiomars.si/sites/default/files/logo_1.png" group-title="Slovenia" tvg-country="SI",MARŠ 95,9 MHz
+http://frekvenca.eu:8000/radiomars.mp3
+#EXTINF:-1 tvg-name="Muravidéki Magyar Rádió" tvg-logo="http://img.rtvslo.si/_static/novi/bootstrap/public/themes/mmr/icons/apple-touch-icon.png" group-title="Slovenia" tvg-country="SI",Muravidéki Magyar Rádió
+http://mp3.rtvslo.si/mmr
+#EXTINF:-1 tvg-name="Ordinacija (Music)" tvg-logo="http://cdn-profiles.tunein.com/s352882/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Ordinacija (Music)
+https://mars.streamerr.co/8150/stream
+#EXTINF:-1 tvg-name="PLUR (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s355971/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",PLUR (Dance & Electronic)
+https://plur.buzz/listen/plur/radio.mp3
+#EXTINF:-1 tvg-name="Primorski val" tvg-logo="https://www.primorskival.si/wp-content/uploads/radio/logo-favicon.svg" group-title="Slovenia" tvg-country="SI",Primorski val
+https://altair.streamerr.co/stream/primorskival
+#EXTINF:-1 tvg-name="Primorski val 97.2 (Variety)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106467q.png" group-title="Slovenia" tvg-country="SI",Primorski val 97.2 (Variety)
+https://stream.primorskival.si/
+#EXTINF:-1 tvg-name="Radi Frajer" tvg-logo="https://www.datocms-assets.com/162001/1751630822-frajer-logo.svg" group-title="Slovenia" tvg-country="SI",Radi Frajer
+https://stream2.nextmedia.si/hls/frj/128k/frj-128.m3u8
+#EXTINF:-1 tvg-name="Radio 1" tvg-logo="https://media.radio1.si/ico/32.png" group-title="Slovenia" tvg-country="SI",Radio 1
+http://live.radio.si/Radio1
+#EXTINF:-1 tvg-name="Radio 1 - Maribor (107.9MHz)" tvg-logo="http://cdn-profiles.tunein.com/s273867/images/logoq.png?t=4" group-title="Slovenia" tvg-country="SI",Radio 1 - Maribor (107.9MHz)
+https://live.radio1.si/Radio1
+#EXTINF:-1 tvg-name="Radio 1 107 (Euro Hits)" tvg-logo="http://cdn-profiles.tunein.com/s9615/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Radio 1 107 (Euro Hits)
+https://live.radio1.si/Radio1HQ
+#EXTINF:-1 tvg-name="Radio 1 80-a" tvg-logo="https://radio.svet24.si/favicon.ico" group-title="Slovenia" tvg-country="SI",Radio 1 80-a
+http://live.radio1.si/Radio80
+#EXTINF:-1 tvg-name="Radio 1 90-a 92 (Classic Hits)" tvg-logo="http://cdn-profiles.tunein.com/s262412/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Radio 1 90-a 92 (Classic Hits)
+https://live.radio.si/Radio90
+#EXTINF:-1 tvg-name="Radio 1 Celje 99.3 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s106387/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Radio 1 Celje 99.3 (World Music)
+https://live.radio1.si/Radio1CE
+#EXTINF:-1 tvg-name="Radio 1 Dolenjska 88 (Dance)" tvg-logo="http://cdn-profiles.tunein.com/s176291/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Radio 1 Dolenjska 88 (Dance)
+https://live.radio1.si/Radio1NM
+#EXTINF:-1 tvg-name="Radio 1 Koroska" tvg-logo="https://media.radio1.si/ico/192.png" group-title="Slovenia" tvg-country="SI",Radio 1 Koroska
+https://live.radio1.si/Radio1KOR
+#EXTINF:-1 tvg-name="Radio 1 Koroska 105.0 (Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s176287q.png" group-title="Slovenia" tvg-country="SI",Radio 1 Koroska 105.0 (Music)
+http://live1.radio1.si/Radio1KOR
+#EXTINF:-1 tvg-name="Radio 1 Maribor 107.9 (Soft Rock)" tvg-logo="http://cdn-profiles.tunein.com/s176292/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Radio 1 Maribor 107.9 (Soft Rock)
+https://live.radio1.si/Radio1MB
+#EXTINF:-1 tvg-name="Radio 1 Obala 93 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s9658/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Radio 1 Obala 93 (World Music)
+https://live.radio1.si/Radio1OB
+#EXTINF:-1 tvg-name="Radio 1 Pomurje 102 (Dance & Electronic)" tvg-logo="http://cdn-profiles.tunein.com/s9387/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Radio 1 Pomurje 102 (Dance & Electronic)
+https://live.radio1.si/Radio1PR
+#EXTINF:-1 tvg-name="Radio 1 Ptuj 92.3 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106535q.png" group-title="Slovenia" tvg-country="SI",Radio 1 Ptuj 92.3 (Top 40 & Pop Music)
+http://live1.radio1.si/Radio1PT
+#EXTINF:-1 tvg-name="Radio 1 Rock" tvg-logo="https://media.radio1.si/ico/rock/32.png" group-title="Slovenia" tvg-country="SI",Radio 1 Rock
+https://live.radio.si/Radio1Rock?t=1776880155210
+#EXTINF:-1 tvg-name="Radio 1 ROCK 87 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s106505/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Radio 1 ROCK 87 (Rock)
+https://live.radio.si/Radio1Rock
+#EXTINF:-1 tvg-name="Radio 1 Velenje 102.5 (Dance)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s176290q.png" group-title="Slovenia" tvg-country="SI",Radio 1 Velenje 102.5 (Dance)
+http://live1.radio1.si/Radio1VE
+#EXTINF:-1 tvg-name="Radio 1 Vrhnika 90.6 (News)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106545q.png" group-title="Slovenia" tvg-country="SI",Radio 1 Vrhnika 90.6 (News)
+http://live1.radio1.si/Radio1VR
+#EXTINF:-1 tvg-name="Radio 2" tvg-logo="https://media.radio1.si/ico/80/32.png" group-title="Slovenia" tvg-country="SI",Radio 2
+http://live.radio2.si/Radio2?1448457274706.mo3
+#EXTINF:-1 tvg-name="Radio 2" tvg-logo="https://media.radio1.si/ico/80/32.png" group-title="Slovenia" tvg-country="SI",Radio 2
+http://live.radio2.si/Radio2?1448457274706.mp3
+#EXTINF:-1 tvg-name="Radio 94" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio 94
+http://77.38.12.198:8000/radio94
+#EXTINF:-1 tvg-name="Radio Aktual" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQ6sFF_54LVAt8e_-NZu6ZcsM8y-sOCXL2Uc0STsha-wi4CpRCplw_7k&s=10" group-title="Slovenia" tvg-country="SI",Radio Aktual
+https://live.radio.si/Aktual
+#EXTINF:-1 tvg-name="Radio Aktual - Pop (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106417q.png" group-title="Slovenia" tvg-country="SI",Radio Aktual - Pop (Top 40 & Pop Music)
+http://195.95.158.131:9085/
+#EXTINF:-1 tvg-name="Radio Aktual - Slo Rock (Rock)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106417q.png" group-title="Slovenia" tvg-country="SI",Radio Aktual - Slo Rock (Rock)
+http://195.95.158.131:9090/
+#EXTINF:-1 tvg-name="Radio Aktual - YU Rock (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106417q.png" group-title="Slovenia" tvg-country="SI",Radio Aktual - YU Rock (World Music)
+http://195.95.158.131:9075/
+#EXTINF:-1 tvg-name="Radio Aktual 101.2 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s106417/images/logoq.jpg?t=2" group-title="Slovenia" tvg-country="SI",Radio Aktual 101.2 (Top 40 & Pop Music)
+http://live.radio.si/Aktual
+#EXTINF:-1 tvg-name="Radio Aktual Kum 98.1 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s106458/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Radio Aktual Kum 98.1 (Top 40 & Pop Music)
+https://live.radio.si/AktualK
+#EXTINF:-1 tvg-name="Radio Antena" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Antena
+http://live.radioantena.si/Antena
+#EXTINF:-1 tvg-name="Radio Antena (105.2MHz)" tvg-logo="https://media.radioantena.si/ico/32.png" group-title="Slovenia" tvg-country="SI",Radio Antena (105.2MHz)
+https://live.radio.si/Antena
+#EXTINF:-1 tvg-name="Radio ARS" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raars/icons/apple-touch-icon.png" group-title="Slovenia" tvg-country="SI",Radio ARS
+https://mp3.rtvslo.si/ars
+#EXTINF:-1 tvg-name="Radio Brezice Eu 88.7 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s10206/images/logoq.png?t=154722" group-title="Slovenia" tvg-country="SI",Radio Brezice Eu 88.7 (Top 40 & Pop Music)
+http://ample.radiojar.com/a62vxp5uvueuv
+#EXTINF:-1 tvg-name="Radio Brezice Eu 88.7 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s10206/images/logoq.png?t=154722" group-title="Slovenia" tvg-country="SI",Radio Brezice Eu 88.7 (Top 40 & Pop Music)
+http://ample.radiojar.com/a62vxp5uvueuv.mp3
+#EXTINF:-1 tvg-name="Radio Brezice Eu 88.7 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s10206/images/logoq.png?t=154722" group-title="Slovenia" tvg-country="SI",Radio Brezice Eu 88.7 (Top 40 & Pop Music)
+http://stream.radiojar.com/a62vxp5uvueuv
+#EXTINF:-1 tvg-name="Radio Brezice Eu 88.7 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s10206/images/logoq.png?t=154722" group-title="Slovenia" tvg-country="SI",Radio Brezice Eu 88.7 (Top 40 & Pop Music)
+https://ample.radiojar.com/a62vxp5uvueuv
+#EXTINF:-1 tvg-name="Radio Brezice Eu 88.7 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s10206/images/logoq.png?t=154722" group-title="Slovenia" tvg-country="SI",Radio Brezice Eu 88.7 (Top 40 & Pop Music)
+https://ample.radiojar.com/a62vxp5uvueuv.mp3
+#EXTINF:-1 tvg-name="Radio Brežice Eu" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Brežice Eu
+https://stream.radiojar.com/a62vxp5uvueuv
+#EXTINF:-1 tvg-name="Radio Capodistria" tvg-logo="http://cdn-radiotime-logos.tunein.com/s16010q.png" group-title="Slovenia" tvg-country="SI",Radio Capodistria
+http://mp3.rtvslo.si/capo
+#EXTINF:-1 tvg-name="Radio Capris" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Capris
+https://stream.exit.si/live
+#EXTINF:-1 tvg-name="Radio Capris 80" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" group-title="Slovenia" tvg-country="SI",Radio Capris 80
+http://stream02.exit.si:8000/80?
+#EXTINF:-1 tvg-name="Radio Capris 90 DANCE" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" group-title="Slovenia" tvg-country="SI",Radio Capris 90 DANCE
+http://stream02.exit.si:8000/MEGAMIX?
+#EXTINF:-1 tvg-name="Radio Capris 90 POP" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" group-title="Slovenia" tvg-country="SI",Radio Capris 90 POP
+http://stream02.exit.si:8000/90?
+#EXTINF:-1 tvg-name="Radio Capris 95.6 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s55140/images/logoq.png?t=162317" group-title="Slovenia" tvg-country="SI",Radio Capris 95.6 (Top 40 & Pop Music)
+http://stream.exit.si:8000/live128
+#EXTINF:-1 tvg-name="Radio Capris Club" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Capris Club
+https://stream.exit.si/CLUB
+#EXTINF:-1 tvg-name="Radio Capris Hits" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Capris Hits
+http://stream02.exit.si:8000/HITS?
+#EXTINF:-1 tvg-name="Radio Capris ITALIA" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Capris ITALIA
+http://stream02.exit.si:8000/ITA?
+#EXTINF:-1 tvg-name="Radio Capris LOVE" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Capris LOVE
+http://stream02.exit.si:8000/LOVE?
+#EXTINF:-1 tvg-name="Radio Capris Number 1's" tvg-logo="https://www.radiocapris.si/data/images/logo-capris.svg" group-title="Slovenia" tvg-country="SI",Radio Capris Number 1's
+http://stream02.exit.si:8000/NO1?
+#EXTINF:-1 tvg-name="Radio Capris POLETJE" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Capris POLETJE
+http://stream02.exit.si:8000/POLETJE?
+#EXTINF:-1 tvg-name="Radio Capris Rock" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Capris Rock
+http://stream02.exit.si:8000/ROCK?
+#EXTINF:-1 tvg-name="Radio Capris SLO" tvg-logo="https://www.radiocapris.si/data/images/favicon/favicon-32x32.png" group-title="Slovenia" tvg-country="SI",Radio Capris SLO
+http://stream02.exit.si:8000/SLO?
+#EXTINF:-1 tvg-name="Radio Capris Xmas" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Capris Xmas
+https://stream.exit.si/XMAS
+#EXTINF:-1 tvg-name="Radio Celje 95.1 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s9586/images/logoq.jpg" group-title="Slovenia" tvg-country="SI",Radio Celje 95.1 (World Music)
+http://84.52.138.44:80/Celje
+#EXTINF:-1 tvg-name="Radio Center 80s" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Center 80s
+http://stream2.radioekspres.si:8064/stream
+#EXTINF:-1 tvg-name="Radio Center Gen X" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Center Gen X
+https://stream2.nextmedia.si/hls/gex/live.m3u8
+#EXTINF:-1 tvg-name="Radio City" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio City
+https://stream1.radiocity.si/CityMp3128.mp3
+#EXTINF:-1 tvg-name="Radio City (Maribor) 100.6 FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s16011q.png" group-title="Slovenia" tvg-country="SI",Radio City (Maribor) 100.6 FM
+http://82.149.22.34:8000/CityMp364mono.mp3
+#EXTINF:-1 tvg-name="Radio City MB" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio City MB
+http://82.149.22.34:8000/CityMp3128.mp3
+#EXTINF:-1 tvg-name="Radio Ekspres 106.4 (80's)" tvg-logo="http://cdn-profiles.tunein.com/s9614/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Radio Ekspres 106.4 (80's)
+http://stream.nextmedia.si:8016/
+#EXTINF:-1 tvg-name="Radio Ekspres SI" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Ekspres SI
+http://145.14.14.93:8016/stream/1/
+#EXTINF:-1 tvg-name="Radio Expres" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Expres
+http://stream2.radioekspres.si:8016/stream?type=http&nocache=138
+#EXTINF:-1 tvg-name="Radio Fantasy" tvg-logo="http://cdn-profiles.tunein.com/s10248/images/logoq.png?t=153779" group-title="Slovenia" tvg-country="SI",Radio Fantasy
+https://live.radio.si/Fantasy
+#EXTINF:-1 tvg-name="Radio Fantasy 87.8 (Adult Hits)" tvg-logo="http://cdn-profiles.tunein.com/s10248/images/logoq.png?t=153779" group-title="Slovenia" tvg-country="SI",Radio Fantasy 87.8 (Adult Hits)
+http://live2.radioantena.si/Antena-Stajerska
+#EXTINF:-1 tvg-name="Radio FOX Velenje (Slovenija)" tvg-logo="http://cdn-profiles.tunein.com/s367025/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Radio FOX Velenje (Slovenija)
+https://a7.asurahosting.com/listen/radio_fox_velenje/radio.mp3
+#EXTINF:-1 tvg-name="Radio Frajer" tvg-logo="https://www.datocms-assets.com/162001/1751630822-frajer-logo.svg" group-title="Slovenia" tvg-country="SI",Radio Frajer
+https://stream2.nextmedia.si/hls/frj/live.m3u8
+#EXTINF:-1 tvg-name="Radio Jugoslavija" tvg-logo="http://cdn-profiles.tunein.com/s346313/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Radio Jugoslavija
+https://s5.radio.co/s5f6124412/listen
+#EXTINF:-1 tvg-name="Radio Klopotec" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Klopotec
+https://listen.radioking.com/radio/284119/stream/330022
+#EXTINF:-1 tvg-name="Radio Koper" tvg-logo="http://img.rtvslo.si/_static/r180/rakp/icons/favicon-194x194.png" group-title="Slovenia" tvg-country="SI",Radio Koper
+http://mp3.rtvslo.si/rakp
+#EXTINF:-1 tvg-name="Radio Kranj 97 (World Music)" tvg-logo="http://cdn-profiles.tunein.com/s9641/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Radio Kranj 97 (World Music)
+https://live.radio.si/Kranj
+#EXTINF:-1 tvg-name="Radio KRka" tvg-logo="https://radiokrka.si/images/favicon.bmp" group-title="Slovenia" tvg-country="SI",Radio KRka
+https://live.radio.si/Krka
+#EXTINF:-1 tvg-name="Radio Maribor" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/ramb/icons/favicon-32x32.png" group-title="Slovenia" tvg-country="SI",Radio Maribor
+https://mp3.rtvslo.si/rmb
+#EXTINF:-1 tvg-name="Radio Maxi" tvg-logo="https://media.radiomaxi.si/ico/32.png" group-title="Slovenia" tvg-country="SI",Radio Maxi
+http://live2.infonetmedia.si:8000/Maxi
+#EXTINF:-1 tvg-name="Radio Maxi" tvg-logo="https://media.radiomaxi.si/ico/32.png" group-title="Slovenia" tvg-country="SI",Radio Maxi
+https://live.radio.si/Maxi?t=1722577989752
+#EXTINF:-1 tvg-name="Radio Maxi 90.0 (Adult Content)" tvg-logo="http://cdn-profiles.tunein.com/s106465/images/logoq.jpg?t=152604" group-title="Slovenia" tvg-country="SI",Radio Maxi 90.0 (Adult Content)
+http://live.radio.si/Maxi
+#EXTINF:-1 tvg-name="Radio METEOR .si" tvg-logo="https://www.radiometeor.si/_branding/logo.png" group-title="Slovenia" tvg-country="SI",Radio METEOR .si
+https://stream.radiometeor.si/listen/meteor/live.mp3
+#EXTINF:-1 tvg-name="Radio MIR Slovenija" tvg-logo="http://cdn-radiotime-logos.tunein.com/s0q.png" group-title="Slovenia" tvg-country="SI",Radio MIR Slovenija
+https://listen.radioking.com/radio/84823/stream/123070
+#EXTINF:-1 tvg-name="Radio Mister Deejay" tvg-logo="https://mister-deejay.com/favicon.ico" group-title="Slovenia" tvg-country="SI",Radio Mister Deejay
+http://stream.mister-deejay.com:9008/;
+#EXTINF:-1 tvg-name="Radio MMR" tvg-logo="https://img.rtvslo.si/_static/novi/channels/radio-mmr.png" group-title="Slovenia" tvg-country="SI",Radio MMR
+https://mp3.rtvslo.si/mmr
+#EXTINF:-1 tvg-name="Radio Murski Val" tvg-logo="http://cdn-profiles.tunein.com/s10960/images/logoq.png?t=2" group-title="Slovenia" tvg-country="SI",Radio Murski Val
+https://stream.murskival.si/
+#EXTINF:-1 tvg-name="RADIO NET FM" tvg-logo="http://cdn-radiotime-logos.tunein.com/s18092q.png" group-title="Slovenia" tvg-country="SI",RADIO NET FM
+http://reflector.radionet.si:8000/stream.ogg
+#EXTINF:-1 tvg-name="Radio NULA - Classics" tvg-logo="https://radionula.com/favicon.png" group-title="Slovenia" tvg-country="SI",Radio NULA - Classics
+https://strm.radionula.com/classics
+#EXTINF:-1 tvg-name="radio nula 2" tvg-logo="" group-title="Slovenia" tvg-country="SI",radio nula 2
+http://streaming.radionula.com:8800/channel2
+#EXTINF:-1 tvg-name="Radio NULA Beatz" tvg-logo="https://radionula.com/favicon.png" group-title="Slovenia" tvg-country="SI",Radio NULA Beatz
+https://strm.radionula.com/lounge
+#EXTINF:-1 tvg-name="Radio Nula Classics" tvg-logo="http://radionula.com/favicon.png" group-title="Slovenia" tvg-country="SI",Radio Nula Classics
+http://streaming.radionula.com:8800/classics
+#EXTINF:-1 tvg-name="radio nula lounge" tvg-logo="" group-title="Slovenia" tvg-country="SI",radio nula lounge
+http://streaming.radionula.com:8800/lounge
+#EXTINF:-1 tvg-name="Radio Nula Organic" tvg-logo="https://cdn-radiotime-logos.tunein.com/s111827g.png" group-title="Slovenia" tvg-country="SI",Radio Nula Organic
+https://strm.radionula.com/channel2
+#EXTINF:-1 tvg-name="Radio Odiseja (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s361413/images/logoq.png?t=1" group-title="Slovenia" tvg-country="SI",Radio Odiseja (Top 40 & Pop Music)
+https://odiseja.radioca.st/stream
+#EXTINF:-1 tvg-name="Radio Ognjišče" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Ognjišče
+https://live.radio.si/ognjisce.mp3
+#EXTINF:-1 tvg-name="Radio Ognjišče - mp3 stream" tvg-logo="http://cdn-profiles.tunein.com/s10601/images/logoq.jpg?t=1693804402000" group-title="Slovenia" tvg-country="SI",Radio Ognjišče - mp3 stream
+http://live.ognjisce.si/ognjisce.mp3
+#EXTINF:-1 tvg-name="Radio Prlek" tvg-logo="https://www.radioprlek.net/templates/jd_medical/images/presets/preset3/logo.png" group-title="Slovenia" tvg-country="SI",Radio Prlek
+http://86.61.68.81:8000/;stream.nsv&type=mp3
+#EXTINF:-1 tvg-name="Radio Prlek 88.9 (Top 40 & Pop Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s106470q.png" group-title="Slovenia" tvg-country="SI",Radio Prlek 88.9 (Top 40 & Pop Music)
+http://86.61.68.81:8000/
+#EXTINF:-1 tvg-name="Radio Prvi" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raprvi/icons/apple-touch-icon.png" group-title="Slovenia" tvg-country="SI",Radio Prvi
+http://mp3.rtvslo.si/ra1
+#EXTINF:-1 tvg-name="Radio Ptuj" tvg-logo="https://radioptuj.svet24.si/images/RadioPtuj_logo.png" group-title="Slovenia" tvg-country="SI",Radio Ptuj
+https://live.radio.si/Ptuj
+#EXTINF:-1 tvg-name="Radio Put Srece" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Put Srece
+https://solid55.streamupsolutions.com/proxy/jtnpkssu/stream
+#EXTINF:-1 tvg-name="Radio robin" tvg-logo="https://www.robin.si/wp-content/uploads/2021/09/cropped-robin-favicon-270x270.png" group-title="Slovenia" tvg-country="SI",Radio robin
+https://live.radio.si/Robin
+#EXTINF:-1 tvg-name="Radio Rogla" tvg-logo="https://www.radiorogla.si/wp-content/uploads/2021/01/cropped-logo_rogla.png" group-title="Slovenia" tvg-country="SI",Radio Rogla
+http://193.105.67.24:8010/;?type=http&nocache=3804
+#EXTINF:-1 tvg-name="Radio Rogla 89.4 (World Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s105310q.png" group-title="Slovenia" tvg-country="SI",Radio Rogla 89.4 (World Music)
+http://193.105.67.24:8010
+#EXTINF:-1 tvg-name="Radio Roška" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Roška
+http://stream.zeno.fm/q7300aptbwzuv
+#EXTINF:-1 tvg-name="Radio Salomon" tvg-logo="http://www.radiosalomon.si/img/favicon.png" group-title="Slovenia" tvg-country="SI",Radio Salomon
+http://84.52.138.44/Salomon
+#EXTINF:-1 tvg-name="Radio Salomon 87.8 (Top 40 & Pop Music)" tvg-logo="http://cdn-profiles.tunein.com/s16355/images/logoq.jpg?t=163397" group-title="Slovenia" tvg-country="SI",Radio Salomon 87.8 (Top 40 & Pop Music)
+http://live.radio.si/Salomon
+#EXTINF:-1 tvg-name="Radio Salomon Dance Now" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Salomon Dance Now
+http://185.97.52.63/SalomonDanceNow
+#EXTINF:-1 tvg-name="Radio Si" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Si
+https://mp3.rtvslo.si/rsi
+#EXTINF:-1 tvg-name="Radio Si - Radio Slovenija International" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/rasi/icons/favicon-32x32.png" group-title="Slovenia" tvg-country="SI",Radio Si - Radio Slovenija International
+http://mp3.rtvslo.si/rsi
+#EXTINF:-1 tvg-name="Radio Sloven'c" tvg-logo="https://radioslovenc.si/images/slovenc.png" group-title="Slovenia" tvg-country="SI",Radio Sloven'c
+http://89.142.192.172/live
+#EXTINF:-1 tvg-name="Radio Slovenija 1" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raprvi/icons/apple-touch-icon.png" group-title="Slovenia" tvg-country="SI",Radio Slovenija 1
+https://mp3.rtvslo.si/prvi
+#EXTINF:-1 tvg-name="Radio Slovenske Gorice 96.4 (Folk Music)" tvg-logo="http://cdn-profiles.tunein.com/s106556/images/logoq.png?t=156232" group-title="Slovenia" tvg-country="SI",Radio Slovenske Gorice 96.4 (Folk Music)
+https://stream.iradio.pro/proxy/radioslovenskegoric?mp=/stream
+#EXTINF:-1 tvg-name="Radio Sora" tvg-logo="http://cdn-radiotime-logos.tunein.com/s9368q.png" group-title="Slovenia" tvg-country="SI",Radio Sora
+http://radio-sora.si:8000/radio-sora.mp3
+#EXTINF:-1 tvg-name="Radio Sraka" tvg-logo="http://radiosraka.com/wp-content/themes/porto/images/logo/apple-touch-icon_120x120.png" group-title="Slovenia" tvg-country="SI",Radio Sraka
+http://193.105.67.24:8006/
+#EXTINF:-1 tvg-name="Radio Student" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Student
+http://kruljo.radiostudent.si:8000/ehiq
+#EXTINF:-1 tvg-name="Radio Student" tvg-logo="https://radiostudent.si/sites/default/files/favicon_3.ico" group-title="Slovenia" tvg-country="SI",Radio Student
+http://kruljo.radiostudent.si:8000/hiq
+#EXTINF:-1 tvg-name="Radio Student" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Student
+https://kruljo.radiostudent.si:8001/hiq
+#EXTINF:-1 tvg-name="Radio Student 89.3 (College Radio)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s25182q.png" group-title="Slovenia" tvg-country="SI",Radio Student 89.3 (College Radio)
+http://kruljo.radiostudent.si:8000/midq
+#EXTINF:-1 tvg-name="Radio Terminal" tvg-logo="https://radioterminal.si/favicon.ico" group-title="Slovenia" tvg-country="SI",Radio Terminal
+https://air.radioterminal.si/live
+#EXTINF:-1 tvg-name="Radio Terminal (Indie Music)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s164797q.png" group-title="Slovenia" tvg-country="SI",Radio Terminal (Indie Music)
+https://air.radioterminal.si/
+#EXTINF:-1 tvg-name="Radio Tomi" tvg-logo="http://cdn-radiotime-logos.tunein.com/s116898q.png" group-title="Slovenia" tvg-country="SI",Radio Tomi
+http://93.103.130.12:8080/tomi.mp3
+#EXTINF:-1 tvg-name="Radio Triglav" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Triglav
+http://live.radiotriglav.si/Triglav
+#EXTINF:-1 tvg-name="Radio Triglav 96 (Country)" tvg-logo="http://cdn-profiles.tunein.com/s10362/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Radio Triglav 96 (Country)
+https://live.radio.si/Triglav
+#EXTINF:-1 tvg-name="Radio Veseljak" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Veseljak
+http://195.95.158.131:9060/
+#EXTINF:-1 tvg-name="Radio Veseljak 94.9 (Folk Music)" tvg-logo="http://cdn-profiles.tunein.com/s98796/images/logoq.jpg?t=163405" group-title="Slovenia" tvg-country="SI",Radio Veseljak 94.9 (Folk Music)
+http://live.radio.si/Veseljak
+#EXTINF:-1 tvg-name="Radio Veseljak-Pumpa" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Veseljak-Pumpa
+http://live.radio.si/VeseljakPumpa
+#EXTINF:-1 tvg-name="Radio Zeleni" tvg-logo="http://cdn-profiles.tunein.com/s10066/images/logoq.png?t=160580" group-title="Slovenia" tvg-country="SI",Radio Zeleni
+https://jurepeterka.radioca.st/
+#EXTINF:-1 tvg-name="Radio Zica" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio Zica
+http://live.1chi.si/zica
+#EXTINF:-1 tvg-name="Radio Štajerski val" tvg-logo="https://www.stajerskival.si/assets/banners/0855810001603838423.png" group-title="Slovenia" tvg-country="SI",Radio Štajerski val
+https://stream.stajerskival.si:8443/live
+#EXTINF:-1 tvg-name="Radio Študent" tvg-logo="https://radiostudent.si/sites/default/files/favicon_3.ico" group-title="Slovenia" tvg-country="SI",Radio Študent
+http://kruljo.radiostudent.si:8000/loq
+#EXTINF:-1 tvg-name="Radio1" tvg-logo="" group-title="Slovenia" tvg-country="SI",Radio1
+https://live.radio1.si/Radio80
+#EXTINF:-1 tvg-name="Retro Radio" tvg-logo="https://www.retro.sg/favicon.ico" group-title="Slovenia" tvg-country="SI",Retro Radio
+https://zvok.ragla.si/gr
+#EXTINF:-1 tvg-name="Retro Radio" tvg-logo="" group-title="Slovenia" tvg-country="SI",Retro Radio
+https://zvok.ragla.si/gr?1670057106819
+#EXTINF:-1 tvg-name="Rock Maribor" tvg-logo="http://media.rockmaribor.si/ico/32.png" group-title="Slovenia" tvg-country="SI",Rock Maribor
+http://live.rockmaribor.si/RockMB
+#EXTINF:-1 tvg-name="Rock Maribor" tvg-logo="https://media.radio1.si/ico/rock/32.png" group-title="Slovenia" tvg-country="SI",Rock Maribor
+https://live.radio.si/RockMB?t=1732114443550
+#EXTINF:-1 tvg-name="Rock Maribor 94 (Rock)" tvg-logo="http://cdn-profiles.tunein.com/s262916/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Rock Maribor 94 (Rock)
+https://live.radio.si/RockMB
+#EXTINF:-1 tvg-name="Rock Radio" tvg-logo="" group-title="Slovenia" tvg-country="SI",Rock Radio
+http://stream3.radiocenter.si:9032/;
+#EXTINF:-1 tvg-name="Rock Radio" tvg-logo="http://cdn-profiles.tunein.com/s232585/images/logoq.jpg?t=158466" group-title="Slovenia" tvg-country="SI",Rock Radio
+https://stream.nextmedia.si/proxy/rockr1_1?mp=/rock;
+#EXTINF:-1 tvg-name="Rock Radio Best Ballads SLO" tvg-logo="" group-title="Slovenia" tvg-country="SI",Rock Radio Best Ballads SLO
+https://stream.nextmedia.si/proxy/rocks_1?mp=/stream
+#EXTINF:-1 tvg-name="Rock radio classics" tvg-logo="" group-title="Slovenia" tvg-country="SI",Rock radio classics
+https://stream.nextmedia.si/proxy/rocks_3
+#EXTINF:-1 tvg-name="Rock Radio Classics" tvg-logo="" group-title="Slovenia" tvg-country="SI",Rock Radio Classics
+https://stream.nextmedia.si/proxy/rocks_3?mp=/rock?uid=rrweb
+#EXTINF:-1 tvg-name="Rock Radio Classics SLO" tvg-logo="" group-title="Slovenia" tvg-country="SI",Rock Radio Classics SLO
+https://stream.nextmedia.si/proxy/rocks_3?mp=/stream
+#EXTINF:-1 tvg-name="Rock Radio Hard & Heavy SLO" tvg-logo="" group-title="Slovenia" tvg-country="SI",Rock Radio Hard & Heavy SLO
+https://stream.nextmedia.si/proxy/rocks_2?mp=/stream
+#EXTINF:-1 tvg-name="ROCK RADIO SI" tvg-logo="" group-title="Slovenia" tvg-country="SI",ROCK RADIO SI
+http://stream.rockradio.si:9034/;
+#EXTINF:-1 tvg-name="Rock Radio SLO" tvg-logo="" group-title="Slovenia" tvg-country="SI",Rock Radio SLO
+https://stream.nextmedia.si/proxy/rockr2_2?mp=/stream
+#EXTINF:-1 tvg-name="Rock Radio Slovenia" tvg-logo="" group-title="Slovenia" tvg-country="SI",Rock Radio Slovenia
+https://stream.nextmedia.si/proxy/rockr1_1?mp=/rock
+#EXTINF:-1 tvg-name="Rádio Timea" tvg-logo="" group-title="Slovenia" tvg-country="SI",Rádio Timea
+http://evcast.mediacp.eu:1480/stream
+#EXTINF:-1 tvg-name="Sonatica Classical Radio Online frequency (Classical)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s280576q.png" group-title="Slovenia" tvg-country="SI",Sonatica Classical Radio Online frequency (Classical)
+http://148.251.43.231:8742/160.mp3
+#EXTINF:-1 tvg-name="Sonatica Classical Radio Online frequency (Classical)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s280576q.png" group-title="Slovenia" tvg-country="SI",Sonatica Classical Radio Online frequency (Classical)
+http://148.251.43.231:8742/96.mp3
+#EXTINF:-1 tvg-name="Stajerski val 93.7 (Classic Hits)" tvg-logo="http://cdn-radiotime-logos.tunein.com/s1386q.png" group-title="Slovenia" tvg-country="SI",Stajerski val 93.7 (Classic Hits)
+http://stream.stajerskival.si:8004
+#EXTINF:-1 tvg-name="STREET SOUL MUSIC" tvg-logo="" group-title="Slovenia" tvg-country="SI",STREET SOUL MUSIC
+https://radio.sonicpanel.ro/8142/stream
+#EXTINF:-1 tvg-name="Toti Maxi" tvg-logo="https://media.radiomaxi.si/maxi.svg?3" group-title="Slovenia" tvg-country="SI",Toti Maxi
+https://live.radio.si/Maxi
+#EXTINF:-1 tvg-name="Toti Radio" tvg-logo="https://media.totiradio.si/toti.jpg" group-title="Slovenia" tvg-country="SI",Toti Radio
+https://live.radio.si/Toti
+#EXTINF:-1 tvg-name="Toti Radio" tvg-logo="https://media.totiradio.si/ico/toti32.png?2" group-title="Slovenia" tvg-country="SI",Toti Radio
+https://live.radio.si/Toti?t=1722581297315
+#EXTINF:-1 tvg-name="Toti Radio 106.8 (Classic Hits)" tvg-logo="http://cdn-profiles.tunein.com/s324593/images/logoq.jpg?t=1" group-title="Slovenia" tvg-country="SI",Toti Radio 106.8 (Classic Hits)
+http://live.radio.si/Toti
+#EXTINF:-1 tvg-name="Univox" tvg-logo="https://univox.si/wp-content/uploads/2021/01/cropped-univox-favicon-192x192.png" group-title="Slovenia" tvg-country="SI",Univox
+https://solid33.streamupsolutions.com/proxy/vtmpasiq?mp=/stream
+#EXTINF:-1 tvg-name="Val 202" tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raval202/icons/apple-touch-icon.png" group-title="Slovenia" tvg-country="SI",Val 202
+http://mp3.rtvslo.si/val202
+#EXTINF:-1 tvg-name="Val202" tvg-logo="" group-title="Slovenia" tvg-country="SI",Val202
+http://mp3.rtvslo.si:8000/val202
+#EXTINF:-1 tvg-name="Zeleni val" tvg-logo="" group-title="Slovenia" tvg-country="SI",Zeleni val
+https://jurepeterka.radioca.st/stream
